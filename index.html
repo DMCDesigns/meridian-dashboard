@@ -568,9 +568,6 @@
 
 
 </div>
-<script defer src="https://www.gstatic.com/firebasejs/10.12.2/firebase-app-compat.js"></script>
-<script defer src="https://www.gstatic.com/firebasejs/10.12.2/firebase-auth-compat.js"></script>
-<script defer src="https://www.gstatic.com/firebasejs/10.12.2/firebase-database-compat.js"></script>
 <script>
 "use strict";
 /* MERIDIAN standalone. Data comes from data.json (rebuilt hourly by
@@ -636,19 +633,44 @@ var store = {
     syncPush(key, val);
   }
 };
+/* ---------- sync: Firebase via REST (no SDK) ----------
+   Check-offs sync between iPhone and Mac through the MERIDIAN
+   Realtime Database. Uses plain fetch, no external SDK, so it works
+   even when the Firebase JS SDK cannot load (the SDK never loaded:
+   its deferred scripts ran after the main script, so syncInit always
+   bailed and nothing ever synced). Anonymous sign-in gives a token;
+   it is refreshed when it expires. Local storage is a cache;
+   Firebase is the source of truth, re-read every 30 seconds. */
+var SYNC_ON = false;
+var syncToken = null;
+var syncTokenExp = 0;
 function syncPath(key){ return "state/" + key.split(".").join("/"); }
-function syncPush(key, val){
-  if (!SYNC_ON || syncApplying) return;
-  try { firebase.database().ref(syncPath(key)).set(val); } catch (e){}
-}
-function syncInit(){
-  if (!FIREBASE_CONFIG || typeof firebase === "undefined") return;
-  try {
-    firebase.initializeApp(FIREBASE_CONFIG);
-    firebase.auth().signInAnonymously().then(function(){
+function syncSignIn(){
+  return fetch("https://identitytoolkit.googleapis.com/v1/accounts:signUp?key=" + FIREBASE_CONFIG.apiKey, {
+    method: "POST",
+    headers: {"Content-Type": "application/json"},
+    body: JSON.stringify({returnSecureToken: true})
+  }).then(function(r){ return r.json(); }).then(function(j){
+    if (j && j.idToken){
+      syncToken = j.idToken;
+      syncTokenExp = Date.now() + 50 * 60 * 1000;
       SYNC_ON = true;
-      firebase.database().ref("state").on("value", function(snap){
-        var all = snap.val() || {};
+      return true;
+    }
+    return false;
+  }).catch(function(){ return false; });
+}
+function syncEnsureAuth(){
+  if (SYNC_ON && syncToken && Date.now() < syncTokenExp) return Promise.resolve(true);
+  return syncSignIn();
+}
+function syncRead(){
+  return syncEnsureAuth().then(function(ok){
+    if (!ok || !syncToken) return;
+    return fetch("https://meridian-1ea36-default-rtdb.firebaseio.com/state.json?auth=" + syncToken)
+      .then(function(r){ return r.json(); })
+      .then(function(all){
+        all = all || {};
         var keys = ["homework.done", "workout." + dateKey(), "food." + dateKey(), "timer.sessions." + dateKey()];
         keys.forEach(function(key){
           var node = all;
@@ -662,9 +684,27 @@ function syncInit(){
           syncRerender(key);
         });
       });
-      var src = $("foodlog-src"); if (src) src.textContent = "Syncs between your iPhone and Mac";
-    }).catch(function(){ /* stay local-only */ });
-  } catch (e){}
+  }).catch(function(){});
+}
+function syncPush(key, val){
+  if (!SYNC_ON || syncApplying) return;
+  syncEnsureAuth().then(function(ok){
+    if (!ok || !syncToken) return;
+    fetch("https://meridian-1ea36-default-rtdb.firebaseio.com/" + syncPath(key) + ".json?auth=" + syncToken, {
+      method: "PUT",
+      headers: {"Content-Type": "application/json"},
+      body: JSON.stringify(val)
+    }).catch(function(){});
+  });
+}
+function syncInit(){
+  if (!FIREBASE_CONFIG || !FIREBASE_CONFIG.apiKey) return;
+  syncSignIn().then(function(ok){
+    if (!ok) return;
+    syncRead();
+    var src = $("foodlog-src"); if (src) src.textContent = "Syncs between your iPhone and Mac";
+    setInterval(function(){ syncRead(); }, 30000);
+  });
 }
 function syncRerender(key){
   if (key === "homework.done") renderSchool(true);
