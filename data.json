@@ -1,11 +1,11 @@
 {
   "app": "MERIDIAN standalone",
-  "generated_at": "2026-12-11T13:00:32-08:00",
-  "generated_at_label": "2026-12-11 13:00 PT",
+  "generated_at": "2026-12-11T13:14:48-08:00",
+  "generated_at_label": "2026-12-11 13:14 PT",
   "timezone": "America/Los_Angeles",
   "today": {
     "available": true,
-    "updated_at": "2026-12-11 13:00 PT",
+    "updated_at": "2026-12-11 13:14 PT",
     "date_label": "Friday, December 11, 2026",
     "weekday": "Friday",
     "classes": "No classes. Work day, usual pattern.",
@@ -15,7 +15,7 @@
   },
   "weather": {
     "available": true,
-    "updated_at": "2026-12-11 13:00 PT",
+    "updated_at": "2026-12-11 13:14 PT",
     "temp_f": 71.4,
     "feels_like_f": 69.2,
     "humidity_pct": 43,
@@ -48,7 +48,7 @@
   },
   "olympus": {
     "available": true,
-    "updated_at": "2026-12-11 13:00 PT",
+    "updated_at": "2026-12-11 13:14 PT",
     "price": 29360.53,
     "previous": 29360.53,
     "change_pct": 0.0,
@@ -131,7 +131,7 @@
   },
   "money": {
     "available": true,
-    "updated_at": "2026-12-11 13:00 PT",
+    "updated_at": "2026-12-11 13:14 PT",
     "checking": 131.69,
     "savings": 280.0,
     "credit_card_owed": 190.62,
@@ -304,7 +304,7 @@
   },
   "school": {
     "available": true,
-    "updated_at": "2026-12-11 13:00 PT",
+    "updated_at": "2026-12-11 13:14 PT",
     "deadlines": [
       {
         "course": "PHILOS 7",
@@ -416,7 +416,7 @@
   },
   "gym": {
     "available": true,
-    "updated_at": "2026-12-11 13:00 PT",
+    "updated_at": "2026-12-11 13:14 PT",
     "plan": "Christmas transformation, Dec 7 to Dec 25, 2026",
     "reveal": "2026-12-25",
     "sessions_total": 13,
@@ -773,7 +773,7 @@
   },
   "monkey": {
     "available": true,
-    "updated_at": "2026-12-11 13:00 PT",
+    "updated_at": "2026-12-11 13:14 PT",
     "name": "Pablo",
     "health": 71,
     "state": "content",
@@ -857,7 +857,7 @@
   },
   "meals": {
     "available": true,
-    "updated_at": "2026-12-11 13:00 PT",
+    "updated_at": "2026-12-11 13:14 PT",
     "plan_range": "Dec 5 to Dec 21, 2026",
     "today": null,
     "next_days": [],
@@ -880,7 +880,7 @@
   },
   "picks": {
     "available": true,
-    "updated_at": "2026-12-11 13:00 PT",
+    "updated_at": "2026-12-11 13:14 PT",
     "model_status": "No piece of the model suite has a proven edge vs real book lines. Do not bet real money on it. Closest lead: NFL targets under-only, 58.1 to 58.6% win, needs about 500 flagged unders (at about 251).",
     "today_model_picks": [],
     "today_model_note": "Dec 11: no model picks issued. New model versions are paused until the book-line collection has 4 to 6 weeks of data.",
@@ -911,7 +911,7 @@
   },
   "feed": {
     "available": true,
-    "updated_at": "2026-12-11 13:00 PT",
+    "updated_at": "2026-12-11 13:14 PT",
     "items": [
       {
         "day": "Fri Dec 11",
@@ -988,7 +988,7 @@
   },
   "sports": {
     "available": true,
-    "updated_at": "2026-12-11 13:00 PT",
+    "updated_at": "2026-12-11 13:14 PT",
     "leagues": {
       "nfl": {
         "available": true,
@@ -1901,7 +1901,7 @@
   },
   "bets": {
     "available": true,
-    "updated_at": "2026-12-11 13:00 PT",
+    "updated_at": "2026-12-11 13:14 PT",
     "bets": [
       {
         "id": 153,
@@ -1966,7 +1966,7 @@
   },
   "scout": {
     "available": true,
-    "updated_at": "2026-12-11 13:00 PT",
+    "updated_at": "2026-12-11 13:14 PT",
     "source": "MEMORY.md + SCOUT watch, verified Dec 11, 2026",
     "artists": [
       {
@@ -2008,7 +2008,7 @@
   },
   "city": {
     "available": true,
-    "updated_at": "2026-12-11 13:00 PT",
+    "updated_at": "2026-12-11 13:14 PT",
     "score": 2772,
     "stage": "Megalopolis",
     "unlocked": [
@@ -2070,7 +2070,7 @@
   },
   "tasks": {
     "available": true,
-    "updated_at": "2026-12-11 13:00 PT",
+    "updated_at": "2026-12-11 13:14 PT",
     "source": "MEMORY.md commitments, Dec 6, 2026",
     "open_decisions": [
       {
