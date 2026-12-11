@@ -59,9 +59,9 @@
   .updated b{color:var(--green); font-weight:600;}
   .updated b.stale{color:var(--amber);}
   /* ---------- bento: varied cards, tight trio rows ---------- */
-  .band{display:grid; grid-template-columns:repeat(3,1fr); gap:12px; margin-bottom:12px;}
-  .money-row{display:grid; grid-template-columns:1.25fr 1fr 1fr; gap:12px; margin-bottom:12px;}
-  .hero-card{background:linear-gradient(160deg,#1b1b2c,#12121e 70%); border:1px solid var(--line); border-radius:var(--radius); padding:18px 18px 14px; position:relative; overflow:hidden;}
+  .band{display:grid; grid-template-columns:repeat(3,minmax(0,1fr)); gap:12px; margin-bottom:12px;}
+  .money-row{display:grid; grid-template-columns:minmax(0,1.25fr) minmax(0,1fr) minmax(0,1fr); gap:12px; margin-bottom:12px;}
+  .hero-card{background:linear-gradient(160deg,#1b1b2c,#12121e 70%); border:1px solid var(--line); border-radius:var(--radius); padding:18px 18px 14px; position:relative; overflow:hidden; display:flex; flex-direction:column;}
   .hero-card::after{content:""; position:absolute; right:-40px; top:-40px; width:180px; height:180px; border-radius:50%; background:radial-gradient(circle, rgba(212,169,78,.22), transparent 70%);}
   .label{font-size:11px; letter-spacing:.18em; text-transform:uppercase; color:var(--muted); font-weight:700;}
   .big{font-family:var(--font-serif); font-size:44px; font-weight:800; letter-spacing:-.02em; font-variant-numeric:tabular-nums; line-height:1.05; margin:6px 0 2px;}
@@ -72,9 +72,12 @@
   .delta.down{color:var(--red);}
   .ath{display:inline-block; margin-left:8px; font-size:11px; font-weight:800; letter-spacing:.1em; color:#0a0a10; background:var(--gold); border-radius:999px; padding:3px 9px; vertical-align:middle;}
   .sub{color:var(--muted); font-size:13px; margin-top:6px;}
+  .spark{display:flex; align-items:flex-end; gap:3px; flex:1; min-height:64px; margin-top:12px; padding-top:10px; border-top:1px solid var(--line);}
+  .spark i{flex:1; background:linear-gradient(180deg, rgba(212,169,78,.9), rgba(212,169,78,.3)); border-radius:2px 2px 0 0; min-height:3px; display:block;}
+  .spark i:last-child{background:var(--gold);}
   .city-top{display:flex; align-items:baseline; gap:14px; padding:2px 0 4px;}
   /* ---------- countdown strip ---------- */
-  .counts{display:grid; grid-template-columns:repeat(3,1fr); gap:12px; margin-bottom:12px;}
+  .counts{display:grid; grid-template-columns:repeat(3,minmax(0,1fr)); gap:12px; margin-bottom:12px;}
   .count{background:var(--card); border:1px solid var(--line); border-radius:var(--radius); padding:12px 14px; text-align:center;}
   .count .n{font-family:var(--font-serif); font-size:34px; font-weight:800; color:var(--gold); font-variant-numeric:tabular-nums; line-height:1;}
   .count .t{font-size:12px; color:var(--muted); margin-top:6px; letter-spacing:.04em;}
@@ -84,7 +87,7 @@
   .card{background:var(--card); border:1px solid var(--line); border-radius:var(--radius); padding:14px 16px 10px;}
   .card h2{font-family:var(--font-serif); font-size:13px; letter-spacing:.12em; text-transform:uppercase; color:var(--text); display:flex; align-items:center; gap:10px; margin-bottom:2px;}
   .card h2 .dot{width:8px; height:8px; border-radius:50%; background:var(--gold); flex:none;}
-  .card h2 .src{margin-left:auto; font-size:11px; letter-spacing:0; text-transform:none; color:var(--faint); font-weight:400; text-align:right;}
+  .card h2 .src{margin-left:auto; font-size:11px; letter-spacing:0; text-transform:none; color:var(--faint); font-weight:400; text-align:right; max-width:58%; overflow:hidden; display:-webkit-box; -webkit-line-clamp:2; -webkit-box-orient:vertical;}
   .card h2 .src .stale-tag{color:var(--amber); font-weight:700;}
   .rows{display:flex; flex-direction:column;}
   .row{display:flex; gap:12px; padding:8px 0; border-top:1px solid var(--line); align-items:flex-start;}
@@ -156,14 +159,15 @@
   }
   /* ---------- desktop, Mac: bento grid, cards never stretch ---------- */
   @media (min-width:1100px){
-    .wrap{max-width:1360px; padding:20px 24px 0; display:grid; grid-template-columns:1fr 1fr; column-gap:12px; align-items:start; grid-auto-flow:dense;}
+    .wrap{max-width:1360px; padding:20px 24px 0; display:grid; grid-template-columns:minmax(0,1fr) minmax(0,1fr); column-gap:12px; align-items:start; grid-auto-flow:dense;}
+    .wrap > *{min-width:0;}
     header, .counts, .band, .money-row, .foot, .quick-actions, .sign{grid-column:1 / -1;}
     section.span2{grid-column:1 / -1;}
     .big{font-size:48px;}
   }
   /* ---------- Mac, wide: three columns, intentional spans ---------- */
   @media (min-width:1400px){
-    .wrap{max-width:1600px; padding:24px 28px 0; grid-template-columns:repeat(3, 1fr);}
+    .wrap{max-width:1600px; padding:24px 28px 0; grid-template-columns:repeat(3, minmax(0, 1fr));}
     section.span2{grid-column:span 2;}
   }
   /* ---------- iPhone tab bar: real-app navigation ---------- */
@@ -311,6 +315,37 @@
   .money-row .monkey-stage svg{width:120px; height:120px;}
   .money-row .monkey-state{font-size:20px;}
   .money-row .monkey-note{font-size:13px;}
+  /* ---------- focus carousel: browsable secondary content ----------
+     One card in focus, sharp and full size; neighbors peek in from the
+     sides, blurry and smaller. Auto-rotates, pauses on hover or touch. */
+  .carousel{position:relative; padding:4px 0 2px;}
+  .car-viewport{overflow:hidden; border-radius:var(--radius);}
+  .car-track{display:flex; gap:12px; transition:transform .55s cubic-bezier(.22,.8,.32,1); will-change:transform; padding:8px 0;}
+  .car-card{flex:0 0 68%; min-width:0; background:var(--card2); border:1px solid var(--line); border-radius:var(--radius); padding:18px 18px 14px; transition:transform .55s ease, opacity .55s ease, filter .55s ease;}
+  .car-card.off{transform:scale(.86); opacity:.45; filter:blur(2px) saturate(.7);}
+  .car-card.on{transform:scale(1); opacity:1; filter:none;}
+  .car-nav{position:absolute; top:50%; transform:translateY(-50%); width:38px; height:38px; border-radius:50%; border:1px solid var(--line); background:rgba(16,16,25,.88); color:var(--text); font-size:22px; line-height:1; cursor:pointer; z-index:2; font-family:var(--font-sans); padding:0 0 2px;}
+  .car-nav:active{transform:translateY(-50%) scale(.92);}
+  .car-nav.prev{left:4px;}
+  .car-nav.next{right:4px;}
+  .car-dots{display:flex; gap:6px; justify-content:center; padding:6px 0 2px;}
+  .car-dots i{width:7px; height:7px; border-radius:50%; background:#33334e; cursor:pointer; transition:background .2s ease;}
+  .car-dots i.on{background:var(--gold);}
+  .car-kicker{font-size:11px; letter-spacing:.16em; text-transform:uppercase; font-weight:700;}
+  .car-title{font-family:var(--font-serif); font-size:21px; font-weight:800; line-height:1.15; margin-top:6px;}
+  .car-text{color:var(--muted); font-size:13.5px; margin-top:6px; line-height:1.5;}
+  .car-meta{color:var(--faint); font-size:12px; margin-top:8px;}
+  .car-badge{display:inline-block; font-size:11px; font-weight:800; letter-spacing:.06em; border-radius:999px; padding:3px 9px; white-space:nowrap;}
+  @media (max-width:760px){
+    .car-card{flex-basis:84%;}
+    .car-nav{width:34px; height:34px; font-size:18px;}
+  }
+  /* ---------- trophy shelf: achievements as a snap strip ---------- */
+  .trophies{display:flex; gap:10px; overflow-x:auto; scroll-snap-type:x mandatory; padding:8px 2px 10px; scrollbar-width:none;}
+  .trophies::-webkit-scrollbar{display:none;}
+  .trophy{flex:0 0 auto; scroll-snap-align:start; background:var(--card2); border:1px solid var(--line); border-radius:14px; padding:12px 16px; text-align:center; min-width:104px;}
+  .trophy .t-ico{font-size:22px; line-height:1; color:var(--gold);}
+  .trophy .t-name{font-weight:800; font-size:13px; margin-top:6px;}
   @media (prefers-reduced-motion: reduce){
     *, *::before, *::after{animation:none !important; transition:none !important;}
   }
@@ -378,6 +413,8 @@
     <div class="big skel" id="olympus-price">--</div>
     <div><span class="delta" id="olympus-delta">--</span><span class="ath" id="olympus-ath" style="display:none">All-time high</span></div>
     <div class="sub" id="olympus-sub">--</div>
+    <div class="label" style="margin-top:12px;">Last 14 days</div>
+    <div class="spark" id="olympus-spark"></div>
   </div>
   <div class="card">
     <h2><span class="dot"></span>Money<span class="src" id="money-src"></span></h2>
@@ -634,6 +671,98 @@ function syncRerender(key){
     if (el) el.textContent = timerSessions() + " focus sessions today";
   }
 }
+/* ---------- focus carousel: one card in focus, neighbors peeking ----------
+   Auto-rotates every 5s, pauses on hover, touch, or when the tab is hidden.
+   A section is only rebuilt when its item set changes, so a data refresh
+   never yanks the card John is reading. ---------- */
+var carousels = {};
+function carHtml(id, cards){
+  var dots = "";
+  for (var i = 0; i < cards.length; i++) dots += '<i data-i="' + i + '"></i>';
+  return '<div class="carousel" id="' + id + '">' +
+    '<div class="car-viewport"><div class="car-track">' + cards.join("") + '</div></div>' +
+    (cards.length > 1 ?
+      '<button class="car-nav prev" aria-label="Previous card">&#8249;</button>' +
+      '<button class="car-nav next" aria-label="Next card">&#8250;</button>' +
+      '<div class="car-dots">' + dots + '</div>' : "") +
+    '</div>';
+}
+function carInit(id){
+  var root = $(id);
+  if (!root) return;
+  var c = carousels[id];
+  if (c && c.timer) clearInterval(c.timer);
+  var track = root.querySelector(".car-track");
+  var cards = track ? track.querySelectorAll(".car-card") : [];
+  if (!cards.length) return;
+  c = carousels[id] = {root: root, track: track, cards: cards, index: 0,
+    count: cards.length, timer: null, hovering: false};
+  root.querySelectorAll(".car-nav").forEach(function(btn){
+    btn.addEventListener("click", function(){
+      carGo(id, c.index + (btn.classList.contains("next") ? 1 : -1));
+      carRestart(id);
+    });
+  });
+  root.querySelectorAll(".car-dots i").forEach(function(dot, i){
+    dot.addEventListener("click", function(){ carGo(id, i); carRestart(id); });
+  });
+  root.addEventListener("mouseenter", function(){ c.hovering = true; carPause(id); });
+  root.addEventListener("mouseleave", function(){ c.hovering = false; carResume(id); });
+  root.addEventListener("touchstart", function(){ c.hovering = true; carPause(id); }, {passive: true});
+  root.addEventListener("touchend", function(){ c.hovering = false; carResume(id); }, {passive: true});
+  var sx = null;
+  root.addEventListener("touchstart", function(ev){ sx = ev.touches[0].clientX; }, {passive: true});
+  root.addEventListener("touchend", function(ev){
+    if (sx == null) return;
+    var dx = ev.changedTouches[0].clientX - sx;
+    if (Math.abs(dx) > 40) carGo(id, c.index + (dx < 0 ? 1 : -1));
+    sx = null;
+    carRestart(id);
+  }, {passive: true});
+  carLayout(id);
+  carResume(id);
+}
+function carLayout(id){
+  var c = carousels[id];
+  if (!c) return;
+  var vp = c.root.querySelector(".car-viewport");
+  if (!vp || !vp.offsetWidth) return;
+  var w = c.cards[0].offsetWidth;
+  var gap = 12;
+  var x = (vp.offsetWidth - w) / 2 - c.index * (w + gap);
+  c.track.style.transform = "translateX(" + x + "px)";
+  c.cards.forEach(function(el, i){
+    el.classList.toggle("on", i === c.index);
+    el.classList.toggle("off", i !== c.index);
+  });
+  c.root.querySelectorAll(".car-dots i").forEach(function(dot, i){
+    dot.classList.toggle("on", i === c.index);
+  });
+}
+function carGo(id, idx){
+  var c = carousels[id];
+  if (!c) return;
+  c.index = ((idx % c.count) + c.count) % c.count;
+  carLayout(id);
+}
+function carPause(id){
+  var c = carousels[id];
+  if (c && c.timer){ clearInterval(c.timer); c.timer = null; }
+}
+function carResume(id){
+  var c = carousels[id];
+  if (!c || c.timer || c.count < 2 || c.hovering || document.hidden) return;
+  c.timer = setInterval(function(){ carGo(id, c.index + 1); }, 5000);
+}
+function carRestart(id){ carPause(id); carResume(id); }
+function carLayoutAll(){
+  Object.keys(carousels).forEach(function(id){ carLayout(id); });
+}
+window.addEventListener("resize", carLayoutAll);
+document.addEventListener("visibilitychange", function(){
+  if (document.hidden) Object.keys(carousels).forEach(carPause);
+  else Object.keys(carousels).forEach(carResume);
+});
 function dateKey(d){
   d = d || new Date();
   return d.getFullYear() + "-" + String(d.getMonth() + 1).padStart(2, "0") + "-" + String(d.getDate()).padStart(2, "0");
@@ -724,6 +853,16 @@ function render(){
     dl.className = "delta" + (o.change_pct < 0 ? " down" : "");
     $("olympus-ath").style.display = o.is_all_time_high ? "" : "none";
     $("olympus-sub").textContent = "Previous close " + money(o.previous) + ". All-time high " + money(o.all_time_high) + ".";
+    var spark = $("olympus-spark");
+    if (spark){
+      var hist = (o.history || []).slice(-14);
+      var max = 0;
+      hist.forEach(function(h){ if (h.price > max) max = h.price; });
+      spark.innerHTML = hist.map(function(h){
+        var pct = max ? Math.max(6, Math.round(100 * h.price / max)) : 0;
+        return '<i style="height:' + pct + '%;" title="' + esc(h.date) + ', ' + money(h.price) + '"></i>';
+      }).join("");
+    }
   } else {
     $("olympus-price").textContent = "Unavailable";
     $("olympus-sub").textContent = o.reason || "No fresh OLYMPUS data.";
@@ -758,6 +897,9 @@ function render(){
     var top = (c.top_agents || []).map(function(a){
       return '<div class="lift"><span>' + esc(a.name) + '</span><span class="tgt">Level ' + a.level + '</span></div>';
     }).join("");
+    var trophies = (c.achievements_earned || []).map(function(a){
+      return '<div class="trophy"><div class="t-ico">&#9733;</div><div class="t-name">' + esc(a) + '</div></div>';
+    }).join("");
     $("city-body").innerHTML =
       '<div class="kv"><span class="k">Stage</span><span class="v">' + esc(c.stage) + '</span></div>' +
       '<div class="kv"><span class="k">Automations, 7 days</span><span class="v">' + (c.automations_7d || "--") + '</span></div>' +
@@ -766,6 +908,7 @@ function render(){
       '<div class="kv"><span class="k">Projects completed</span><span class="v">' + (c.projects || "--") + '</span></div>' +
       '<div class="kv"><span class="k">Achievements</span><span class="v">' + (c.achievements_earned || []).length + " of " + (c.achievements_total || "--") + '</span></div>' +
       '<p class="note">Top agents</p>' + top +
+      (trophies ? '<p class="note">Achievements unlocked, swipe the shelf</p><div class="trophies">' + trophies + '</div>' : "") +
       '<p class="note">' + esc(c.note || "") + '</p>';
   } else {
     $("city-score").textContent = "Unavailable";
@@ -823,7 +966,7 @@ function renderWeather(){
     body.innerHTML = '<p class="unavail">' + esc((w && w.reason) || "Weather unavailable.") + '</p>';
     return;
   }
-  var live = LIVE.weather ? "Live from Open-Meteo" : (w.source || "");
+  var live = LIVE.weather ? "Live from Open-Meteo" : "Open-Meteo, snapshot";
   var days = (w.days || []).map(function(dy){
     var dt = new Date(dy.date + "T12:00:00");
     return '<div class="count"><div class="n" style="font-size:26px">' + Math.round(dy.high) + '&deg;</div>' +
@@ -836,7 +979,7 @@ function renderWeather(){
     '<span style="color:var(--muted);">' + esc(WMO[w.code] || "") + ', feels like ' + Math.round(w.feels_like_f) + '&deg;F<br>' +
     'Humidity ' + w.humidity_pct + '%, wind ' + Math.round(w.wind_mph) + ' mph</span></div>' +
     '<div class="counts" style="margin-bottom:0">' + days + '</div>';
-  $("weather-src").textContent = live + (LIVE.weather ? "" : " (snapshot)");
+  $("weather-src").textContent = live;
 }
 
 function renderGym(){
@@ -1263,6 +1406,7 @@ function renderPicks(){
   $("picks-body").innerHTML = html;
 }
 
+var sportsSig = "";
 function renderSports(){
   var s = LIVE.sports || DATA.sports;
   var body = $("sports-body");
@@ -1271,44 +1415,66 @@ function renderSports(){
     return;
   }
   var leagues = s.leagues || {};
-  var html = "";
   var leagueNames = {nfl: "NFL", cfb: "College football", nba: "NBA", nhl: "NHL", mlb: "MLB"};
+  var all = [];
   Object.keys(leagues).forEach(function(lg){
     var L = leagues[lg];
-    if (!L.available || !L.my_teams || L.my_teams.length === 0) return;
-    html += '<div class="label" style="margin:10px 0 2px;">' + leagueNames[lg] + '</div>';
+    if (!L.available || !L.my_teams) return;
     L.my_teams.forEach(function(g){
-      html += gameHtml(g);
+      all.push({lg: lg, g: g});
     });
   });
-  /* USC has no game this week: say so instead of silently leaving them out. */
+  /* USC has no game this week: say so on its own card instead of leaving them out. */
   var cfb = leagues.cfb;
   if (cfb && cfb.available){
     var hasUsc = (cfb.my_teams || []).some(function(g){
       return g.teams.some(function(t){ return t.name.indexOf("USC Trojans") !== -1; });
     });
     if (!hasUsc){
-      html += '<div class="label" style="margin:10px 0 2px;">College football</div>' +
-        '<div class="game"><div class="teams"><span>USC Trojans</span></div>' +
-        '<div class="status">No game this week. Bowl opponent still to be announced.</div></div>';
+      all.push({lg: "cfb", g: {id: "usc-bye", name: "USC Trojans", status: "Scheduled",
+        detail: "No game this week. Bowl opponent still to be announced.",
+        teams: [{name: "USC Trojans", score: null}]}});
     }
   }
-  /* a few other live games for context */
-  var others = [];
   ["nfl", "cfb", "nba", "nhl"].forEach(function(lg){
     var L = leagues[lg];
     if (!L.available) return;
     (L.games || []).forEach(function(g){
-      if (g.status === "In Progress") others.push({lg: lg, g: g});
+      if (g.status === "In Progress") all.push({lg: lg, g: g});
     });
   });
-  if (others.length){
-    html += '<div class="label" style="margin:14px 0 2px;">Live now</div>';
-    others.slice(0, 6).forEach(function(o){ html += gameHtml(o.g); });
-  }
-  if (!html) html = '<p class="unavail">No games for your teams on the board right now. USC has no game this week, bowl opponent still to be announced.</p>';
-  body.innerHTML = html;
+  var sig = JSON.stringify(all.map(function(o){
+    return [o.g.id, o.g.status, (o.g.teams || []).map(function(t){ return t.score; })];
+  }));
+  var car = carousels["sports-car"];
+  if (sig === sportsSig && car) return;
+  if (car && car.hovering) return;
+  sportsSig = sig;
   $("sports-src").textContent = LIVE.sports ? "Live from ESPN, just now" : "Live from ESPN, snapshot in data.json";
+  if (!all.length){
+    body.innerHTML = '<p class="unavail">No games for your teams on the board right now. USC has no game this week, bowl opponent still to be announced.</p>';
+    return;
+  }
+  var cards = all.map(function(o){
+    var g = o.g;
+    var live = g.status === "In Progress";
+    var teams = (g.teams || []).map(function(t){
+      return '<div class="kv"><span class="k">' + esc(t.name) + '</span><span class="v" style="font-size:19px;">' + esc(t.score == null ? "" : t.score) + '</span></div>';
+    }).join("");
+    var dt = "";
+    if (g.date){
+      var d = new Date(g.date);
+      dt = d.toLocaleDateString("en-US", {timeZone:"America/Los_Angeles", weekday:"short", month:"short", day:"numeric"}) + " " + fmtTime(d);
+    }
+    return '<article class="car-card">' +
+      '<div style="display:flex; justify-content:space-between; align-items:baseline; gap:10px;">' +
+      '<span class="car-kicker" style="color:var(--gold)">' + leagueNames[o.lg] + '</span>' +
+      (live ? '<span class="car-badge" style="background:rgba(229,83,75,.16); color:#ff8d86;">LIVE</span>' : "") + '</div>' +
+      teams +
+      '<div class="car-meta">' + esc(live ? "LIVE, " + (g.detail || "") : (g.detail || g.status || dt)) + (dt && g.status !== "Final" && !live ? " &middot; " + esc(dt) : "") + '</div></article>';
+  });
+  body.innerHTML = carHtml("sports-car", cards);
+  carInit("sports-car");
 }
 function gameHtml(g){
   var live = g.status === "In Progress";
@@ -1324,6 +1490,17 @@ function gameHtml(g){
     '<div class="status' + (live ? " live" : "") + '">' + esc(live ? "LIVE, " + (g.detail || "") : (g.detail || g.status || dt)) + (dt && g.status !== "Final" && !live ? " &middot; " + esc(dt) : "") + '</div></div>';
 }
 
+/* Each artist card is styled to feel like that artist. */
+var ARTIST_STYLE = {
+  "Bruno Mars": {bg: "linear-gradient(160deg,#3a1a20,#14141f)", acc: "#e5534b"},
+  "Brent Faiyaz": {bg: "linear-gradient(160deg,#241a33,#14141f)", acc: "#9d7bff"},
+  "Drake": {bg: "linear-gradient(160deg,#2a2118,#14141f)", acc: "#d4a94e"},
+  "Mac Miller": {bg: "linear-gradient(160deg,#16283a,#14141f)", acc: "#6ea8fe"},
+  "J. Cole": {bg: "linear-gradient(160deg,#3a2a1a,#14141f)", acc: "#e8a34c"},
+  "Frank Ocean": {bg: "linear-gradient(160deg,#3a2a12,#14141f)", acc: "#f0a832"},
+  "Tyler, the Creator": {bg: "linear-gradient(160deg,#1d3320,#14141f)", acc: "#3fbf7f"}
+};
+var scoutSig = "";
 function renderScout(){
   var s = DATA.scout || {};
   setSrc("scout-src", s);
@@ -1331,12 +1508,26 @@ function renderScout(){
     $("scout-body").innerHTML = '<p class="unavail">' + esc(s.reason || "No scout data.") + '</p>';
     return;
   }
-  $("scout-body").innerHTML = (s.artists || []).map(function(a){
-    return '<div class="artist"><div class="name">' + esc(a.name) + '<span class="badge gold">' + esc(a.status || "") + '</span></div>' +
-      '<div class="news">' + esc(a.news || "") + '</div></div>';
-  }).join("");
+  var sig = JSON.stringify((s.artists || []).map(function(a){ return [a.name, a.status, a.news]; }));
+  var car = carousels["scout-car"];
+  if (sig === scoutSig && car) return;
+  if (car && car.hovering) return;
+  scoutSig = sig;
+  var cards = (s.artists || []).map(function(a){
+    var st = ARTIST_STYLE[a.name] || {bg: "linear-gradient(160deg,#23233a,#14141f)", acc: "#d4a94e"};
+    return '<article class="car-card" style="background:' + st.bg + '">' +
+      '<div style="display:flex; justify-content:space-between; align-items:baseline; gap:10px;">' +
+      '<span class="car-kicker" style="color:' + st.acc + '">Artist</span>' +
+      '<span class="car-badge" style="background:rgba(255,255,255,.08); color:' + st.acc + '">' + esc(a.status || "") + '</span></div>' +
+      '<div class="car-title">' + esc(a.name) + '</div>' +
+      '<div class="car-text">' + esc(a.news || "") + '</div></article>';
+  });
+  $("scout-body").innerHTML = cards.length ? carHtml("scout-car", cards) : '<p class="unavail">No scout data.</p>';
+  if (cards.length) carInit("scout-car");
 }
 
+var FEED_ACC = {Music: "#d4a94e", Sports: "#3fbf7f", Work: "#6ea8fe", Shopping: "#9d7bff", Education: "#f0a832"};
+var feedSig = "";
 function renderFeed(){
   var f = DATA.feed || {};
   setSrc("feed-src", f);
@@ -1345,12 +1536,25 @@ function renderFeed(){
     body.innerHTML = '<p class="unavail">' + esc(f.reason || "Feed not connected yet.") + '</p>';
     return;
   }
-  body.innerHTML = (f.items || []).map(function(it){
-    return '<div class="pick"><div class="line">' + esc(it.title) + '</div>' +
-      '<div class="meta">' + esc(it.kicker || "") + (it.kicker && it.category ? " &middot; " : "") + esc(it.category || "") + (it.day ? " &middot; " + esc(it.day) : "") + '</div></div>';
-  }).join("") || '<p class="unavail">No feed stories yet.</p>';
+  var sig = JSON.stringify((f.items || []).map(function(it){ return [it.title, it.day]; }));
+  var car = carousels["feed-car"];
+  if (sig === feedSig && car) return;
+  if (car && car.hovering) return;
+  feedSig = sig;
+  var cards = (f.items || []).map(function(it){
+    var acc = FEED_ACC[it.category] || "#d4a94e";
+    return '<article class="car-card">' +
+      '<div style="display:flex; justify-content:space-between; align-items:baseline; gap:10px;">' +
+      '<span class="car-kicker" style="color:' + acc + '">' + esc(it.category || "") + '</span>' +
+      '<span class="car-meta" style="margin-top:0;">' + esc(it.day || "") + '</span></div>' +
+      '<div class="car-title" style="font-size:19px;">' + esc(it.title) + '</div>' +
+      (it.kicker ? '<div class="car-text">' + esc(it.kicker) + '</div>' : "") + '</article>';
+  });
+  body.innerHTML = cards.length ? carHtml("feed-car", cards) : '<p class="unavail">No feed stories yet.</p>';
+  if (cards.length) carInit("feed-car");
 }
 
+var tasksSig = "";
 function renderTasks(){
   var t = DATA.tasks || {};
   setSrc("tasks-src", t);
@@ -1358,13 +1562,23 @@ function renderTasks(){
     $("tasks-body").innerHTML = '<p class="unavail">' + esc(t.reason || "No task data.") + '</p>';
     return;
   }
-  var dec = (t.open_decisions || []).map(function(x){
-    return '<div class="row"><div class="what"><b>' + esc(x.title) + '</b><div class="detail">' + esc(x.detail || "") + '</div></div></div>';
-  }).join("");
+  var sig = JSON.stringify([(t.open_decisions || []).map(function(x){ return x.title; }), (t.job_hunt || []).map(function(j){ return j.role; })]);
+  var car = carousels["tasks-car"];
+  if (sig === tasksSig && car) return;
+  if (car && car.hovering) return;
+  tasksSig = sig;
+  var cards = (t.open_decisions || []).map(function(x){
+    return '<article class="car-card">' +
+      '<div class="car-kicker" style="color:var(--amber)">Open decision</div>' +
+      '<div class="car-title" style="font-size:18px;">' + esc(x.title) + '</div>' +
+      '<div class="car-text">' + esc(x.detail || "") + '</div></article>';
+  });
   var jobs = (t.job_hunt || []).map(function(j){
     return '<div class="lift"><span>' + esc(j.role) + ' <span class="cur">' + esc(j.ref || "") + '</span></span><span class="tgt">' + esc(j.pay || "") + '</span></div>';
   }).join("");
-  $("tasks-body").innerHTML = dec + '<p class="note">Live job leads</p>' + jobs;
+  $("tasks-body").innerHTML = (cards.length ? carHtml("tasks-car", cards) : '<p class="unavail">No open decisions.</p>') +
+    '<p class="note">Live job leads</p>' + jobs;
+  if (cards.length) carInit("tasks-car");
 }
 
 /* ---------- food log: quick add, custom entry, totals, water ---------- */
@@ -1559,6 +1773,7 @@ function setView(v){
     b.classList.toggle("on", b.getAttribute("data-view") === v);
   });
   window.scrollTo({top: 0, behavior: REDUCED ? "auto" : "smooth"});
+  carLayoutAll();
 }
 document.querySelectorAll(".tabbar button").forEach(function(b){
   b.addEventListener("click", function(){ setView(b.getAttribute("data-view")); });
