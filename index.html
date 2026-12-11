@@ -1941,7 +1941,9 @@ function fetchLiveSports(){
   });
 }
 
+var lastLoadAt = 0;
 function loadData(){
+  lastLoadAt = Date.now();
   /* On refreshes (not the first load), dim the cards briefly so the update
      fades in instead of jumping. */
   var wrap = document.querySelector(".wrap");
@@ -1963,6 +1965,20 @@ fetchLiveSports();
 syncInit();
 setInterval(function(){ loadData(); }, 5 * 60 * 1000);
 setInterval(function(){ fetchLiveWeather(); fetchLiveSports(); }, 15 * 60 * 1000);
+/* Refresh the moment John comes back to the app (browsers throttle timers
+   while a tab is in the background, so the 5-minute tick can lag). Throttled
+   to at most once a minute so rapid tab-switching does not spam fetches. */
+function refreshNow(){
+  if (Date.now() - lastLoadAt < 60000) return;
+  loadData();
+  if (typeof syncRead === "function") syncRead();
+  fetchLiveWeather();
+  fetchLiveSports();
+}
+document.addEventListener("visibilitychange", function(){
+  if (!document.hidden) refreshNow();
+});
+window.addEventListener("focus", refreshNow);
 </script>
 </body>
 </html>
