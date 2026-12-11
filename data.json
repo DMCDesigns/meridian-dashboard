@@ -1,0 +1,1933 @@
+{
+  "app": "MERIDIAN standalone",
+  "generated_at": "2026-12-11T11:34:48-08:00",
+  "generated_at_label": "2026-12-11 11:34 PT",
+  "timezone": "America/Los_Angeles",
+  "today": {
+    "available": true,
+    "updated_at": "2026-12-11 11:34 PT",
+    "date_label": "Friday, December 11, 2026",
+    "weekday": "Friday",
+    "classes": "No classes. Work day, usual pattern.",
+    "gym": "Legs + Abs + Cardio",
+    "work": "Sweetgreen, Beverly/Wilshire. Usual pattern: afternoon and evening shifts Tue, Thu, Fri, Sat, Sun.",
+    "source": "MEMORY.md class schedule and Christmas plan"
+  },
+  "weather": {
+    "available": true,
+    "updated_at": "2026-12-11 06:57 PT",
+    "temp_f": 50.9,
+    "feels_like_f": 43.3,
+    "humidity_pct": 35,
+    "wind_mph": 6.6,
+    "code": 0,
+    "days": [
+      {
+        "date": "2026-12-11",
+        "high": 72.3,
+        "low": 50.8,
+        "precip_pct": 0,
+        "code": 0
+      },
+      {
+        "date": "2026-12-12",
+        "high": 68.8,
+        "low": 50.4,
+        "precip_pct": 1,
+        "code": 3
+      },
+      {
+        "date": "2026-12-13",
+        "high": 70.6,
+        "low": 49.6,
+        "precip_pct": 0,
+        "code": 0
+      }
+    ],
+    "source": "Open-Meteo, live fetch (live fetch failed, showing last good value) (live fetch failed, showing last good value) (live fetch failed, showing last good value) (live fetch failed, showing last good value) (live fetch failed, showing last good value) (live fetch failed, showing last good value) (live fetch failed, showing last good value) (live fetch failed, showing last good value) (live fetch failed, showing last good value) (live fetch failed, showing last good value)"
+  },
+  "olympus": {
+    "available": true,
+    "updated_at": "2026-12-11 11:34 PT",
+    "price": 29360.53,
+    "previous": 29360.53,
+    "change_pct": 0.0,
+    "change_usd": 0.0,
+    "all_time_high": 29360.53,
+    "is_all_time_high": true,
+    "source": "official-repricing-log.md, last entry 2026-12-11",
+    "history": [
+      {
+        "date": "2026-11-28",
+        "price": 12739.4,
+        "change_pct": 0.0
+      },
+      {
+        "date": "2026-11-29",
+        "price": 12739.4,
+        "change_pct": 0.0
+      },
+      {
+        "date": "2026-11-30",
+        "price": 12739.4,
+        "change_pct": 0.0
+      },
+      {
+        "date": "2026-12-01",
+        "price": 13656.64,
+        "change_pct": 7.2
+      },
+      {
+        "date": "2026-12-02",
+        "price": 16387.97,
+        "change_pct": 20.0
+      },
+      {
+        "date": "2026-12-03",
+        "price": 18878.94,
+        "change_pct": 15.2
+      },
+      {
+        "date": "2026-12-04",
+        "price": 22654.73,
+        "change_pct": 20.0
+      },
+      {
+        "date": "2026-12-05",
+        "price": 27185.68,
+        "change_pct": 20.0
+      },
+      {
+        "date": "2026-12-06",
+        "price": 29360.53,
+        "change_pct": 8.0
+      },
+      {
+        "date": "2026-12-07",
+        "price": 29360.53,
+        "change_pct": 0.0
+      },
+      {
+        "date": "2026-12-08",
+        "price": 29360.53,
+        "change_pct": 0.0
+      },
+      {
+        "date": "2026-12-09",
+        "price": 29360.53,
+        "change_pct": 0.0
+      },
+      {
+        "date": "2026-12-10",
+        "price": 29360.53,
+        "change_pct": 0.0
+      },
+      {
+        "date": "2026-12-11",
+        "price": 29360.53,
+        "change_pct": 0.0
+      }
+    ]
+  },
+  "money": {
+    "available": true,
+    "updated_at": "2026-12-11 11:34 PT",
+    "checking": 0.04,
+    "savings": 0.01,
+    "credit_card_owed": 156.27,
+    "net": -24.88,
+    "betting_apps": {
+      "underdog": 100,
+      "prizepicks": 31.34,
+      "as_of": "2026-11-18T10:10:00-08:00",
+      "note": "John-reported balances, Nov 18, 2026. A Nov 21 PrizePicks slip showed $200.25 vs $31.34 carried, deposit question unanswered. Underdog file $100 vs slip $10.25 discrepancy flagged, not overridden."
+    },
+    "source": "mirror-payload mirror-payload-2026-12-11.json (Keeper money line)",
+    "note": "Net = Plaid net (checking + savings - card owed) + betting app balances. Rent $1,060/mo due on the 1st. Car payment $300/mo.",
+    "plaid_net": -156.22
+  },
+  "school": {
+    "available": true,
+    "updated_at": "2026-12-11 11:34 PT",
+    "deadlines": [
+      {
+        "course": "PHILOS 7",
+        "title": "Collaboration: What Shall We Declare?",
+        "due": "2026-12-11T23:59:00-08:00",
+        "due_label": "Fri Dec 11, 11:59 PM",
+        "points": "50 pts, submitted Dec 11, 9:57 AM",
+        "status": "submitted",
+        "days_left": 0
+      },
+      {
+        "course": "PHILOS 7",
+        "title": "Jefferson's Draft of Our Declaration",
+        "due": "2026-12-13T23:59:00-08:00",
+        "due_label": "Sun Dec 13, 11:59 PM",
+        "points": "200 pts, 1,337 words",
+        "status": "upcoming",
+        "days_left": 2
+      },
+      {
+        "course": "PHILOS 7",
+        "title": "Replies to Martin, Anthony, Amesh",
+        "due": "2026-12-13T23:45:00-08:00",
+        "due_label": "Sun Dec 13, 11:45 PM",
+        "points": "3 replies, Collaboration discussion",
+        "status": "upcoming",
+        "days_left": 2
+      },
+      {
+        "course": "STAT C1000",
+        "title": "Final project due, PRINTED, bring to class",
+        "due": "2026-12-14T17:15:00-08:00",
+        "due_label": "Mon Dec 14, 5:15 PM",
+        "points": "No late, no emails. Survey CLOSED at 16 responses, 34 short of the 50 minimum",
+        "status": "upcoming",
+        "days_left": 3
+      },
+      {
+        "course": "FILM 1",
+        "title": "Written final exam (Canvas quiz)",
+        "due": "2026-12-15T23:59:00-08:00",
+        "due_label": "Tue Dec 15, 11:59 PM",
+        "points": "30%, 100 pts, DONE Dec 11",
+        "status": "done",
+        "days_left": 4
+      },
+      {
+        "course": "ENGL C1001",
+        "title": "Final exam on Zoom",
+        "due": "2026-12-16T12:00:00-08:00",
+        "due_label": "Wed Dec 16, 12:00 to 3:00 PM",
+        "points": "10%, answers uploaded by 3:15 PM",
+        "status": "upcoming",
+        "days_left": 5
+      },
+      {
+        "course": "ENGL C1001",
+        "title": "Research paper (Caged Bird) and journals",
+        "due": "2026-12-16T23:59:00-08:00",
+        "due_label": "Wed Dec 16, 11:59 PM",
+        "points": "Paper 25%, 6 to 8 pp, 4+ sources. Journals 15%",
+        "status": "upcoming",
+        "days_left": 5
+      },
+      {
+        "course": "COM ST 21",
+        "title": "Final exam in class + self-evaluation",
+        "due": "2026-12-16T15:30:00-08:00",
+        "due_label": "Wed Dec 16, 3:30 to 6:30 PM",
+        "points": "Final 100 pts, required to pass. Self-eval due 11:59 PM",
+        "status": "upcoming",
+        "days_left": 5
+      },
+      {
+        "course": "STAT C1000",
+        "title": "MyMathLab homework",
+        "due": "2026-12-21T12:00:00-08:00",
+        "due_label": "Mon Dec 21, 12:00 PM",
+        "points": "DONE Dec 11",
+        "status": "done",
+        "days_left": 10
+      },
+      {
+        "course": "STAT C1000",
+        "title": "FINAL EXAM, cumulative, MSB 201",
+        "due": "2026-12-21T15:30:00-08:00",
+        "due_label": "Mon Dec 21, 3:30 to 6:30 PM",
+        "points": "150 pts, 25%, replaces lowest exam if all taken",
+        "status": "upcoming",
+        "days_left": 10
+      }
+    ],
+    "grades": {
+      "PHILOS 7": "97.77% A",
+      "ENGL C1001": "100% A",
+      "COM ST 21": "93.08% A",
+      "STAT C1000": "80.45% B",
+      "FILM 1": "89.23% B"
+    },
+    "spring": "Spring 2027 enrolled: 15 units, zero daytime classes. BIOL 3 Tue evenings, MATH 7 online, BUS 1 online Feb 16 to Apr 9, PHILOS 3 online Scholars.",
+    "source": "MEMORY.md, verified against Canvas Dec 11, 2026",
+    "flags": [
+      "COM speech topic still NOT approved by Chekroun. Reply draft waits on John's tap.",
+      "STAT survey CLOSED at 16 responses, 34 short of the 50 minimum. The project write-up cannot meet the minimum as written.",
+      "COM self-evaluation due Wed Dec 16 per Canvas, calendar event saying Dec 14 is wrong.",
+      "PHILOS: no record of a Dec 21 presentation in the syllabus or Canvas notes. Dec 21 is the STAT final, verify before planning around it.",
+      "Film final DONE Dec 11. Remaining tests: English and COM Wed Dec 16, STAT Mon Dec 21."
+    ]
+  },
+  "gym": {
+    "available": true,
+    "updated_at": "2026-12-11 11:34 PT",
+    "plan": "Christmas transformation, Dec 7 to Dec 25, 2026",
+    "reveal": "2026-12-25",
+    "sessions_total": 13,
+    "sessions_done": 3,
+    "sessions_remaining": 10,
+    "today_session": "Legs + Abs + Cardio",
+    "today_template": [
+      {
+        "name": "ISO Machine Leg Press",
+        "sets": 3,
+        "reps": "10",
+        "weight": "80 lbs"
+      },
+      {
+        "name": "ISO Machine Leg Curl",
+        "sets": 3,
+        "reps": "5, 4-sec hold",
+        "weight": "40 lbs"
+      },
+      {
+        "name": "ISO Leg Extension",
+        "sets": 3,
+        "reps": "5, 8-sec hold",
+        "weight": "30 lbs"
+      },
+      {
+        "name": "Calf Raises",
+        "sets": 4,
+        "reps": "20",
+        "weight": "two 50 lb dumbbells"
+      },
+      {
+        "name": "Seated Machine Crunch",
+        "sets": 3,
+        "reps": "12",
+        "weight": "40 lbs"
+      },
+      {
+        "name": "Machine Cable Crunch",
+        "sets": 3,
+        "reps": "15",
+        "weight": "35 lbs"
+      },
+      {
+        "name": "Treadmill",
+        "sets": 1,
+        "reps": "15 min",
+        "weight": "incline 12, speed 3"
+      }
+    ],
+    "templates": {
+      "Upper + Biceps + Abs": [
+        {
+          "name": "Machine Preacher Curls",
+          "sets": 4,
+          "reps": "10",
+          "weight": "50 lbs"
+        },
+        {
+          "name": "Dumbbell Hammer Curls",
+          "sets": 3,
+          "reps": "10",
+          "weight": "25 lbs"
+        },
+        {
+          "name": "Cable Curls",
+          "sets": 3,
+          "reps": "12",
+          "weight": "30 lbs"
+        },
+        {
+          "name": "Machine Chest Press",
+          "sets": 3,
+          "reps": "10",
+          "weight": "100 lbs"
+        },
+        {
+          "name": "Seated Machine Row",
+          "sets": 3,
+          "reps": "10",
+          "weight": "110 lbs"
+        },
+        {
+          "name": "Lat Pulldown",
+          "sets": 3,
+          "reps": "10",
+          "weight": "80 lbs"
+        },
+        {
+          "name": "Machine Shoulder Press",
+          "sets": 3,
+          "reps": "10",
+          "weight": "50 lbs"
+        },
+        {
+          "name": "Machine Cable Crunch",
+          "sets": 4,
+          "reps": "15",
+          "weight": "35 lbs"
+        },
+        {
+          "name": "Seated Machine Crunch",
+          "sets": 3,
+          "reps": "12",
+          "weight": "40 lbs"
+        },
+        {
+          "name": "Treadmill",
+          "sets": 1,
+          "reps": "15 min",
+          "weight": "incline 12, speed 3"
+        }
+      ],
+      "Legs + Abs + Cardio": [
+        {
+          "name": "ISO Machine Leg Press",
+          "sets": 3,
+          "reps": "10",
+          "weight": "80 lbs"
+        },
+        {
+          "name": "ISO Machine Leg Curl",
+          "sets": 3,
+          "reps": "5, 4-sec hold",
+          "weight": "40 lbs"
+        },
+        {
+          "name": "ISO Leg Extension",
+          "sets": 3,
+          "reps": "5, 8-sec hold",
+          "weight": "30 lbs"
+        },
+        {
+          "name": "Calf Raises",
+          "sets": 4,
+          "reps": "20",
+          "weight": "two 50 lb dumbbells"
+        },
+        {
+          "name": "Seated Machine Crunch",
+          "sets": 3,
+          "reps": "12",
+          "weight": "40 lbs"
+        },
+        {
+          "name": "Machine Cable Crunch",
+          "sets": 3,
+          "reps": "15",
+          "weight": "35 lbs"
+        },
+        {
+          "name": "Treadmill",
+          "sets": 1,
+          "reps": "15 min",
+          "weight": "incline 12, speed 3"
+        }
+      ],
+      "Upper + Biceps + Cardio": [
+        {
+          "name": "Machine Preacher Curls",
+          "sets": 4,
+          "reps": "10",
+          "weight": "50 lbs"
+        },
+        {
+          "name": "Dumbbell Hammer Curls",
+          "sets": 3,
+          "reps": "10",
+          "weight": "25 lbs"
+        },
+        {
+          "name": "Cable Curls",
+          "sets": 3,
+          "reps": "12",
+          "weight": "30 lbs"
+        },
+        {
+          "name": "Machine Chest Press",
+          "sets": 3,
+          "reps": "10",
+          "weight": "100 lbs"
+        },
+        {
+          "name": "Seated Machine Row",
+          "sets": 3,
+          "reps": "10",
+          "weight": "110 lbs"
+        },
+        {
+          "name": "Lat Pulldown",
+          "sets": 3,
+          "reps": "10",
+          "weight": "80 lbs"
+        },
+        {
+          "name": "Machine Shoulder Press",
+          "sets": 3,
+          "reps": "10",
+          "weight": "50 lbs"
+        },
+        {
+          "name": "Triceps Pushdown",
+          "sets": 3,
+          "reps": "10",
+          "weight": "40 lbs"
+        },
+        {
+          "name": "Machine Cable Crunch",
+          "sets": 4,
+          "reps": "15",
+          "weight": "35 lbs"
+        },
+        {
+          "name": "Treadmill",
+          "sets": 1,
+          "reps": "15 min",
+          "weight": "incline 12, speed 3"
+        }
+      ],
+      "Cardio + Arms + Abs": [
+        {
+          "name": "Machine Preacher Curls",
+          "sets": 4,
+          "reps": "10",
+          "weight": "50 lbs"
+        },
+        {
+          "name": "Dumbbell Hammer Curls",
+          "sets": 3,
+          "reps": "10",
+          "weight": "25 lbs"
+        },
+        {
+          "name": "Cable Curls",
+          "sets": 3,
+          "reps": "12",
+          "weight": "30 lbs"
+        },
+        {
+          "name": "Triceps Pushdown",
+          "sets": 3,
+          "reps": "10",
+          "weight": "40 lbs"
+        },
+        {
+          "name": "Machine Cable Crunch",
+          "sets": 4,
+          "reps": "15",
+          "weight": "35 lbs"
+        },
+        {
+          "name": "Seated Machine Crunch",
+          "sets": 3,
+          "reps": "12",
+          "weight": "40 lbs"
+        },
+        {
+          "name": "Treadmill",
+          "sets": 1,
+          "reps": "15 min",
+          "weight": "incline 12, speed 3"
+        }
+      ]
+    },
+    "next_session": {
+      "date": "2026-12-11",
+      "name": "Legs + Abs + Cardio"
+    },
+    "last_logged_session": "12/9",
+    "last_logged_note": "Last logged session: 12/9.",
+    "current_lifts": {
+      "preacher_curls": "50 lbs 3x10",
+      "hammer_curls": "25 lbs 3x10",
+      "chest_press": "100 lbs 3x10",
+      "seated_row": "110 lbs 3x10",
+      "lat_pulldown": "80 lbs 3x10",
+      "shoulder_press": "50 lbs 3x10",
+      "cable_crunch": "35 lbs 4x15",
+      "seated_crunch": "40 lbs 3x12"
+    },
+    "targets_by_dec25": {
+      "preacher_curls": "50 lbs 4x12, then try 60",
+      "hammer_curls": "30 lbs 3x10",
+      "cable_curls": "40 lbs 3x12",
+      "cable_crunch": "40 lbs 4x15",
+      "seated_crunch": "40 lbs 3x15",
+      "chest_press": "100 lbs 3x12",
+      "seated_row": "110 lbs 3x12",
+      "lat_pulldown": "90 lbs 3x10",
+      "shoulder_press": "50 lbs 3x10 clean"
+    },
+    "macros": {
+      "calories": 2279,
+      "protein_g": 160,
+      "carbs_g": 256.5,
+      "fat_g": 76.0,
+      "note": "Protein 160g+ minimum. Dec 22 to 24 drop to about 2,100 cal."
+    },
+    "schedule": [
+      {
+        "date": "2026-12-07",
+        "name": "Upper + Biceps + Abs"
+      },
+      {
+        "date": "2026-12-09",
+        "name": "Legs + Abs + Cardio"
+      },
+      {
+        "date": "2026-12-10",
+        "name": "Upper + Biceps + Cardio"
+      },
+      {
+        "date": "2026-12-11",
+        "name": "Legs + Abs + Cardio"
+      },
+      {
+        "date": "2026-12-12",
+        "name": "Cardio + Arms + Abs"
+      },
+      {
+        "date": "2026-12-14",
+        "name": "Upper + Biceps + Abs"
+      },
+      {
+        "date": "2026-12-16",
+        "name": "Legs + Abs + Cardio (exam day, morning only, 30 min)"
+      },
+      {
+        "date": "2026-12-17",
+        "name": "Upper + Biceps + Cardio"
+      },
+      {
+        "date": "2026-12-18",
+        "name": "Legs + Abs + Cardio"
+      },
+      {
+        "date": "2026-12-19",
+        "name": "Cardio + Arms + Abs"
+      },
+      {
+        "date": "2026-12-21",
+        "name": "Upper + Biceps + Abs (exam day, morning, do not exhaust)"
+      },
+      {
+        "date": "2026-12-23",
+        "name": "Legs + Abs + Cardio"
+      },
+      {
+        "date": "2026-12-24",
+        "name": "Upper + Biceps + Cardio"
+      }
+    ],
+    "source": "christmas-transformation-plan-dec25.md and gym-training-log.md"
+  },
+  "monkey": {
+    "available": true,
+    "updated_at": "2026-12-11 11:34 PT",
+    "name": "Pablo",
+    "health": 62,
+    "state": "content",
+    "state_label": "Content",
+    "state_note": "Fed and calm. One more good day and it is thriving.",
+    "streak": 3,
+    "days": [
+      {
+        "date": "2026-12-04",
+        "label": "Fri",
+        "training_day": true,
+        "trained": 0,
+        "logged": false,
+        "fed": false,
+        "half": false,
+        "unknown": false
+      },
+      {
+        "date": "2026-12-05",
+        "label": "Sat",
+        "training_day": true,
+        "trained": 0,
+        "logged": false,
+        "fed": false,
+        "half": false,
+        "unknown": false
+      },
+      {
+        "date": "2026-12-06",
+        "label": "Sun",
+        "training_day": false,
+        "trained": 1,
+        "logged": false,
+        "fed": false,
+        "half": false,
+        "unknown": false
+      },
+      {
+        "date": "2026-12-07",
+        "label": "Mon",
+        "training_day": true,
+        "trained": 2,
+        "logged": true,
+        "fed": true,
+        "half": false,
+        "unknown": false
+      },
+      {
+        "date": "2026-12-08",
+        "label": "Tue",
+        "training_day": false,
+        "trained": 1,
+        "logged": true,
+        "fed": true,
+        "half": false,
+        "unknown": false
+      },
+      {
+        "date": "2026-12-09",
+        "label": "Wed",
+        "training_day": true,
+        "trained": 1,
+        "logged": true,
+        "fed": true,
+        "half": false,
+        "unknown": false
+      },
+      {
+        "date": "2026-12-10",
+        "label": "Thu",
+        "training_day": true,
+        "trained": null,
+        "logged": null,
+        "fed": false,
+        "half": false,
+        "unknown": true
+      }
+    ],
+    "today_needs": "Today: train legs + abs + cardio and log your food.",
+    "source": "consistency-log.md (trained/logged per day) + Christmas plan"
+  },
+  "meals": {
+    "available": true,
+    "updated_at": "2026-12-11 11:34 PT",
+    "plan_range": "Dec 5 to Dec 21, 2026",
+    "today": null,
+    "next_days": [],
+    "top_up": "One small top-up shop around Dec 15 to 16, about $30 to $40: chicken breast, eggs, bread, milk, bananas, apples. Food covers Dec 5 to 15 at full eating.",
+    "cook_sessions": [
+      {
+        "name": "Session A, Sun Dec 6 night",
+        "what": "Cajun chicken pasta, 5 lunches. Raw breast bought Dec 5 keeps 1 to 2 days, Monday night is the last safe window."
+      },
+      {
+        "name": "Session B, Mon Dec 7 night",
+        "what": "Breakfast sandwiches, make 6 to 8. 4 in fridge, rest frozen."
+      },
+      {
+        "name": "Session C, Sun or Mon night",
+        "what": "Cook chicken thighs with Kinder's rub, roast, shred. Pizzas assembled fresh."
+      }
+    ],
+    "source": "meal-plan-dec05-21.md"
+  },
+  "picks": {
+    "available": true,
+    "updated_at": "2026-12-11 11:34 PT",
+    "model_status": "No piece of the model suite has a proven edge vs real book lines. Do not bet real money on it. Closest lead: NFL targets under-only, 58.1 to 58.6% win, needs about 500 flagged unders (at about 251).",
+    "today_model_picks": [],
+    "today_model_note": "Dec 11: no model picks issued. New model versions are paused until the book-line collection has 4 to 6 weeks of data.",
+    "today_scan": [
+      {
+        "player_line": "Brandon Rechsteiner UNDER 19.5 points, Wichita State",
+        "game": "Underdog, confirmed on the app Dec 11",
+        "grade": "lead only, ungraded"
+      }
+    ],
+    "today_scan_note": "Dec 11 Underdog 75% boost scan: leads only, no graded card issued. Derrick White steals and NHL 0.5 SOG lines were not on the Underdog menu. The boost showed $10 for $49 on the slip, not the 10.5x first quoted. Nothing placed or confirmed.",
+    "dec05_model_settled": {
+      "won": 12,
+      "lost": 14,
+      "push": 4,
+      "void": 3
+    },
+    "dec05_model_note": "Dec 5 model picks (NBA + NHL): 12 W, 14 L, 4 PUSH, 3 VOID.",
+    "dec05_scan_settled": {
+      "won": 4,
+      "lost": 5,
+      "push": 1,
+      "void": 0
+    },
+    "dec05_scan_note": "Dec 5 scan picks: 4 HIT, 5 MISS, 1 PUSH across 10 legs. 0 of 5 cards swept.",
+    "real_record": "Real money: 98 bets, 95 settled (27W/68L), 3 open (ids 134, 143, 150, $220 staked), real P and L -$207.91. OLYMPUS is real only, paper lives in the VAULT.",
+    "source": "Dec 11 Underdog boost scan (leads only) + Dec 10 OLYMPUS audit (real record)"
+  },
+  "feed": {
+    "available": true,
+    "updated_at": "2026-12-11 11:34 PT",
+    "items": [
+      {
+        "category": "Work",
+        "day": "Fri Dec 11",
+        "excerpt": "Handshake flagged you as a top applicant for Pinterest's remote UX Quantitative Research Intern role. The listing pays $11K a month.",
+        "kicker": "Top of the pile",
+        "title": "Pinterest UX research internship pays $11K a month"
+      },
+      {
+        "category": "Sports",
+        "day": "Thu Dec 10",
+        "excerpt": "Will Reichard's 57-yard field goal put the Vikings ahead in the fourth quarter of the Thursday night game.",
+        "kicker": "Kickers deciding it",
+        "title": "Vikings lead Patriots 10-6 in fourth quarter"
+      },
+      {
+        "category": "Music",
+        "day": "Thu Dec 10",
+        "excerpt": "Amazon Music will stream J. Cole's Fall-Off tour finale live from Johannesburg on Saturday, Dec 12 at 10:30 AM PT.",
+        "kicker": "The finale, from home",
+        "title": "J. Cole's tour finale streams live Saturday"
+      },
+      {
+        "category": "Shopping",
+        "day": "Thu Dec 10",
+        "excerpt": "The OVO x NFL collection drops Friday, December 11, 2026, at 10 AM ET. The lineup runs from gear for eight teams, Cowboys included.",
+        "kicker": "Eight teams, one owl",
+        "title": "OVO x NFL collection covers eight teams"
+      },
+      {
+        "category": "Music",
+        "day": "Thu Dec 10",
+        "excerpt": "The anniversary edition restores songs that stayed on the tracklist until now, plus previously unheard tracks.",
+        "kicker": "Ten years later",
+        "title": "J. Cole drops 4 Your Eyez Only anniversary edition today"
+      },
+      {
+        "category": "Education",
+        "day": "Wed Dec 9",
+        "excerpt": "Chekroun graded your persuasive speech at 3:28 p.m. today. The notice carries no score, so Canvas is where the number lives.",
+        "kicker": "Delivered and graded",
+        "title": "Your persuasive speech is graded"
+      },
+      {
+        "category": "Sports",
+        "day": "Wed Dec 9",
+        "excerpt": "The Seahawks confirmed Wednesday that Joe Mixon joins the practice squad and Jadarian Price goes on IR.",
+        "kicker": "Now it's official",
+        "title": "Seahawks confirm Mixon signing, put Price on IR"
+      },
+      {
+        "category": "Music",
+        "day": "Wed Dec 9",
+        "excerpt": "All three of Drake's 2026 albums made Spotify's top 10 most-streamed rap albums.",
+        "kicker": "The streaming crown splits",
+        "title": "Don Toliver's Octane beats Drake's Iceman for Spotify's top rap album"
+      }
+    ],
+    "source": "Muse Feed, snapshot 2026-12-11 11:15 PT"
+  },
+  "sports": {
+    "available": true,
+    "updated_at": "2026-12-11 11:34 PT",
+    "leagues": {
+      "nfl": {
+        "available": true,
+        "games": [
+          {
+            "id": "401873109",
+            "name": "Minnesota Vikings at New England Patriots",
+            "date": "2026-12-11T01:15Z",
+            "status": "Final",
+            "detail": "Final",
+            "teams": [
+              {
+                "name": "New England Patriots",
+                "short": "Patriots",
+                "score": "9",
+                "home": true,
+                "winner": false
+              },
+              {
+                "name": "Minnesota Vikings",
+                "short": "Vikings",
+                "score": "10",
+                "home": false,
+                "winner": true
+              }
+            ]
+          },
+          {
+            "id": "401873119",
+            "name": "Kansas City Chiefs at Cincinnati Bengals",
+            "date": "2026-12-13T18:00Z",
+            "status": "Scheduled",
+            "detail": "Sun, December 13th at 1:00 PM EST",
+            "teams": [
+              {
+                "name": "Cincinnati Bengals",
+                "short": "Bengals",
+                "score": "0",
+                "home": true,
+                "winner": false
+              },
+              {
+                "name": "Kansas City Chiefs",
+                "short": "Chiefs",
+                "score": "0",
+                "home": false,
+                "winner": false
+              }
+            ]
+          },
+          {
+            "id": "401873110",
+            "name": "Atlanta Falcons at Cleveland Browns",
+            "date": "2026-12-13T18:00Z",
+            "status": "Scheduled",
+            "detail": "Sun, December 13th at 1:00 PM EST",
+            "teams": [
+              {
+                "name": "Cleveland Browns",
+                "short": "Browns",
+                "score": "0",
+                "home": true,
+                "winner": false
+              },
+              {
+                "name": "Atlanta Falcons",
+                "short": "Falcons",
+                "score": "0",
+                "home": false,
+                "winner": false
+              }
+            ]
+          },
+          {
+            "id": "401873117",
+            "name": "Tennessee Titans at Detroit Lions",
+            "date": "2026-12-13T18:00Z",
+            "status": "Scheduled",
+            "detail": "Sun, December 13th at 1:00 PM EST",
+            "teams": [
+              {
+                "name": "Detroit Lions",
+                "short": "Lions",
+                "score": "0",
+                "home": true,
+                "winner": false
+              },
+              {
+                "name": "Tennessee Titans",
+                "short": "Titans",
+                "score": "0",
+                "home": false,
+                "winner": false
+              }
+            ]
+          },
+          {
+            "id": "401873111",
+            "name": "Chicago Bears at Miami Dolphins",
+            "date": "2026-12-13T18:00Z",
+            "status": "Scheduled",
+            "detail": "Sun, December 13th at 1:00 PM EST",
+            "teams": [
+              {
+                "name": "Miami Dolphins",
+                "short": "Dolphins",
+                "score": "0",
+                "home": true,
+                "winner": false
+              },
+              {
+                "name": "Chicago Bears",
+                "short": "Bears",
+                "score": "0",
+                "home": false,
+                "winner": false
+              }
+            ]
+          },
+          {
+            "id": "401873112",
+            "name": "Denver Broncos at New York Jets",
+            "date": "2026-12-13T18:00Z",
+            "status": "Scheduled",
+            "detail": "Sun, December 13th at 1:00 PM EST",
+            "teams": [
+              {
+                "name": "New York Jets",
+                "short": "Jets",
+                "score": "0",
+                "home": true,
+                "winner": false
+              },
+              {
+                "name": "Denver Broncos",
+                "short": "Broncos",
+                "score": "0",
+                "home": false,
+                "winner": false
+              }
+            ]
+          },
+          {
+            "id": "401873114",
+            "name": "Indianapolis Colts at Philadelphia Eagles",
+            "date": "2026-12-13T18:00Z",
+            "status": "Scheduled",
+            "detail": "Sun, December 13th at 1:00 PM EST",
+            "teams": [
+              {
+                "name": "Philadelphia Eagles",
+                "short": "Eagles",
+                "score": "0",
+                "home": true,
+                "winner": false
+              },
+              {
+                "name": "Indianapolis Colts",
+                "short": "Colts",
+                "score": "0",
+                "home": false,
+                "winner": false
+              }
+            ]
+          },
+          {
+            "id": "401873113",
+            "name": "Houston Texans at Washington Commanders",
+            "date": "2026-12-13T18:00Z",
+            "status": "Scheduled",
+            "detail": "Sun, December 13th at 1:00 PM EST",
+            "teams": [
+              {
+                "name": "Washington Commanders",
+                "short": "Commanders",
+                "score": "0",
+                "home": true,
+                "winner": false
+              },
+              {
+                "name": "Houston Texans",
+                "short": "Texans",
+                "score": "0",
+                "home": false,
+                "winner": false
+              }
+            ]
+          },
+          {
+            "id": "401873115",
+            "name": "New Orleans Saints at Carolina Panthers",
+            "date": "2026-12-13T18:00Z",
+            "status": "Scheduled",
+            "detail": "Sun, December 13th at 1:00 PM EST",
+            "teams": [
+              {
+                "name": "Carolina Panthers",
+                "short": "Panthers",
+                "score": "0",
+                "home": true,
+                "winner": false
+              },
+              {
+                "name": "New Orleans Saints",
+                "short": "Saints",
+                "score": "0",
+                "home": false,
+                "winner": false
+              }
+            ]
+          },
+          {
+            "id": "401873116",
+            "name": "Tampa Bay Buccaneers at Baltimore Ravens",
+            "date": "2026-12-13T18:00Z",
+            "status": "Scheduled",
+            "detail": "Sun, December 13th at 1:00 PM EST",
+            "teams": [
+              {
+                "name": "Baltimore Ravens",
+                "short": "Ravens",
+                "score": "0",
+                "home": true,
+                "winner": false
+              },
+              {
+                "name": "Tampa Bay Buccaneers",
+                "short": "Buccaneers",
+                "score": "0",
+                "home": false,
+                "winner": false
+              }
+            ]
+          },
+          {
+            "id": "401873118",
+            "name": "Los Angeles Chargers at Las Vegas Raiders",
+            "date": "2026-12-13T21:05Z",
+            "status": "Scheduled",
+            "detail": "Sun, December 13th at 4:05 PM EST",
+            "teams": [
+              {
+                "name": "Las Vegas Raiders",
+                "short": "Raiders",
+                "score": "0",
+                "home": true,
+                "winner": false
+              },
+              {
+                "name": "Los Angeles Chargers",
+                "short": "Chargers",
+                "score": "0",
+                "home": false,
+                "winner": false
+              }
+            ]
+          },
+          {
+            "id": "401873120",
+            "name": "Los Angeles Rams at San Francisco 49ers",
+            "date": "2026-12-13T21:25Z",
+            "status": "Scheduled",
+            "detail": "Sun, December 13th at 4:25 PM EST",
+            "teams": [
+              {
+                "name": "San Francisco 49ers",
+                "short": "49ers",
+                "score": "0",
+                "home": true,
+                "winner": false
+              },
+              {
+                "name": "Los Angeles Rams",
+                "short": "Rams",
+                "score": "0",
+                "home": false,
+                "winner": false
+              }
+            ]
+          },
+          {
+            "id": "401873121",
+            "name": "New York Giants at Seattle Seahawks",
+            "date": "2026-12-13T21:25Z",
+            "status": "Scheduled",
+            "detail": "Sun, December 13th at 4:25 PM EST",
+            "teams": [
+              {
+                "name": "Seattle Seahawks",
+                "short": "Seahawks",
+                "score": "0",
+                "home": true,
+                "winner": false
+              },
+              {
+                "name": "New York Giants",
+                "short": "Giants",
+                "score": "0",
+                "home": false,
+                "winner": false
+              }
+            ]
+          },
+          {
+            "id": "401873122",
+            "name": "Buffalo Bills at Green Bay Packers",
+            "date": "2026-12-14T01:20Z",
+            "status": "Scheduled",
+            "detail": "Sun, December 13th at 8:20 PM EST",
+            "teams": [
+              {
+                "name": "Green Bay Packers",
+                "short": "Packers",
+                "score": "0",
+                "home": true,
+                "winner": false
+              },
+              {
+                "name": "Buffalo Bills",
+                "short": "Bills",
+                "score": "0",
+                "home": false,
+                "winner": false
+              }
+            ]
+          },
+          {
+            "id": "401873123",
+            "name": "Pittsburgh Steelers at Jacksonville Jaguars",
+            "date": "2026-12-15T01:15Z",
+            "status": "Scheduled",
+            "detail": "Mon, December 14th at 8:15 PM EST",
+            "teams": [
+              {
+                "name": "Jacksonville Jaguars",
+                "short": "Jaguars",
+                "score": "0",
+                "home": true,
+                "winner": false
+              },
+              {
+                "name": "Pittsburgh Steelers",
+                "short": "Steelers",
+                "score": "0",
+                "home": false,
+                "winner": false
+              }
+            ]
+          }
+        ],
+        "my_teams": []
+      },
+      "cfb": {
+        "available": true,
+        "games": [
+          {
+            "id": "401862844",
+            "name": "Navy Midshipmen at Army Black Knights",
+            "date": "2026-12-12T20:00Z",
+            "status": "Scheduled",
+            "detail": "Sat, December 12th at 3:00 PM EST",
+            "teams": [
+              {
+                "name": "Army Black Knights",
+                "short": "Army",
+                "score": "0",
+                "home": true,
+                "winner": false
+              },
+              {
+                "name": "Navy Midshipmen",
+                "short": "Navy",
+                "score": "0",
+                "home": false,
+                "winner": false
+              }
+            ]
+          }
+        ],
+        "my_teams": []
+      },
+      "nba": {
+        "available": true,
+        "games": [
+          {
+            "id": "401909456",
+            "name": "San Antonio Spurs at Boston Celtics",
+            "date": "2026-12-12T01:00Z",
+            "status": "Scheduled",
+            "detail": "Fri, December 11th at 8:00 PM EST",
+            "teams": [
+              {
+                "name": "Boston Celtics",
+                "short": "Celtics",
+                "score": "0",
+                "home": true,
+                "winner": false
+              },
+              {
+                "name": "San Antonio Spurs",
+                "short": "Spurs",
+                "score": "0",
+                "home": false,
+                "winner": false
+              }
+            ]
+          }
+        ],
+        "my_teams": []
+      },
+      "nhl": {
+        "available": true,
+        "games": [
+          {
+            "id": "401892905",
+            "name": "New York Rangers at Detroit Red Wings",
+            "date": "2026-12-12T00:00Z",
+            "status": "Scheduled",
+            "detail": "Fri, December 11th at 7:00 PM EST",
+            "teams": [
+              {
+                "name": "Detroit Red Wings",
+                "short": "Red Wings",
+                "score": "0",
+                "home": true,
+                "winner": false
+              },
+              {
+                "name": "New York Rangers",
+                "short": "Rangers",
+                "score": "0",
+                "home": false,
+                "winner": false
+              }
+            ]
+          },
+          {
+            "id": "401892906",
+            "name": "Calgary Flames at Philadelphia Flyers",
+            "date": "2026-12-12T00:00Z",
+            "status": "Scheduled",
+            "detail": "Fri, December 11th at 7:00 PM EST",
+            "teams": [
+              {
+                "name": "Philadelphia Flyers",
+                "short": "Flyers",
+                "score": "0",
+                "home": true,
+                "winner": false
+              },
+              {
+                "name": "Calgary Flames",
+                "short": "Flames",
+                "score": "0",
+                "home": false,
+                "winner": false
+              }
+            ]
+          },
+          {
+            "id": "401892907",
+            "name": "New York Islanders at Carolina Hurricanes",
+            "date": "2026-12-12T00:00Z",
+            "status": "Scheduled",
+            "detail": "Fri, December 11th at 7:00 PM EST",
+            "teams": [
+              {
+                "name": "Carolina Hurricanes",
+                "short": "Hurricanes",
+                "score": "0",
+                "home": true,
+                "winner": false
+              },
+              {
+                "name": "New York Islanders",
+                "short": "Islanders",
+                "score": "0",
+                "home": false,
+                "winner": false
+              }
+            ]
+          },
+          {
+            "id": "401892908",
+            "name": "Los Angeles Kings at San Jose Sharks",
+            "date": "2026-12-12T03:00Z",
+            "status": "Scheduled",
+            "detail": "Fri, December 11th at 10:00 PM EST",
+            "teams": [
+              {
+                "name": "San Jose Sharks",
+                "short": "Sharks",
+                "score": "0",
+                "home": true,
+                "winner": false
+              },
+              {
+                "name": "Los Angeles Kings",
+                "short": "Kings",
+                "score": "0",
+                "home": false,
+                "winner": false
+              }
+            ]
+          }
+        ],
+        "my_teams": []
+      },
+      "mlb": {
+        "available": true,
+        "games": [
+          {
+            "id": "401917876",
+            "name": "Cleveland Guardians at Cincinnati Reds",
+            "date": "2027-02-19T05:00Z",
+            "status": "Scheduled",
+            "detail": "Scheduled",
+            "teams": [
+              {
+                "name": "Cincinnati Reds",
+                "short": "Reds",
+                "score": "0",
+                "home": true,
+                "winner": false
+              },
+              {
+                "name": "Cleveland Guardians",
+                "short": "Guardians",
+                "score": "0",
+                "home": false,
+                "winner": false
+              }
+            ]
+          },
+          {
+            "id": "401917883",
+            "name": "Toronto Blue Jays at Pittsburgh Pirates",
+            "date": "2027-02-19T18:05Z",
+            "status": "Scheduled",
+            "detail": "Scheduled",
+            "teams": [
+              {
+                "name": "Pittsburgh Pirates",
+                "short": "Pirates",
+                "score": "0",
+                "home": true,
+                "winner": false
+              },
+              {
+                "name": "Toronto Blue Jays",
+                "short": "Blue Jays",
+                "score": "0",
+                "home": false,
+                "winner": false
+              }
+            ]
+          },
+          {
+            "id": "401917885",
+            "name": "Philadelphia Phillies at Detroit Tigers",
+            "date": "2027-02-19T18:05Z",
+            "status": "Scheduled",
+            "detail": "Scheduled",
+            "teams": [
+              {
+                "name": "Detroit Tigers",
+                "short": "Tigers",
+                "score": "0",
+                "home": true,
+                "winner": false
+              },
+              {
+                "name": "Philadelphia Phillies",
+                "short": "Phillies",
+                "score": "0",
+                "home": false,
+                "winner": false
+              }
+            ]
+          },
+          {
+            "id": "401917886",
+            "name": "Atlanta Braves at Baltimore Orioles",
+            "date": "2027-02-19T18:05Z",
+            "status": "Scheduled",
+            "detail": "Scheduled",
+            "teams": [
+              {
+                "name": "Baltimore Orioles",
+                "short": "Orioles",
+                "score": "0",
+                "home": true,
+                "winner": false
+              },
+              {
+                "name": "Atlanta Braves",
+                "short": "Braves",
+                "score": "0",
+                "home": false,
+                "winner": false
+              }
+            ]
+          },
+          {
+            "id": "401917890",
+            "name": "New York Yankees at Toronto Blue Jays",
+            "date": "2027-02-19T18:07Z",
+            "status": "Scheduled",
+            "detail": "Scheduled",
+            "teams": [
+              {
+                "name": "Toronto Blue Jays",
+                "short": "Blue Jays",
+                "score": "0",
+                "home": true,
+                "winner": false
+              },
+              {
+                "name": "New York Yankees",
+                "short": "Yankees",
+                "score": "0",
+                "home": false,
+                "winner": false
+              }
+            ]
+          },
+          {
+            "id": "401917888",
+            "name": "Miami Marlins at New York Mets",
+            "date": "2027-02-19T18:10Z",
+            "status": "Scheduled",
+            "detail": "Scheduled",
+            "teams": [
+              {
+                "name": "New York Mets",
+                "short": "Mets",
+                "score": "0",
+                "home": true,
+                "winner": false
+              },
+              {
+                "name": "Miami Marlins",
+                "short": "Marlins",
+                "score": "0",
+                "home": false,
+                "winner": false
+              }
+            ]
+          },
+          {
+            "id": "401917889",
+            "name": "St. Louis Cardinals at Miami Marlins",
+            "date": "2027-02-19T18:10Z",
+            "status": "Scheduled",
+            "detail": "Scheduled",
+            "teams": [
+              {
+                "name": "Miami Marlins",
+                "short": "Marlins",
+                "score": "0",
+                "home": true,
+                "winner": false
+              },
+              {
+                "name": "St. Louis Cardinals",
+                "short": "Cardinals",
+                "score": "0",
+                "home": false,
+                "winner": false
+              }
+            ]
+          },
+          {
+            "id": "401917882",
+            "name": "Texas Rangers at Kansas City Royals",
+            "date": "2027-02-19T19:35Z",
+            "status": "Scheduled",
+            "detail": "Scheduled",
+            "teams": [
+              {
+                "name": "Kansas City Royals",
+                "short": "Royals",
+                "score": "0",
+                "home": true,
+                "winner": false
+              },
+              {
+                "name": "Texas Rangers",
+                "short": "Rangers",
+                "score": "0",
+                "home": false,
+                "winner": false
+              }
+            ]
+          },
+          {
+            "id": "401917879",
+            "name": "Chicago Cubs at Athletics Athletics",
+            "date": "2027-02-19T20:05Z",
+            "status": "Scheduled",
+            "detail": "Scheduled",
+            "teams": [
+              {
+                "name": "Athletics",
+                "short": "Athletics",
+                "score": "0",
+                "home": true,
+                "winner": false
+              },
+              {
+                "name": "Chicago Cubs",
+                "short": "Cubs",
+                "score": "0",
+                "home": false,
+                "winner": false
+              }
+            ]
+          },
+          {
+            "id": "401917881",
+            "name": "Arizona Diamondbacks at San Francisco Giants",
+            "date": "2027-02-19T20:05Z",
+            "status": "Scheduled",
+            "detail": "Scheduled",
+            "teams": [
+              {
+                "name": "San Francisco Giants",
+                "short": "Giants",
+                "score": "0",
+                "home": true,
+                "winner": false
+              },
+              {
+                "name": "Arizona Diamondbacks",
+                "short": "Diamondbacks",
+                "score": "0",
+                "home": false,
+                "winner": false
+              }
+            ]
+          },
+          {
+            "id": "401917887",
+            "name": "Chicago White Sox at Los Angeles Dodgers",
+            "date": "2027-02-19T20:05Z",
+            "status": "Scheduled",
+            "detail": "Scheduled",
+            "teams": [
+              {
+                "name": "Los Angeles Dodgers",
+                "short": "Dodgers",
+                "score": "0",
+                "home": true,
+                "winner": false
+              },
+              {
+                "name": "Chicago White Sox",
+                "short": "White Sox",
+                "score": "0",
+                "home": false,
+                "winner": false
+              }
+            ]
+          },
+          {
+            "id": "401917877",
+            "name": "Colorado Rockies at Arizona Diamondbacks",
+            "date": "2027-02-19T20:10Z",
+            "status": "Scheduled",
+            "detail": "Scheduled",
+            "teams": [
+              {
+                "name": "Arizona Diamondbacks",
+                "short": "Diamondbacks",
+                "score": "0",
+                "home": true,
+                "winner": false
+              },
+              {
+                "name": "Colorado Rockies",
+                "short": "Rockies",
+                "score": "0",
+                "home": false,
+                "winner": false
+              }
+            ]
+          },
+          {
+            "id": "401917880",
+            "name": "San Diego Padres at Seattle Mariners",
+            "date": "2027-02-19T20:10Z",
+            "status": "Scheduled",
+            "detail": "Scheduled",
+            "teams": [
+              {
+                "name": "Seattle Mariners",
+                "short": "Mariners",
+                "score": "0",
+                "home": true,
+                "winner": false
+              },
+              {
+                "name": "San Diego Padres",
+                "short": "Padres",
+                "score": "0",
+                "home": false,
+                "winner": false
+              }
+            ]
+          },
+          {
+            "id": "401917891",
+            "name": "Los Angeles Angels at Milwaukee Brewers",
+            "date": "2027-02-19T20:10Z",
+            "status": "Scheduled",
+            "detail": "Scheduled",
+            "teams": [
+              {
+                "name": "Milwaukee Brewers",
+                "short": "Brewers",
+                "score": "0",
+                "home": true,
+                "winner": false
+              },
+              {
+                "name": "Los Angeles Angels",
+                "short": "Angels",
+                "score": "0",
+                "home": false,
+                "winner": false
+              }
+            ]
+          },
+          {
+            "id": "401917878",
+            "name": "Washington Nationals at Houston Astros",
+            "date": "2027-02-19T23:05Z",
+            "status": "Scheduled",
+            "detail": "Scheduled",
+            "teams": [
+              {
+                "name": "Houston Astros",
+                "short": "Astros",
+                "score": "0",
+                "home": true,
+                "winner": false
+              },
+              {
+                "name": "Washington Nationals",
+                "short": "Nationals",
+                "score": "0",
+                "home": false,
+                "winner": false
+              }
+            ]
+          },
+          {
+            "id": "401917884",
+            "name": "Tampa Bay Rays at Minnesota Twins",
+            "date": "2027-02-19T23:05Z",
+            "status": "Scheduled",
+            "detail": "Scheduled",
+            "teams": [
+              {
+                "name": "Minnesota Twins",
+                "short": "Twins",
+                "score": "0",
+                "home": true,
+                "winner": false
+              },
+              {
+                "name": "Tampa Bay Rays",
+                "short": "Rays",
+                "score": "0",
+                "home": false,
+                "winner": false
+              }
+            ]
+          }
+        ],
+        "my_teams": [
+          {
+            "id": "401917887",
+            "name": "Chicago White Sox at Los Angeles Dodgers",
+            "date": "2027-02-19T20:05Z",
+            "status": "Scheduled",
+            "detail": "Scheduled",
+            "teams": [
+              {
+                "name": "Los Angeles Dodgers",
+                "short": "Dodgers",
+                "score": "0",
+                "home": true,
+                "winner": false
+              },
+              {
+                "name": "Chicago White Sox",
+                "short": "White Sox",
+                "score": "0",
+                "home": false,
+                "winner": false
+              }
+            ]
+          }
+        ]
+      }
+    },
+    "source": "ESPN public site API, live fetch",
+    "note": "Scores refresh live in the app every 15 minutes. If a fetch fails, the last good value is shown."
+  },
+  "scout": {
+    "available": true,
+    "updated_at": "2026-12-11 11:34 PT",
+    "source": "MEMORY.md + SCOUT watch, verified Dec 11, 2026",
+    "artists": [
+      {
+        "name": "Bruno Mars",
+        "news": "Europe/UK tour leg 2: 12 dates Jun 23 to Aug 19, 2027. Artist presale was Thu Dec 10. General sale Fri Dec 11. No LA dates. Tickets from about 70 euros.",
+        "status": "General sale today"
+      },
+      {
+        "name": "Brent Faiyaz",
+        "news": "Live at Crypto.com Arena, tonight Fri Dec 11, 2026, 8 PM. Last of 3 US arena dates.",
+        "status": "Tonight"
+      },
+      {
+        "name": "Drake",
+        "news": "One-off virtual Fortnite show Out of Time aired Sat Dec 5, 11 AM PT. Recording goes up on Fortnite's YouTube. 2027 tour still has no dates.",
+        "status": "No tour dates yet"
+      },
+      {
+        "name": "Mac Miller",
+        "news": "The Divine Feminine Live released Dec 4, 2026, after the 10th Anniversary edition Oct 2.",
+        "status": "New release"
+      },
+      {
+        "name": "J. Cole",
+        "news": "4 Your Eyez Only (10-Year Anniversary Edition) out Dec 11, 2026, with 5 bonus tracks. Fall-Off Tour finale streams live free Sat Dec 12, 10:30 AM PT.",
+        "status": "Finale streams tomorrow"
+      },
+      {
+        "name": "Frank Ocean",
+        "news": "No new music or tour. Nov 23 Odd Future reveal was merch only, no Frank involvement.",
+        "status": "Quiet"
+      },
+      {
+        "name": "Tyler, the Creator",
+        "news": "Most recent flag: Baby Breath feature on Quavo's Oct 2 album.",
+        "status": "Quiet"
+      }
+    ]
+  },
+  "city": {
+    "available": true,
+    "updated_at": "2026-12-11 11:34 PT",
+    "score": 2772,
+    "stage": "Megalopolis",
+    "unlocked": [
+      "parks",
+      "transit",
+      "new_district",
+      "skyline_tier"
+    ],
+    "automations_7d": 982,
+    "hours_saved": 376.81,
+    "documents": 259,
+    "projects": 48,
+    "opportunities": 18,
+    "top_agents": [
+      {
+        "name": "architect",
+        "level": 20
+      },
+      {
+        "name": "cityhall",
+        "level": 20
+      },
+      {
+        "name": "courier",
+        "level": 20
+      },
+      {
+        "name": "dean",
+        "level": 20
+      },
+      {
+        "name": "gauge",
+        "level": 20
+      },
+      {
+        "name": "hype",
+        "level": 20
+      },
+      {
+        "name": "scout",
+        "level": 20
+      },
+      {
+        "name": "spotter",
+        "level": 20
+      }
+    ],
+    "achievements_earned": [
+      "Genesis",
+      "Autonomy",
+      "Evolution",
+      "Decathlon",
+      "Time Lord",
+      "Librarian"
+    ],
+    "achievements_total": 12,
+    "source": "homestead latest-snapshot.json (Dec 6, 2026, 12:35 PM PT rollup)",
+    "note": "Stored cityState 1994 differs from rollup 2636, known mismatch, unresolved."
+  },
+  "tasks": {
+    "available": true,
+    "updated_at": "2026-12-11 11:34 PT",
+    "source": "MEMORY.md commitments, Dec 6, 2026",
+    "open_decisions": [
+      {
+        "title": "Which sends to keep off",
+        "detail": "Morning briefing, shift check, city note, OLYMPUS price, flash report, OLYMPUS night report turned off Dec 6. OLYMPUS backstop kept on, silent."
+      },
+      {
+        "title": "Chekroun reply",
+        "detail": "Grass-topic approval reply drafted, unsent. Workshop Mon Dec 7 is mandatory. Send it or edit it first."
+      },
+      {
+        "title": "BofA LA South Market, req 26037909",
+        "detail": "$25.00 to $26.77/hr, 40 hrs/wk. Julia double-checks any-location placement upfront. Aunt Maria call outcome still unknown. Apply, or tell Julia only USC Village / Figueroa-Adams works."
+      },
+      {
+        "title": "Scholars counselor meeting",
+        "detail": "Still NOT booked. Call 310-434-4371 Mon to Thu, 8 AM to 4:30 PM. Ask for Mon/Wed 3:40 to 5:15 PM, ideally Denise Martinez."
+      },
+      {
+        "title": "Business list pick",
+        "detail": "Six low-startup options delivered Dec 3. Top two: productized dashboards for local businesses, Google Business Profile work. No pick yet. List resends nightly until read."
+      },
+      {
+        "title": "Film champagne icon",
+        "detail": "Zero verified sources under current wording, 2 if reworded to disinhibition, still 1 short. Reword or cut."
+      },
+      {
+        "title": "Tattoo, three sisters mountains",
+        "detail": "Three peaks, no stars. Placement explored in the inner elbow crease, verdict not locked. Mantle check unanswered. Nothing booked, no deposit."
+      },
+      {
+        "title": "Shadow box frame",
+        "detail": "Mondo Llama 12x12, $14.00, in stock only at Culver City Jefferson, 1 left, in-person only. Go, ship, or skip."
+      },
+      {
+        "title": "Cold outreach drafts",
+        "detail": "Drafts ready for Regent GM, Fairmont GM, UCLA professor. Nothing sent. Pick a first one."
+      },
+      {
+        "title": "December budget, $99/check freed",
+        "detail": "Rent $283 + car $75 set aside. The freed $99 is undecided."
+      }
+    ],
+    "job_hunt": [
+      {
+        "role": "Regent Santa Monica Beach, Front Desk Agent",
+        "pay": "$28.16 to $35.20/hr",
+        "ref": "#168276",
+        "status": "Live"
+      },
+      {
+        "role": "Fairmont Century Plaza, Front Desk Agent",
+        "pay": "$28.60 to $37.75/hr",
+        "ref": "REF123377F",
+        "status": "Live"
+      },
+      {
+        "role": "Beverly Wilshire, Front Desk Agent",
+        "pay": "$27.15 to $33.94/hr",
+        "ref": "REQ10397779",
+        "status": "Live"
+      },
+      {
+        "role": "BofA Relationship Banker, LA South Market",
+        "pay": "$25.00 to $26.77/hr",
+        "ref": "req 26037909",
+        "status": "Live, see decision above"
+      }
+    ]
+  },
+  "countdowns": {
+    "stat_final": {
+      "label": "STAT C1000 final exam",
+      "date": "2026-12-21",
+      "days_left": 10
+    },
+    "christmas_reveal": {
+      "label": "Christmas transformation reveal",
+      "date": "2026-12-25",
+      "days_left": 14
+    },
+    "fall_done": {
+      "label": "Fall semester done",
+      "date": "2026-12-21",
+      "days_left": 10
+    }
+  },
+  "meta": {
+    "notes": [
+      "Money, OLYMPUS, school, gym, meals, picks, city, and tasks come from workspace files via this generator. Weather and sports come live from Open-Meteo and ESPN.",
+      "No health data is included, ever. No exact home address unit or account numbers are included.",
+      "Paper picks are never mixed into OLYMPUS real-money figures."
+    ]
+  }
+}
