@@ -1,11 +1,11 @@
 {
   "app": "MERIDIAN standalone",
-  "generated_at": "2026-12-11T12:29:54-08:00",
-  "generated_at_label": "2026-12-11 12:29 PT",
+  "generated_at": "2026-12-11T12:42:41-08:00",
+  "generated_at_label": "2026-12-11 12:42 PT",
   "timezone": "America/Los_Angeles",
   "today": {
     "available": true,
-    "updated_at": "2026-12-11 12:29 PT",
+    "updated_at": "2026-12-11 12:42 PT",
     "date_label": "Friday, December 11, 2026",
     "weekday": "Friday",
     "classes": "No classes. Work day, usual pattern.",
@@ -15,11 +15,11 @@
   },
   "weather": {
     "available": true,
-    "updated_at": "2026-12-11 12:29 PT",
-    "temp_f": 70.2,
-    "feels_like_f": 69.2,
-    "humidity_pct": 48,
-    "wind_mph": 2.8,
+    "updated_at": "2026-12-11 12:42 PT",
+    "temp_f": 70.6,
+    "feels_like_f": 68.8,
+    "humidity_pct": 44,
+    "wind_mph": 3.2,
     "code": 0,
     "days": [
       {
@@ -48,7 +48,7 @@
   },
   "olympus": {
     "available": true,
-    "updated_at": "2026-12-11 12:29 PT",
+    "updated_at": "2026-12-11 12:42 PT",
     "price": 29360.53,
     "previous": 29360.53,
     "change_pct": 0.0,
@@ -131,177 +131,180 @@
   },
   "money": {
     "available": true,
-    "updated_at": "2026-12-11 12:29 PT",
-    "checking": 0.04,
-    "savings": 0.01,
-    "credit_card_owed": 156.27,
-    "net": -24.88,
+    "updated_at": "2026-12-11 12:42 PT",
+    "checking": 131.69,
+    "savings": 280.0,
+    "credit_card_owed": 190.62,
+    "net": 385.65,
     "betting_apps": {
-      "underdog": 100,
-      "prizepicks": 31.34,
-      "as_of": "2026-11-18T10:10:00-08:00",
-      "note": "John-reported balances, Nov 18, 2026. A Nov 21 PrizePicks slip showed $200.25 vs $31.34 carried, deposit question unanswered. Underdog file $100 vs slip $10.25 discrepancy flagged, not overridden."
+      "underdog": 0,
+      "prizepicks": 0,
+      "as_of": "2026-12-11T12:40:00-08:00",
+      "note": "John-reported balances, Dec 11, 2026: $0 in all betting apps."
     },
-    "source": "mirror-payload mirror-payload-2026-12-11.json (Keeper money line)",
-    "note": "Net = Plaid net (checking + savings - card owed) + betting app balances. Rent $1,060/mo due on the 1st. Car payment $300/mo.",
+    "source": "John's correction Dec 11, 2026 12:40 PM PT (Plaid was stale)",
+    "note": "Net = Plaid net (checking + savings - card owed) + BofA checking + Polymarket + betting app balances. Rent $1,060/mo due on the 1st. Car payment $300/mo.",
+    "bofa_checking": 84.58,
+    "polymarket": 80.0,
+    "polymarket_in_bet": 36.0,
     "history": [
       {
         "date": "2026-11-12",
-        "net": 628.77,
+        "net": 443.84,
         "change": 521.74
       },
       {
         "date": "2026-11-13",
-        "net": 526.39,
+        "net": 341.46,
         "change": -102.38
       },
       {
         "date": "2026-11-14",
-        "net": 526.39,
+        "net": 341.46,
         "change": 0.0
       },
       {
         "date": "2026-11-15",
-        "net": 526.39,
+        "net": 341.46,
         "change": 0.0
       },
       {
         "date": "2026-11-16",
-        "net": 386.1,
+        "net": 201.17,
         "change": -140.29
       },
       {
         "date": "2026-11-17",
-        "net": 347.65,
+        "net": 162.72,
         "change": -38.45
       },
       {
         "date": "2026-11-18",
-        "net": 260.64,
+        "net": 75.71,
         "change": -87.01
       },
       {
         "date": "2026-11-19",
-        "net": 827.44,
+        "net": 642.51,
         "change": 566.8
       },
       {
         "date": "2026-11-20",
-        "net": 716.42,
+        "net": 531.49,
         "change": -111.02
       },
       {
         "date": "2026-11-21",
-        "net": 716.42,
+        "net": 531.49,
         "change": 0.0
       },
       {
         "date": "2026-11-22",
-        "net": 711.42,
+        "net": 526.49,
         "change": -5.0
       },
       {
         "date": "2026-11-23",
-        "net": 1098.43,
+        "net": 913.5,
         "change": 387.01
       },
       {
         "date": "2026-11-24",
-        "net": 1073.0,
+        "net": 888.07,
         "change": -25.43
       },
       {
         "date": "2026-11-25",
-        "net": 1585.1,
+        "net": 1400.17,
         "change": 512.1
       },
       {
         "date": "2026-11-26",
-        "net": 1585.1,
+        "net": 1400.17,
         "change": 0.0
       },
       {
         "date": "2026-11-27",
-        "net": 1370.99,
+        "net": 1186.06,
         "change": -214.11
       },
       {
         "date": "2026-11-28",
-        "net": 1370.99,
+        "net": 1186.06,
         "change": 0.0
       },
       {
         "date": "2026-11-29",
-        "net": 1356.58,
+        "net": 1171.65,
         "change": -14.41
       },
       {
         "date": "2026-11-30",
-        "net": 1265.75,
+        "net": 1080.82,
         "change": -90.83
       },
       {
         "date": "2026-12-01",
-        "net": 1262.55,
+        "net": 1077.62,
         "change": -3.2
       },
       {
         "date": "2026-12-02",
-        "net": 99.6,
+        "net": -85.33,
         "change": -1162.95
       },
       {
         "date": "2026-12-03",
-        "net": 155.43,
+        "net": -29.5,
         "change": 55.83
       },
       {
         "date": "2026-12-04",
-        "net": 46.78,
+        "net": -138.15,
         "change": -108.65
       },
       {
         "date": "2026-12-05",
-        "net": 46.78,
+        "net": -138.15,
         "change": 0.0
       },
       {
         "date": "2026-12-06",
-        "net": 141.3,
+        "net": -43.63,
         "change": 94.52
       },
       {
         "date": "2026-12-07",
-        "net": -51.04,
+        "net": -235.97,
         "change": -192.34
       },
       {
         "date": "2026-12-08",
-        "net": -149.39,
+        "net": -334.32,
         "change": -98.35
       },
       {
         "date": "2026-12-09",
-        "net": -156.22,
+        "net": -341.15,
         "change": -6.83
       },
       {
         "date": "2026-12-10",
-        "net": -156.22,
-        "change": 0.0
+        "net": 221.07,
+        "change": 562.22
       },
       {
         "date": "2026-12-11",
-        "net": -156.22,
+        "net": 221.07,
         "change": 0.0
       }
     ],
     "history_source": "Plaid transactions, last 30 days (posted only). Balances can lag the bank, so levels are approximate; daily changes are the posted flows.",
-    "plaid_net": -156.22
+    "plaid_net": 221.07
   },
   "school": {
     "available": true,
-    "updated_at": "2026-12-11 12:29 PT",
+    "updated_at": "2026-12-11 12:42 PT",
     "deadlines": [
       {
         "course": "PHILOS 7",
@@ -413,7 +416,7 @@
   },
   "gym": {
     "available": true,
-    "updated_at": "2026-12-11 12:29 PT",
+    "updated_at": "2026-12-11 12:42 PT",
     "plan": "Christmas transformation, Dec 7 to Dec 25, 2026",
     "reveal": "2026-12-25",
     "sessions_total": 13,
@@ -770,7 +773,7 @@
   },
   "monkey": {
     "available": true,
-    "updated_at": "2026-12-11 12:29 PT",
+    "updated_at": "2026-12-11 12:42 PT",
     "name": "Pablo",
     "health": 71,
     "state": "content",
@@ -854,7 +857,7 @@
   },
   "meals": {
     "available": true,
-    "updated_at": "2026-12-11 12:29 PT",
+    "updated_at": "2026-12-11 12:42 PT",
     "plan_range": "Dec 5 to Dec 21, 2026",
     "today": null,
     "next_days": [],
@@ -877,7 +880,7 @@
   },
   "picks": {
     "available": true,
-    "updated_at": "2026-12-11 12:29 PT",
+    "updated_at": "2026-12-11 12:42 PT",
     "model_status": "No piece of the model suite has a proven edge vs real book lines. Do not bet real money on it. Closest lead: NFL targets under-only, 58.1 to 58.6% win, needs about 500 flagged unders (at about 251).",
     "today_model_picks": [],
     "today_model_note": "Dec 11: no model picks issued. New model versions are paused until the book-line collection has 4 to 6 weeks of data.",
@@ -908,7 +911,7 @@
   },
   "feed": {
     "available": true,
-    "updated_at": "2026-12-11 12:29 PT",
+    "updated_at": "2026-12-11 12:42 PT",
     "items": [
       {
         "category": "Work",
@@ -971,7 +974,7 @@
   },
   "sports": {
     "available": true,
-    "updated_at": "2026-12-11 12:29 PT",
+    "updated_at": "2026-12-11 12:42 PT",
     "leagues": {
       "nfl": {
         "available": true,
@@ -1884,7 +1887,7 @@
   },
   "scout": {
     "available": true,
-    "updated_at": "2026-12-11 12:29 PT",
+    "updated_at": "2026-12-11 12:42 PT",
     "source": "MEMORY.md + SCOUT watch, verified Dec 11, 2026",
     "artists": [
       {
@@ -1926,7 +1929,7 @@
   },
   "city": {
     "available": true,
-    "updated_at": "2026-12-11 12:29 PT",
+    "updated_at": "2026-12-11 12:42 PT",
     "score": 2772,
     "stage": "Megalopolis",
     "unlocked": [
@@ -1988,7 +1991,7 @@
   },
   "tasks": {
     "available": true,
-    "updated_at": "2026-12-11 12:29 PT",
+    "updated_at": "2026-12-11 12:42 PT",
     "source": "MEMORY.md commitments, Dec 6, 2026",
     "open_decisions": [
       {
