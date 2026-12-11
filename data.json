@@ -1,11 +1,11 @@
 {
   "app": "MERIDIAN standalone",
-  "generated_at": "2026-12-11T12:45:02-08:00",
-  "generated_at_label": "2026-12-11 12:45 PT",
+  "generated_at": "2026-12-11T12:46:41-08:00",
+  "generated_at_label": "2026-12-11 12:46 PT",
   "timezone": "America/Los_Angeles",
   "today": {
     "available": true,
-    "updated_at": "2026-12-11 12:45 PT",
+    "updated_at": "2026-12-11 12:46 PT",
     "date_label": "Friday, December 11, 2026",
     "weekday": "Friday",
     "classes": "No classes. Work day, usual pattern.",
@@ -15,7 +15,7 @@
   },
   "weather": {
     "available": true,
-    "updated_at": "2026-12-11 12:45 PT",
+    "updated_at": "2026-12-11 12:46 PT",
     "temp_f": 71.0,
     "feels_like_f": 68.8,
     "humidity_pct": 43,
@@ -48,7 +48,7 @@
   },
   "olympus": {
     "available": true,
-    "updated_at": "2026-12-11 12:45 PT",
+    "updated_at": "2026-12-11 12:46 PT",
     "price": 29360.53,
     "previous": 29360.53,
     "change_pct": 0.0,
@@ -131,7 +131,7 @@
   },
   "money": {
     "available": true,
-    "updated_at": "2026-12-11 12:45 PT",
+    "updated_at": "2026-12-11 12:46 PT",
     "checking": 131.69,
     "savings": 280.0,
     "credit_card_owed": 190.62,
@@ -304,7 +304,7 @@
   },
   "school": {
     "available": true,
-    "updated_at": "2026-12-11 12:45 PT",
+    "updated_at": "2026-12-11 12:46 PT",
     "deadlines": [
       {
         "course": "PHILOS 7",
@@ -416,7 +416,7 @@
   },
   "gym": {
     "available": true,
-    "updated_at": "2026-12-11 12:45 PT",
+    "updated_at": "2026-12-11 12:46 PT",
     "plan": "Christmas transformation, Dec 7 to Dec 25, 2026",
     "reveal": "2026-12-25",
     "sessions_total": 13,
@@ -773,7 +773,7 @@
   },
   "monkey": {
     "available": true,
-    "updated_at": "2026-12-11 12:45 PT",
+    "updated_at": "2026-12-11 12:46 PT",
     "name": "Pablo",
     "health": 71,
     "state": "content",
@@ -857,7 +857,7 @@
   },
   "meals": {
     "available": true,
-    "updated_at": "2026-12-11 12:45 PT",
+    "updated_at": "2026-12-11 12:46 PT",
     "plan_range": "Dec 5 to Dec 21, 2026",
     "today": null,
     "next_days": [],
@@ -880,7 +880,7 @@
   },
   "picks": {
     "available": true,
-    "updated_at": "2026-12-11 12:45 PT",
+    "updated_at": "2026-12-11 12:46 PT",
     "model_status": "No piece of the model suite has a proven edge vs real book lines. Do not bet real money on it. Closest lead: NFL targets under-only, 58.1 to 58.6% win, needs about 500 flagged unders (at about 251).",
     "today_model_picks": [],
     "today_model_note": "Dec 11: no model picks issued. New model versions are paused until the book-line collection has 4 to 6 weeks of data.",
@@ -911,70 +911,84 @@
   },
   "feed": {
     "available": true,
-    "updated_at": "2026-12-11 12:45 PT",
+    "updated_at": "2026-12-11 12:46 PT",
     "items": [
       {
-        "category": "Work",
         "day": "Fri Dec 11",
-        "excerpt": "Handshake flagged you as a top applicant for Pinterest's remote UX Quantitative Research Intern role. The listing pays $11K a month.",
+        "kicker": "The vault opens",
+        "category": "Music",
+        "title": "J. Cole drops 4 Your Eyez Only edition with unreleased songs",
+        "excerpt": "The anniversary edition adds three previously unreleased songs to the 10-year celebration."
+      },
+      {
+        "day": "Fri Dec 11",
         "kicker": "Top of the pile",
-        "title": "Pinterest UX research internship pays $11K a month"
+        "category": "Work",
+        "title": "Pinterest UX research internship pays $11K a month",
+        "excerpt": "Handshake flagged you as a top applicant for Pinterest's remote UX Quantitative Research Intern role. The listing pays $11K a month."
       },
       {
-        "category": "Sports",
         "day": "Thu Dec 10",
-        "excerpt": "Will Reichard's 57-yard field goal put the Vikings ahead in the fourth quarter of the Thursday night game.",
         "kicker": "Kickers deciding it",
-        "title": "Vikings lead Patriots 10-6 in fourth quarter"
-      },
-      {
-        "category": "Music",
-        "day": "Thu Dec 10",
-        "excerpt": "Amazon Music will stream J. Cole's Fall-Off tour finale live from Johannesburg on Saturday, Dec 12 at 10:30 AM PT.",
-        "kicker": "The finale, from home",
-        "title": "J. Cole's tour finale streams live Saturday"
-      },
-      {
-        "category": "Shopping",
-        "day": "Thu Dec 10",
-        "excerpt": "The OVO x NFL collection drops Friday, December 11, 2026, at 10 AM ET. The lineup runs from gear for eight teams, Cowboys included.",
-        "kicker": "Eight teams, one owl",
-        "title": "OVO x NFL collection covers eight teams"
-      },
-      {
-        "category": "Music",
-        "day": "Thu Dec 10",
-        "excerpt": "The anniversary edition restores songs that stayed on the tracklist until now, plus previously unheard tracks.",
-        "kicker": "Ten years later",
-        "title": "J. Cole drops 4 Your Eyez Only anniversary edition today"
-      },
-      {
-        "category": "Education",
-        "day": "Wed Dec 9",
-        "excerpt": "Chekroun graded your persuasive speech at 3:28 p.m. today. The notice carries no score, so Canvas is where the number lives.",
-        "kicker": "Delivered and graded",
-        "title": "Your persuasive speech is graded"
-      },
-      {
         "category": "Sports",
-        "day": "Wed Dec 9",
-        "excerpt": "The Seahawks confirmed Wednesday that Joe Mixon joins the practice squad and Jadarian Price goes on IR.",
-        "kicker": "Now it's official",
-        "title": "Seahawks confirm Mixon signing, put Price on IR"
+        "title": "Vikings lead Patriots 10-6 in fourth quarter",
+        "excerpt": "Will Reichard's 57-yard field goal has the Vikings ahead late in Thursday night's game."
       },
       {
+        "day": "Thu Dec 10",
+        "kicker": "The finale, from home",
         "category": "Music",
-        "day": "Wed Dec 9",
-        "excerpt": "All three of Drake's 2026 albums made Spotify's top 10 most-streamed rap albums.",
+        "title": "J. Cole's tour finale streams live Saturday",
+        "excerpt": "Amazon Music will stream J. Cole's Fall-Off tour finale live from Johannesburg on Saturday."
+      },
+      {
+        "day": "Thu Dec 10",
+        "kicker": "Eight teams, one owl",
+        "category": "Shopping",
+        "title": "OVO x NFL collection covers eight teams",
+        "excerpt": "The OVO x NFL collection drops Friday, December 11, 2026, at 10 AM ET. The lineup runs from gameday gear to lifestyle pieces."
+      },
+      {
+        "day": "Thu Dec 10",
+        "kicker": "Ten years later",
+        "category": "Music",
+        "title": "J. Cole drops 4 Your Eyez Only anniversary edition today",
+        "excerpt": "The anniversary edition restores songs that stayed on the tracklist until now."
+      },
+      {
+        "day": "Wed Dec 09",
+        "kicker": "Delivered and graded",
+        "category": "Education",
+        "title": "Your persuasive speech is graded",
+        "excerpt": "Chekroun graded your persuasive speech at 3:28 p.m. today. The notice carries no score, so Canvas is where the number lives."
+      },
+      {
+        "day": "Wed Dec 09",
+        "kicker": "Now it's official",
+        "category": "Sports",
+        "title": "Seahawks confirm Mixon signing, put Price on IR",
+        "excerpt": "The Seahawks confirmed Wednesday that Joe Mixon is on the practice squad and Jadarian Price is on injured reserve."
+      },
+      {
+        "day": "Wed Dec 09",
         "kicker": "The streaming crown splits",
-        "title": "Don Toliver's Octane beats Drake's Iceman for Spotify's top rap album"
+        "category": "Music",
+        "title": "Don Toliver's Octane beats Drake's Iceman for Spotify's top rap album",
+        "excerpt": "All three of Drake's 2026 albums made Spotify's top 10 most-streamed rap albums."
+      },
+      {
+        "day": "Wed Dec 09",
+        "kicker": "Second time's the charm",
+        "category": "Sports",
+        "title": "Joe Mixon joins Seahawks' practice squad",
+        "excerpt": "Joe Mixon passed a physical Tuesday, two months after his last team let him go."
       }
     ],
-    "source": "Muse Feed, snapshot 2026-12-11 11:15 PT"
+    "source": "Muse Feed, snapshot 2026-12-11 12:46 PT"
   },
   "sports": {
     "available": true,
-    "updated_at": "2026-12-11 12:45 PT",
+    "updated_at": "2026-12-11 12:46 PT",
     "leagues": {
       "nfl": {
         "available": true,
@@ -1887,7 +1901,7 @@
   },
   "scout": {
     "available": true,
-    "updated_at": "2026-12-11 12:45 PT",
+    "updated_at": "2026-12-11 12:46 PT",
     "source": "MEMORY.md + SCOUT watch, verified Dec 11, 2026",
     "artists": [
       {
@@ -1929,7 +1943,7 @@
   },
   "city": {
     "available": true,
-    "updated_at": "2026-12-11 12:45 PT",
+    "updated_at": "2026-12-11 12:46 PT",
     "score": 2772,
     "stage": "Megalopolis",
     "unlocked": [
@@ -1991,7 +2005,7 @@
   },
   "tasks": {
     "available": true,
-    "updated_at": "2026-12-11 12:45 PT",
+    "updated_at": "2026-12-11 12:46 PT",
     "source": "MEMORY.md commitments, Dec 6, 2026",
     "open_decisions": [
       {
