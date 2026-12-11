@@ -934,11 +934,14 @@ function render(){
       }
     }
     var apps = m.betting_apps || {};
+    var bofa = (m.bofa_checking != null) ? kv("BofA checking (car)", money(m.bofa_checking)) : "";
+    var poly = (m.polymarket != null) ? kv("Polymarket", money(m.polymarket)) + (m.polymarket_in_bet ? kv("Polymarket in bet", money(m.polymarket_in_bet), "neg") : "") : "";
     $("money-body").innerHTML =
       kv("Checking", money(m.checking)) +
       kv("Savings", money(m.savings)) +
       kv("Credit card owed", money(m.credit_card_owed), "neg") +
       kv("Plaid net", money(m.plaid_net), m.plaid_net >= 0 ? "pos" : "neg") +
+      bofa + poly +
       kv("Underdog", apps.underdog != null ? money(apps.underdog) : "Unknown") +
       kv("PrizePicks", apps.prizepicks != null ? money(apps.prizepicks) : "Unknown") +
       '<p class="note">' + esc(m.note || "") + '</p>' +
@@ -1650,7 +1653,7 @@ var QUICK_FOODS = [
   {name: "Tuna sandwich", cal: 350, pro: 29},
   {name: "Protein shake (milk)", cal: 220, pro: 38},
   {name: "Protein shake (water)", cal: 120, pro: 25},
-  {name: "Sweetgreen bowl", cal: 700, pro: 52},
+  {name: "Sweetgreen bowl", cal: 620, pro: 52},
   {name: "String cheese", cal: 80, pro: 7},
   {name: "Apple", cal: 95, pro: 1},
   {name: "Banana", cal: 105, pro: 1},
