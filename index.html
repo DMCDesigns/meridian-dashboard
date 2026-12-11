@@ -135,6 +135,10 @@
   .game .teams .score{font-weight:800; font-size:19px; font-variant-numeric:tabular-nums;}
   .game .status{color:var(--muted); font-size:12.5px; margin-top:3px;}
   .game .status.live{color:var(--red); font-weight:700;}
+  .bet-row{padding:10px 0; border-top:1px solid var(--line);}
+  .bet-row:first-child{border-top:0;}
+  .probbar{height:8px; border-radius:999px; background:#23233a; overflow:hidden; margin:2px 0 6px;}
+  .probbar i{display:block; height:100%; border-radius:999px; background:linear-gradient(90deg,var(--gold),#e8c87a);}
   .artist{padding:9px 0; border-top:1px solid var(--line);}
   .artist:first-child{border-top:0;}
   .artist .name{font-weight:800; font-size:15px; display:flex; justify-content:space-between; gap:10px; align-items:baseline;}
@@ -391,6 +395,13 @@
 </div>
 
 <div class="counts" id="counts" data-view="today school"></div>
+
+<section class="span2" id="bets" data-view="today">
+  <div class="card">
+    <h2><span class="dot"></span>Live Bets<span class="src" id="bets-src"></span></h2>
+    <div id="bets-body"><p class="unavail">Loading live bets&hellip;</p></div>
+  </div>
+</section>
 
 <section class="span2" id="school" data-view="school">
   <div class="card">
@@ -1004,6 +1015,7 @@ function render(){
   renderMeals();
   renderFood();
   renderPicks();
+  renderBets();
   renderSports();
   renderScout();
   renderTasks();
@@ -1470,6 +1482,68 @@ function renderPicks(){
 }
 
 var sportsSig = "";
+/* ---------- Live Bets: open real bets, tracked live ----------
+   Renders from data.json (bets section). Updates on the 5-minute
+   loadData refresh and on refreshNow, no page reload needed. */
+function renderBets(){
+  var b = DATA.bets;
+  var body = $("bets-body");
+  setSrc("bets-src", b, "OLYMPUS open bets + ESPN live");
+  if (!b || !b.available){
+    body.innerHTML = '<p class="unavail">' + esc((b && b.reason) || "Live bets unavailable right now.") + '</p>';
+    return;
+  }
+  var list = b.bets || [];
+  if (!list.length){
+    body.innerHTML = '<p class="unavail">No open bets to track right now.</p>';
+    return;
+  }
+  var html = list.map(function(bet){
+    var st = bet.status || "Not started";
+    var badgeCls = st === "Live" ? "hot" : (st === "Won" ? "ok" : (st === "Lost" ? "hot" : "gold"));
+    var badgeTxt = st === "Live" ? "LIVE" : st;
+    var pr = bet.prop || {};
+    var prob = (pr.prob_pct == null) ? null : pr.prob_pct;
+    var scoreLine = "";
+    if (bet.score){
+      scoreLine = '<div class="game"><div class="teams"><span>' + esc(bet.game || "") + '</span><span class="score">' + esc(bet.score) + '</span></div>' +
+        '<div class="status' + (st === "Live" ? " live" : "") + '">' + esc(bet.clock ? ("LIVE, " + bet.clock) : (bet.detail || "")) + '</div></div>';
+    } else {
+      scoreLine = '<div class="game"><div class="teams"><span>' + esc(bet.game || "") + '</span><span class="score"></span></div>' +
+        '<div class="status">' + esc(bet.detail || bet.start_label || "") + '</div></div>';
+    }
+    var propLine = "";
+    if (pr.player && pr.threshold != null){
+      var madeTxt = (pr.made == null) ? "No threes yet" : (pr.made + " threes");
+      var needTxt = (pr.needed == null) ? "" : (pr.needed === 0 ? "Hit it" : ("Needs " + pr.needed + " more"));
+      propLine = kv(pr.player + " " + (pr.stat || "") + " (needs " + pr.threshold + "+)", madeTxt + (needTxt ? ", " + needTxt : ""));
+    }
+    var probLine = "";
+    if (prob != null){
+      probLine = '<div class="kv"><span class="k">Likely to hit</span><span class="v">' + prob + '%</span></div>' +
+        '<div class="probbar"><i style="width:' + Math.max(0, Math.min(100, prob)) + '%;"></i></div>';
+    }
+    var stakeLine = kv("Stake", money(bet.stake) + " on " + (bet.platform || "")) +
+      kv("To win", bet.to_win != null ? money(bet.to_win) : "--") +
+      kv("Odds", bet.odds_pct != null ? bet.odds_pct + "%" : "--");
+    return '<div class="bet-row">' +
+      '<div style="display:flex; justify-content:space-between; align-items:baseline; gap:10px;">' +
+      '<div style="font-weight:800; font-size:15px;">' + esc(bet.market || "") + '</div>' +
+      '<span class="badge ' + badgeCls + '">' + esc(badgeTxt) + '</span></div>' +
+      scoreLine + propLine + probLine + stakeLine + '</div>';
+  }).join("");
+  var settled = (b.settled_pending || []).map(function(s){
+    return esc(s.label || "") + (s.note ? " (" + esc(s.note) + ")" : "");
+  });
+  if (settled.length){
+    html += '<p class="note" style="margin-top:10px;">Settled, payout pending: ' + settled.join("; ") + '.</p>';
+  }
+  if (b.note){
+    html += '<p class="note">' + esc(b.note) + '</p>';
+  }
+  body.innerHTML = html;
+}
+
 function renderSports(){
   var s = LIVE.sports || DATA.sports;
   var body = $("sports-body");
@@ -1654,6 +1728,7 @@ var QUICK_FOODS = [
   {name: "Protein shake (milk)", cal: 220, pro: 38},
   {name: "Protein shake (water)", cal: 120, pro: 25},
   {name: "Sweetgreen bowl", cal: 620, pro: 52},
+  {name: "Sweetgreen BBQ bowl", cal: 730, pro: 50},
   {name: "String cheese", cal: 80, pro: 7},
   {name: "Apple", cal: 95, pro: 1},
   {name: "Banana", cal: 105, pro: 1},
