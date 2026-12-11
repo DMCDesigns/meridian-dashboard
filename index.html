@@ -75,6 +75,8 @@
   .spark{display:flex; align-items:flex-end; gap:3px; flex:1; min-height:64px; margin-top:12px; padding-top:10px; border-top:1px solid var(--line);}
   .spark i{flex:1; background:linear-gradient(180deg, rgba(212,169,78,.9), rgba(212,169,78,.3)); border-radius:2px 2px 0 0; min-height:3px; display:block;}
   .spark i:last-child{background:var(--gold);}
+  .spark i.up{background:linear-gradient(180deg, rgba(52,199,123,.95), rgba(52,199,123,.35));}
+  .spark i.down{background:linear-gradient(180deg, rgba(255,69,58,.95), rgba(255,69,58,.35));}
   .city-top{display:flex; align-items:baseline; gap:14px; padding:2px 0 4px;}
   /* ---------- countdown strip ---------- */
   .counts{display:grid; grid-template-columns:repeat(3,minmax(0,1fr)); gap:12px; margin-bottom:12px;}
@@ -420,6 +422,8 @@
     <h2><span class="dot"></span>Money<span class="src" id="money-src"></span></h2>
     <div class="num skel" id="net-money">--</div>
     <div class="sub" id="net-sub">--</div>
+    <div class="spark" id="money-spark"></div>
+    <div class="sub">Daily bank net, last 30 days. Green = money up that day, red = money down.</div>
     <div id="money-body"></div>
   </div>
   <div class="card" id="monkey">
@@ -873,6 +877,22 @@ function render(){
   if (m.available){
     tweenNum($("net-money"), m.net, money);
     $("net-sub").textContent = "Plaid net " + money(m.plaid_net) + " plus betting apps.";
+    var mspark = $("money-spark");
+    if (mspark){
+      var hist = (m.history || []).slice(-30);
+      if (hist.length){
+        var vals = hist.map(function(h){ return h.net; });
+        var lo = Math.min.apply(null, vals), hi = Math.max.apply(null, vals);
+        var span = hi - lo;
+        mspark.innerHTML = hist.map(function(h){
+          var pct = span ? Math.max(6, Math.round(6 + 94 * (h.net - lo) / span)) : 50;
+          var cls = h.change > 0 ? "up" : (h.change < 0 ? "down" : "");
+          return '<i class="' + cls + '" style="height:' + pct + '%;" title="' + esc(h.date) + ', net ' + money(h.net) + ' (' + money(h.change, true) + ' that day)"></i>';
+        }).join("");
+      } else {
+        mspark.innerHTML = "";
+      }
+    }
     var apps = m.betting_apps || {};
     $("money-body").innerHTML =
       kv("Checking", money(m.checking)) +
