@@ -1,11 +1,11 @@
 {
   "app": "MERIDIAN standalone",
-  "generated_at": "2026-12-12T13:44:52-08:00",
-  "generated_at_label": "2026-12-12 13:44 PT",
+  "generated_at": "2026-12-12T13:47:17-08:00",
+  "generated_at_label": "2026-12-12 13:47 PT",
   "timezone": "America/Los_Angeles",
   "today": {
     "available": true,
-    "updated_at": "2026-12-12 13:44 PT",
+    "updated_at": "2026-12-12 13:47 PT",
     "date_label": "Saturday, December 12, 2026",
     "weekday": "Saturday",
     "classes": "No classes. Work day, usual pattern.",
@@ -44,11 +44,11 @@
         "code": 0
       }
     ],
-    "source": "Open-Meteo, live fetch (live fetch failed, showing last good value) (live fetch failed, showing last good value) (live fetch failed, showing last good value) (live fetch failed, showing last good value) (live fetch failed, showing last good value) (live fetch failed, showing last good value) (live fetch failed, showing last good value)"
+    "source": "Open-Meteo, live fetch (live fetch failed, showing last good value) (live fetch failed, showing last good value) (live fetch failed, showing last good value) (live fetch failed, showing last good value) (live fetch failed, showing last good value) (live fetch failed, showing last good value) (live fetch failed, showing last good value) (live fetch failed, showing last good value)"
   },
   "olympus": {
     "available": true,
-    "updated_at": "2026-12-12 13:44 PT",
+    "updated_at": "2026-12-12 13:47 PT",
     "price": 29360.53,
     "previous": 29360.53,
     "change_pct": 0.0,
@@ -131,7 +131,7 @@
   },
   "money": {
     "available": true,
-    "updated_at": "2026-12-12 13:44 PT",
+    "updated_at": "2026-12-12 13:47 PT",
     "checking": 131.69,
     "savings": 280.0,
     "credit_card_owed": 190.62,
@@ -304,7 +304,7 @@
   },
   "school": {
     "available": true,
-    "updated_at": "2026-12-12 13:44 PT",
+    "updated_at": "2026-12-12 13:47 PT",
     "deadlines": [
       {
         "course": "PHILOS 7",
@@ -312,8 +312,9 @@
         "due": "2026-12-13T23:59:00-08:00",
         "due_label": "Sun Dec 13, 11:59 PM",
         "points": "200 pts, 1,337 words",
-        "status": "upcoming",
-        "days_left": 1
+        "status": "done in app",
+        "days_left": 1,
+        "app_checked_done": "2026-12-12"
       },
       {
         "course": "PHILOS 7",
@@ -321,8 +322,9 @@
         "due": "2026-12-13T23:45:00-08:00",
         "due_label": "Sun Dec 13, 11:45 PM",
         "points": "3 replies, Collaboration discussion",
-        "status": "upcoming",
-        "days_left": 1
+        "status": "done in app",
+        "days_left": 1,
+        "app_checked_done": "2026-12-11"
       },
       {
         "course": "STAT C1000",
@@ -340,7 +342,8 @@
         "due_label": "Tue Dec 15, 11:59 PM",
         "points": "30%, 100 pts, DONE Dec 11",
         "status": "done",
-        "days_left": 3
+        "days_left": 3,
+        "app_checked_done": "2026-12-11"
       },
       {
         "course": "ENGL C1001",
@@ -376,7 +379,8 @@
         "due_label": "Mon Dec 21, 12:00 PM",
         "points": "DONE Dec 11",
         "status": "done",
-        "days_left": 9
+        "days_left": 9,
+        "app_checked_done": "2026-12-11"
       },
       {
         "course": "STAT C1000",
@@ -407,7 +411,7 @@
   },
   "gym": {
     "available": true,
-    "updated_at": "2026-12-12 13:44 PT",
+    "updated_at": "2026-12-12 13:47 PT",
     "plan": "Christmas transformation, Dec 7 to Dec 25, 2026",
     "reveal": "2026-12-25",
     "sessions_total": 13,
@@ -764,7 +768,7 @@
   },
   "monkey": {
     "available": true,
-    "updated_at": "2026-12-12 13:44 PT",
+    "updated_at": "2026-12-12 13:47 PT",
     "name": "Pablo",
     "health": 71,
     "state": "content",
@@ -848,7 +852,7 @@
   },
   "meals": {
     "available": true,
-    "updated_at": "2026-12-12 13:44 PT",
+    "updated_at": "2026-12-12 13:47 PT",
     "plan_range": "Dec 5 to Dec 21, 2026",
     "today": null,
     "next_days": [],
@@ -871,7 +875,7 @@
   },
   "picks": {
     "available": true,
-    "updated_at": "2026-12-12 13:44 PT",
+    "updated_at": "2026-12-12 13:47 PT",
     "model_status": "No piece of the model suite has a proven edge vs real book lines. Do not bet real money on it. Closest lead: NFL targets under-only, 58.1 to 58.6% win, needs about 500 flagged unders (at about 251).",
     "today_model_picks": [],
     "today_model_note": "Dec 11: no model picks issued. New model versions are paused until the book-line collection has 4 to 6 weeks of data.",
@@ -902,7 +906,7 @@
   },
   "feed": {
     "available": true,
-    "updated_at": "2026-12-12 13:44 PT",
+    "updated_at": "2026-12-12 13:47 PT",
     "items": [
       {
         "category": "Sports",
@@ -979,7 +983,7 @@
   },
   "sports": {
     "available": true,
-    "updated_at": "2026-12-12 13:44 PT",
+    "updated_at": "2026-12-12 13:47 PT",
     "leagues": {
       "nfl": {
         "available": true,
@@ -1605,12 +1609,12 @@
             "name": "Pittsburgh Penguins at Tampa Bay Lightning",
             "date": "2026-12-12T20:30Z",
             "status": "In Progress",
-            "detail": "11:23 - 2nd Period",
+            "detail": "9:58 - 2nd Period",
             "teams": [
               {
                 "name": "Tampa Bay Lightning",
                 "short": "Lightning",
-                "score": "1",
+                "score": "0",
                 "home": true,
                 "winner": false
               },
@@ -1628,7 +1632,7 @@
             "name": "Winnipeg Jets at Minnesota Wild",
             "date": "2026-12-12T20:30Z",
             "status": "In Progress",
-            "detail": "20:00 - 2nd Period",
+            "detail": "19:12 - 2nd Period",
             "teams": [
               {
                 "name": "Minnesota Wild",
@@ -2260,7 +2264,7 @@
   },
   "bets": {
     "available": true,
-    "updated_at": "2026-12-12 13:44 PT",
+    "updated_at": "2026-12-12 13:47 PT",
     "bets": [
       {
         "id": 155,
@@ -2335,7 +2339,7 @@
   },
   "scout": {
     "available": true,
-    "updated_at": "2026-12-12 13:44 PT",
+    "updated_at": "2026-12-12 13:47 PT",
     "source": "MEMORY.md + SCOUT watch, verified Dec 11, 2026",
     "artists": [
       {
@@ -2377,7 +2381,7 @@
   },
   "city": {
     "available": true,
-    "updated_at": "2026-12-12 13:44 PT",
+    "updated_at": "2026-12-12 13:47 PT",
     "score": 2772,
     "stage": "Megalopolis",
     "unlocked": [
@@ -2439,7 +2443,7 @@
   },
   "tasks": {
     "available": true,
-    "updated_at": "2026-12-12 13:44 PT",
+    "updated_at": "2026-12-12 13:47 PT",
     "source": "MEMORY.md commitments, Dec 6, 2026",
     "open_decisions": [
       {
