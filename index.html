@@ -450,6 +450,10 @@ select.mini-input{width:auto}
     <h2><span class="dot"></span>Weather, Los Angeles<span class="src" id="weather-src"></span></h2>
     <div id="weather-body"><p class="unavail">Loading weather&hellip;</p></div>
   </div>
+  <div class="card" style="margin-top:14px;">
+    <h2><span class="dot"></span>Paycheck, this week</h2>
+    <div id="pay-body"></div>
+  </div>
 </section>
 
 <div class="money-row" data-view="today">
@@ -476,10 +480,6 @@ select.mini-input{width:auto}
 </div>
 
 
-<section class="span2" data-view="today"><div class="card">
-<h2><span class="dot"></span>Paycheck tracker, this week</h2>
-<div id="pay-body"></div>
-</div></section>
 
 <section class="span2" id="gym" data-view="gym">
   <div class="card">
@@ -1146,22 +1146,14 @@ function renderPay(){
   var p=store.get("paycheck",{rate:"20",takehome:85}); if(!p.rate) p.rate="20";
   var rate=parseFloat(p.rate)||0;
   var done=pc.hours_done||0, sched=pc.hours_scheduled||0;
-  var gross=rate*done, grossFull=rate*sched, net=gross*((p.takehome||85)/100);
-  var shiftRows=(pc.shifts||[]).map(function(sh){
-    return '<div class="kv"><span class="k">'+esc(sh.label)+'</span><span class="v">'+sh.hours+'h paid'+(sh.lunch_deducted?' (30m lunch out)':'')+', '+esc(sh.status)+'</span></div>';
-  }).join("");
+  var gross=rate*done, grossFull=rate*sched;
+  var next=(pc.shifts||[]).filter(function(s){return s.status==="upcoming";})[0];
   $("pay-body").innerHTML=
-   '<div class="kv"><span class="k">Earned so far this week</span><span class="v">'+(rate?'$'+gross.toFixed(2):done+' hrs')+'</span></div>'+
-   (rate?'<div class="kv"><span class="k">Estimated take-home so far</span><span class="v">$'+net.toFixed(2)+'</span></div>':'')+
-   '<div class="kv"><span class="k">Hours worked / scheduled</span><span class="v">'+done+' / '+sched+' hrs</span></div>'+
-   (rate?'<div class="kv"><span class="k">Full week if all shifts worked</span><span class="v">$'+grossFull.toFixed(2)+'</span></div>':'')+
-   shiftRows+
-   '<p class="note">Automatic from your calendar Sweetgreen shifts, '+esc(pc.week_label||"this week")+'. The number goes up as each shift ends, no tapping. $20/hr, 30-min lunch subtracted on shifts over 5 hours. Paid Fridays.'+(rate?'':' Set your hourly rate once below and it shows dollars.')+'</p>'+
-   '<div style="display:flex;gap:8px;flex-wrap:wrap;align-items:center;">'+
-   '<label class="note">Rate $/hr <input class="mini-input" id="pay-rate" type="number" step="0.25" value="'+esc(p.rate)+'"></label>'+
-   '<label class="note">Take-home % <input class="mini-input" id="pay-take" type="number" value="'+esc(p.takehome||85)+'"></label></div>';
-  $("pay-rate").onchange=function(e){ p.rate=e.target.value; store.set("paycheck",p); renderPay(); };
-  $("pay-take").onchange=function(e){ p.takehome=+e.target.value||85; store.set("paycheck",p); renderPay(); };
+   '<div style="display:flex;align-items:baseline;gap:10px;"><span style="font-size:34px;font-weight:800;">$'+gross.toFixed(0)+'</span>'+
+   '<span class="note">earned of $'+grossFull.toFixed(0)+' this week</span></div>'+
+   '<div class="bar"><i style="width:'+(sched?Math.round(100*done/sched):0)+'%"></i></div>'+
+   '<div class="kv"><span class="k">'+done+' / '+sched+' paid hrs</span><span class="v">'+(next?"next: "+esc(next.label):"all shifts worked")+'</span></div>'+
+   '<p class="note">Auto from your calendar, $20/hr, 30m lunch out over 5h. Paid Fridays.</p>';
 }
 /* Recovery: muscle groups hit by each split day. A group is red for
    0-24h after training, yellow 24-72h, green after 72h or if never
@@ -1213,18 +1205,45 @@ function renderRecovery(){
   $("recovery-body").innerHTML='<div class="body-wrap">'+svg+'<div style="flex:1;min-width:200px;">'+rows+'</div></div>'+
    '<p class="note">Red = trained in the last day, yellow = 1 to 3 days, green = ready. Based on workouts you mark done in the app, so log the session and the body updates.</p>';
 }
+/* Strength history from John's actual gym log, Sep to Dec 2026.
+   Each point is a logged top working weight. */
+var LIFT_HISTORY=[
+ {name:"Machine Chest Press", pts:[["Sep 24",60],["Sep 28",70],["Oct 5",80],["Oct 26",90],["Nov 3",100],["Dec 7",100]]},
+ {name:"Seated Row", pts:[["Sep 21",60],["Sep 24",80],["Sep 28",90],["Oct 26",110],["Dec 7",110]]},
+ {name:"Lat Pulldown", pts:[["Sep 24",70],["Sep 28",80],["Dec 7",80]]},
+ {name:"Shoulder Press", pts:[["Sep 21",40],["Sep 28",50],["Dec 7",50]]},
+ {name:"Hammer Curls", pts:[["Sep 21",20],["Nov 3",25],["Nov 16",25],["Dec 7",30]]},
+ {name:"Tricep Extension", pts:[["Sep 28",35],["Oct 5",40],["Nov 5",45],["Dec 7",45]]},
+ {name:"Preacher Curls", pts:[["Sep 28",50],["Oct 26",50],["Nov 16",50],["Dec 7",50]]}
+];
+function liftChart(lift){
+  var pts=lift.pts, w=260, ht=64, pad=8;
+  var vals=pts.map(function(p){return p[1];});
+  var min=Math.min.apply(null,vals), max=Math.max.apply(null,vals);
+  if(max-min<10){ min-=5; max+=5; }
+  var xy=pts.map(function(p,i){
+    var x=pad+(w-2*pad)*(pts.length===1?0.5:i/(pts.length-1));
+    var y=ht-pad-(ht-2*pad)*((p[1]-min)/(max-min));
+    return [x,y];
+  });
+  var line=xy.map(function(c){return c[0].toFixed(1)+","+c[1].toFixed(1);}).join(" ");
+  var area=pad+","+(ht-pad)+" "+line+" "+(w-pad)+","+(ht-pad);
+  var dots=xy.map(function(c,i){
+    var last=i===xy.length-1;
+    return '<circle cx="'+c[0].toFixed(1)+'" cy="'+c[1].toFixed(1)+'" r="'+(last?4:2.5)+'" fill="'+(last?"#d4af37":"rgba(212,175,55,.55)")+'"/>';
+  }).join("");
+  var first=pts[0], lastp=pts[pts.length-1], delta=lastp[1]-first[1];
+  var badge=delta>0?'<span style="color:#3fae5a;font-weight:800;">+'+delta+' lbs</span>':'<span style="opacity:.7;font-weight:700;">holding, reps climbing</span>';
+  return '<div style="margin-bottom:14px;">'+
+   '<div class="kv"><span class="k"><b>'+esc(lift.name)+'</b></span><span class="v">'+first[1]+' &rarr; '+lastp[1]+' lbs &nbsp;'+badge+'</span></div>'+
+   '<svg viewBox="0 0 '+w+' '+ht+'" style="width:100%;height:auto;display:block;">'+
+   '<polygon points="'+area+'" fill="rgba(212,175,55,.14)"/>'+
+   '<polyline points="'+line+'" fill="none" stroke="#d4af37" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round"/>'+dots+'</svg>'+
+   '<div style="display:flex;justify-content:space-between;" class="note"><span>'+esc(first[0])+' &middot; '+first[1]+' lbs</span><span>'+esc(lastp[0])+' &middot; '+lastp[1]+' lbs</span></div></div>';
+}
 function renderStrength(){
-  var t=(DATA.gym&&DATA.gym.templates)||{};
-  var lifts={};
-  Object.keys(t).forEach(function(k){ t[k].forEach(function(ex){
-    var w=parseFloat(ex.weight); if(!isNaN(w)&&ex.weight.indexOf("lbs")>-1) lifts[ex.name]=Math.max(lifts[ex.name]||0,w);
-  });});
-  var names=Object.keys(lifts).sort(function(a,b){return lifts[b]-lifts[a];}).slice(0,8);
-  var max=Math.max.apply(null,names.map(function(n){return lifts[n];}).concat([1]));
-  $("strength-body").innerHTML=names.map(function(n){
-    return '<div class="kv"><span class="k">'+esc(n)+'</span><span class="v">'+lifts[n]+' lbs</span></div>'+
-     '<div class="bar"><i style="width:'+Math.round(100*lifts[n]/max)+'%"></i></div>';
-  }).join("")+'<p class="note">Current working weights from your plan. As Puter updates the plan from your logged sessions, these bars move. Tell me your top set when it changes and it charts here.</p>';
+  $("strength-body").innerHTML=LIFT_HISTORY.map(liftChart).join("")+
+   '<p class="note">Old vs current from your actual logged sessions, Sep to Dec. Chest press and row are your biggest climbs. Preacher weight is holding at 50 while reps climb, that is still progress.</p>';
 }
 function renderGPA(){
   var grades=(DATA.school&&DATA.school.grades)||{};
