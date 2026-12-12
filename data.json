@@ -1,12 +1,12 @@
 {
   "app": "MERIDIAN standalone",
   "layout_version": "2026-12-12-paycheck-strength",
-  "generated_at": "2026-12-12T15:45:02-08:00",
-  "generated_at_label": "2026-12-12 15:45 PT",
+  "generated_at": "2026-12-12T15:53:22-08:00",
+  "generated_at_label": "2026-12-12 15:53 PT",
   "timezone": "America/Los_Angeles",
   "today": {
     "available": true,
-    "updated_at": "2026-12-12 15:45 PT",
+    "updated_at": "2026-12-12 15:53 PT",
     "date_label": "Saturday, December 12, 2026",
     "weekday": "Saturday",
     "classes": "No classes. Work day, usual pattern.",
@@ -45,11 +45,11 @@
         "code": 0
       }
     ],
-    "source": "Open-Meteo, live fetch (live fetch failed, showing last good value) (live fetch failed, showing last good value) (live fetch failed, showing last good value) (live fetch failed, showing last good value)"
+    "source": "Open-Meteo, live fetch (live fetch failed, showing last good value) (live fetch failed, showing last good value) (live fetch failed, showing last good value) (live fetch failed, showing last good value) (live fetch failed, showing last good value)"
   },
   "olympus": {
     "available": true,
-    "updated_at": "2026-12-12 15:45 PT",
+    "updated_at": "2026-12-12 15:53 PT",
     "price": 29360.53,
     "previous": 29360.53,
     "change_pct": 0.0,
@@ -132,11 +132,11 @@
   },
   "money": {
     "available": true,
-    "updated_at": "2026-12-12 15:45 PT",
+    "updated_at": "2026-12-12 15:53 PT",
     "checking": 131.69,
     "savings": 280.0,
     "credit_card_owed": 190.62,
-    "net": 365.71,
+    "net": 379.58,
     "betting_apps": {
       "underdog": 0,
       "prizepicks": 0,
@@ -146,7 +146,7 @@
     "source": "John's correction Dec 11, 2026 12:40 PM PT (Plaid was stale)",
     "note": "Net = Plaid net (checking + savings - card owed) + BofA checking + Polymarket + betting app balances. Rent $1,060/mo due on the 1st. Car payment $300/mo.",
     "bofa_checking": 84.58,
-    "polymarket": 60.06,
+    "polymarket": 73.93,
     "polymarket_in_bet": 37.0,
     "history": [
       {
@@ -305,7 +305,7 @@
   },
   "school": {
     "available": true,
-    "updated_at": "2026-12-12 15:45 PT",
+    "updated_at": "2026-12-12 15:53 PT",
     "deadlines": [
       {
         "course": "PHILOS 7",
@@ -412,7 +412,7 @@
   },
   "gym": {
     "available": true,
-    "updated_at": "2026-12-12 15:45 PT",
+    "updated_at": "2026-12-12 15:53 PT",
     "plan": "Christmas transformation, Dec 7 to Dec 25, 2026",
     "reveal": "2026-12-25",
     "sessions_total": 13,
@@ -769,7 +769,7 @@
   },
   "monkey": {
     "available": true,
-    "updated_at": "2026-12-12 15:45 PT",
+    "updated_at": "2026-12-12 15:53 PT",
     "name": "Pablo",
     "health": 71,
     "state": "content",
@@ -853,7 +853,7 @@
   },
   "meals": {
     "available": true,
-    "updated_at": "2026-12-12 15:45 PT",
+    "updated_at": "2026-12-12 15:53 PT",
     "plan_range": "Dec 5 to Dec 21, 2026",
     "today": null,
     "next_days": [],
@@ -876,7 +876,7 @@
   },
   "picks": {
     "available": true,
-    "updated_at": "2026-12-12 15:45 PT",
+    "updated_at": "2026-12-12 15:53 PT",
     "model_status": "No piece of the model suite has a proven edge vs real book lines. Do not bet real money on it. Closest lead: NFL targets under-only, 58.1 to 58.6% win, needs about 500 flagged unders (at about 251).",
     "today_model_picks": [],
     "today_model_note": "Dec 11: no model picks issued. New model versions are paused until the book-line collection has 4 to 6 weeks of data.",
@@ -907,7 +907,7 @@
   },
   "feed": {
     "available": true,
-    "updated_at": "2026-12-12 15:45 PT",
+    "updated_at": "2026-12-12 15:53 PT",
     "items": [
       {
         "category": "Sports",
@@ -984,7 +984,7 @@
   },
   "sports": {
     "available": true,
-    "updated_at": "2026-12-12 15:45 PT",
+    "updated_at": "2026-12-12 15:53 PT",
     "leagues": {
       "nfl": {
         "available": true,
@@ -1373,20 +1373,20 @@
             "id": "401910090",
             "name": "Milwaukee Bucks at Memphis Grizzlies",
             "date": "2026-12-12T22:00Z",
-            "status": "End of Period",
-            "detail": "End of 3rd Quarter",
+            "status": "In Progress",
+            "detail": "9:37 - 4th Quarter",
             "teams": [
               {
                 "name": "Memphis Grizzlies",
                 "short": "Grizzlies",
-                "score": "98",
+                "score": "108",
                 "home": true,
                 "winner": false
               },
               {
                 "name": "Milwaukee Bucks",
                 "short": "Bucks",
-                "score": "80",
+                "score": "83",
                 "home": false,
                 "winner": false
               }
@@ -2265,7 +2265,7 @@
   },
   "bets": {
     "available": true,
-    "updated_at": "2026-12-12 15:45 PT",
+    "updated_at": "2026-12-12 15:53 PT",
     "bets": [
       {
         "id": 155,
@@ -2340,7 +2340,7 @@
   },
   "scout": {
     "available": true,
-    "updated_at": "2026-12-12 15:45 PT",
+    "updated_at": "2026-12-12 15:53 PT",
     "source": "MEMORY.md + SCOUT watch, verified Dec 11, 2026",
     "artists": [
       {
@@ -2382,7 +2382,7 @@
   },
   "city": {
     "available": true,
-    "updated_at": "2026-12-12 15:45 PT",
+    "updated_at": "2026-12-12 15:53 PT",
     "score": 2772,
     "stage": "Megalopolis",
     "unlocked": [
@@ -2444,7 +2444,7 @@
   },
   "tasks": {
     "available": true,
-    "updated_at": "2026-12-12 15:45 PT",
+    "updated_at": "2026-12-12 15:53 PT",
     "source": "MEMORY.md commitments, Dec 6, 2026",
     "open_decisions": [
       {
@@ -2517,7 +2517,7 @@
   },
   "paycheck": {
     "available": true,
-    "updated_at": "2026-12-12 15:45 PT",
+    "updated_at": "2026-12-12 15:53 PT",
     "week_label": "Week of Dec 7 to Dec 13",
     "shifts": [
       {
