@@ -1,11 +1,11 @@
 {
   "app": "MERIDIAN standalone",
-  "generated_at": "2026-12-11T18:44:34-08:00",
-  "generated_at_label": "2026-12-11 18:44 PT",
+  "generated_at": "2026-12-11T18:59:36-08:00",
+  "generated_at_label": "2026-12-11 18:59 PT",
   "timezone": "America/Los_Angeles",
   "today": {
     "available": true,
-    "updated_at": "2026-12-11 18:44 PT",
+    "updated_at": "2026-12-11 18:59 PT",
     "date_label": "Friday, December 11, 2026",
     "weekday": "Friday",
     "classes": "No classes. Work day, usual pattern.",
@@ -15,11 +15,11 @@
   },
   "weather": {
     "available": true,
-    "updated_at": "2026-12-11 18:44 PT",
-    "temp_f": 59.6,
-    "feels_like_f": 56.8,
-    "humidity_pct": 58,
-    "wind_mph": 3.5,
+    "updated_at": "2026-12-11 18:59 PT",
+    "temp_f": 59.0,
+    "feels_like_f": 56.4,
+    "humidity_pct": 57,
+    "wind_mph": 2.4,
     "code": 0,
     "days": [
       {
@@ -48,7 +48,7 @@
   },
   "olympus": {
     "available": true,
-    "updated_at": "2026-12-11 18:44 PT",
+    "updated_at": "2026-12-11 18:59 PT",
     "price": 29360.53,
     "previous": 29360.53,
     "change_pct": 0.0,
@@ -131,7 +131,7 @@
   },
   "money": {
     "available": true,
-    "updated_at": "2026-12-11 18:44 PT",
+    "updated_at": "2026-12-11 18:59 PT",
     "checking": 131.69,
     "savings": 280.0,
     "credit_card_owed": 190.62,
@@ -304,7 +304,7 @@
   },
   "school": {
     "available": true,
-    "updated_at": "2026-12-11 18:44 PT",
+    "updated_at": "2026-12-11 18:59 PT",
     "deadlines": [
       {
         "course": "PHILOS 7",
@@ -416,7 +416,7 @@
   },
   "gym": {
     "available": true,
-    "updated_at": "2026-12-11 18:44 PT",
+    "updated_at": "2026-12-11 18:59 PT",
     "plan": "Christmas transformation, Dec 7 to Dec 25, 2026",
     "reveal": "2026-12-25",
     "sessions_total": 13,
@@ -773,7 +773,7 @@
   },
   "monkey": {
     "available": true,
-    "updated_at": "2026-12-11 18:44 PT",
+    "updated_at": "2026-12-11 18:59 PT",
     "name": "Pablo",
     "health": 71,
     "state": "content",
@@ -857,7 +857,7 @@
   },
   "meals": {
     "available": true,
-    "updated_at": "2026-12-11 18:44 PT",
+    "updated_at": "2026-12-11 18:59 PT",
     "plan_range": "Dec 5 to Dec 21, 2026",
     "today": null,
     "next_days": [],
@@ -880,7 +880,7 @@
   },
   "picks": {
     "available": true,
-    "updated_at": "2026-12-11 18:44 PT",
+    "updated_at": "2026-12-11 18:59 PT",
     "model_status": "No piece of the model suite has a proven edge vs real book lines. Do not bet real money on it. Closest lead: NFL targets under-only, 58.1 to 58.6% win, needs about 500 flagged unders (at about 251).",
     "today_model_picks": [],
     "today_model_note": "Dec 11: no model picks issued. New model versions are paused until the book-line collection has 4 to 6 weeks of data.",
@@ -911,7 +911,7 @@
   },
   "feed": {
     "available": true,
-    "updated_at": "2026-12-11 18:44 PT",
+    "updated_at": "2026-12-11 18:59 PT",
     "items": [
       {
         "category": "Sports",
@@ -988,7 +988,7 @@
   },
   "sports": {
     "available": true,
-    "updated_at": "2026-12-11 18:44 PT",
+    "updated_at": "2026-12-11 18:59 PT",
     "leagues": {
       "nfl": {
         "available": true,
@@ -1377,20 +1377,20 @@
             "id": "401909456",
             "name": "San Antonio Spurs at Boston Celtics",
             "date": "2026-12-12T01:00Z",
-            "status": "In Progress",
-            "detail": "5:56 - 3rd Quarter",
+            "status": "End of Period",
+            "detail": "End of 3rd Quarter",
             "teams": [
               {
                 "name": "Boston Celtics",
                 "short": "Celtics",
-                "score": "62",
+                "score": "71",
                 "home": true,
                 "winner": false
               },
               {
                 "name": "San Antonio Spurs",
                 "short": "Spurs",
-                "score": "48",
+                "score": "59",
                 "home": false,
                 "winner": false
               }
@@ -1406,8 +1406,8 @@
             "id": "401892905",
             "name": "New York Rangers at Detroit Red Wings",
             "date": "2026-12-12T00:00Z",
-            "status": "End of Period",
-            "detail": "End of OT",
+            "status": "Final",
+            "detail": "Final/OT",
             "teams": [
               {
                 "name": "Detroit Red Wings",
@@ -1419,9 +1419,9 @@
               {
                 "name": "New York Rangers",
                 "short": "Rangers",
-                "score": "4",
+                "score": "5",
                 "home": false,
-                "winner": false
+                "winner": true
               }
             ]
           },
@@ -1452,15 +1452,15 @@
             "id": "401892907",
             "name": "New York Islanders at Carolina Hurricanes",
             "date": "2026-12-12T00:00Z",
-            "status": "In Progress",
-            "detail": "5:00 - OT",
+            "status": "Final",
+            "detail": "Final/OT",
             "teams": [
               {
                 "name": "Carolina Hurricanes",
                 "short": "Hurricanes",
-                "score": "2",
+                "score": "3",
                 "home": true,
-                "winner": false
+                "winner": true
               },
               {
                 "name": "New York Islanders",
@@ -1901,7 +1901,7 @@
   },
   "bets": {
     "available": true,
-    "updated_at": "2026-12-11 18:44 PT",
+    "updated_at": "2026-12-11 18:59 PT",
     "bets": [
       {
         "id": 153,
@@ -1913,32 +1913,32 @@
         "game": "Spurs vs Celtics",
         "event": "NBA Cup Final, Hinkle Fieldhouse",
         "start_label": "Fri Dec 11, 5:00 PM PT",
-        "status": "Live",
-        "detail": "5:40 - 3rd Quarter",
-        "score": "Celtics 62  Spurs 48",
-        "clock": "5:40 - 3rd Quarter",
+        "status": "Not started",
+        "detail": "End of 3rd Quarter",
+        "score": null,
+        "clock": null,
         "live_data": true,
         "prop": {
           "player": "Stephon Castle",
           "stat": "3PM",
           "threshold": 3,
-          "made": 2,
-          "attempted": 8,
-          "needed": 1,
-          "prob_pct": 77
+          "made": null,
+          "attempted": null,
+          "needed": 3,
+          "prob_pct": 43
         },
         "event_id": "401909456",
         "teams": [
           {
             "name": "Boston Celtics",
             "short": "Celtics",
-            "score": "62",
+            "score": "71",
             "home": true
           },
           {
             "name": "San Antonio Spurs",
             "short": "Spurs",
-            "score": "48",
+            "score": "59",
             "home": false
           }
         ]
@@ -1966,7 +1966,7 @@
   },
   "scout": {
     "available": true,
-    "updated_at": "2026-12-11 18:44 PT",
+    "updated_at": "2026-12-11 18:59 PT",
     "source": "MEMORY.md + SCOUT watch, verified Dec 11, 2026",
     "artists": [
       {
@@ -2008,7 +2008,7 @@
   },
   "city": {
     "available": true,
-    "updated_at": "2026-12-11 18:44 PT",
+    "updated_at": "2026-12-11 18:59 PT",
     "score": 2772,
     "stage": "Megalopolis",
     "unlocked": [
@@ -2070,7 +2070,7 @@
   },
   "tasks": {
     "available": true,
-    "updated_at": "2026-12-11 18:44 PT",
+    "updated_at": "2026-12-11 18:59 PT",
     "source": "MEMORY.md commitments, Dec 6, 2026",
     "open_decisions": [
       {
