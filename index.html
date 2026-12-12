@@ -1106,8 +1106,8 @@ var LOVED = [
  ["Your sisters","Text your sisters. Alyssa especially, ask what she is up to."],
  ["Nino and Nina","Check in with Nino and Nina. They would love hearing from you."],
  ["Marvin","Text Marvin, thank him for something specific."],
- ["Grandma and Grandpa Cocos","Call or text them, ask how they are doing."],
- ["Grammy","Check in with Grammy today."]
+ ["Nana and Papa","Call or text Nana and Papa, ask how they are doing."],
+ ["Na","Check in with Na today."]
 ];
 function dayIndex(){ var n=new Date(); var s=new Date(n.getFullYear(),0,0); return Math.floor((n-s)/86400000); }
 function renderNewFeatures(){
@@ -1142,22 +1142,24 @@ function renderLoved(){
 }
 function weekKey(){ var n=new Date(); var d=new Date(n); d.setDate(n.getDate()-((n.getDay()+6)%7)); return dateKey(d); }
 function renderPay(){
-  var p=store.get("paycheck",{rate:"",hours:0,week:weekKey(),takehome:85});
-  if(p.week!==weekKey()){ p={rate:p.rate,hours:0,week:weekKey(),takehome:p.takehome||85}; store.set("paycheck",p); }
-  var rate=parseFloat(p.rate)||0, gross=rate*(p.hours||0), net=gross*((p.takehome||85)/100);
+  var pc=DATA.paycheck||{};
+  var p=store.get("paycheck",{rate:"",takehome:85});
+  var rate=parseFloat(p.rate)||0;
+  var done=pc.hours_done||0, sched=pc.hours_scheduled||0;
+  var gross=rate*done, grossFull=rate*sched, net=gross*((p.takehome||85)/100);
+  var shiftRows=(pc.shifts||[]).map(function(sh){
+    return '<div class="kv"><span class="k">'+esc(sh.label)+'</span><span class="v">'+sh.hours+'h, '+esc(sh.status)+'</span></div>';
+  }).join("");
   $("pay-body").innerHTML=
-   '<div class="kv"><span class="k">Earned so far this week</span><span class="v">$'+gross.toFixed(2)+'</span></div>'+
-   '<div class="kv"><span class="k">Estimated take-home</span><span class="v">$'+net.toFixed(2)+'</span></div>'+
-   '<div class="kv"><span class="k">Hours logged this week</span><span class="v">'+(p.hours||0)+' hrs</span></div>'+
-   '<p class="note">Tap your shift length after each shift and the number goes up. Week resets Monday. Paid Fridays.</p>'+
+   '<div class="kv"><span class="k">Earned so far this week</span><span class="v">'+(rate?'$'+gross.toFixed(2):done+' hrs')+'</span></div>'+
+   (rate?'<div class="kv"><span class="k">Estimated take-home so far</span><span class="v">$'+net.toFixed(2)+'</span></div>':'')+
+   '<div class="kv"><span class="k">Hours worked / scheduled</span><span class="v">'+done+' / '+sched+' hrs</span></div>'+
+   (rate?'<div class="kv"><span class="k">Full week if all shifts worked</span><span class="v">$'+grossFull.toFixed(2)+'</span></div>':'')+
+   shiftRows+
+   '<p class="note">Automatic from your calendar Sweetgreen shifts, '+esc(pc.week_label||"this week")+'. The number goes up as each shift ends, no tapping. Paid Fridays.'+(rate?'':' Set your hourly rate once below and it shows dollars.')+'</p>'+
    '<div style="display:flex;gap:8px;flex-wrap:wrap;align-items:center;">'+
-   [4,5,6,7,8].map(function(h){return '<button class="mini-btn" data-shift="'+h+'">+'+h+'h shift</button>';}).join("")+
-   '<button class="mini-btn" id="pay-undo">Undo 1h</button></div>'+
-   '<div style="display:flex;gap:8px;flex-wrap:wrap;align-items:center;margin-top:10px;">'+
    '<label class="note">Rate $/hr <input class="mini-input" id="pay-rate" type="number" step="0.25" value="'+esc(p.rate)+'"></label>'+
    '<label class="note">Take-home % <input class="mini-input" id="pay-take" type="number" value="'+esc(p.takehome||85)+'"></label></div>';
-  document.querySelectorAll("[data-shift]").forEach(function(b){ b.onclick=function(){ p.hours=(p.hours||0)+(+b.getAttribute("data-shift")); store.set("paycheck",p); renderPay(); }; });
-  $("pay-undo").onclick=function(){ p.hours=Math.max(0,(p.hours||0)-1); store.set("paycheck",p); renderPay(); };
   $("pay-rate").onchange=function(e){ p.rate=e.target.value; store.set("paycheck",p); renderPay(); };
   $("pay-take").onchange=function(e){ p.takehome=+e.target.value||85; store.set("paycheck",p); renderPay(); };
 }
