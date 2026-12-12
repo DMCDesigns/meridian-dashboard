@@ -1244,7 +1244,7 @@ function renderGPA(){
   $("gpa-body").innerHTML=
    '<div class="kv"><span class="k">Semester GPA at current Canvas grades</span><span class="v">'+(cr?(tot/cr).toFixed(2):"--")+'</span></div>'+
    '<div class="kv"><span class="k">Projected GPA, your picks</span><span class="v">'+(cr?(ptot/cr).toFixed(2):"--")+'</span></div>'+rows+
-   '<p class="note">Grades from Canvas via Puter. Change the letter on the right to project finals week. First semester, so semester GPA is your cumulative. Units assumed, tell Puter if one is wrong.</p>';
+   '<p class="note">Grades from Canvas via Puter. Change the letter on the right to project finals week. First semester, so semester GPA is your cumulative. Units verified in Corsair Connect Dec 12: 16 units total.</p>';
   document.querySelectorAll("[data-gpa]").forEach(function(s){ s.onchange=function(){ proj[s.getAttribute("data-gpa")]=s.value; store.set("gpa.projected",proj); renderGPA(); }; });
 }
 function renderROI(){
