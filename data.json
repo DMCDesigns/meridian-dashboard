@@ -1,11 +1,11 @@
 {
   "app": "MERIDIAN standalone",
-  "generated_at": "2026-12-12T12:15:01-08:00",
-  "generated_at_label": "2026-12-12 12:15 PT",
+  "generated_at": "2026-12-12T12:30:01-08:00",
+  "generated_at_label": "2026-12-12 12:30 PT",
   "timezone": "America/Los_Angeles",
   "today": {
     "available": true,
-    "updated_at": "2026-12-12 12:15 PT",
+    "updated_at": "2026-12-12 12:30 PT",
     "date_label": "Saturday, December 12, 2026",
     "weekday": "Saturday",
     "classes": "No classes. Work day, usual pattern.",
@@ -44,11 +44,11 @@
         "code": 0
       }
     ],
-    "source": "Open-Meteo, live fetch"
+    "source": "Open-Meteo, live fetch (live fetch failed, showing last good value)"
   },
   "olympus": {
     "available": true,
-    "updated_at": "2026-12-12 12:15 PT",
+    "updated_at": "2026-12-12 12:30 PT",
     "price": 29360.53,
     "previous": 29360.53,
     "change_pct": 0.0,
@@ -131,7 +131,7 @@
   },
   "money": {
     "available": true,
-    "updated_at": "2026-12-12 12:15 PT",
+    "updated_at": "2026-12-12 12:30 PT",
     "checking": 131.69,
     "savings": 280.0,
     "credit_card_owed": 190.62,
@@ -304,7 +304,7 @@
   },
   "school": {
     "available": true,
-    "updated_at": "2026-12-12 12:15 PT",
+    "updated_at": "2026-12-12 12:30 PT",
     "deadlines": [
       {
         "course": "PHILOS 7",
@@ -407,7 +407,7 @@
   },
   "gym": {
     "available": true,
-    "updated_at": "2026-12-12 12:15 PT",
+    "updated_at": "2026-12-12 12:30 PT",
     "plan": "Christmas transformation, Dec 7 to Dec 25, 2026",
     "reveal": "2026-12-25",
     "sessions_total": 13,
@@ -764,7 +764,7 @@
   },
   "monkey": {
     "available": true,
-    "updated_at": "2026-12-12 12:15 PT",
+    "updated_at": "2026-12-12 12:30 PT",
     "name": "Pablo",
     "health": 71,
     "state": "content",
@@ -848,7 +848,7 @@
   },
   "meals": {
     "available": true,
-    "updated_at": "2026-12-12 12:15 PT",
+    "updated_at": "2026-12-12 12:30 PT",
     "plan_range": "Dec 5 to Dec 21, 2026",
     "today": null,
     "next_days": [],
@@ -871,7 +871,7 @@
   },
   "picks": {
     "available": true,
-    "updated_at": "2026-12-12 12:15 PT",
+    "updated_at": "2026-12-12 12:30 PT",
     "model_status": "No piece of the model suite has a proven edge vs real book lines. Do not bet real money on it. Closest lead: NFL targets under-only, 58.1 to 58.6% win, needs about 500 flagged unders (at about 251).",
     "today_model_picks": [],
     "today_model_note": "Dec 11: no model picks issued. New model versions are paused until the book-line collection has 4 to 6 weeks of data.",
@@ -902,7 +902,7 @@
   },
   "feed": {
     "available": true,
-    "updated_at": "2026-12-12 12:15 PT",
+    "updated_at": "2026-12-12 12:30 PT",
     "items": [
       {
         "category": "Sports",
@@ -979,7 +979,7 @@
   },
   "sports": {
     "available": true,
-    "updated_at": "2026-12-12 12:15 PT",
+    "updated_at": "2026-12-12 12:30 PT",
     "leagues": {
       "nfl": {
         "available": true,
@@ -1340,12 +1340,12 @@
             "name": "Navy Midshipmen at Army Black Knights",
             "date": "2026-12-12T20:00Z",
             "status": "In Progress",
-            "detail": "14:51 - 1st Quarter",
+            "detail": "5:42 - 1st Quarter",
             "teams": [
               {
                 "name": "Army Black Knights",
                 "short": "Army",
-                "score": "0",
+                "score": "7",
                 "home": true,
                 "winner": false
               },
@@ -1559,12 +1559,12 @@
             "name": "New Jersey Devils at Boston Bruins",
             "date": "2026-12-12T18:00Z",
             "status": "In Progress",
-            "detail": "17:36 - 3rd Period",
+            "detail": "9:03 - 3rd Period",
             "teams": [
               {
                 "name": "Boston Bruins",
                 "short": "Bruins",
-                "score": "2",
+                "score": "3",
                 "home": true,
                 "winner": false
               },
@@ -1582,7 +1582,7 @@
             "name": "Montreal Canadiens at Columbus Blue Jackets",
             "date": "2026-12-12T18:00Z",
             "status": "In Progress",
-            "detail": "7:57 - 3rd Period",
+            "detail": "0:35 - 3rd Period",
             "teams": [
               {
                 "name": "Columbus Blue Jackets",
@@ -1594,7 +1594,7 @@
               {
                 "name": "Montreal Canadiens",
                 "short": "Canadiens",
-                "score": "4",
+                "score": "5",
                 "home": false,
                 "winner": false
               }
@@ -2260,7 +2260,7 @@
   },
   "bets": {
     "available": true,
-    "updated_at": "2026-12-12 12:15 PT",
+    "updated_at": "2026-12-12 12:30 PT",
     "bets": [
       {
         "id": 155,
@@ -2335,7 +2335,7 @@
   },
   "scout": {
     "available": true,
-    "updated_at": "2026-12-12 12:15 PT",
+    "updated_at": "2026-12-12 12:30 PT",
     "source": "MEMORY.md + SCOUT watch, verified Dec 11, 2026",
     "artists": [
       {
@@ -2377,7 +2377,7 @@
   },
   "city": {
     "available": true,
-    "updated_at": "2026-12-12 12:15 PT",
+    "updated_at": "2026-12-12 12:30 PT",
     "score": 2772,
     "stage": "Megalopolis",
     "unlocked": [
@@ -2439,7 +2439,7 @@
   },
   "tasks": {
     "available": true,
-    "updated_at": "2026-12-12 12:15 PT",
+    "updated_at": "2026-12-12 12:30 PT",
     "source": "MEMORY.md commitments, Dec 6, 2026",
     "open_decisions": [
       {
