@@ -1143,12 +1143,12 @@ function renderLoved(){
 function weekKey(){ var n=new Date(); var d=new Date(n); d.setDate(n.getDate()-((n.getDay()+6)%7)); return dateKey(d); }
 function renderPay(){
   var pc=DATA.paycheck||{};
-  var p=store.get("paycheck",{rate:"",takehome:85});
+  var p=store.get("paycheck",{rate:"20",takehome:85}); if(!p.rate) p.rate="20";
   var rate=parseFloat(p.rate)||0;
   var done=pc.hours_done||0, sched=pc.hours_scheduled||0;
   var gross=rate*done, grossFull=rate*sched, net=gross*((p.takehome||85)/100);
   var shiftRows=(pc.shifts||[]).map(function(sh){
-    return '<div class="kv"><span class="k">'+esc(sh.label)+'</span><span class="v">'+sh.hours+'h, '+esc(sh.status)+'</span></div>';
+    return '<div class="kv"><span class="k">'+esc(sh.label)+'</span><span class="v">'+sh.hours+'h paid'+(sh.lunch_deducted?' (30m lunch out)':'')+', '+esc(sh.status)+'</span></div>';
   }).join("");
   $("pay-body").innerHTML=
    '<div class="kv"><span class="k">Earned so far this week</span><span class="v">'+(rate?'$'+gross.toFixed(2):done+' hrs')+'</span></div>'+
@@ -1156,7 +1156,7 @@ function renderPay(){
    '<div class="kv"><span class="k">Hours worked / scheduled</span><span class="v">'+done+' / '+sched+' hrs</span></div>'+
    (rate?'<div class="kv"><span class="k">Full week if all shifts worked</span><span class="v">$'+grossFull.toFixed(2)+'</span></div>':'')+
    shiftRows+
-   '<p class="note">Automatic from your calendar Sweetgreen shifts, '+esc(pc.week_label||"this week")+'. The number goes up as each shift ends, no tapping. Paid Fridays.'+(rate?'':' Set your hourly rate once below and it shows dollars.')+'</p>'+
+   '<p class="note">Automatic from your calendar Sweetgreen shifts, '+esc(pc.week_label||"this week")+'. The number goes up as each shift ends, no tapping. $20/hr, 30-min lunch subtracted on shifts over 5 hours. Paid Fridays.'+(rate?'':' Set your hourly rate once below and it shows dollars.')+'</p>'+
    '<div style="display:flex;gap:8px;flex-wrap:wrap;align-items:center;">'+
    '<label class="note">Rate $/hr <input class="mini-input" id="pay-rate" type="number" step="0.25" value="'+esc(p.rate)+'"></label>'+
    '<label class="note">Take-home % <input class="mini-input" id="pay-take" type="number" value="'+esc(p.takehome||85)+'"></label></div>';
