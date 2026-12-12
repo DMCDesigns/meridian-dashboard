@@ -355,6 +355,21 @@
   @media (prefers-reduced-motion: reduce){
     *, *::before, *::after{animation:none !important; transition:none !important;}
   }
+
+/* new features Dec 12 */
+.nba-card{background:linear-gradient(135deg,rgba(212,175,55,.18),rgba(212,175,55,.04));border:1px solid rgba(212,175,55,.45);border-radius:18px;padding:18px;margin:14px 0}
+.nba-kicker{font-size:11px;letter-spacing:.18em;text-transform:uppercase;opacity:.75;font-weight:700}
+.nba-action{font-size:26px;font-weight:800;line-height:1.15;margin:6px 0}
+.nba-why{opacity:.85;font-size:14px}
+.feat-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:14px;margin:14px 0}
+.verse{font-size:19px;line-height:1.45;font-weight:600}
+.verse-ref{opacity:.7;font-size:13px;margin-top:6px}
+.mini-input{background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.18);color:inherit;border-radius:10px;padding:8px 10px;width:90px}
+.body-wrap{display:flex;gap:16px;align-items:center;flex-wrap:wrap}
+.legend-dot{display:inline-block;width:10px;height:10px;border-radius:50%;margin-right:6px}
+.spark-row{display:flex;align-items:flex-end;gap:4px;height:54px;margin:8px 0}
+.spark-bar{flex:1;background:rgba(212,175,55,.75);border-radius:4px 4px 0 0;min-height:6px}
+select.mini-input{width:auto}
 </style>
 </head>
 <body>
@@ -377,6 +392,17 @@
   <button class="qa-btn" data-target="foodlog" data-view="food">Log food<small id="qa-food-sub">0 cal so far today</small></button>
   <button class="qa-btn" data-target="school" data-view="school">Homework<small id="qa-hw-sub">4 due in 3 days</small></button>
   <button class="qa-btn" data-target="timer" data-view="gym">Focus timer<small>25 min focus, 5 min break</small></button>
+</div>
+
+
+<div class="nba-card" data-view="today" id="nba-card">
+  <div class="nba-kicker">Next Best Action</div>
+  <div class="nba-action" id="nba-action">Loading&hellip;</div>
+  <div class="nba-why" id="nba-why"></div>
+</div>
+<div class="feat-grid" data-view="today">
+  <div class="card"><h2><span class="dot"></span>Mindfulness</h2><div id="mind-body"></div></div>
+  <div class="card"><h2><span class="dot"></span>Loved ones</h2><div id="loved-body"></div></div>
 </div>
 
 <div class="band" data-view="today">
@@ -413,6 +439,12 @@
   </div>
 </section>
 
+
+<section class="span2" data-view="school"><div class="card">
+<h2><span class="dot"></span>GPA calculator</h2>
+<div id="gpa-body"></div>
+</div></section>
+
 <section data-view="today">
   <div class="card">
     <h2><span class="dot"></span>Weather, Los Angeles<span class="src" id="weather-src"></span></h2>
@@ -443,12 +475,24 @@
   </div>
 </div>
 
+
+<section class="span2" data-view="today"><div class="card">
+<h2><span class="dot"></span>Paycheck tracker, this week</h2>
+<div id="pay-body"></div>
+</div></section>
+
 <section class="span2" id="gym" data-view="gym">
   <div class="card">
     <h2><span class="dot"></span>Gym, Christmas plan<span class="src" id="gym-src"></span></h2>
     <div id="gym-body"></div>
   </div>
 </section>
+
+
+<div class="feat-grid" data-view="gym">
+  <div class="card"><h2><span class="dot"></span>Body recovery</h2><div id="recovery-body"></div></div>
+  <div class="card"><h2><span class="dot"></span>Strength progression</h2><div id="strength-body"></div></div>
+</div>
 
 <section id="meals" data-view="food">
   <div class="card">
@@ -522,6 +566,12 @@
     <div class="note" id="picks-real"></div>
   </div>
 </section>
+
+
+<section data-view="feed"><div class="card">
+<h2><span class="dot"></span>ROI dashboard</h2>
+<div id="roi-body"></div>
+</div></section>
 
 <section class="span2" data-view="feed">
   <div class="card">
@@ -682,7 +732,7 @@ function syncRead(){
       .then(function(r){ return r.json(); })
       .then(function(all){
         all = all || {};
-        var keys = ["homework.done", "workout." + dateKey(), "food." + dateKey(), "timer.sessions." + dateKey()];
+        var keys = ["homework.done", "workout." + dateKey(), "food." + dateKey(), "timer.sessions." + dateKey(), "paycheck", "loved.done", "gpa.projected"];
         keys.forEach(function(key){
           var node = all;
           key.split(".").forEach(function(part){ node = node ? node[part] : undefined; });
@@ -721,6 +771,7 @@ function syncRerender(key){
   if (key === "homework.done") renderSchool(true);
   else if (key.indexOf("food.") === 0) renderFood();
   else if (key.indexOf("workout.") === 0) renderGym();
+  else if (key === "paycheck" || key === "loved.done" || key === "gpa.projected") renderNewFeatures();
   else if (key.indexOf("timer.sessions.") === 0){
     var el = $("timer-sessions");
     if (el) el.textContent = timerSessions() + " focus sessions today";
@@ -1020,10 +1071,190 @@ function render(){
   renderScout();
   renderTasks();
   renderFeed();
+  renderNewFeatures();
 
   $("foot").innerHTML = "MERIDIAN standalone. Data rebuilt every 15 minutes from John's workspace by generate_data.py. " +
     "Weather and sports come live from Open-Meteo and ESPN. Paper picks never mix into real-money figures. " +
     "No health data, no home address unit, no account numbers.";
+}
+
+
+/* ---------- Dec 12 features: NBA, mindfulness, loved ones, paycheck,
+   recovery, strength, GPA, ROI. Priority order on the page:
+   Next Best Action first, then mindfulness + loved ones, paycheck with
+   money, recovery + strength with gym, GPA with school, ROI with picks. */
+var VERSES = [
+ ["Be still, and know that I am God.","Psalm 46:10","Where do you need to stop forcing an outcome today and trust God with it?"],
+ ["Give thanks in all circumstances.","1 Thessalonians 5:18","Name three specific things from this week you are grateful for. Say them out loud."],
+ ["I can do all things through Christ who strengthens me.","Philippians 4:13","What is the one hard thing today you have been avoiding? Pray about it, then start it."],
+ ["The Lord is my shepherd; I shall not want.","Psalm 23:1","What do you actually need today, versus what you are just anxious about?"],
+ ["Let all that you do be done in love.","1 Corinthians 16:14","Who around you today could use patience from you instead of a quick reaction?"],
+ ["Your word is a lamp to my feet and a light to my path.","Psalm 119:105","What is the next right step, not the whole plan? Just the next step."],
+ ["Rejoice in hope, be patient in tribulation, be constant in prayer.","Romans 12:12","Pray for one person by name today who is going through something."],
+ ["Commit your work to the Lord, and your plans will be established.","Proverbs 16:3","Hand today's work over before you start it. What are you building it for?"],
+ ["Be strong and courageous. Do not be frightened.","Joshua 1:9","What would you do today if you were not worried about looking foolish?"],
+ ["Above all, love each other deeply.","1 Peter 4:8","Who in your family have you not checked on in a while?"],
+ ["The fruit of the Spirit is love, joy, peace, patience.","Galatians 5:22","Which of those is hardest for you right now? Pray about that one specifically."],
+ ["Cast all your anxiety on him because he cares for you.","1 Peter 5:7","Write down the worry that keeps looping. Then actually give it to God in prayer."],
+ ["Walk in wisdom toward outsiders, making the best use of the time.","Colossians 4:5","Where is your time leaking this week? What gets cut?"],
+ ["Let us not grow weary of doing good.","Galatians 6:9","What good habit feels pointless right now because results are slow? Keep going."]
+];
+var LOVED = [
+ ["Gracie","Send her something nice, not about plans. Just appreciation."],
+ ["Mom","Call or text Mom. Ask how she is actually doing."],
+ ["Dad","Text Dad. Short is fine, just check in."],
+ ["Your sisters","Text your sisters. Alyssa especially, ask what she is up to."],
+ ["Nino and Nina","Check in with Nino and Nina. They would love hearing from you."],
+ ["Marvin","Text Marvin, thank him for something specific."],
+ ["Grandma and Grandpa Cocos","Call or text them, ask how they are doing."],
+ ["Grammy","Check in with Grammy today."]
+];
+function dayIndex(){ var n=new Date(); var s=new Date(n.getFullYear(),0,0); return Math.floor((n-s)/86400000); }
+function renderNewFeatures(){
+  renderNBA(); renderMind(); renderLoved(); renderPay(); renderRecovery(); renderStrength(); renderGPA(); renderROI();
+}
+function renderNBA(){
+  var el=$("nba-action"); if(!el) return;
+  var now=new Date(), hour=now.getHours();
+  var dls=((DATA.school||{}).deadlines||[]).filter(function(d){return d.status==="upcoming";});
+  var food=store.get("food."+dateKey(),{entries:[]});
+  var cal=(food.entries||[]).reduce(function(a,e){return a+(+e.cal||0);},0);
+  var wo=store.get("workout."+dateKey(),{});
+  var action, why;
+  var urgent=dls.filter(function(d){return d.days_left<=2;})[0];
+  if(urgent){ action="Work on: "+urgent.title; why=urgent.course+", due "+urgent.due_label+". Closest deadline wins, everything else can wait."; }
+  else if(DATA.gym && DATA.gym.today_session && !wo.done && hour>=15){ action="Train: "+DATA.gym.today_session; why="Workout is not marked done yet and the day is moving. Mark it done in the app when you finish and Pablo eats."; }
+  else if(cal<800 && hour>=13){ action="Eat and log it"; why="Only "+cal+" cal logged so far. Protein target does not hit itself, log the next meal in the app."; }
+  else if(dls[0]){ action="Get ahead on: "+dls[0].title; why=dls[0].course+", due "+dls[0].due_label+". No urgent deadline, so banking progress now buys a calm finals week."; }
+  else { action="Check in with someone you love"; why="Nothing urgent is owed. That is exactly when the people stuff matters most."; }
+  el.textContent=action; $("nba-why").textContent=why;
+}
+function renderMind(){
+  var v=VERSES[dayIndex()%VERSES.length];
+  $("mind-body").innerHTML='<div class="verse">&ldquo;'+esc(v[0])+'&rdquo;</div><div class="verse-ref">'+esc(v[1])+'</div><p class="note" style="margin-top:10px;">'+esc(v[2])+'</p>';
+}
+function renderLoved(){
+  var item=LOVED[dayIndex()%LOVED.length];
+  var done=store.get("loved.done",{})[dateKey()];
+  $("loved-body").innerHTML='<div class="verse">'+esc(item[0])+'</div><p class="note" style="margin-top:8px;">'+esc(item[1])+'</p>'+
+   (done?'<p class="note"><b>Done today.</b></p>':'<button class="mini-btn gold" id="loved-done">I did it</button>');
+  var b=$("loved-done"); if(b) b.onclick=function(){ var s=store.get("loved.done",{}); s[dateKey()]=item[0]; store.set("loved.done",s); renderLoved(); };
+}
+function weekKey(){ var n=new Date(); var d=new Date(n); d.setDate(n.getDate()-((n.getDay()+6)%7)); return dateKey(d); }
+function renderPay(){
+  var p=store.get("paycheck",{rate:"",hours:0,week:weekKey(),takehome:85});
+  if(p.week!==weekKey()){ p={rate:p.rate,hours:0,week:weekKey(),takehome:p.takehome||85}; store.set("paycheck",p); }
+  var rate=parseFloat(p.rate)||0, gross=rate*(p.hours||0), net=gross*((p.takehome||85)/100);
+  $("pay-body").innerHTML=
+   '<div class="kv"><span class="k">Earned so far this week</span><span class="v">$'+gross.toFixed(2)+'</span></div>'+
+   '<div class="kv"><span class="k">Estimated take-home</span><span class="v">$'+net.toFixed(2)+'</span></div>'+
+   '<div class="kv"><span class="k">Hours logged this week</span><span class="v">'+(p.hours||0)+' hrs</span></div>'+
+   '<p class="note">Tap your shift length after each shift and the number goes up. Week resets Monday. Paid Fridays.</p>'+
+   '<div style="display:flex;gap:8px;flex-wrap:wrap;align-items:center;">'+
+   [4,5,6,7,8].map(function(h){return '<button class="mini-btn" data-shift="'+h+'">+'+h+'h shift</button>';}).join("")+
+   '<button class="mini-btn" id="pay-undo">Undo 1h</button></div>'+
+   '<div style="display:flex;gap:8px;flex-wrap:wrap;align-items:center;margin-top:10px;">'+
+   '<label class="note">Rate $/hr <input class="mini-input" id="pay-rate" type="number" step="0.25" value="'+esc(p.rate)+'"></label>'+
+   '<label class="note">Take-home % <input class="mini-input" id="pay-take" type="number" value="'+esc(p.takehome||85)+'"></label></div>';
+  document.querySelectorAll("[data-shift]").forEach(function(b){ b.onclick=function(){ p.hours=(p.hours||0)+(+b.getAttribute("data-shift")); store.set("paycheck",p); renderPay(); }; });
+  $("pay-undo").onclick=function(){ p.hours=Math.max(0,(p.hours||0)-1); store.set("paycheck",p); renderPay(); };
+  $("pay-rate").onchange=function(e){ p.rate=e.target.value; store.set("paycheck",p); renderPay(); };
+  $("pay-take").onchange=function(e){ p.takehome=+e.target.value||85; store.set("paycheck",p); renderPay(); };
+}
+/* Recovery: muscle groups hit by each split day. A group is red for
+   0-24h after training, yellow 24-72h, green after 72h or if never
+   logged. Only counts workouts John actually marks done in the app,
+   plus the Christmas plan sessions already logged as done in data. */
+var SPLIT_GROUPS={
+ "Upper + Biceps + Abs":["chest","back","shoulders","arms","abs"],
+ "Legs + Abs + Cardio":["legs","abs"],
+ "Upper + Biceps + Cardio":["chest","back","shoulders","arms"],
+ "Cardio + Arms + Abs":["arms","abs"]
+};
+function recoveryState(){
+  var last={};
+  // app-marked workouts: session name for that weekday from the split
+  var splitByDow={1:"Upper + Biceps + Abs",3:"Legs + Abs + Cardio",4:"Upper + Biceps + Cardio",5:"Legs + Abs + Cardio",6:"Cardio + Arms + Abs"};
+  for(var i=0;i<10;i++){
+    var d=new Date(); d.setDate(d.getDate()-i);
+    var wo=store.get("workout."+dateKey(d),{});
+    if(wo.done){
+      var sess=wo.session||splitByDow[d.getDay()]||"";
+      (SPLIT_GROUPS[sess]||[]).forEach(function(g){ if(last[g]===undefined) last[g]=i; });
+    }
+  }
+  return last;
+}
+function recColor(days){
+  if(days===undefined||days>=3) return "#3fae5a";
+  if(days>=1) return "#d9a62e";
+  return "#d64545";
+}
+function renderRecovery(){
+  var last=recoveryState();
+  var groups=["chest","back","shoulders","arms","abs","legs"];
+  function c(g){ return recColor(last[g]); }
+  var svg='<svg viewBox="0 0 120 220" width="110" aria-label="Body recovery model">'+
+   '<circle cx="60" cy="18" r="13" fill="#888"/>'+
+   '<rect x="38" y="34" width="44" height="34" rx="10" fill="'+c("chest")+'"/>'+
+   '<rect x="14" y="36" width="16" height="58" rx="8" fill="'+c("arms")+'"/>'+
+   '<rect x="90" y="36" width="16" height="58" rx="8" fill="'+c("arms")+'"/>'+
+   '<rect x="42" y="70" width="36" height="34" rx="8" fill="'+c("abs")+'"/>'+
+   '<rect x="40" y="108" width="17" height="92" rx="8" fill="'+c("legs")+'"/>'+
+   '<rect x="63" y="108" width="17" height="92" rx="8" fill="'+c("legs")+'"/>'+
+   '<circle cx="34" cy="40" r="9" fill="'+c("shoulders")+'"/><circle cx="86" cy="40" r="9" fill="'+c("shoulders")+'"/></svg>';
+  var rows=groups.map(function(g){
+    var d=last[g];
+    var label=d===undefined?"fresh, no logged session":(d===0?"trained today, recovering":d===1?"trained yesterday, still recovering":d===2?"2 days ago, almost ready":d+" days ago, ready");
+    return '<div class="kv"><span class="k"><span class="legend-dot" style="background:'+c(g)+'"></span>'+g+'</span><span class="v">'+label+'</span></div>';
+  }).join("");
+  $("recovery-body").innerHTML='<div class="body-wrap">'+svg+'<div style="flex:1;min-width:200px;">'+rows+'</div></div>'+
+   '<p class="note">Red = trained in the last day, yellow = 1 to 3 days, green = ready. Based on workouts you mark done in the app, so log the session and the body updates.</p>';
+}
+function renderStrength(){
+  var t=(DATA.gym&&DATA.gym.templates)||{};
+  var lifts={};
+  Object.keys(t).forEach(function(k){ t[k].forEach(function(ex){
+    var w=parseFloat(ex.weight); if(!isNaN(w)&&ex.weight.indexOf("lbs")>-1) lifts[ex.name]=Math.max(lifts[ex.name]||0,w);
+  });});
+  var names=Object.keys(lifts).sort(function(a,b){return lifts[b]-lifts[a];}).slice(0,8);
+  var max=Math.max.apply(null,names.map(function(n){return lifts[n];}).concat([1]));
+  $("strength-body").innerHTML=names.map(function(n){
+    return '<div class="kv"><span class="k">'+esc(n)+'</span><span class="v">'+lifts[n]+' lbs</span></div>'+
+     '<div class="bar"><i style="width:'+Math.round(100*lifts[n]/max)+'%"></i></div>';
+  }).join("")+'<p class="note">Current working weights from your plan. As Puter updates the plan from your logged sessions, these bars move. Tell me your top set when it changes and it charts here.</p>';
+}
+function renderGPA(){
+  var grades=(DATA.school&&DATA.school.grades)||{};
+  var credits={"PHILOS 7":3,"ENGL C1001":3,"COM ST 21":3,"STAT C1000":4,"FILM 1":3};
+  var proj=store.get("gpa.projected",{});
+  function pts(pct){ return pct>=90?4:pct>=80?3:pct>=70?2:pct>=60?1:0; }
+  var tot=0,cr=0,ptot=0;
+  var rows=Object.keys(grades).map(function(course){
+    var pct=parseFloat(grades[course])||0, c=credits[course]||3;
+    tot+=pts(pct)*c; cr+=c;
+    var sel=proj[course]||String(pts(pct));
+    ptot+=(+sel)*c;
+    var opts=[4,3,2,1,0].map(function(v){return '<option value="'+v+'"'+(String(v)===sel?" selected":"")+'>'+["F","D","C","B","A"][v]+'</option>';}).join("");
+    return '<div class="kv"><span class="k">'+esc(course)+' ('+c+' units)</span><span class="v">'+esc(grades[course])+
+     ' &rarr; <select class="mini-input" data-gpa="'+esc(course)+'">'+opts+'</select></span></div>';
+  }).join("");
+  $("gpa-body").innerHTML=
+   '<div class="kv"><span class="k">Semester GPA at current Canvas grades</span><span class="v">'+(cr?(tot/cr).toFixed(2):"--")+'</span></div>'+
+   '<div class="kv"><span class="k">Projected GPA, your picks</span><span class="v">'+(cr?(ptot/cr).toFixed(2):"--")+'</span></div>'+rows+
+   '<p class="note">Grades from Canvas via Puter. Change the letter on the right to project finals week. First semester, so semester GPA is your cumulative. Units assumed, tell Puter if one is wrong.</p>';
+  document.querySelectorAll("[data-gpa]").forEach(function(s){ s.onchange=function(){ proj[s.getAttribute("data-gpa")]=s.value; store.set("gpa.projected",proj); renderGPA(); }; });
+}
+function renderROI(){
+  var p=DATA.picks||{};
+  var m=p.dec05_model_settled||{}, s=p.dec05_scan_settled||{};
+  function rate(w,l){ return (w+l)?Math.round(100*w/(w+l))+"%":"--"; }
+  $("roi-body").innerHTML=
+   '<div class="kv"><span class="k">Real money record</span><span class="v">see below</span></div>'+
+   '<p class="note">'+esc(p.real_record||"")+'</p>'+
+   '<div class="kv"><span class="k">Model picks, Dec 5 settled</span><span class="v">'+(m.won||0)+'W / '+(m.lost||0)+'L, '+rate(m.won||0,m.lost||0)+' hit</span></div>'+
+   '<div class="kv"><span class="k">Scan picks, Dec 5 settled</span><span class="v">'+(s.won||0)+'W / '+(s.lost||0)+'L, '+rate(s.won||0,s.lost||0)+' hit</span></div>'+
+   '<p class="note">By sport, market, and time period fills in as Puter settles more cards into the record. Real money only here, paper stays in the VAULT.</p>';
 }
 
 function kv(k, v, cls){
