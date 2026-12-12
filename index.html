@@ -2271,6 +2271,12 @@ function fetchLiveSports(){
   });
 }
 
+/* Layout version: bump this string on every layout change to index.html.
+   generate_data.py reads it and stamps it into data.json; a phone holding
+   a cached old page fetches fresh data.json, sees the mismatch, and
+   reloads itself with a cache-busting query instead of showing the stale
+   layout until GitHub's 10-minute cache expires. */
+var LAYOUT_VERSION = "2026-12-12-paycheck-strength";
 var lastLoadAt = 0;
 function loadData(){
   lastLoadAt = Date.now();
@@ -2280,6 +2286,15 @@ function loadData(){
   var refreshing = !!DATA;
   if (refreshing) wrap.classList.add("refreshing");
   fetch("data.json?t=" + Date.now()).then(function(r){ return r.json(); }).then(function(j){
+    if (j.layout_version && j.layout_version !== LAYOUT_VERSION) {
+      var tried = null;
+      try { tried = sessionStorage.getItem("layoutReloadTried"); } catch (e) {}
+      if (tried !== j.layout_version) {
+        try { sessionStorage.setItem("layoutReloadTried", j.layout_version); } catch (e) {}
+        location.replace(location.pathname + "?v=" + encodeURIComponent(j.layout_version));
+        return;
+      }
+    }
     DATA = j;
     render();
     if (refreshing) requestAnimationFrame(function(){ wrap.classList.remove("refreshing"); });
