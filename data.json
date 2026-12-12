@@ -1,11 +1,11 @@
 {
   "app": "MERIDIAN standalone",
-  "generated_at": "2026-12-12T14:21:28-08:00",
-  "generated_at_label": "2026-12-12 14:21 PT",
+  "generated_at": "2026-12-12T14:29:48-08:00",
+  "generated_at_label": "2026-12-12 14:29 PT",
   "timezone": "America/Los_Angeles",
   "today": {
     "available": true,
-    "updated_at": "2026-12-12 14:21 PT",
+    "updated_at": "2026-12-12 14:29 PT",
     "date_label": "Saturday, December 12, 2026",
     "weekday": "Saturday",
     "classes": "No classes. Work day, usual pattern.",
@@ -15,7 +15,7 @@
   },
   "weather": {
     "available": true,
-    "updated_at": "2026-12-12 14:21 PT",
+    "updated_at": "2026-12-12 14:29 PT",
     "temp_f": 68.1,
     "feels_like_f": 65.1,
     "humidity_pct": 38,
@@ -48,7 +48,7 @@
   },
   "olympus": {
     "available": true,
-    "updated_at": "2026-12-12 14:21 PT",
+    "updated_at": "2026-12-12 14:29 PT",
     "price": 29360.53,
     "previous": 29360.53,
     "change_pct": 0.0,
@@ -131,7 +131,7 @@
   },
   "money": {
     "available": true,
-    "updated_at": "2026-12-12 14:21 PT",
+    "updated_at": "2026-12-12 14:29 PT",
     "checking": 131.69,
     "savings": 280.0,
     "credit_card_owed": 190.62,
@@ -304,7 +304,7 @@
   },
   "school": {
     "available": true,
-    "updated_at": "2026-12-12 14:21 PT",
+    "updated_at": "2026-12-12 14:29 PT",
     "deadlines": [
       {
         "course": "PHILOS 7",
@@ -411,7 +411,7 @@
   },
   "gym": {
     "available": true,
-    "updated_at": "2026-12-12 14:21 PT",
+    "updated_at": "2026-12-12 14:29 PT",
     "plan": "Christmas transformation, Dec 7 to Dec 25, 2026",
     "reveal": "2026-12-25",
     "sessions_total": 13,
@@ -768,7 +768,7 @@
   },
   "monkey": {
     "available": true,
-    "updated_at": "2026-12-12 14:21 PT",
+    "updated_at": "2026-12-12 14:29 PT",
     "name": "Pablo",
     "health": 71,
     "state": "content",
@@ -852,7 +852,7 @@
   },
   "meals": {
     "available": true,
-    "updated_at": "2026-12-12 14:21 PT",
+    "updated_at": "2026-12-12 14:29 PT",
     "plan_range": "Dec 5 to Dec 21, 2026",
     "today": null,
     "next_days": [],
@@ -875,7 +875,7 @@
   },
   "picks": {
     "available": true,
-    "updated_at": "2026-12-12 14:21 PT",
+    "updated_at": "2026-12-12 14:29 PT",
     "model_status": "No piece of the model suite has a proven edge vs real book lines. Do not bet real money on it. Closest lead: NFL targets under-only, 58.1 to 58.6% win, needs about 500 flagged unders (at about 251).",
     "today_model_picks": [],
     "today_model_note": "Dec 11: no model picks issued. New model versions are paused until the book-line collection has 4 to 6 weeks of data.",
@@ -906,7 +906,7 @@
   },
   "feed": {
     "available": true,
-    "updated_at": "2026-12-12 14:21 PT",
+    "updated_at": "2026-12-12 14:29 PT",
     "items": [
       {
         "category": "Sports",
@@ -983,7 +983,7 @@
   },
   "sports": {
     "available": true,
-    "updated_at": "2026-12-12 14:21 PT",
+    "updated_at": "2026-12-12 14:29 PT",
     "leagues": {
       "nfl": {
         "available": true,
@@ -1344,7 +1344,7 @@
             "name": "Navy Midshipmen at Army Black Knights",
             "date": "2026-12-12T20:00Z",
             "status": "In Progress",
-            "detail": "9:10 - 3rd Quarter",
+            "detail": "5:50 - 3rd Quarter",
             "teams": [
               {
                 "name": "Army Black Knights",
@@ -1373,19 +1373,19 @@
             "name": "Milwaukee Bucks at Memphis Grizzlies",
             "date": "2026-12-12T22:00Z",
             "status": "In Progress",
-            "detail": "6:44 - 1st Quarter",
+            "detail": "3:44 - 1st Quarter",
             "teams": [
               {
                 "name": "Memphis Grizzlies",
                 "short": "Grizzlies",
-                "score": "14",
+                "score": "21",
                 "home": true,
                 "winner": false
               },
               {
                 "name": "Milwaukee Bucks",
                 "short": "Bucks",
-                "score": "8",
+                "score": "10",
                 "home": false,
                 "winner": false
               }
@@ -1608,8 +1608,8 @@
             "id": "401892911",
             "name": "Pittsburgh Penguins at Tampa Bay Lightning",
             "date": "2026-12-12T20:30Z",
-            "status": "End of Period",
-            "detail": "End of 2nd Period",
+            "status": "In Progress",
+            "detail": "20:00 - 3rd Period",
             "teams": [
               {
                 "name": "Tampa Bay Lightning",
@@ -2264,7 +2264,7 @@
   },
   "bets": {
     "available": true,
-    "updated_at": "2026-12-12 14:21 PT",
+    "updated_at": "2026-12-12 14:29 PT",
     "bets": [
       {
         "id": 155,
@@ -2339,7 +2339,7 @@
   },
   "scout": {
     "available": true,
-    "updated_at": "2026-12-12 14:21 PT",
+    "updated_at": "2026-12-12 14:29 PT",
     "source": "MEMORY.md + SCOUT watch, verified Dec 11, 2026",
     "artists": [
       {
@@ -2381,7 +2381,7 @@
   },
   "city": {
     "available": true,
-    "updated_at": "2026-12-12 14:21 PT",
+    "updated_at": "2026-12-12 14:29 PT",
     "score": 2772,
     "stage": "Megalopolis",
     "unlocked": [
@@ -2443,7 +2443,7 @@
   },
   "tasks": {
     "available": true,
-    "updated_at": "2026-12-12 14:21 PT",
+    "updated_at": "2026-12-12 14:29 PT",
     "source": "MEMORY.md commitments, Dec 6, 2026",
     "open_decisions": [
       {
@@ -2516,7 +2516,7 @@
   },
   "paycheck": {
     "available": true,
-    "updated_at": "2026-12-12 14:21 PT",
+    "updated_at": "2026-12-12 14:29 PT",
     "week_label": "Week of Dec 7 to Dec 13",
     "shifts": [
       {
