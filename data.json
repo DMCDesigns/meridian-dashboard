@@ -1,11 +1,11 @@
 {
   "app": "MERIDIAN standalone",
-  "generated_at": "2026-12-12T09:14:39-08:00",
-  "generated_at_label": "2026-12-12 09:14 PT",
+  "generated_at": "2026-12-12T09:29:46-08:00",
+  "generated_at_label": "2026-12-12 09:29 PT",
   "timezone": "America/Los_Angeles",
   "today": {
     "available": true,
-    "updated_at": "2026-12-12 09:14 PT",
+    "updated_at": "2026-12-12 09:29 PT",
     "date_label": "Saturday, December 12, 2026",
     "weekday": "Saturday",
     "classes": "No classes. Work day, usual pattern.",
@@ -15,11 +15,11 @@
   },
   "weather": {
     "available": true,
-    "updated_at": "2026-12-12 09:14 PT",
-    "temp_f": 58.4,
-    "feels_like_f": 53.8,
-    "humidity_pct": 51,
-    "wind_mph": 5.5,
+    "updated_at": "2026-12-12 09:29 PT",
+    "temp_f": 59.3,
+    "feels_like_f": 55.2,
+    "humidity_pct": 52,
+    "wind_mph": 4.9,
     "code": 1,
     "days": [
       {
@@ -38,7 +38,7 @@
       },
       {
         "date": "2026-12-14",
-        "high": 72.2,
+        "high": 71.7,
         "low": 49.9,
         "precip_pct": 0,
         "code": 0
@@ -48,20 +48,15 @@
   },
   "olympus": {
     "available": true,
-    "updated_at": "2026-12-12 09:14 PT",
+    "updated_at": "2026-12-12 09:29 PT",
     "price": 29360.53,
     "previous": 29360.53,
     "change_pct": 0.0,
     "change_usd": 0.0,
     "all_time_high": 29360.53,
     "is_all_time_high": true,
-    "source": "official-repricing-log.md, last entry 2026-12-11",
+    "source": "official-repricing-log.md, last entry 2026-12-12",
     "history": [
-      {
-        "date": "2026-11-28",
-        "price": 12739.4,
-        "change_pct": 0.0
-      },
       {
         "date": "2026-11-29",
         "price": 12739.4,
@@ -126,16 +121,21 @@
         "date": "2026-12-11",
         "price": 29360.53,
         "change_pct": 0.0
+      },
+      {
+        "date": "2026-12-12",
+        "price": 29360.53,
+        "change_pct": 0.0
       }
     ]
   },
   "money": {
     "available": true,
-    "updated_at": "2026-12-12 09:14 PT",
+    "updated_at": "2026-12-12 09:29 PT",
     "checking": 131.69,
     "savings": 280.0,
     "credit_card_owed": 190.62,
-    "net": 367.71,
+    "net": 355.71,
     "betting_apps": {
       "underdog": 0,
       "prizepicks": 0,
@@ -145,8 +145,8 @@
     "source": "John's correction Dec 11, 2026 12:40 PM PT (Plaid was stale)",
     "note": "Net = Plaid net (checking + savings - card owed) + BofA checking + Polymarket + betting app balances. Rent $1,060/mo due on the 1st. Car payment $300/mo.",
     "bofa_checking": 84.58,
-    "polymarket": 62.06,
-    "polymarket_in_bet": 25.0,
+    "polymarket": 50.06,
+    "polymarket_in_bet": 37.0,
     "history": [
       {
         "date": "2026-11-13",
@@ -304,7 +304,7 @@
   },
   "school": {
     "available": true,
-    "updated_at": "2026-12-12 09:14 PT",
+    "updated_at": "2026-12-12 09:29 PT",
     "deadlines": [
       {
         "course": "PHILOS 7",
@@ -416,7 +416,7 @@
   },
   "gym": {
     "available": true,
-    "updated_at": "2026-12-12 09:14 PT",
+    "updated_at": "2026-12-12 09:29 PT",
     "plan": "Christmas transformation, Dec 7 to Dec 25, 2026",
     "reveal": "2026-12-25",
     "sessions_total": 13,
@@ -773,7 +773,7 @@
   },
   "monkey": {
     "available": true,
-    "updated_at": "2026-12-12 09:14 PT",
+    "updated_at": "2026-12-12 09:29 PT",
     "name": "Pablo",
     "health": 71,
     "state": "content",
@@ -857,7 +857,7 @@
   },
   "meals": {
     "available": true,
-    "updated_at": "2026-12-12 09:14 PT",
+    "updated_at": "2026-12-12 09:29 PT",
     "plan_range": "Dec 5 to Dec 21, 2026",
     "today": null,
     "next_days": [],
@@ -880,7 +880,7 @@
   },
   "picks": {
     "available": true,
-    "updated_at": "2026-12-12 09:14 PT",
+    "updated_at": "2026-12-12 09:29 PT",
     "model_status": "No piece of the model suite has a proven edge vs real book lines. Do not bet real money on it. Closest lead: NFL targets under-only, 58.1 to 58.6% win, needs about 500 flagged unders (at about 251).",
     "today_model_picks": [],
     "today_model_note": "Dec 11: no model picks issued. New model versions are paused until the book-line collection has 4 to 6 weeks of data.",
@@ -911,7 +911,7 @@
   },
   "feed": {
     "available": true,
-    "updated_at": "2026-12-12 09:14 PT",
+    "updated_at": "2026-12-12 09:29 PT",
     "items": [
       {
         "category": "Sports",
@@ -988,7 +988,7 @@
   },
   "sports": {
     "available": true,
-    "updated_at": "2026-12-12 09:14 PT",
+    "updated_at": "2026-12-12 09:29 PT",
     "leagues": {
       "nfl": {
         "available": true,
@@ -2269,7 +2269,7 @@
   },
   "bets": {
     "available": true,
-    "updated_at": "2026-12-12 09:14 PT",
+    "updated_at": "2026-12-12 09:29 PT",
     "bets": [
       {
         "id": 155,
@@ -2295,6 +2295,31 @@
           "needed": null,
           "prob_pct": 44
         }
+      },
+      {
+        "id": 156,
+        "platform": "Polymarket",
+        "market": "UFC 335 combo: King Green to win + Alex Pereira to win",
+        "stake": 12,
+        "odds_pct": 29,
+        "to_win": 40.98,
+        "game": "UFC 335 main card",
+        "event": "Green vs Gordon, Pereira vs Pavlovich",
+        "start_label": "Sat Dec 12, Green 6:30 PM PT, Pereira 7:30 PM PT",
+        "status": "Not started",
+        "detail": "Sat Dec 12, Green 6:30 PM PT, Pereira 7:30 PM PT",
+        "score": null,
+        "clock": null,
+        "live_data": false,
+        "prop": {
+          "player": "Green + Pereira",
+          "stat": "combo win",
+          "threshold": null,
+          "made": null,
+          "attempted": null,
+          "needed": null,
+          "prob_pct": 24
+        }
       }
     ],
     "settled_pending": [
@@ -2319,7 +2344,7 @@
   },
   "scout": {
     "available": true,
-    "updated_at": "2026-12-12 09:14 PT",
+    "updated_at": "2026-12-12 09:29 PT",
     "source": "MEMORY.md + SCOUT watch, verified Dec 11, 2026",
     "artists": [
       {
@@ -2361,7 +2386,7 @@
   },
   "city": {
     "available": true,
-    "updated_at": "2026-12-12 09:14 PT",
+    "updated_at": "2026-12-12 09:29 PT",
     "score": 2772,
     "stage": "Megalopolis",
     "unlocked": [
@@ -2423,7 +2448,7 @@
   },
   "tasks": {
     "available": true,
-    "updated_at": "2026-12-12 09:14 PT",
+    "updated_at": "2026-12-12 09:29 PT",
     "source": "MEMORY.md commitments, Dec 6, 2026",
     "open_decisions": [
       {
