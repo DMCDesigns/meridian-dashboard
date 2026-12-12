@@ -1,11 +1,11 @@
 {
   "app": "MERIDIAN standalone",
-  "generated_at": "2026-12-12T12:30:01-08:00",
-  "generated_at_label": "2026-12-12 12:30 PT",
+  "generated_at": "2026-12-12T12:44:44-08:00",
+  "generated_at_label": "2026-12-12 12:44 PT",
   "timezone": "America/Los_Angeles",
   "today": {
     "available": true,
-    "updated_at": "2026-12-12 12:30 PT",
+    "updated_at": "2026-12-12 12:44 PT",
     "date_label": "Saturday, December 12, 2026",
     "weekday": "Saturday",
     "classes": "No classes. Work day, usual pattern.",
@@ -44,11 +44,11 @@
         "code": 0
       }
     ],
-    "source": "Open-Meteo, live fetch (live fetch failed, showing last good value)"
+    "source": "Open-Meteo, live fetch (live fetch failed, showing last good value) (live fetch failed, showing last good value)"
   },
   "olympus": {
     "available": true,
-    "updated_at": "2026-12-12 12:30 PT",
+    "updated_at": "2026-12-12 12:44 PT",
     "price": 29360.53,
     "previous": 29360.53,
     "change_pct": 0.0,
@@ -131,7 +131,7 @@
   },
   "money": {
     "available": true,
-    "updated_at": "2026-12-12 12:30 PT",
+    "updated_at": "2026-12-12 12:44 PT",
     "checking": 131.69,
     "savings": 280.0,
     "credit_card_owed": 190.62,
@@ -150,148 +150,148 @@
     "history": [
       {
         "date": "2026-11-13",
-        "net": 341.46,
+        "net": 520.44,
         "change": -102.38
       },
       {
         "date": "2026-11-14",
-        "net": 341.46,
+        "net": 520.44,
         "change": 0.0
       },
       {
         "date": "2026-11-15",
-        "net": 341.46,
+        "net": 520.44,
         "change": 0.0
       },
       {
         "date": "2026-11-16",
-        "net": 201.17,
+        "net": 380.15,
         "change": -140.29
       },
       {
         "date": "2026-11-17",
-        "net": 162.72,
+        "net": 341.7,
         "change": -38.45
       },
       {
         "date": "2026-11-18",
-        "net": 75.71,
+        "net": 254.69,
         "change": -87.01
       },
       {
         "date": "2026-11-19",
-        "net": 642.51,
+        "net": 821.49,
         "change": 566.8
       },
       {
         "date": "2026-11-20",
-        "net": 531.49,
+        "net": 710.47,
         "change": -111.02
       },
       {
         "date": "2026-11-21",
-        "net": 531.49,
+        "net": 710.47,
         "change": 0.0
       },
       {
         "date": "2026-11-22",
-        "net": 526.49,
+        "net": 705.47,
         "change": -5.0
       },
       {
         "date": "2026-11-23",
-        "net": 913.5,
+        "net": 1092.48,
         "change": 387.01
       },
       {
         "date": "2026-11-24",
-        "net": 888.07,
+        "net": 1067.05,
         "change": -25.43
       },
       {
         "date": "2026-11-25",
-        "net": 1400.17,
+        "net": 1579.15,
         "change": 512.1
       },
       {
         "date": "2026-11-26",
-        "net": 1400.17,
+        "net": 1579.15,
         "change": 0.0
       },
       {
         "date": "2026-11-27",
-        "net": 1186.06,
+        "net": 1365.04,
         "change": -214.11
       },
       {
         "date": "2026-11-28",
-        "net": 1186.06,
+        "net": 1365.04,
         "change": 0.0
       },
       {
         "date": "2026-11-29",
-        "net": 1171.65,
+        "net": 1350.63,
         "change": -14.41
       },
       {
         "date": "2026-11-30",
-        "net": 1080.82,
+        "net": 1259.8,
         "change": -90.83
       },
       {
         "date": "2026-12-01",
-        "net": 1077.62,
+        "net": 1256.6,
         "change": -3.2
       },
       {
         "date": "2026-12-02",
-        "net": -85.33,
+        "net": 93.65,
         "change": -1162.95
       },
       {
         "date": "2026-12-03",
-        "net": -29.5,
+        "net": 149.48,
         "change": 55.83
       },
       {
         "date": "2026-12-04",
-        "net": -138.15,
+        "net": 40.83,
         "change": -108.65
       },
       {
         "date": "2026-12-05",
-        "net": -138.15,
+        "net": 40.83,
         "change": 0.0
       },
       {
         "date": "2026-12-06",
-        "net": -43.63,
+        "net": 135.35,
         "change": 94.52
       },
       {
         "date": "2026-12-07",
-        "net": -235.97,
+        "net": -56.99,
         "change": -192.34
       },
       {
         "date": "2026-12-08",
-        "net": -334.32,
+        "net": -155.34,
         "change": -98.35
       },
       {
         "date": "2026-12-09",
-        "net": -341.15,
+        "net": -162.17,
         "change": -6.83
       },
       {
         "date": "2026-12-10",
-        "net": 221.07,
+        "net": 400.05,
         "change": 562.22
       },
       {
         "date": "2026-12-11",
         "net": 221.07,
-        "change": 0.0
+        "change": -178.98
       },
       {
         "date": "2026-12-12",
@@ -304,7 +304,7 @@
   },
   "school": {
     "available": true,
-    "updated_at": "2026-12-12 12:30 PT",
+    "updated_at": "2026-12-12 12:44 PT",
     "deadlines": [
       {
         "course": "PHILOS 7",
@@ -407,7 +407,7 @@
   },
   "gym": {
     "available": true,
-    "updated_at": "2026-12-12 12:30 PT",
+    "updated_at": "2026-12-12 12:44 PT",
     "plan": "Christmas transformation, Dec 7 to Dec 25, 2026",
     "reveal": "2026-12-25",
     "sessions_total": 13,
@@ -764,7 +764,7 @@
   },
   "monkey": {
     "available": true,
-    "updated_at": "2026-12-12 12:30 PT",
+    "updated_at": "2026-12-12 12:44 PT",
     "name": "Pablo",
     "health": 71,
     "state": "content",
@@ -848,7 +848,7 @@
   },
   "meals": {
     "available": true,
-    "updated_at": "2026-12-12 12:30 PT",
+    "updated_at": "2026-12-12 12:44 PT",
     "plan_range": "Dec 5 to Dec 21, 2026",
     "today": null,
     "next_days": [],
@@ -871,7 +871,7 @@
   },
   "picks": {
     "available": true,
-    "updated_at": "2026-12-12 12:30 PT",
+    "updated_at": "2026-12-12 12:44 PT",
     "model_status": "No piece of the model suite has a proven edge vs real book lines. Do not bet real money on it. Closest lead: NFL targets under-only, 58.1 to 58.6% win, needs about 500 flagged unders (at about 251).",
     "today_model_picks": [],
     "today_model_note": "Dec 11: no model picks issued. New model versions are paused until the book-line collection has 4 to 6 weeks of data.",
@@ -902,7 +902,7 @@
   },
   "feed": {
     "available": true,
-    "updated_at": "2026-12-12 12:30 PT",
+    "updated_at": "2026-12-12 12:44 PT",
     "items": [
       {
         "category": "Sports",
@@ -979,7 +979,7 @@
   },
   "sports": {
     "available": true,
-    "updated_at": "2026-12-12 12:30 PT",
+    "updated_at": "2026-12-12 12:44 PT",
     "leagues": {
       "nfl": {
         "available": true,
@@ -1340,7 +1340,7 @@
             "name": "Navy Midshipmen at Army Black Knights",
             "date": "2026-12-12T20:00Z",
             "status": "In Progress",
-            "detail": "5:42 - 1st Quarter",
+            "detail": "End of 1st Quarter",
             "teams": [
               {
                 "name": "Army Black Knights",
@@ -1352,7 +1352,7 @@
               {
                 "name": "Navy Midshipmen",
                 "short": "Navy",
-                "score": "0",
+                "score": "7",
                 "home": false,
                 "winner": false
               }
@@ -1558,8 +1558,8 @@
             "id": "401892909",
             "name": "New Jersey Devils at Boston Bruins",
             "date": "2026-12-12T18:00Z",
-            "status": "In Progress",
-            "detail": "9:03 - 3rd Period",
+            "status": "Final",
+            "detail": "Final",
             "teams": [
               {
                 "name": "Boston Bruins",
@@ -1573,7 +1573,7 @@
                 "short": "Devils",
                 "score": "5",
                 "home": false,
-                "winner": false
+                "winner": true
               }
             ]
           },
@@ -1581,13 +1581,13 @@
             "id": "401892910",
             "name": "Montreal Canadiens at Columbus Blue Jackets",
             "date": "2026-12-12T18:00Z",
-            "status": "In Progress",
-            "detail": "0:35 - 3rd Period",
+            "status": "Final",
+            "detail": "Final",
             "teams": [
               {
                 "name": "Columbus Blue Jackets",
                 "short": "Blue Jackets",
-                "score": "1",
+                "score": "2",
                 "home": true,
                 "winner": false
               },
@@ -1596,7 +1596,7 @@
                 "short": "Canadiens",
                 "score": "5",
                 "home": false,
-                "winner": false
+                "winner": true
               }
             ]
           },
@@ -1604,8 +1604,8 @@
             "id": "401892911",
             "name": "Pittsburgh Penguins at Tampa Bay Lightning",
             "date": "2026-12-12T20:30Z",
-            "status": "Scheduled",
-            "detail": "Sat, December 12th at 3:30 PM EST",
+            "status": "In Progress",
+            "detail": "15:33 - 1st Period",
             "teams": [
               {
                 "name": "Tampa Bay Lightning",
@@ -2260,7 +2260,7 @@
   },
   "bets": {
     "available": true,
-    "updated_at": "2026-12-12 12:30 PT",
+    "updated_at": "2026-12-12 12:44 PT",
     "bets": [
       {
         "id": 155,
@@ -2335,7 +2335,7 @@
   },
   "scout": {
     "available": true,
-    "updated_at": "2026-12-12 12:30 PT",
+    "updated_at": "2026-12-12 12:44 PT",
     "source": "MEMORY.md + SCOUT watch, verified Dec 11, 2026",
     "artists": [
       {
@@ -2377,7 +2377,7 @@
   },
   "city": {
     "available": true,
-    "updated_at": "2026-12-12 12:30 PT",
+    "updated_at": "2026-12-12 12:44 PT",
     "score": 2772,
     "stage": "Megalopolis",
     "unlocked": [
@@ -2439,7 +2439,7 @@
   },
   "tasks": {
     "available": true,
-    "updated_at": "2026-12-12 12:30 PT",
+    "updated_at": "2026-12-12 12:44 PT",
     "source": "MEMORY.md commitments, Dec 6, 2026",
     "open_decisions": [
       {
