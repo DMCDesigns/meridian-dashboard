@@ -1,12 +1,12 @@
 {
   "app": "MERIDIAN standalone",
   "layout_version": "2026-12-12-paycheck-strength",
-  "generated_at": "2026-12-13T09:14:38-08:00",
-  "generated_at_label": "2026-12-13 09:14 PT",
+  "generated_at": "2026-12-13T09:29:45-08:00",
+  "generated_at_label": "2026-12-13 09:29 PT",
   "timezone": "America/Los_Angeles",
   "today": {
     "available": true,
-    "updated_at": "2026-12-13 09:14 PT",
+    "updated_at": "2026-12-13 09:29 PT",
     "date_label": "Sunday, December 13, 2026",
     "weekday": "Sunday",
     "classes": "No classes. Rest day.",
@@ -16,11 +16,11 @@
   },
   "weather": {
     "available": true,
-    "updated_at": "2026-12-13 09:14 PT",
-    "temp_f": 56.2,
-    "feels_like_f": 51.5,
-    "humidity_pct": 33,
-    "wind_mph": 0.3,
+    "updated_at": "2026-12-13 09:29 PT",
+    "temp_f": 57.2,
+    "feels_like_f": 52.2,
+    "humidity_pct": 30,
+    "wind_mph": 1.0,
     "code": 0,
     "days": [
       {
@@ -42,27 +42,22 @@
         "high": 72.8,
         "low": 55.7,
         "precip_pct": 0,
-        "code": 0
+        "code": 1
       }
     ],
     "source": "Open-Meteo, live fetch"
   },
   "olympus": {
     "available": true,
-    "updated_at": "2026-12-13 09:14 PT",
+    "updated_at": "2026-12-13 09:29 PT",
     "price": 29360.53,
     "previous": 29360.53,
     "change_pct": 0.0,
     "change_usd": 0.0,
     "all_time_high": 29360.53,
     "is_all_time_high": true,
-    "source": "official-repricing-log.md, last entry 2026-12-12",
+    "source": "official-repricing-log.md, last entry 2026-12-13",
     "history": [
-      {
-        "date": "2026-11-29",
-        "price": 12739.4,
-        "change_pct": 0.0
-      },
       {
         "date": "2026-11-30",
         "price": 12739.4,
@@ -127,16 +122,21 @@
         "date": "2026-12-12",
         "price": 29360.53,
         "change_pct": 0.0
+      },
+      {
+        "date": "2026-12-13",
+        "price": 29360.53,
+        "change_pct": 0.0
       }
     ]
   },
   "money": {
     "available": true,
-    "updated_at": "2026-12-13 09:14 PT",
+    "updated_at": "2026-12-13 09:29 PT",
     "checking": 131.69,
     "savings": 280.0,
     "credit_card_owed": 190.62,
-    "net": 419.4,
+    "net": 434.4,
     "betting_apps": {
       "underdog": 0,
       "prizepicks": 0,
@@ -146,8 +146,8 @@
     "source": "John's correction Dec 11, 2026 12:40 PM PT (Plaid was stale)",
     "note": "Net = Plaid net (checking + savings - card owed) + BofA checking + Polymarket + betting app balances. Rent $1,060/mo due on the 1st. Car payment $300/mo.",
     "bofa_checking": 84.58,
-    "polymarket": 113.75,
-    "polymarket_in_bet": 0.0,
+    "polymarket": 128.75,
+    "polymarket_in_bet": 53.0,
     "history": [
       {
         "date": "2026-11-14",
@@ -305,7 +305,7 @@
   },
   "school": {
     "available": true,
-    "updated_at": "2026-12-13 09:14 PT",
+    "updated_at": "2026-12-13 09:29 PT",
     "deadlines": [
       {
         "course": "PHILOS 7",
@@ -412,7 +412,7 @@
   },
   "gym": {
     "available": true,
-    "updated_at": "2026-12-13 09:14 PT",
+    "updated_at": "2026-12-13 09:29 PT",
     "plan": "Christmas transformation, Dec 7 to Dec 25, 2026",
     "reveal": "2026-12-25",
     "sessions_total": 13,
@@ -726,7 +726,7 @@
   },
   "monkey": {
     "available": true,
-    "updated_at": "2026-12-13 09:14 PT",
+    "updated_at": "2026-12-13 09:29 PT",
     "name": "Pablo",
     "health": 68,
     "state": "content",
@@ -810,7 +810,7 @@
   },
   "meals": {
     "available": true,
-    "updated_at": "2026-12-13 09:14 PT",
+    "updated_at": "2026-12-13 09:29 PT",
     "plan_range": "Dec 5 to Dec 21, 2026",
     "today": null,
     "next_days": [],
@@ -833,7 +833,7 @@
   },
   "picks": {
     "available": true,
-    "updated_at": "2026-12-13 09:14 PT",
+    "updated_at": "2026-12-13 09:29 PT",
     "model_status": "No piece of the model suite has a proven edge vs real book lines. Do not bet real money on it. Closest lead: NFL targets under-only, 58.1 to 58.6% win, needs about 500 flagged unders (at about 251).",
     "today_model_picks": [],
     "today_model_note": "Dec 11: no model picks issued. New model versions are paused until the book-line collection has 4 to 6 weeks of data.",
@@ -864,7 +864,7 @@
   },
   "feed": {
     "available": true,
-    "updated_at": "2026-12-13 09:14 PT",
+    "updated_at": "2026-12-13 09:29 PT",
     "items": [
       {
         "category": "Sports",
@@ -941,7 +941,7 @@
   },
   "sports": {
     "available": true,
-    "updated_at": "2026-12-13 09:14 PT",
+    "updated_at": "2026-12-13 09:29 PT",
     "leagues": {
       "nfl": {
         "available": true,
@@ -3143,8 +3143,59 @@
   },
   "bets": {
     "available": true,
-    "updated_at": "2026-12-13 09:14 PT",
-    "bets": [],
+    "updated_at": "2026-12-13 09:29 PT",
+    "bets": [
+      {
+        "id": 163,
+        "platform": "Polymarket",
+        "market": "Ja'Marr Chase 1+ TD @47%",
+        "stake": 25,
+        "odds_pct": 47,
+        "to_win": 50.25,
+        "game": "KC @ CIN",
+        "event": "Chiefs Bengals",
+        "start_label": "Today 10:00 AM PT",
+        "status": "Not started",
+        "detail": "Today 10:00 AM PT",
+        "score": null,
+        "clock": null,
+        "live_data": false,
+        "prop": {
+          "player": null,
+          "stat": null,
+          "threshold": null,
+          "made": null,
+          "attempted": null,
+          "needed": null,
+          "prob_pct": null
+        }
+      },
+      {
+        "id": 164,
+        "platform": "Polymarket",
+        "market": "Bijan Robinson 50+ rush yds + 1+ TD combo 2.11x",
+        "stake": 28,
+        "odds_pct": 47,
+        "to_win": 59.09,
+        "game": "ATL @ CLE",
+        "event": "Falcons Browns",
+        "start_label": "Today 10:00 AM PT",
+        "status": "Not started",
+        "detail": "Today 10:00 AM PT",
+        "score": null,
+        "clock": null,
+        "live_data": false,
+        "prop": {
+          "player": null,
+          "stat": null,
+          "threshold": null,
+          "made": null,
+          "attempted": null,
+          "needed": null,
+          "prob_pct": null
+        }
+      }
+    ],
     "settled_pending": [
       {
         "id": 134,
@@ -3167,7 +3218,7 @@
   },
   "scout": {
     "available": true,
-    "updated_at": "2026-12-13 09:14 PT",
+    "updated_at": "2026-12-13 09:29 PT",
     "source": "MEMORY.md + SCOUT watch, verified Dec 11, 2026",
     "artists": [
       {
@@ -3209,7 +3260,7 @@
   },
   "city": {
     "available": true,
-    "updated_at": "2026-12-13 09:14 PT",
+    "updated_at": "2026-12-13 09:29 PT",
     "score": 2772,
     "stage": "Megalopolis",
     "unlocked": [
@@ -3271,7 +3322,7 @@
   },
   "tasks": {
     "available": true,
-    "updated_at": "2026-12-13 09:14 PT",
+    "updated_at": "2026-12-13 09:29 PT",
     "source": "MEMORY.md commitments, Dec 6, 2026",
     "open_decisions": [
       {
@@ -3344,7 +3395,7 @@
   },
   "paycheck": {
     "available": true,
-    "updated_at": "2026-12-13 09:14 PT",
+    "updated_at": "2026-12-13 09:29 PT",
     "week_label": "Week of Dec 7 to Dec 13",
     "shifts": [
       {
