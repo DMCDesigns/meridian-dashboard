@@ -1,12 +1,12 @@
 {
   "app": "MERIDIAN standalone",
   "layout_version": "2026-12-12-paycheck-strength",
-  "generated_at": "2026-12-12T19:15:22-08:00",
-  "generated_at_label": "2026-12-12 19:15 PT",
+  "generated_at": "2026-12-12T19:30:32-08:00",
+  "generated_at_label": "2026-12-12 19:30 PT",
   "timezone": "America/Los_Angeles",
   "today": {
     "available": true,
-    "updated_at": "2026-12-12 19:15 PT",
+    "updated_at": "2026-12-12 19:30 PT",
     "date_label": "Saturday, December 12, 2026",
     "weekday": "Saturday",
     "classes": "No classes. Work day, usual pattern.",
@@ -16,11 +16,11 @@
   },
   "weather": {
     "available": true,
-    "updated_at": "2026-12-12 19:15 PT",
-    "temp_f": 57.5,
+    "updated_at": "2026-12-12 19:30 PT",
+    "temp_f": 57.1,
     "feels_like_f": 52.3,
-    "humidity_pct": 49,
-    "wind_mph": 5.9,
+    "humidity_pct": 55,
+    "wind_mph": 6.3,
     "code": 0,
     "days": [
       {
@@ -49,7 +49,7 @@
   },
   "olympus": {
     "available": true,
-    "updated_at": "2026-12-12 19:15 PT",
+    "updated_at": "2026-12-12 19:30 PT",
     "price": 29360.53,
     "previous": 29360.53,
     "change_pct": 0.0,
@@ -132,7 +132,7 @@
   },
   "money": {
     "available": true,
-    "updated_at": "2026-12-12 19:15 PT",
+    "updated_at": "2026-12-12 19:30 PT",
     "checking": 131.69,
     "savings": 280.0,
     "credit_card_owed": 190.62,
@@ -305,7 +305,7 @@
   },
   "school": {
     "available": true,
-    "updated_at": "2026-12-12 19:15 PT",
+    "updated_at": "2026-12-12 19:30 PT",
     "deadlines": [
       {
         "course": "PHILOS 7",
@@ -412,7 +412,7 @@
   },
   "gym": {
     "available": true,
-    "updated_at": "2026-12-12 19:15 PT",
+    "updated_at": "2026-12-12 19:30 PT",
     "plan": "Christmas transformation, Dec 7 to Dec 25, 2026",
     "reveal": "2026-12-25",
     "sessions_total": 13,
@@ -769,7 +769,7 @@
   },
   "monkey": {
     "available": true,
-    "updated_at": "2026-12-12 19:15 PT",
+    "updated_at": "2026-12-12 19:30 PT",
     "name": "Pablo",
     "health": 71,
     "state": "content",
@@ -853,7 +853,7 @@
   },
   "meals": {
     "available": true,
-    "updated_at": "2026-12-12 19:15 PT",
+    "updated_at": "2026-12-12 19:30 PT",
     "plan_range": "Dec 5 to Dec 21, 2026",
     "today": null,
     "next_days": [],
@@ -876,7 +876,7 @@
   },
   "picks": {
     "available": true,
-    "updated_at": "2026-12-12 19:15 PT",
+    "updated_at": "2026-12-12 19:30 PT",
     "model_status": "No piece of the model suite has a proven edge vs real book lines. Do not bet real money on it. Closest lead: NFL targets under-only, 58.1 to 58.6% win, needs about 500 flagged unders (at about 251).",
     "today_model_picks": [],
     "today_model_note": "Dec 11: no model picks issued. New model versions are paused until the book-line collection has 4 to 6 weeks of data.",
@@ -907,7 +907,7 @@
   },
   "feed": {
     "available": true,
-    "updated_at": "2026-12-12 19:15 PT",
+    "updated_at": "2026-12-12 19:30 PT",
     "items": [
       {
         "category": "Sports",
@@ -984,7 +984,7 @@
   },
   "sports": {
     "available": true,
-    "updated_at": "2026-12-12 19:15 PT",
+    "updated_at": "2026-12-12 19:30 PT",
     "leagues": {
       "nfl": {
         "available": true,
@@ -1442,22 +1442,22 @@
             "id": "401910093",
             "name": "Golden State Warriors at Cleveland Cavaliers",
             "date": "2026-12-13T01:00Z",
-            "status": "In Progress",
-            "detail": "5:48 - 4th Quarter",
+            "status": "Final",
+            "detail": "Final",
             "teams": [
               {
                 "name": "Cleveland Cavaliers",
                 "short": "Cavaliers",
-                "score": "89",
+                "score": "106",
                 "home": true,
                 "winner": false
               },
               {
                 "name": "Golden State Warriors",
                 "short": "Warriors",
-                "score": "98",
+                "score": "116",
                 "home": false,
-                "winner": false
+                "winner": true
               }
             ]
           },
@@ -1465,20 +1465,20 @@
             "id": "401910094",
             "name": "New York Knicks at Miami Heat",
             "date": "2026-12-13T01:30Z",
-            "status": "In Progress",
-            "detail": "5:11 - 3rd Quarter",
+            "status": "End of Period",
+            "detail": "End of 3rd Quarter",
             "teams": [
               {
                 "name": "Miami Heat",
                 "short": "Heat",
-                "score": "69",
+                "score": "83",
                 "home": true,
                 "winner": false
               },
               {
                 "name": "New York Knicks",
                 "short": "Knicks",
-                "score": "61",
+                "score": "68",
                 "home": false,
                 "winner": false
               }
@@ -1488,20 +1488,20 @@
             "id": "401910095",
             "name": "Minnesota Timberwolves at Phoenix Suns",
             "date": "2026-12-13T02:00Z",
-            "status": "Halftime",
-            "detail": "Halftime",
+            "status": "In Progress",
+            "detail": "9:00 - 3rd Quarter",
             "teams": [
               {
                 "name": "Phoenix Suns",
                 "short": "Suns",
-                "score": "48",
+                "score": "64",
                 "home": true,
                 "winner": false
               },
               {
                 "name": "Minnesota Timberwolves",
                 "short": "Timberwolves",
-                "score": "71",
+                "score": "81",
                 "home": false,
                 "winner": false
               }
@@ -1512,19 +1512,19 @@
             "name": "Denver Nuggets at Utah Jazz",
             "date": "2026-12-13T02:30Z",
             "status": "In Progress",
-            "detail": "11:36 - 2nd Quarter",
+            "detail": "6:37 - 2nd Quarter",
             "teams": [
               {
                 "name": "Utah Jazz",
                 "short": "Jazz",
-                "score": "33",
+                "score": "44",
                 "home": true,
                 "winner": false
               },
               {
                 "name": "Denver Nuggets",
                 "short": "Nuggets",
-                "score": "38",
+                "score": "50",
                 "home": false,
                 "winner": false
               }
@@ -1535,19 +1535,19 @@
             "name": "Atlanta Hawks at Portland Trail Blazers",
             "date": "2026-12-13T03:00Z",
             "status": "In Progress",
-            "detail": "9:19 - 1st Quarter",
+            "detail": "3:22 - 1st Quarter",
             "teams": [
               {
                 "name": "Portland Trail Blazers",
                 "short": "Trail Blazers",
-                "score": "12",
+                "score": "29",
                 "home": true,
                 "winner": false
               },
               {
                 "name": "Atlanta Hawks",
                 "short": "Hawks",
-                "score": "2",
+                "score": "16",
                 "home": false,
                 "winner": false
               }
@@ -1771,19 +1771,19 @@
             "name": "St. Louis Blues at Dallas Stars",
             "date": "2026-12-13T01:00Z",
             "status": "In Progress",
-            "detail": "13:16 - 3rd Period",
+            "detail": "7:29 - 3rd Period",
             "teams": [
               {
                 "name": "Dallas Stars",
                 "short": "Stars",
-                "score": "5",
+                "score": "8",
                 "home": true,
                 "winner": false
               },
               {
                 "name": "St. Louis Blues",
                 "short": "Blues",
-                "score": "3",
+                "score": "4",
                 "home": false,
                 "winner": false
               }
@@ -1794,7 +1794,7 @@
             "name": "Washington Capitals at Colorado Avalanche",
             "date": "2026-12-13T02:00Z",
             "status": "In Progress",
-            "detail": "12:11 - 2nd Period",
+            "detail": "4:42 - 2nd Period",
             "teams": [
               {
                 "name": "Colorado Avalanche",
@@ -1817,7 +1817,7 @@
             "name": "Vancouver Canucks at Los Angeles Kings",
             "date": "2026-12-13T03:00Z",
             "status": "In Progress",
-            "detail": "16:33 - 1st Period",
+            "detail": "7:58 - 1st Period",
             "teams": [
               {
                 "name": "Los Angeles Kings",
@@ -1829,7 +1829,7 @@
               {
                 "name": "Vancouver Canucks",
                 "short": "Canucks",
-                "score": "0",
+                "score": "1",
                 "home": false,
                 "winner": false
               }
@@ -1840,7 +1840,7 @@
             "name": "Nashville Predators at Seattle Kraken",
             "date": "2026-12-13T03:00Z",
             "status": "In Progress",
-            "detail": "16:27 - 1st Period",
+            "detail": "7:18 - 1st Period",
             "teams": [
               {
                 "name": "Seattle Kraken",
@@ -1852,7 +1852,7 @@
               {
                 "name": "Nashville Predators",
                 "short": "Predators",
-                "score": "0",
+                "score": "1",
                 "home": false,
                 "winner": false
               }
@@ -2265,7 +2265,7 @@
   },
   "bets": {
     "available": true,
-    "updated_at": "2026-12-12 19:15 PT",
+    "updated_at": "2026-12-12 19:30 PT",
     "bets": [
       {
         "id": 156,
@@ -2315,7 +2315,7 @@
   },
   "scout": {
     "available": true,
-    "updated_at": "2026-12-12 19:15 PT",
+    "updated_at": "2026-12-12 19:30 PT",
     "source": "MEMORY.md + SCOUT watch, verified Dec 11, 2026",
     "artists": [
       {
@@ -2357,7 +2357,7 @@
   },
   "city": {
     "available": true,
-    "updated_at": "2026-12-12 19:15 PT",
+    "updated_at": "2026-12-12 19:30 PT",
     "score": 2772,
     "stage": "Megalopolis",
     "unlocked": [
@@ -2419,7 +2419,7 @@
   },
   "tasks": {
     "available": true,
-    "updated_at": "2026-12-12 19:15 PT",
+    "updated_at": "2026-12-12 19:30 PT",
     "source": "MEMORY.md commitments, Dec 6, 2026",
     "open_decisions": [
       {
@@ -2492,7 +2492,7 @@
   },
   "paycheck": {
     "available": true,
-    "updated_at": "2026-12-12 19:15 PT",
+    "updated_at": "2026-12-12 19:30 PT",
     "week_label": "Week of Dec 7 to Dec 13",
     "shifts": [
       {
