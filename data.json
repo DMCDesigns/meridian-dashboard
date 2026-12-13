@@ -1,12 +1,12 @@
 {
   "app": "MERIDIAN standalone",
   "layout_version": "2026-12-12-paycheck-strength",
-  "generated_at": "2026-12-13T15:29:33-08:00",
-  "generated_at_label": "2026-12-13 15:29 PT",
+  "generated_at": "2026-12-13T15:44:30-08:00",
+  "generated_at_label": "2026-12-13 15:44 PT",
   "timezone": "America/Los_Angeles",
   "today": {
     "available": true,
-    "updated_at": "2026-12-13 15:29 PT",
+    "updated_at": "2026-12-13 15:44 PT",
     "date_label": "Sunday, December 13, 2026",
     "weekday": "Sunday",
     "classes": "No classes. Rest day.",
@@ -16,16 +16,16 @@
   },
   "weather": {
     "available": true,
-    "updated_at": "2026-12-13 15:29 PT",
-    "temp_f": 68.2,
-    "feels_like_f": 59.7,
+    "updated_at": "2026-12-13 15:44 PT",
+    "temp_f": 68.3,
+    "feels_like_f": 60.6,
     "humidity_pct": 11,
-    "wind_mph": 5.8,
+    "wind_mph": 3.8,
     "code": 0,
     "days": [
       {
         "date": "2026-12-13",
-        "high": 68.7,
+        "high": 69.2,
         "low": 46.5,
         "precip_pct": 0,
         "code": 0
@@ -33,7 +33,7 @@
       {
         "date": "2026-12-14",
         "high": 73.8,
-        "low": 48.5,
+        "low": 49.0,
         "precip_pct": 0,
         "code": 0
       },
@@ -42,14 +42,14 @@
         "high": 72.9,
         "low": 50.6,
         "precip_pct": 0,
-        "code": 1
+        "code": 0
       }
     ],
     "source": "Open-Meteo, live fetch"
   },
   "olympus": {
     "available": true,
-    "updated_at": "2026-12-13 15:29 PT",
+    "updated_at": "2026-12-13 15:44 PT",
     "price": 29360.53,
     "previous": 29360.53,
     "change_pct": 0.0,
@@ -132,7 +132,7 @@
   },
   "money": {
     "available": true,
-    "updated_at": "2026-12-13 15:29 PT",
+    "updated_at": "2026-12-13 15:44 PT",
     "checking": 131.69,
     "savings": 280.0,
     "credit_card_owed": 190.62,
@@ -305,7 +305,7 @@
   },
   "school": {
     "available": true,
-    "updated_at": "2026-12-13 15:29 PT",
+    "updated_at": "2026-12-13 15:44 PT",
     "deadlines": [
       {
         "course": "PHILOS 7",
@@ -412,7 +412,7 @@
   },
   "gym": {
     "available": true,
-    "updated_at": "2026-12-13 15:29 PT",
+    "updated_at": "2026-12-13 15:44 PT",
     "plan": "Christmas transformation, Dec 7 to Dec 25, 2026",
     "reveal": "2026-12-25",
     "sessions_total": 13,
@@ -726,7 +726,7 @@
   },
   "monkey": {
     "available": true,
-    "updated_at": "2026-12-13 15:29 PT",
+    "updated_at": "2026-12-13 15:44 PT",
     "name": "Pablo",
     "health": 68,
     "state": "content",
@@ -810,7 +810,7 @@
   },
   "meals": {
     "available": true,
-    "updated_at": "2026-12-13 15:29 PT",
+    "updated_at": "2026-12-13 15:44 PT",
     "plan_range": "Dec 5 to Dec 21, 2026",
     "today": null,
     "next_days": [],
@@ -833,7 +833,7 @@
   },
   "picks": {
     "available": true,
-    "updated_at": "2026-12-13 15:29 PT",
+    "updated_at": "2026-12-13 15:44 PT",
     "model_status": "No piece of the model suite has a proven edge vs real book lines. Do not bet real money on it. Closest lead: NFL targets under-only, 58.1 to 58.6% win, needs about 500 flagged unders (at about 251).",
     "today_model_picks": [],
     "today_model_note": "Dec 11: no model picks issued. New model versions are paused until the book-line collection has 4 to 6 weeks of data.",
@@ -864,7 +864,7 @@
   },
   "feed": {
     "available": true,
-    "updated_at": "2026-12-13 15:29 PT",
+    "updated_at": "2026-12-13 15:44 PT",
     "items": [
       {
         "category": "Sports",
@@ -941,7 +941,7 @@
   },
   "sports": {
     "available": true,
-    "updated_at": "2026-12-13 15:29 PT",
+    "updated_at": "2026-12-13 15:44 PT",
     "leagues": {
       "nfl": {
         "available": true,
@@ -951,7 +951,7 @@
             "name": "Los Angeles Chargers at Las Vegas Raiders",
             "date": "2026-12-13T21:05Z",
             "status": "In Progress",
-            "detail": "11:53 - 4th Quarter",
+            "detail": "5:36 - 4th Quarter",
             "teams": [
               {
                 "name": "Las Vegas Raiders",
@@ -974,12 +974,12 @@
             "name": "Los Angeles Rams at San Francisco 49ers",
             "date": "2026-12-13T21:25Z",
             "status": "In Progress",
-            "detail": "4:13 - 3rd Quarter",
+            "detail": "10:07 - 4th Quarter",
             "teams": [
               {
                 "name": "San Francisco 49ers",
                 "short": "49ers",
-                "score": "24",
+                "score": "27",
                 "home": true,
                 "winner": false
               },
@@ -997,12 +997,12 @@
             "name": "New York Giants at Seattle Seahawks",
             "date": "2026-12-13T21:25Z",
             "status": "In Progress",
-            "detail": "6:33 - 3rd Quarter",
+            "detail": "15:00 - 4th Quarter",
             "teams": [
               {
                 "name": "Seattle Seahawks",
                 "short": "Seahawks",
-                "score": "24",
+                "score": "31",
                 "home": true,
                 "winner": false
               },
@@ -2551,19 +2551,19 @@
             "name": "Detroit Pistons at Indiana Pacers",
             "date": "2026-12-13T22:00Z",
             "status": "In Progress",
-            "detail": "8:06 - 3rd Quarter",
+            "detail": "2:10 - 3rd Quarter",
             "teams": [
               {
                 "name": "Indiana Pacers",
                 "short": "Pacers",
-                "score": "74",
+                "score": "89",
                 "home": true,
                 "winner": false
               },
               {
                 "name": "Detroit Pistons",
                 "short": "Pistons",
-                "score": "63",
+                "score": "76",
                 "home": false,
                 "winner": false
               }
@@ -2574,19 +2574,19 @@
             "name": "Houston Rockets at Chicago Bulls",
             "date": "2026-12-13T23:00Z",
             "status": "In Progress",
-            "detail": "2:36 - 1st Quarter",
+            "detail": "9:30 - 2nd Quarter",
             "teams": [
               {
                 "name": "Chicago Bulls",
                 "short": "Bulls",
-                "score": "18",
+                "score": "37",
                 "home": true,
                 "winner": false
               },
               {
                 "name": "Houston Rockets",
                 "short": "Rockets",
-                "score": "24",
+                "score": "31",
                 "home": false,
                 "winner": false
               }
@@ -2672,7 +2672,7 @@
             "name": "Columbus Blue Jackets at New York Rangers",
             "date": "2026-12-13T23:00Z",
             "status": "In Progress",
-            "detail": "11:31 - 1st Period",
+            "detail": "3:11 - 1st Period",
             "teams": [
               {
                 "name": "New York Rangers",
@@ -3143,7 +3143,7 @@
   },
   "bets": {
     "available": true,
-    "updated_at": "2026-12-13 15:29 PT",
+    "updated_at": "2026-12-13 15:44 PT",
     "bets": [
       {
         "id": 163,
@@ -3243,7 +3243,7 @@
   },
   "scout": {
     "available": true,
-    "updated_at": "2026-12-13 15:29 PT",
+    "updated_at": "2026-12-13 15:44 PT",
     "source": "MEMORY.md + SCOUT watch, verified Dec 11, 2026",
     "artists": [
       {
@@ -3285,7 +3285,7 @@
   },
   "city": {
     "available": true,
-    "updated_at": "2026-12-13 15:29 PT",
+    "updated_at": "2026-12-13 15:44 PT",
     "score": 2772,
     "stage": "Megalopolis",
     "unlocked": [
@@ -3347,7 +3347,7 @@
   },
   "tasks": {
     "available": true,
-    "updated_at": "2026-12-13 15:29 PT",
+    "updated_at": "2026-12-13 15:44 PT",
     "source": "MEMORY.md commitments, Dec 6, 2026",
     "open_decisions": [
       {
@@ -3420,7 +3420,7 @@
   },
   "paycheck": {
     "available": true,
-    "updated_at": "2026-12-13 15:29 PT",
+    "updated_at": "2026-12-13 15:44 PT",
     "week_label": "Week of Dec 7 to Dec 13",
     "shifts": [
       {
@@ -3452,11 +3452,11 @@
         "label": "Sun 2:00 PM to 9:00 PM",
         "hours": 6.5,
         "lunch_deducted": 0.5,
-        "earned_hours": 1.49,
+        "earned_hours": 1.74,
         "status": "on shift now"
       }
     ],
-    "hours_done": 21.99,
+    "hours_done": 22.24,
     "hours_scheduled": 27.0,
     "source": "Apple Calendar Sweetgreen shifts via iPhone sync, automatic"
   },
