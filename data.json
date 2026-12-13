@@ -1,35 +1,28 @@
 {
   "app": "MERIDIAN standalone",
   "layout_version": "2026-12-12-paycheck-strength",
-  "generated_at": "2026-12-12T23:44:29-08:00",
-  "generated_at_label": "2026-12-12 23:44 PT",
+  "generated_at": "2026-12-13T00:00:11-08:00",
+  "generated_at_label": "2026-12-13 00:00 PT",
   "timezone": "America/Los_Angeles",
   "today": {
     "available": true,
-    "updated_at": "2026-12-12 23:44 PT",
-    "date_label": "Saturday, December 12, 2026",
-    "weekday": "Saturday",
-    "classes": "No classes. Work day, usual pattern.",
-    "gym": "Cardio + Arms + Abs",
+    "updated_at": "2026-12-13 00:00 PT",
+    "date_label": "Sunday, December 13, 2026",
+    "weekday": "Sunday",
+    "classes": "No classes. Rest day.",
+    "gym": null,
     "work": "Sweetgreen, Beverly/Wilshire. Usual pattern: afternoon and evening shifts Tue, Thu, Fri, Sat, Sun.",
     "source": "MEMORY.md class schedule and Christmas plan"
   },
   "weather": {
     "available": true,
-    "updated_at": "2026-12-12 23:44 PT",
-    "temp_f": 54.6,
-    "feels_like_f": 46.7,
-    "humidity_pct": 26,
-    "wind_mph": 6.3,
+    "updated_at": "2026-12-13 00:00 PT",
+    "temp_f": 52.8,
+    "feels_like_f": 46.2,
+    "humidity_pct": 29,
+    "wind_mph": 3.3,
     "code": 0,
     "days": [
-      {
-        "date": "2026-12-12",
-        "high": 68.2,
-        "low": 50.6,
-        "precip_pct": 0,
-        "code": 3
-      },
       {
         "date": "2026-12-13",
         "high": 68.9,
@@ -39,17 +32,24 @@
       },
       {
         "date": "2026-12-14",
-        "high": 73.7,
-        "low": 47.8,
+        "high": 75.1,
+        "low": 48.1,
         "precip_pct": 0,
         "code": 0
+      },
+      {
+        "date": "2026-12-15",
+        "high": 72.7,
+        "low": 60.0,
+        "precip_pct": 0,
+        "code": 3
       }
     ],
     "source": "Open-Meteo, live fetch"
   },
   "olympus": {
     "available": true,
-    "updated_at": "2026-12-12 23:44 PT",
+    "updated_at": "2026-12-13 00:00 PT",
     "price": 29360.53,
     "previous": 29360.53,
     "change_pct": 0.0,
@@ -132,7 +132,7 @@
   },
   "money": {
     "available": true,
-    "updated_at": "2026-12-12 23:44 PT",
+    "updated_at": "2026-12-13 00:00 PT",
     "checking": 131.69,
     "savings": 280.0,
     "credit_card_owed": 190.62,
@@ -149,11 +149,6 @@
     "polymarket": 113.75,
     "polymarket_in_bet": 0.0,
     "history": [
-      {
-        "date": "2026-11-13",
-        "net": 520.44,
-        "change": -102.38
-      },
       {
         "date": "2026-11-14",
         "net": 520.44,
@@ -298,6 +293,11 @@
         "date": "2026-12-12",
         "net": 221.07,
         "change": 0.0
+      },
+      {
+        "date": "2026-12-13",
+        "net": 221.07,
+        "change": 0.0
       }
     ],
     "history_source": "Plaid transactions, last 30 days (posted only). Balances can lag the bank, so levels are approximate; daily changes are the posted flows.",
@@ -305,7 +305,7 @@
   },
   "school": {
     "available": true,
-    "updated_at": "2026-12-12 23:44 PT",
+    "updated_at": "2026-12-13 00:00 PT",
     "deadlines": [
       {
         "course": "PHILOS 7",
@@ -314,7 +314,7 @@
         "due_label": "Sun Dec 13, 11:59 PM",
         "points": "200 pts, submitted Dec 12 (John confirmed)",
         "status": "submitted",
-        "days_left": 1,
+        "days_left": 0,
         "app_checked_done": "2026-12-12"
       },
       {
@@ -324,7 +324,7 @@
         "due_label": "Sun Dec 13, 11:45 PM",
         "points": "3 replies, submitted Dec 12 (John confirmed)",
         "status": "submitted",
-        "days_left": 1,
+        "days_left": 0,
         "app_checked_done": "2026-12-11"
       },
       {
@@ -334,7 +334,7 @@
         "due_label": "Mon Dec 14, 5:15 PM",
         "points": "No late, no emails. Real survey n=16, below the 50-per-comparison-group minimum",
         "status": "upcoming",
-        "days_left": 2
+        "days_left": 1
       },
       {
         "course": "FILM 1",
@@ -343,7 +343,7 @@
         "due_label": "Tue Dec 15, 11:59 PM",
         "points": "30%, 100 pts, DONE Dec 11",
         "status": "done",
-        "days_left": 3,
+        "days_left": 2,
         "app_checked_done": "2026-12-11"
       },
       {
@@ -353,7 +353,7 @@
         "due_label": "Wed Dec 16, 12:00 to 3:00 PM",
         "points": "10%, answers uploaded by 3:15 PM",
         "status": "upcoming",
-        "days_left": 4
+        "days_left": 3
       },
       {
         "course": "ENGL C1001",
@@ -362,7 +362,7 @@
         "due_label": "Wed Dec 16, 11:59 PM",
         "points": "Paper 25%, 6 to 8 pp, 4+ sources. Journals 15%",
         "status": "upcoming",
-        "days_left": 4
+        "days_left": 3
       },
       {
         "course": "COM ST 21",
@@ -371,7 +371,7 @@
         "due_label": "Wed Dec 16, 3:30 to 6:30 PM",
         "points": "Final 100 pts, required to pass. Self-eval due 11:59 PM",
         "status": "upcoming",
-        "days_left": 4
+        "days_left": 3
       },
       {
         "course": "STAT C1000",
@@ -380,7 +380,7 @@
         "due_label": "Mon Dec 21, 12:00 PM",
         "points": "DONE Dec 11",
         "status": "done",
-        "days_left": 9,
+        "days_left": 8,
         "app_checked_done": "2026-12-11"
       },
       {
@@ -390,7 +390,7 @@
         "due_label": "Mon Dec 21, 3:30 to 6:30 PM",
         "points": "150 pts, 25%, replaces lowest exam if all taken",
         "status": "upcoming",
-        "days_left": 9
+        "days_left": 8
       }
     ],
     "grades": {
@@ -412,57 +412,14 @@
   },
   "gym": {
     "available": true,
-    "updated_at": "2026-12-12 23:44 PT",
+    "updated_at": "2026-12-13 00:00 PT",
     "plan": "Christmas transformation, Dec 7 to Dec 25, 2026",
     "reveal": "2026-12-25",
     "sessions_total": 13,
-    "sessions_done": 4,
-    "sessions_remaining": 9,
-    "today_session": "Cardio + Arms + Abs",
-    "today_template": [
-      {
-        "name": "Machine Preacher Curls",
-        "sets": 4,
-        "reps": "10",
-        "weight": "50 lbs"
-      },
-      {
-        "name": "Dumbbell Hammer Curls",
-        "sets": 3,
-        "reps": "10",
-        "weight": "25 lbs"
-      },
-      {
-        "name": "Cable Curls",
-        "sets": 3,
-        "reps": "12",
-        "weight": "30 lbs"
-      },
-      {
-        "name": "Triceps Pushdown",
-        "sets": 3,
-        "reps": "10",
-        "weight": "40 lbs"
-      },
-      {
-        "name": "Machine Cable Crunch",
-        "sets": 4,
-        "reps": "15",
-        "weight": "35 lbs"
-      },
-      {
-        "name": "Seated Machine Crunch",
-        "sets": 3,
-        "reps": "12",
-        "weight": "40 lbs"
-      },
-      {
-        "name": "Treadmill",
-        "sets": 1,
-        "reps": "15 min",
-        "weight": "incline 12, speed 3"
-      }
-    ],
+    "sessions_done": 5,
+    "sessions_remaining": 8,
+    "today_session": null,
+    "today_template": null,
     "templates": {
       "Upper + Biceps + Abs": [
         {
@@ -678,8 +635,8 @@
       ]
     },
     "next_session": {
-      "date": "2026-12-12",
-      "name": "Cardio + Arms + Abs"
+      "date": "2026-12-14",
+      "name": "Upper + Biceps + Abs"
     },
     "last_logged_session": "12/9",
     "last_logged_note": "Last logged session: 12/9.",
@@ -769,24 +726,14 @@
   },
   "monkey": {
     "available": true,
-    "updated_at": "2026-12-12 23:44 PT",
+    "updated_at": "2026-12-13 00:00 PT",
     "name": "Pablo",
-    "health": 71,
+    "health": 68,
     "state": "content",
     "state_label": "Content",
     "state_note": "Fed and calm. One more good day and it is thriving.",
     "streak": 0,
     "days": [
-      {
-        "date": "2026-12-05",
-        "label": "Sat",
-        "training_day": true,
-        "trained": 0,
-        "logged": false,
-        "fed": false,
-        "half": false,
-        "unknown": false
-      },
       {
         "date": "2026-12-06",
         "label": "Sun",
@@ -846,14 +793,24 @@
         "fed": false,
         "half": true,
         "unknown": false
+      },
+      {
+        "date": "2026-12-12",
+        "label": "Sat",
+        "training_day": true,
+        "trained": null,
+        "logged": true,
+        "fed": false,
+        "half": true,
+        "unknown": false
       }
     ],
-    "today_needs": "Today: train cardio + arms + abs and log your food.",
+    "today_needs": "Today: rest day, no workout owed and log your food.",
     "source": "consistency-log.md (trained/logged per day) + Christmas plan + app check-offs (Firebase)"
   },
   "meals": {
     "available": true,
-    "updated_at": "2026-12-12 23:44 PT",
+    "updated_at": "2026-12-13 00:00 PT",
     "plan_range": "Dec 5 to Dec 21, 2026",
     "today": null,
     "next_days": [],
@@ -876,7 +833,7 @@
   },
   "picks": {
     "available": true,
-    "updated_at": "2026-12-12 23:44 PT",
+    "updated_at": "2026-12-13 00:00 PT",
     "model_status": "No piece of the model suite has a proven edge vs real book lines. Do not bet real money on it. Closest lead: NFL targets under-only, 58.1 to 58.6% win, needs about 500 flagged unders (at about 251).",
     "today_model_picks": [],
     "today_model_note": "Dec 11: no model picks issued. New model versions are paused until the book-line collection has 4 to 6 weeks of data.",
@@ -907,7 +864,7 @@
   },
   "feed": {
     "available": true,
-    "updated_at": "2026-12-12 23:44 PT",
+    "updated_at": "2026-12-13 00:00 PT",
     "items": [
       {
         "category": "Sports",
@@ -984,7 +941,7 @@
   },
   "sports": {
     "available": true,
-    "updated_at": "2026-12-12 23:44 PT",
+    "updated_at": "2026-12-13 00:00 PT",
     "leagues": {
       "nfl": {
         "available": true,
@@ -1341,6 +1298,29 @@
         "available": true,
         "games": [
           {
+            "id": "401874421",
+            "name": "Prairie View A&M Panthers at South Carolina State Bulldogs",
+            "date": "2026-12-12T17:00Z",
+            "status": "Final",
+            "detail": "Final",
+            "teams": [
+              {
+                "name": "South Carolina State Bulldogs",
+                "short": "SC State",
+                "score": "34",
+                "home": true,
+                "winner": false
+              },
+              {
+                "name": "Prairie View A&M Panthers",
+                "short": "Prairie View",
+                "score": "51",
+                "home": false,
+                "winner": true
+              }
+            ]
+          },
+          {
             "id": "401874403",
             "name": "Kennesaw State Owls at Tulsa Golden Hurricane",
             "date": "2026-12-15T22:30Z",
@@ -1525,6 +1505,29 @@
             ]
           },
           {
+            "id": "401935634",
+            "name": "South Dakota Coyotes at South Dakota State Jackrabbits",
+            "date": "2026-12-19T21:00Z",
+            "status": "Scheduled",
+            "detail": "Sat, December 19th at 4:00 PM EST",
+            "teams": [
+              {
+                "name": "South Dakota State Jackrabbits",
+                "short": "S Dakota St",
+                "score": "0",
+                "home": true,
+                "winner": false
+              },
+              {
+                "name": "South Dakota Coyotes",
+                "short": "South Dakota",
+                "score": "0",
+                "home": false,
+                "winner": false
+              }
+            ]
+          },
+          {
             "id": "401874298",
             "name": "Texas Tech Red Raiders at Miami Hurricanes",
             "date": "2026-12-20T00:30Z",
@@ -1541,6 +1544,29 @@
               {
                 "name": "Texas Tech Red Raiders",
                 "short": "Texas Tech",
+                "score": "0",
+                "home": false,
+                "winner": false
+              }
+            ]
+          },
+          {
+            "id": "401935635",
+            "name": "Stephen F. Austin Lumberjacks at Montana State Bobcats",
+            "date": "2026-12-20T01:00Z",
+            "status": "Scheduled",
+            "detail": "Sat, December 19th at 8:00 PM EST",
+            "teams": [
+              {
+                "name": "Montana State Bobcats",
+                "short": "Montana St",
+                "score": "0",
+                "home": true,
+                "winner": false
+              },
+              {
+                "name": "Stephen F. Austin Lumberjacks",
+                "short": "SF Austin",
                 "score": "0",
                 "home": false,
                 "winner": false
@@ -3370,7 +3396,7 @@
   },
   "bets": {
     "available": true,
-    "updated_at": "2026-12-12 23:44 PT",
+    "updated_at": "2026-12-13 00:00 PT",
     "bets": [],
     "settled_pending": [
       {
@@ -3394,7 +3420,7 @@
   },
   "scout": {
     "available": true,
-    "updated_at": "2026-12-12 23:44 PT",
+    "updated_at": "2026-12-13 00:00 PT",
     "source": "MEMORY.md + SCOUT watch, verified Dec 11, 2026",
     "artists": [
       {
@@ -3436,7 +3462,7 @@
   },
   "city": {
     "available": true,
-    "updated_at": "2026-12-12 23:44 PT",
+    "updated_at": "2026-12-13 00:00 PT",
     "score": 2772,
     "stage": "Megalopolis",
     "unlocked": [
@@ -3498,7 +3524,7 @@
   },
   "tasks": {
     "available": true,
-    "updated_at": "2026-12-12 23:44 PT",
+    "updated_at": "2026-12-13 00:00 PT",
     "source": "MEMORY.md commitments, Dec 6, 2026",
     "open_decisions": [
       {
@@ -3571,7 +3597,7 @@
   },
   "paycheck": {
     "available": true,
-    "updated_at": "2026-12-12 23:44 PT",
+    "updated_at": "2026-12-13 00:00 PT",
     "week_label": "Week of Dec 7 to Dec 13",
     "shifts": [
       {
@@ -3615,17 +3641,17 @@
     "stat_final": {
       "label": "STAT C1000 final exam",
       "date": "2026-12-21",
-      "days_left": 9
+      "days_left": 8
     },
     "christmas_reveal": {
       "label": "Christmas",
       "date": "2026-12-25",
-      "days_left": 13
+      "days_left": 12
     },
     "fall_done": {
       "label": "Fall semester done",
       "date": "2026-12-21",
-      "days_left": 9
+      "days_left": 8
     }
   },
   "meta": {
