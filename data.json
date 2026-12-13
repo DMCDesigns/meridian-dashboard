@@ -1,12 +1,12 @@
 {
   "app": "MERIDIAN standalone",
   "layout_version": "2026-12-12-paycheck-strength",
-  "generated_at": "2026-12-12T22:14:50-08:00",
-  "generated_at_label": "2026-12-12 22:14 PT",
+  "generated_at": "2026-12-12T22:21:50-08:00",
+  "generated_at_label": "2026-12-12 22:21 PT",
   "timezone": "America/Los_Angeles",
   "today": {
     "available": true,
-    "updated_at": "2026-12-12 22:14 PT",
+    "updated_at": "2026-12-12 22:21 PT",
     "date_label": "Saturday, December 12, 2026",
     "weekday": "Saturday",
     "classes": "No classes. Work day, usual pattern.",
@@ -16,11 +16,11 @@
   },
   "weather": {
     "available": true,
-    "updated_at": "2026-12-12 22:14 PT",
-    "temp_f": 55.4,
-    "feels_like_f": 48.7,
-    "humidity_pct": 36,
-    "wind_mph": 5.7,
+    "updated_at": "2026-12-12 22:21 PT",
+    "temp_f": 54.7,
+    "feels_like_f": 47.8,
+    "humidity_pct": 34,
+    "wind_mph": 5.6,
     "code": 0,
     "days": [
       {
@@ -49,7 +49,7 @@
   },
   "olympus": {
     "available": true,
-    "updated_at": "2026-12-12 22:14 PT",
+    "updated_at": "2026-12-12 22:21 PT",
     "price": 29360.53,
     "previous": 29360.53,
     "change_pct": 0.0,
@@ -132,7 +132,7 @@
   },
   "money": {
     "available": true,
-    "updated_at": "2026-12-12 22:14 PT",
+    "updated_at": "2026-12-12 22:21 PT",
     "checking": 131.69,
     "savings": 280.0,
     "credit_card_owed": 190.62,
@@ -147,7 +147,7 @@
     "note": "Net = Plaid net (checking + savings - card owed) + BofA checking + Polymarket + betting app balances. Rent $1,060/mo due on the 1st. Car payment $300/mo.",
     "bofa_checking": 84.58,
     "polymarket": 113.75,
-    "polymarket_in_bet": 12.0,
+    "polymarket_in_bet": 0.0,
     "history": [
       {
         "date": "2026-11-13",
@@ -305,7 +305,7 @@
   },
   "school": {
     "available": true,
-    "updated_at": "2026-12-12 22:14 PT",
+    "updated_at": "2026-12-12 22:21 PT",
     "deadlines": [
       {
         "course": "PHILOS 7",
@@ -412,7 +412,7 @@
   },
   "gym": {
     "available": true,
-    "updated_at": "2026-12-12 22:14 PT",
+    "updated_at": "2026-12-12 22:21 PT",
     "plan": "Christmas transformation, Dec 7 to Dec 25, 2026",
     "reveal": "2026-12-25",
     "sessions_total": 13,
@@ -769,7 +769,7 @@
   },
   "monkey": {
     "available": true,
-    "updated_at": "2026-12-12 22:14 PT",
+    "updated_at": "2026-12-12 22:21 PT",
     "name": "Pablo",
     "health": 71,
     "state": "content",
@@ -853,7 +853,7 @@
   },
   "meals": {
     "available": true,
-    "updated_at": "2026-12-12 22:14 PT",
+    "updated_at": "2026-12-12 22:21 PT",
     "plan_range": "Dec 5 to Dec 21, 2026",
     "today": null,
     "next_days": [],
@@ -876,7 +876,7 @@
   },
   "picks": {
     "available": true,
-    "updated_at": "2026-12-12 22:14 PT",
+    "updated_at": "2026-12-12 22:21 PT",
     "model_status": "No piece of the model suite has a proven edge vs real book lines. Do not bet real money on it. Closest lead: NFL targets under-only, 58.1 to 58.6% win, needs about 500 flagged unders (at about 251).",
     "today_model_picks": [],
     "today_model_note": "Dec 11: no model picks issued. New model versions are paused until the book-line collection has 4 to 6 weeks of data.",
@@ -907,7 +907,7 @@
   },
   "feed": {
     "available": true,
-    "updated_at": "2026-12-12 22:14 PT",
+    "updated_at": "2026-12-12 22:21 PT",
     "items": [
       {
         "category": "Sports",
@@ -984,7 +984,7 @@
   },
   "sports": {
     "available": true,
-    "updated_at": "2026-12-12 22:14 PT",
+    "updated_at": "2026-12-12 22:21 PT",
     "leagues": {
       "nfl": {
         "available": true,
@@ -3370,34 +3370,8 @@
   },
   "bets": {
     "available": true,
-    "updated_at": "2026-12-12 22:14 PT",
-    "bets": [
-      {
-        "id": 156,
-        "platform": "Polymarket",
-        "market": "UFC 335 combo: King Green to win + Alex Pereira to win",
-        "stake": 12,
-        "odds_pct": 29,
-        "to_win": 40.98,
-        "game": "UFC 335 main card",
-        "event": "Green vs Gordon, Pereira vs Pavlovich",
-        "start_label": "Sat Dec 12, Green 6:30 PM PT, Pereira 7:30 PM PT",
-        "status": "Not started",
-        "detail": "Sat Dec 12, Green 6:30 PM PT, Pereira 7:30 PM PT",
-        "score": null,
-        "clock": null,
-        "live_data": false,
-        "prop": {
-          "player": "Green + Pereira",
-          "stat": "combo win",
-          "threshold": null,
-          "made": null,
-          "attempted": null,
-          "needed": null,
-          "prob_pct": 24
-        }
-      }
-    ],
+    "updated_at": "2026-12-12 22:21 PT",
+    "bets": [],
     "settled_pending": [
       {
         "id": 134,
@@ -3420,7 +3394,7 @@
   },
   "scout": {
     "available": true,
-    "updated_at": "2026-12-12 22:14 PT",
+    "updated_at": "2026-12-12 22:21 PT",
     "source": "MEMORY.md + SCOUT watch, verified Dec 11, 2026",
     "artists": [
       {
@@ -3462,7 +3436,7 @@
   },
   "city": {
     "available": true,
-    "updated_at": "2026-12-12 22:14 PT",
+    "updated_at": "2026-12-12 22:21 PT",
     "score": 2772,
     "stage": "Megalopolis",
     "unlocked": [
@@ -3524,7 +3498,7 @@
   },
   "tasks": {
     "available": true,
-    "updated_at": "2026-12-12 22:14 PT",
+    "updated_at": "2026-12-12 22:21 PT",
     "source": "MEMORY.md commitments, Dec 6, 2026",
     "open_decisions": [
       {
@@ -3597,7 +3571,7 @@
   },
   "paycheck": {
     "available": true,
-    "updated_at": "2026-12-12 22:14 PT",
+    "updated_at": "2026-12-12 22:21 PT",
     "week_label": "Week of Dec 7 to Dec 13",
     "shifts": [
       {
