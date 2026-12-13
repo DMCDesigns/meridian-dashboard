@@ -1,12 +1,12 @@
 {
   "app": "MERIDIAN standalone",
   "layout_version": "2026-12-12-paycheck-strength",
-  "generated_at": "2026-12-13T09:29:45-08:00",
-  "generated_at_label": "2026-12-13 09:29 PT",
+  "generated_at": "2026-12-13T09:44:43-08:00",
+  "generated_at_label": "2026-12-13 09:44 PT",
   "timezone": "America/Los_Angeles",
   "today": {
     "available": true,
-    "updated_at": "2026-12-13 09:29 PT",
+    "updated_at": "2026-12-13 09:44 PT",
     "date_label": "Sunday, December 13, 2026",
     "weekday": "Sunday",
     "classes": "No classes. Rest day.",
@@ -16,16 +16,16 @@
   },
   "weather": {
     "available": true,
-    "updated_at": "2026-12-13 09:29 PT",
-    "temp_f": 57.2,
+    "updated_at": "2026-12-13 09:44 PT",
+    "temp_f": 58.9,
     "feels_like_f": 52.2,
-    "humidity_pct": 30,
-    "wind_mph": 1.0,
+    "humidity_pct": 27,
+    "wind_mph": 4.3,
     "code": 0,
     "days": [
       {
         "date": "2026-12-13",
-        "high": 67.9,
+        "high": 67.1,
         "low": 46.5,
         "precip_pct": 0,
         "code": 0
@@ -39,7 +39,7 @@
       },
       {
         "date": "2026-12-15",
-        "high": 72.8,
+        "high": 72.9,
         "low": 55.7,
         "precip_pct": 0,
         "code": 1
@@ -49,7 +49,7 @@
   },
   "olympus": {
     "available": true,
-    "updated_at": "2026-12-13 09:29 PT",
+    "updated_at": "2026-12-13 09:44 PT",
     "price": 29360.53,
     "previous": 29360.53,
     "change_pct": 0.0,
@@ -132,7 +132,7 @@
   },
   "money": {
     "available": true,
-    "updated_at": "2026-12-13 09:29 PT",
+    "updated_at": "2026-12-13 09:44 PT",
     "checking": 131.69,
     "savings": 280.0,
     "credit_card_owed": 190.62,
@@ -147,7 +147,7 @@
     "note": "Net = Plaid net (checking + savings - card owed) + BofA checking + Polymarket + betting app balances. Rent $1,060/mo due on the 1st. Car payment $300/mo.",
     "bofa_checking": 84.58,
     "polymarket": 128.75,
-    "polymarket_in_bet": 53.0,
+    "polymarket_in_bet": 78.0,
     "history": [
       {
         "date": "2026-11-14",
@@ -305,7 +305,7 @@
   },
   "school": {
     "available": true,
-    "updated_at": "2026-12-13 09:29 PT",
+    "updated_at": "2026-12-13 09:44 PT",
     "deadlines": [
       {
         "course": "PHILOS 7",
@@ -412,7 +412,7 @@
   },
   "gym": {
     "available": true,
-    "updated_at": "2026-12-13 09:29 PT",
+    "updated_at": "2026-12-13 09:44 PT",
     "plan": "Christmas transformation, Dec 7 to Dec 25, 2026",
     "reveal": "2026-12-25",
     "sessions_total": 13,
@@ -726,7 +726,7 @@
   },
   "monkey": {
     "available": true,
-    "updated_at": "2026-12-13 09:29 PT",
+    "updated_at": "2026-12-13 09:44 PT",
     "name": "Pablo",
     "health": 68,
     "state": "content",
@@ -810,7 +810,7 @@
   },
   "meals": {
     "available": true,
-    "updated_at": "2026-12-13 09:29 PT",
+    "updated_at": "2026-12-13 09:44 PT",
     "plan_range": "Dec 5 to Dec 21, 2026",
     "today": null,
     "next_days": [],
@@ -833,7 +833,7 @@
   },
   "picks": {
     "available": true,
-    "updated_at": "2026-12-13 09:29 PT",
+    "updated_at": "2026-12-13 09:44 PT",
     "model_status": "No piece of the model suite has a proven edge vs real book lines. Do not bet real money on it. Closest lead: NFL targets under-only, 58.1 to 58.6% win, needs about 500 flagged unders (at about 251).",
     "today_model_picks": [],
     "today_model_note": "Dec 11: no model picks issued. New model versions are paused until the book-line collection has 4 to 6 weeks of data.",
@@ -864,7 +864,7 @@
   },
   "feed": {
     "available": true,
-    "updated_at": "2026-12-13 09:29 PT",
+    "updated_at": "2026-12-13 09:44 PT",
     "items": [
       {
         "category": "Sports",
@@ -941,7 +941,7 @@
   },
   "sports": {
     "available": true,
-    "updated_at": "2026-12-13 09:29 PT",
+    "updated_at": "2026-12-13 09:44 PT",
     "leagues": {
       "nfl": {
         "available": true,
@@ -3143,7 +3143,7 @@
   },
   "bets": {
     "available": true,
-    "updated_at": "2026-12-13 09:29 PT",
+    "updated_at": "2026-12-13 09:44 PT",
     "bets": [
       {
         "id": 163,
@@ -3194,6 +3194,31 @@
           "needed": null,
           "prob_pct": null
         }
+      },
+      {
+        "id": 165,
+        "platform": "Polymarket",
+        "market": "Saquon Barkley 1+ TD @46%",
+        "stake": 25,
+        "odds_pct": 46,
+        "to_win": 51.3,
+        "game": "IND @ PHI",
+        "event": "Colts Eagles",
+        "start_label": "Today 10:00 AM PT",
+        "status": "Not started",
+        "detail": "Today 10:00 AM PT",
+        "score": null,
+        "clock": null,
+        "live_data": false,
+        "prop": {
+          "player": null,
+          "stat": null,
+          "threshold": null,
+          "made": null,
+          "attempted": null,
+          "needed": null,
+          "prob_pct": null
+        }
       }
     ],
     "settled_pending": [
@@ -3218,7 +3243,7 @@
   },
   "scout": {
     "available": true,
-    "updated_at": "2026-12-13 09:29 PT",
+    "updated_at": "2026-12-13 09:44 PT",
     "source": "MEMORY.md + SCOUT watch, verified Dec 11, 2026",
     "artists": [
       {
@@ -3260,7 +3285,7 @@
   },
   "city": {
     "available": true,
-    "updated_at": "2026-12-13 09:29 PT",
+    "updated_at": "2026-12-13 09:44 PT",
     "score": 2772,
     "stage": "Megalopolis",
     "unlocked": [
@@ -3322,7 +3347,7 @@
   },
   "tasks": {
     "available": true,
-    "updated_at": "2026-12-13 09:29 PT",
+    "updated_at": "2026-12-13 09:44 PT",
     "source": "MEMORY.md commitments, Dec 6, 2026",
     "open_decisions": [
       {
@@ -3395,7 +3420,7 @@
   },
   "paycheck": {
     "available": true,
-    "updated_at": "2026-12-13 09:29 PT",
+    "updated_at": "2026-12-13 09:44 PT",
     "week_label": "Week of Dec 7 to Dec 13",
     "shifts": [
       {
