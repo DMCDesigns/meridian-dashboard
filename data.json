@@ -1,12 +1,12 @@
 {
   "app": "MERIDIAN standalone",
   "layout_version": "2026-12-12-paycheck-strength",
-  "generated_at": "2026-12-13T10:14:38-08:00",
-  "generated_at_label": "2026-12-13 10:14 PT",
+  "generated_at": "2026-12-13T10:29:42-08:00",
+  "generated_at_label": "2026-12-13 10:29 PT",
   "timezone": "America/Los_Angeles",
   "today": {
     "available": true,
-    "updated_at": "2026-12-13 10:14 PT",
+    "updated_at": "2026-12-13 10:29 PT",
     "date_label": "Sunday, December 13, 2026",
     "weekday": "Sunday",
     "classes": "No classes. Rest day.",
@@ -16,11 +16,11 @@
   },
   "weather": {
     "available": true,
-    "updated_at": "2026-12-13 10:14 PT",
-    "temp_f": 60.8,
-    "feels_like_f": 54.1,
-    "humidity_pct": 25,
-    "wind_mph": 4.5,
+    "updated_at": "2026-12-13 10:29 PT",
+    "temp_f": 61.9,
+    "feels_like_f": 54.9,
+    "humidity_pct": 24,
+    "wind_mph": 5.2,
     "code": 0,
     "days": [
       {
@@ -49,7 +49,7 @@
   },
   "olympus": {
     "available": true,
-    "updated_at": "2026-12-13 10:14 PT",
+    "updated_at": "2026-12-13 10:29 PT",
     "price": 29360.53,
     "previous": 29360.53,
     "change_pct": 0.0,
@@ -132,7 +132,7 @@
   },
   "money": {
     "available": true,
-    "updated_at": "2026-12-13 10:14 PT",
+    "updated_at": "2026-12-13 10:29 PT",
     "checking": 131.69,
     "savings": 280.0,
     "credit_card_owed": 190.62,
@@ -305,7 +305,7 @@
   },
   "school": {
     "available": true,
-    "updated_at": "2026-12-13 10:14 PT",
+    "updated_at": "2026-12-13 10:29 PT",
     "deadlines": [
       {
         "course": "PHILOS 7",
@@ -412,7 +412,7 @@
   },
   "gym": {
     "available": true,
-    "updated_at": "2026-12-13 10:14 PT",
+    "updated_at": "2026-12-13 10:29 PT",
     "plan": "Christmas transformation, Dec 7 to Dec 25, 2026",
     "reveal": "2026-12-25",
     "sessions_total": 13,
@@ -726,7 +726,7 @@
   },
   "monkey": {
     "available": true,
-    "updated_at": "2026-12-13 10:14 PT",
+    "updated_at": "2026-12-13 10:29 PT",
     "name": "Pablo",
     "health": 68,
     "state": "content",
@@ -810,7 +810,7 @@
   },
   "meals": {
     "available": true,
-    "updated_at": "2026-12-13 10:14 PT",
+    "updated_at": "2026-12-13 10:29 PT",
     "plan_range": "Dec 5 to Dec 21, 2026",
     "today": null,
     "next_days": [],
@@ -833,7 +833,7 @@
   },
   "picks": {
     "available": true,
-    "updated_at": "2026-12-13 10:14 PT",
+    "updated_at": "2026-12-13 10:29 PT",
     "model_status": "No piece of the model suite has a proven edge vs real book lines. Do not bet real money on it. Closest lead: NFL targets under-only, 58.1 to 58.6% win, needs about 500 flagged unders (at about 251).",
     "today_model_picks": [],
     "today_model_note": "Dec 11: no model picks issued. New model versions are paused until the book-line collection has 4 to 6 weeks of data.",
@@ -864,7 +864,7 @@
   },
   "feed": {
     "available": true,
-    "updated_at": "2026-12-13 10:14 PT",
+    "updated_at": "2026-12-13 10:29 PT",
     "items": [
       {
         "category": "Sports",
@@ -941,7 +941,7 @@
   },
   "sports": {
     "available": true,
-    "updated_at": "2026-12-13 10:14 PT",
+    "updated_at": "2026-12-13 10:29 PT",
     "leagues": {
       "nfl": {
         "available": true,
@@ -951,7 +951,7 @@
             "name": "Kansas City Chiefs at Cincinnati Bengals",
             "date": "2026-12-13T18:00Z",
             "status": "In Progress",
-            "detail": "9:43 - 1st Quarter",
+            "detail": "2:31 - 1st Quarter",
             "teams": [
               {
                 "name": "Cincinnati Bengals",
@@ -963,7 +963,7 @@
               {
                 "name": "Kansas City Chiefs",
                 "short": "Chiefs",
-                "score": "0",
+                "score": "3",
                 "home": false,
                 "winner": false
               }
@@ -974,7 +974,7 @@
             "name": "Atlanta Falcons at Cleveland Browns",
             "date": "2026-12-13T18:00Z",
             "status": "In Progress",
-            "detail": "8:41 - 1st Quarter",
+            "detail": "0:30 - 1st Quarter",
             "teams": [
               {
                 "name": "Cleveland Browns",
@@ -997,7 +997,7 @@
             "name": "Tennessee Titans at Detroit Lions",
             "date": "2026-12-13T18:00Z",
             "status": "In Progress",
-            "detail": "12:11 - 1st Quarter",
+            "detail": "3:58 - 1st Quarter",
             "teams": [
               {
                 "name": "Detroit Lions",
@@ -1020,19 +1020,19 @@
             "name": "Chicago Bears at Miami Dolphins",
             "date": "2026-12-13T18:00Z",
             "status": "In Progress",
-            "detail": "10:28 - 1st Quarter",
+            "detail": "4:36 - 1st Quarter",
             "teams": [
               {
                 "name": "Miami Dolphins",
                 "short": "Dolphins",
-                "score": "0",
+                "score": "3",
                 "home": true,
                 "winner": false
               },
               {
                 "name": "Chicago Bears",
                 "short": "Bears",
-                "score": "3",
+                "score": "10",
                 "home": false,
                 "winner": false
               }
@@ -1043,12 +1043,12 @@
             "name": "Denver Broncos at New York Jets",
             "date": "2026-12-13T18:00Z",
             "status": "In Progress",
-            "detail": "11:33 - 1st Quarter",
+            "detail": "5:23 - 1st Quarter",
             "teams": [
               {
                 "name": "New York Jets",
                 "short": "Jets",
-                "score": "0",
+                "score": "3",
                 "home": true,
                 "winner": false
               },
@@ -1066,7 +1066,7 @@
             "name": "Indianapolis Colts at Philadelphia Eagles",
             "date": "2026-12-13T18:00Z",
             "status": "In Progress",
-            "detail": "10:43 - 1st Quarter",
+            "detail": "2:04 - 1st Quarter",
             "teams": [
               {
                 "name": "Philadelphia Eagles",
@@ -1078,7 +1078,7 @@
               {
                 "name": "Indianapolis Colts",
                 "short": "Colts",
-                "score": "0",
+                "score": "3",
                 "home": false,
                 "winner": false
               }
@@ -1089,12 +1089,12 @@
             "name": "Houston Texans at Washington Commanders",
             "date": "2026-12-13T18:00Z",
             "status": "In Progress",
-            "detail": "8:40 - 1st Quarter",
+            "detail": "1:07 - 1st Quarter",
             "teams": [
               {
                 "name": "Washington Commanders",
                 "short": "Commanders",
-                "score": "0",
+                "score": "3",
                 "home": true,
                 "winner": false
               },
@@ -1112,12 +1112,12 @@
             "name": "New Orleans Saints at Carolina Panthers",
             "date": "2026-12-13T18:00Z",
             "status": "In Progress",
-            "detail": "10:54 - 1st Quarter",
+            "detail": "4:21 - 1st Quarter",
             "teams": [
               {
                 "name": "Carolina Panthers",
                 "short": "Panthers",
-                "score": "7",
+                "score": "14",
                 "home": true,
                 "winner": false
               },
@@ -1135,12 +1135,12 @@
             "name": "Tampa Bay Buccaneers at Baltimore Ravens",
             "date": "2026-12-13T18:00Z",
             "status": "In Progress",
-            "detail": "11:28 - 1st Quarter",
+            "detail": "7:49 - 1st Quarter",
             "teams": [
               {
                 "name": "Baltimore Ravens",
                 "short": "Ravens",
-                "score": "0",
+                "score": "6",
                 "home": true,
                 "winner": false
               },
@@ -2649,7 +2649,7 @@
             "name": "Boston Bruins at Carolina Hurricanes",
             "date": "2026-12-13T18:00Z",
             "status": "In Progress",
-            "detail": "16:30 - 1st Period",
+            "detail": "7:27 - 1st Period",
             "teams": [
               {
                 "name": "Carolina Hurricanes",
@@ -3143,7 +3143,7 @@
   },
   "bets": {
     "available": true,
-    "updated_at": "2026-12-13 10:14 PT",
+    "updated_at": "2026-12-13 10:29 PT",
     "bets": [
       {
         "id": 163,
@@ -3243,7 +3243,7 @@
   },
   "scout": {
     "available": true,
-    "updated_at": "2026-12-13 10:14 PT",
+    "updated_at": "2026-12-13 10:29 PT",
     "source": "MEMORY.md + SCOUT watch, verified Dec 11, 2026",
     "artists": [
       {
@@ -3285,7 +3285,7 @@
   },
   "city": {
     "available": true,
-    "updated_at": "2026-12-13 10:14 PT",
+    "updated_at": "2026-12-13 10:29 PT",
     "score": 2772,
     "stage": "Megalopolis",
     "unlocked": [
@@ -3347,7 +3347,7 @@
   },
   "tasks": {
     "available": true,
-    "updated_at": "2026-12-13 10:14 PT",
+    "updated_at": "2026-12-13 10:29 PT",
     "source": "MEMORY.md commitments, Dec 6, 2026",
     "open_decisions": [
       {
@@ -3420,7 +3420,7 @@
   },
   "paycheck": {
     "available": true,
-    "updated_at": "2026-12-13 10:14 PT",
+    "updated_at": "2026-12-13 10:29 PT",
     "week_label": "Week of Dec 7 to Dec 13",
     "shifts": [
       {
