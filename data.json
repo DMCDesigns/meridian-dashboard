@@ -1,12 +1,12 @@
 {
   "app": "MERIDIAN standalone",
   "layout_version": "2026-12-12-paycheck-strength",
-  "generated_at": "2026-12-12T20:45:34-08:00",
-  "generated_at_label": "2026-12-12 20:45 PT",
+  "generated_at": "2026-12-12T21:01:10-08:00",
+  "generated_at_label": "2026-12-12 21:01 PT",
   "timezone": "America/Los_Angeles",
   "today": {
     "available": true,
-    "updated_at": "2026-12-12 20:45 PT",
+    "updated_at": "2026-12-12 21:01 PT",
     "date_label": "Saturday, December 12, 2026",
     "weekday": "Saturday",
     "classes": "No classes. Work day, usual pattern.",
@@ -45,11 +45,11 @@
         "code": 0
       }
     ],
-    "source": "Open-Meteo, live fetch"
+    "source": "Open-Meteo, live fetch (live fetch failed, showing last good value)"
   },
   "olympus": {
     "available": true,
-    "updated_at": "2026-12-12 20:45 PT",
+    "updated_at": "2026-12-12 21:01 PT",
     "price": 29360.53,
     "previous": 29360.53,
     "change_pct": 0.0,
@@ -132,7 +132,7 @@
   },
   "money": {
     "available": true,
-    "updated_at": "2026-12-12 20:45 PT",
+    "updated_at": "2026-12-12 21:01 PT",
     "checking": 131.69,
     "savings": 280.0,
     "credit_card_owed": 190.62,
@@ -305,7 +305,7 @@
   },
   "school": {
     "available": true,
-    "updated_at": "2026-12-12 20:45 PT",
+    "updated_at": "2026-12-12 21:01 PT",
     "deadlines": [
       {
         "course": "PHILOS 7",
@@ -412,7 +412,7 @@
   },
   "gym": {
     "available": true,
-    "updated_at": "2026-12-12 20:45 PT",
+    "updated_at": "2026-12-12 21:01 PT",
     "plan": "Christmas transformation, Dec 7 to Dec 25, 2026",
     "reveal": "2026-12-25",
     "sessions_total": 13,
@@ -769,7 +769,7 @@
   },
   "monkey": {
     "available": true,
-    "updated_at": "2026-12-12 20:45 PT",
+    "updated_at": "2026-12-12 21:01 PT",
     "name": "Pablo",
     "health": 71,
     "state": "content",
@@ -853,7 +853,7 @@
   },
   "meals": {
     "available": true,
-    "updated_at": "2026-12-12 20:45 PT",
+    "updated_at": "2026-12-12 21:01 PT",
     "plan_range": "Dec 5 to Dec 21, 2026",
     "today": null,
     "next_days": [],
@@ -876,7 +876,7 @@
   },
   "picks": {
     "available": true,
-    "updated_at": "2026-12-12 20:45 PT",
+    "updated_at": "2026-12-12 21:01 PT",
     "model_status": "No piece of the model suite has a proven edge vs real book lines. Do not bet real money on it. Closest lead: NFL targets under-only, 58.1 to 58.6% win, needs about 500 flagged unders (at about 251).",
     "today_model_picks": [],
     "today_model_note": "Dec 11: no model picks issued. New model versions are paused until the book-line collection has 4 to 6 weeks of data.",
@@ -907,7 +907,7 @@
   },
   "feed": {
     "available": true,
-    "updated_at": "2026-12-12 20:45 PT",
+    "updated_at": "2026-12-12 21:01 PT",
     "items": [
       {
         "category": "Sports",
@@ -984,7 +984,7 @@
   },
   "sports": {
     "available": true,
-    "updated_at": "2026-12-12 20:45 PT",
+    "updated_at": "2026-12-12 21:01 PT",
     "leagues": {
       "nfl": {
         "available": true,
@@ -1511,22 +1511,22 @@
             "id": "401910096",
             "name": "Denver Nuggets at Utah Jazz",
             "date": "2026-12-13T02:30Z",
-            "status": "In Progress",
-            "detail": "6:28 - 4th Quarter",
+            "status": "Final",
+            "detail": "Final",
             "teams": [
               {
                 "name": "Utah Jazz",
                 "short": "Jazz",
-                "score": "103",
+                "score": "123",
                 "home": true,
                 "winner": false
               },
               {
                 "name": "Denver Nuggets",
                 "short": "Nuggets",
-                "score": "123",
+                "score": "137",
                 "home": false,
-                "winner": false
+                "winner": true
               }
             ]
           },
@@ -1535,19 +1535,19 @@
             "name": "Atlanta Hawks at Portland Trail Blazers",
             "date": "2026-12-13T03:00Z",
             "status": "In Progress",
-            "detail": "4:50 - 3rd Quarter",
+            "detail": "10:23 - 4th Quarter",
             "teams": [
               {
                 "name": "Portland Trail Blazers",
                 "short": "Trail Blazers",
-                "score": "76",
+                "score": "88",
                 "home": true,
                 "winner": false
               },
               {
                 "name": "Atlanta Hawks",
                 "short": "Hawks",
-                "score": "84",
+                "score": "100",
                 "home": false,
                 "winner": false
               }
@@ -1816,8 +1816,8 @@
             "id": "401892920",
             "name": "Vancouver Canucks at Los Angeles Kings",
             "date": "2026-12-13T03:00Z",
-            "status": "End of Period",
-            "detail": "End of 2nd Period",
+            "status": "In Progress",
+            "detail": "19:31 - 3rd Period",
             "teams": [
               {
                 "name": "Los Angeles Kings",
@@ -1839,8 +1839,8 @@
             "id": "401892921",
             "name": "Nashville Predators at Seattle Kraken",
             "date": "2026-12-13T03:00Z",
-            "status": "End of Period",
-            "detail": "End of 2nd Period",
+            "status": "In Progress",
+            "detail": "16:43 - 3rd Period",
             "teams": [
               {
                 "name": "Seattle Kraken",
@@ -2265,7 +2265,7 @@
   },
   "bets": {
     "available": true,
-    "updated_at": "2026-12-12 20:45 PT",
+    "updated_at": "2026-12-12 21:01 PT",
     "bets": [
       {
         "id": 156,
@@ -2315,7 +2315,7 @@
   },
   "scout": {
     "available": true,
-    "updated_at": "2026-12-12 20:45 PT",
+    "updated_at": "2026-12-12 21:01 PT",
     "source": "MEMORY.md + SCOUT watch, verified Dec 11, 2026",
     "artists": [
       {
@@ -2357,7 +2357,7 @@
   },
   "city": {
     "available": true,
-    "updated_at": "2026-12-12 20:45 PT",
+    "updated_at": "2026-12-12 21:01 PT",
     "score": 2772,
     "stage": "Megalopolis",
     "unlocked": [
@@ -2419,7 +2419,7 @@
   },
   "tasks": {
     "available": true,
-    "updated_at": "2026-12-12 20:45 PT",
+    "updated_at": "2026-12-12 21:01 PT",
     "source": "MEMORY.md commitments, Dec 6, 2026",
     "open_decisions": [
       {
@@ -2492,7 +2492,7 @@
   },
   "paycheck": {
     "available": true,
-    "updated_at": "2026-12-12 20:45 PT",
+    "updated_at": "2026-12-12 21:01 PT",
     "week_label": "Week of Dec 7 to Dec 13",
     "shifts": [
       {
