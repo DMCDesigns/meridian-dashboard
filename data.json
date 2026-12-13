@@ -1,12 +1,12 @@
 {
   "app": "MERIDIAN standalone",
   "layout_version": "2026-12-12-paycheck-strength",
-  "generated_at": "2026-12-13T13:44:24-08:00",
-  "generated_at_label": "2026-12-13 13:44 PT",
+  "generated_at": "2026-12-13T14:00:03-08:00",
+  "generated_at_label": "2026-12-13 14:00 PT",
   "timezone": "America/Los_Angeles",
   "today": {
     "available": true,
-    "updated_at": "2026-12-13 13:44 PT",
+    "updated_at": "2026-12-13 14:00 PT",
     "date_label": "Sunday, December 13, 2026",
     "weekday": "Sunday",
     "classes": "No classes. Rest day.",
@@ -16,16 +16,16 @@
   },
   "weather": {
     "available": true,
-    "updated_at": "2026-12-13 13:29 PT",
-    "temp_f": 68.2,
-    "feels_like_f": 60.4,
-    "humidity_pct": 21,
-    "wind_mph": 7.7,
+    "updated_at": "2026-12-13 14:00 PT",
+    "temp_f": 68.6,
+    "feels_like_f": 60.1,
+    "humidity_pct": 14,
+    "wind_mph": 6.9,
     "code": 0,
     "days": [
       {
         "date": "2026-12-13",
-        "high": 68.2,
+        "high": 68.6,
         "low": 46.5,
         "precip_pct": 0,
         "code": 0
@@ -33,7 +33,7 @@
       {
         "date": "2026-12-14",
         "high": 73.8,
-        "low": 49.0,
+        "low": 48.1,
         "precip_pct": 0,
         "code": 0
       },
@@ -45,11 +45,11 @@
         "code": 1
       }
     ],
-    "source": "Open-Meteo, live fetch (live fetch failed, showing last good value)"
+    "source": "Open-Meteo, live fetch"
   },
   "olympus": {
     "available": true,
-    "updated_at": "2026-12-13 13:44 PT",
+    "updated_at": "2026-12-13 14:00 PT",
     "price": 29360.53,
     "previous": 29360.53,
     "change_pct": 0.0,
@@ -132,7 +132,7 @@
   },
   "money": {
     "available": true,
-    "updated_at": "2026-12-13 13:44 PT",
+    "updated_at": "2026-12-13 14:00 PT",
     "checking": 131.69,
     "savings": 280.0,
     "credit_card_owed": 190.62,
@@ -305,7 +305,7 @@
   },
   "school": {
     "available": true,
-    "updated_at": "2026-12-13 13:44 PT",
+    "updated_at": "2026-12-13 14:00 PT",
     "deadlines": [
       {
         "course": "PHILOS 7",
@@ -412,7 +412,7 @@
   },
   "gym": {
     "available": true,
-    "updated_at": "2026-12-13 13:44 PT",
+    "updated_at": "2026-12-13 14:00 PT",
     "plan": "Christmas transformation, Dec 7 to Dec 25, 2026",
     "reveal": "2026-12-25",
     "sessions_total": 13,
@@ -726,7 +726,7 @@
   },
   "monkey": {
     "available": true,
-    "updated_at": "2026-12-13 13:44 PT",
+    "updated_at": "2026-12-13 14:00 PT",
     "name": "Pablo",
     "health": 68,
     "state": "content",
@@ -810,7 +810,7 @@
   },
   "meals": {
     "available": true,
-    "updated_at": "2026-12-13 13:44 PT",
+    "updated_at": "2026-12-13 14:00 PT",
     "plan_range": "Dec 5 to Dec 21, 2026",
     "today": null,
     "next_days": [],
@@ -833,7 +833,7 @@
   },
   "picks": {
     "available": true,
-    "updated_at": "2026-12-13 13:44 PT",
+    "updated_at": "2026-12-13 14:00 PT",
     "model_status": "No piece of the model suite has a proven edge vs real book lines. Do not bet real money on it. Closest lead: NFL targets under-only, 58.1 to 58.6% win, needs about 500 flagged unders (at about 251).",
     "today_model_picks": [],
     "today_model_note": "Dec 11: no model picks issued. New model versions are paused until the book-line collection has 4 to 6 weeks of data.",
@@ -864,7 +864,7 @@
   },
   "feed": {
     "available": true,
-    "updated_at": "2026-12-13 13:44 PT",
+    "updated_at": "2026-12-13 14:00 PT",
     "items": [
       {
         "category": "Sports",
@@ -941,7 +941,7 @@
   },
   "sports": {
     "available": true,
-    "updated_at": "2026-12-13 13:44 PT",
+    "updated_at": "2026-12-13 14:00 PT",
     "leagues": {
       "nfl": {
         "available": true,
@@ -951,12 +951,12 @@
             "name": "Los Angeles Chargers at Las Vegas Raiders",
             "date": "2026-12-13T21:05Z",
             "status": "In Progress",
-            "detail": "15:00 - 2nd Quarter",
+            "detail": "9:48 - 2nd Quarter",
             "teams": [
               {
                 "name": "Las Vegas Raiders",
                 "short": "Raiders",
-                "score": "3",
+                "score": "6",
                 "home": true,
                 "winner": false
               },
@@ -974,12 +974,12 @@
             "name": "Los Angeles Rams at San Francisco 49ers",
             "date": "2026-12-13T21:25Z",
             "status": "In Progress",
-            "detail": "7:35 - 1st Quarter",
+            "detail": "0:47 - 1st Quarter",
             "teams": [
               {
                 "name": "San Francisco 49ers",
                 "short": "49ers",
-                "score": "0",
+                "score": "7",
                 "home": true,
                 "winner": false
               },
@@ -997,7 +997,7 @@
             "name": "New York Giants at Seattle Seahawks",
             "date": "2026-12-13T21:25Z",
             "status": "In Progress",
-            "detail": "6:57 - 1st Quarter",
+            "detail": "0:54 - 1st Quarter",
             "teams": [
               {
                 "name": "Seattle Seahawks",
@@ -1009,7 +1009,7 @@
               {
                 "name": "New York Giants",
                 "short": "Giants",
-                "score": "0",
+                "score": "7",
                 "home": false,
                 "winner": false
               }
@@ -2505,19 +2505,19 @@
             "name": "Boston Celtics at Brooklyn Nets",
             "date": "2026-12-13T20:00Z",
             "status": "In Progress",
-            "detail": "2:28 - 3rd Quarter",
+            "detail": "10:35 - 4th Quarter",
             "teams": [
               {
                 "name": "Brooklyn Nets",
                 "short": "Nets",
-                "score": "73",
+                "score": "77",
                 "home": true,
                 "winner": false
               },
               {
                 "name": "Boston Celtics",
                 "short": "Celtics",
-                "score": "80",
+                "score": "91",
                 "home": false,
                 "winner": false
               }
@@ -2527,20 +2527,20 @@
             "id": "401910099",
             "name": "Toronto Raptors at Oklahoma City Thunder",
             "date": "2026-12-13T20:30Z",
-            "status": "Halftime",
-            "detail": "Halftime",
+            "status": "In Progress",
+            "detail": "7:59 - 3rd Quarter",
             "teams": [
               {
                 "name": "Oklahoma City Thunder",
                 "short": "Thunder",
-                "score": "59",
+                "score": "68",
                 "home": true,
                 "winner": false
               },
               {
                 "name": "Toronto Raptors",
                 "short": "Raptors",
-                "score": "54",
+                "score": "62",
                 "home": false,
                 "winner": false
               }
@@ -3143,7 +3143,7 @@
   },
   "bets": {
     "available": true,
-    "updated_at": "2026-12-13 13:44 PT",
+    "updated_at": "2026-12-13 14:00 PT",
     "bets": [
       {
         "id": 163,
@@ -3243,7 +3243,7 @@
   },
   "scout": {
     "available": true,
-    "updated_at": "2026-12-13 13:44 PT",
+    "updated_at": "2026-12-13 14:00 PT",
     "source": "MEMORY.md + SCOUT watch, verified Dec 11, 2026",
     "artists": [
       {
@@ -3285,7 +3285,7 @@
   },
   "city": {
     "available": true,
-    "updated_at": "2026-12-13 13:44 PT",
+    "updated_at": "2026-12-13 14:00 PT",
     "score": 2772,
     "stage": "Megalopolis",
     "unlocked": [
@@ -3347,7 +3347,7 @@
   },
   "tasks": {
     "available": true,
-    "updated_at": "2026-12-13 13:44 PT",
+    "updated_at": "2026-12-13 14:00 PT",
     "source": "MEMORY.md commitments, Dec 6, 2026",
     "open_decisions": [
       {
@@ -3420,7 +3420,7 @@
   },
   "paycheck": {
     "available": true,
-    "updated_at": "2026-12-13 13:44 PT",
+    "updated_at": "2026-12-13 14:00 PT",
     "week_label": "Week of Dec 7 to Dec 13",
     "shifts": [
       {
@@ -3453,7 +3453,7 @@
         "hours": 6.5,
         "lunch_deducted": 0.5,
         "earned_hours": 0.0,
-        "status": "upcoming"
+        "status": "on shift now"
       }
     ],
     "hours_done": 20.5,
