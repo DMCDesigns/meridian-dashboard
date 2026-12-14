@@ -1,12 +1,12 @@
 {
   "app": "MERIDIAN standalone",
   "layout_version": "2026-12-12-paycheck-strength",
-  "generated_at": "2026-12-13T16:59:45-08:00",
-  "generated_at_label": "2026-12-13 16:59 PT",
+  "generated_at": "2026-12-13T17:14:33-08:00",
+  "generated_at_label": "2026-12-13 17:14 PT",
   "timezone": "America/Los_Angeles",
   "today": {
     "available": true,
-    "updated_at": "2026-12-13 16:59 PT",
+    "updated_at": "2026-12-13 17:14 PT",
     "date_label": "Sunday, December 13, 2026",
     "weekday": "Sunday",
     "classes": "No classes. Rest day.",
@@ -16,11 +16,11 @@
   },
   "weather": {
     "available": true,
-    "updated_at": "2026-12-13 16:59 PT",
-    "temp_f": 61.6,
-    "feels_like_f": 54.6,
-    "humidity_pct": 20,
-    "wind_mph": 4.1,
+    "updated_at": "2026-12-13 17:14 PT",
+    "temp_f": 60.7,
+    "feels_like_f": 53.6,
+    "humidity_pct": 21,
+    "wind_mph": 4.3,
     "code": 0,
     "days": [
       {
@@ -49,7 +49,7 @@
   },
   "olympus": {
     "available": true,
-    "updated_at": "2026-12-13 16:59 PT",
+    "updated_at": "2026-12-13 17:14 PT",
     "price": 29360.53,
     "previous": 29360.53,
     "change_pct": 0.0,
@@ -132,7 +132,7 @@
   },
   "money": {
     "available": true,
-    "updated_at": "2026-12-13 16:59 PT",
+    "updated_at": "2026-12-13 17:14 PT",
     "checking": 131.69,
     "savings": 280.0,
     "credit_card_owed": 190.62,
@@ -305,7 +305,7 @@
   },
   "school": {
     "available": true,
-    "updated_at": "2026-12-13 16:59 PT",
+    "updated_at": "2026-12-13 17:14 PT",
     "deadlines": [
       {
         "course": "PHILOS 7",
@@ -412,7 +412,7 @@
   },
   "gym": {
     "available": true,
-    "updated_at": "2026-12-13 16:59 PT",
+    "updated_at": "2026-12-13 17:14 PT",
     "plan": "Christmas transformation, Dec 7 to Dec 25, 2026",
     "reveal": "2026-12-25",
     "sessions_total": 13,
@@ -726,7 +726,7 @@
   },
   "monkey": {
     "available": true,
-    "updated_at": "2026-12-13 16:59 PT",
+    "updated_at": "2026-12-13 17:14 PT",
     "name": "Pablo",
     "health": 68,
     "state": "content",
@@ -810,7 +810,7 @@
   },
   "meals": {
     "available": true,
-    "updated_at": "2026-12-13 16:59 PT",
+    "updated_at": "2026-12-13 17:14 PT",
     "plan_range": "Dec 5 to Dec 21, 2026",
     "today": null,
     "next_days": [],
@@ -833,7 +833,7 @@
   },
   "picks": {
     "available": true,
-    "updated_at": "2026-12-13 16:59 PT",
+    "updated_at": "2026-12-13 17:14 PT",
     "model_status": "No piece of the model suite has a proven edge vs real book lines. Do not bet real money on it. Closest lead: NFL targets under-only, 58.1 to 58.6% win, needs about 500 flagged unders (at about 251).",
     "today_model_picks": [],
     "today_model_note": "Dec 11: no model picks issued. New model versions are paused until the book-line collection has 4 to 6 weeks of data.",
@@ -864,7 +864,7 @@
   },
   "feed": {
     "available": true,
-    "updated_at": "2026-12-13 16:59 PT",
+    "updated_at": "2026-12-13 17:14 PT",
     "items": [
       {
         "category": "Sports",
@@ -941,7 +941,7 @@
   },
   "sports": {
     "available": true,
-    "updated_at": "2026-12-13 16:59 PT",
+    "updated_at": "2026-12-13 17:14 PT",
     "leagues": {
       "nfl": {
         "available": true,
@@ -2574,19 +2574,19 @@
             "name": "Houston Rockets at Chicago Bulls",
             "date": "2026-12-13T23:00Z",
             "status": "In Progress",
-            "detail": "7:32 - 4th Quarter",
+            "detail": "48.7 - 4th Quarter",
             "teams": [
               {
                 "name": "Chicago Bulls",
                 "short": "Bulls",
-                "score": "99",
+                "score": "110",
                 "home": true,
                 "winner": false
               },
               {
                 "name": "Houston Rockets",
                 "short": "Rockets",
-                "score": "94",
+                "score": "104",
                 "home": false,
                 "winner": false
               }
@@ -2596,20 +2596,20 @@
             "id": "401910102",
             "name": "LA Clippers at San Antonio Spurs",
             "date": "2026-12-14T00:00Z",
-            "status": "In Progress",
-            "detail": "3:48 - 2nd Quarter",
+            "status": "Halftime",
+            "detail": "Halftime",
             "teams": [
               {
                 "name": "San Antonio Spurs",
                 "short": "Spurs",
-                "score": "31",
+                "score": "44",
                 "home": true,
                 "winner": false
               },
               {
                 "name": "LA Clippers",
                 "short": "Clippers",
-                "score": "55",
+                "score": "62",
                 "home": false,
                 "winner": false
               }
@@ -2671,8 +2671,8 @@
             "id": "401892923",
             "name": "Columbus Blue Jackets at New York Rangers",
             "date": "2026-12-13T23:00Z",
-            "status": "End of Period",
-            "detail": "End of 2nd Period",
+            "status": "In Progress",
+            "detail": "16:31 - 3rd Period",
             "teams": [
               {
                 "name": "New York Rangers",
@@ -2694,8 +2694,8 @@
             "id": "401892924",
             "name": "Anaheim Ducks at Toronto Maple Leafs",
             "date": "2026-12-14T00:00Z",
-            "status": "End of Period",
-            "detail": "End of 1st Period",
+            "status": "In Progress",
+            "detail": "13:00 - 2nd Period",
             "teams": [
               {
                 "name": "Toronto Maple Leafs",
@@ -2707,7 +2707,7 @@
               {
                 "name": "Anaheim Ducks",
                 "short": "Ducks",
-                "score": "1",
+                "score": "2",
                 "home": false,
                 "winner": false
               }
@@ -2717,20 +2717,20 @@
             "id": "401892925",
             "name": "Tampa Bay Lightning at St. Louis Blues",
             "date": "2026-12-14T01:00Z",
-            "status": "Scheduled",
-            "detail": "Sun, December 13th at 8:00 PM EST",
+            "status": "In Progress",
+            "detail": "16:44 - 1st Period",
             "teams": [
               {
                 "name": "St. Louis Blues",
                 "short": "Blues",
-                "score": "0",
+                "score": "1",
                 "home": true,
                 "winner": false
               },
               {
                 "name": "Tampa Bay Lightning",
                 "short": "Lightning",
-                "score": "0",
+                "score": "1",
                 "home": false,
                 "winner": false
               }
@@ -3143,7 +3143,7 @@
   },
   "bets": {
     "available": true,
-    "updated_at": "2026-12-13 16:59 PT",
+    "updated_at": "2026-12-13 17:14 PT",
     "bets": [
       {
         "id": 163,
@@ -3243,7 +3243,7 @@
   },
   "scout": {
     "available": true,
-    "updated_at": "2026-12-13 16:59 PT",
+    "updated_at": "2026-12-13 17:14 PT",
     "source": "MEMORY.md + SCOUT watch, verified Dec 11, 2026",
     "artists": [
       {
@@ -3285,7 +3285,7 @@
   },
   "city": {
     "available": true,
-    "updated_at": "2026-12-13 16:59 PT",
+    "updated_at": "2026-12-13 17:14 PT",
     "score": 2772,
     "stage": "Megalopolis",
     "unlocked": [
@@ -3347,7 +3347,7 @@
   },
   "tasks": {
     "available": true,
-    "updated_at": "2026-12-13 16:59 PT",
+    "updated_at": "2026-12-13 17:14 PT",
     "source": "MEMORY.md commitments, Dec 6, 2026",
     "open_decisions": [
       {
@@ -3420,7 +3420,7 @@
   },
   "paycheck": {
     "available": true,
-    "updated_at": "2026-12-13 16:59 PT",
+    "updated_at": "2026-12-13 17:14 PT",
     "week_label": "Week of Dec 7 to Dec 13",
     "shifts": [
       {
@@ -3452,11 +3452,11 @@
         "label": "Sun 2:00 PM to 9:00 PM",
         "hours": 6.5,
         "lunch_deducted": 0.5,
-        "earned_hours": 3.0,
+        "earned_hours": 3.24,
         "status": "on shift now"
       }
     ],
-    "hours_done": 23.5,
+    "hours_done": 23.74,
     "hours_scheduled": 27.0,
     "source": "Apple Calendar Sweetgreen shifts via iPhone sync, automatic"
   },
