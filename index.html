@@ -738,7 +738,7 @@ function syncRead(){
       .then(function(r){ return r.json(); })
       .then(function(all){
         all = all || {};
-        var keys = ["homework.done", "timer.sessions." + dateKey(), "paycheck", "loved.done", "gpa.projected"];
+        var keys = ["homework.done", "decisions.done", "timer.sessions." + dateKey(), "paycheck", "loved.done", "gpa.projected"];
         for (var di = 0; di < 10; di++) {
           var dd = new Date(); dd.setDate(dd.getDate() - di);
           keys.push("workout." + dateKey(dd));
@@ -780,6 +780,7 @@ function syncInit(){
 }
 function syncRerender(key){
   if (key === "homework.done") renderSchool(true);
+  else if (key === "decisions.done") { tasksSig = ""; renderTasks(); }
   else if (key.indexOf("food.") === 0) renderFood();
   else if (key.indexOf("workout.") === 0) { renderGym(); renderRecovery(); }
   else if (key === "paycheck" || key === "loved.done" || key === "gpa.projected") renderNewFeatures();
@@ -1964,16 +1965,19 @@ function renderTasks(){
     $("tasks-body").innerHTML = '<p class="unavail">' + esc(t.reason || "No task data.") + '</p>';
     return;
   }
-  var sig = JSON.stringify([(t.open_decisions || []).map(function(x){ return x.title; }), (t.job_hunt || []).map(function(j){ return j.role; })]);
+  var doneDec = store.get("decisions.done", {});
+  var openDec = (t.open_decisions || []).filter(function(x){ return !doneDec[x.title]; });
+  var sig = JSON.stringify([openDec.map(function(x){ return x.title; }), (t.job_hunt || []).map(function(j){ return j.role; })]);
   var car = carousels["tasks-car"];
   if (sig === tasksSig && car) return;
   if (car && car.hovering) return;
   tasksSig = sig;
-  var cards = (t.open_decisions || []).map(function(x){
+  var cards = openDec.map(function(x){
     return '<article class="car-card">' +
       '<div class="car-kicker" style="color:var(--amber)">Open decision</div>' +
       '<div class="car-title" style="font-size:18px;">' + esc(x.title) + '</div>' +
-      '<div class="car-text">' + esc(x.detail || "") + '</div></article>';
+      '<div class="car-text">' + esc(x.detail || "") + '</div>' +
+      '<button class="mini-btn gold dec-done-btn" data-title="' + esc(x.title) + '" style="margin-top:10px;">Mark done</button></article>';
   });
   var jobs = (t.job_hunt || []).map(function(j){
     return '<div class="lift"><span>' + esc(j.role) + ' <span class="cur">' + esc(j.ref || "") + '</span></span><span class="tgt">' + esc(j.pay || "") + '</span></div>';
@@ -1981,6 +1985,16 @@ function renderTasks(){
   $("tasks-body").innerHTML = (cards.length ? carHtml("tasks-car", cards) : '<p class="unavail">No open decisions.</p>') +
     '<p class="note">Live job leads</p>' + jobs;
   if (cards.length) carInit("tasks-car");
+  document.querySelectorAll(".dec-done-btn").forEach(function(btn){
+    btn.addEventListener("click", function(ev){
+      ev.stopPropagation();
+      var d = store.get("decisions.done", {});
+      d[btn.getAttribute("data-title")] = dateKey();
+      store.set("decisions.done", d);
+      tasksSig = "";
+      renderTasks();
+    });
+  });
 }
 
 /* ---------- food log: quick add, custom entry, totals, water ---------- */
@@ -2286,7 +2300,7 @@ function fetchLiveSports(){
    a cached old page fetches fresh data.json, sees the mismatch, and
    reloads itself with a cache-busting query instead of showing the stale
    layout until GitHub's 10-minute cache expires. */
-var LAYOUT_VERSION = "2026-12-14-recovery-fix";
+var LAYOUT_VERSION = "2026-12-14-decisions-done";
 var lastLoadAt = 0;
 function loadData(){
   lastLoadAt = Date.now();
