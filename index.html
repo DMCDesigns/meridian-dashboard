@@ -780,7 +780,7 @@ function syncInit(){
 }
 function syncRerender(key){
   if (key === "homework.done") renderSchool(true);
-  else if (key === "decisions.done") { tasksSig = ""; renderTasks(); }
+  else if (key === "decisions.done") { tasksSig = ""; renderTasks(true); }
   else if (key.indexOf("food.") === 0) renderFood();
   else if (key.indexOf("workout.") === 0) { renderGym(); renderRecovery(); }
   else if (key === "paycheck" || key === "loved.done" || key === "gpa.projected") renderNewFeatures();
@@ -1958,7 +1958,7 @@ function renderFeed(){
 }
 
 var tasksSig = "";
-function renderTasks(){
+function renderTasks(force){
   var t = DATA.tasks || {};
   setSrc("tasks-src", t);
   if (!t.available){
@@ -1969,8 +1969,8 @@ function renderTasks(){
   var openDec = (t.open_decisions || []).filter(function(x){ return !doneDec[x.title]; });
   var sig = JSON.stringify([openDec.map(function(x){ return x.title; }), (t.job_hunt || []).map(function(j){ return j.role; })]);
   var car = carousels["tasks-car"];
-  if (sig === tasksSig && car) return;
-  if (car && car.hovering) return;
+  if (!force && sig === tasksSig && car) return;
+  if (!force && car && car.hovering) return;
   tasksSig = sig;
   var cards = openDec.map(function(x){
     return '<article class="car-card">' +
@@ -1992,7 +1992,7 @@ function renderTasks(){
       d[btn.getAttribute("data-title")] = dateKey();
       store.set("decisions.done", d);
       tasksSig = "";
-      renderTasks();
+      renderTasks(true);
     });
   });
 }
@@ -2300,7 +2300,7 @@ function fetchLiveSports(){
    a cached old page fetches fresh data.json, sees the mismatch, and
    reloads itself with a cache-busting query instead of showing the stale
    layout until GitHub's 10-minute cache expires. */
-var LAYOUT_VERSION = "2026-12-14-decisions-done";
+var LAYOUT_VERSION = "2026-12-14-decisions-done2";
 var lastLoadAt = 0;
 function loadData(){
   lastLoadAt = Date.now();
