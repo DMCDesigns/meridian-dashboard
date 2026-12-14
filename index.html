@@ -364,7 +364,9 @@
 .nba-kicker{font-size:11px;letter-spacing:.18em;text-transform:uppercase;opacity:.75;font-weight:700}
 .nba-action{font-size:26px;font-weight:800;line-height:1.15;margin:6px 0}
 .nba-why{opacity:.85;font-size:14px}
-.feat-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:14px;margin:14px 0}
+.feat-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:14px;margin:14px 0;align-items:start}
+#strength-body{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:2px 18px}
+#strength-body>.note{grid-column:1/-1}
 .verse{font-size:19px;line-height:1.45;font-weight:600}
 .verse-ref{opacity:.7;font-size:13px;margin-top:6px}
 .mini-input{background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.18);color:inherit;border-radius:10px;padding:8px 10px;width:90px}
@@ -1220,7 +1222,7 @@ var LIFT_HISTORY=[
  {name:"Preacher Curls", pts:[["Sep 28",50],["Oct 26",50],["Nov 16",50],["Dec 7",50]]}
 ];
 function liftChart(lift){
-  var pts=lift.pts, w=260, ht=64, pad=8;
+  var pts=lift.pts, w=260, ht=50, pad=7;
   var vals=pts.map(function(p){return p[1];});
   var min=Math.min.apply(null,vals), max=Math.max.apply(null,vals);
   if(max-min<10){ min-=5; max+=5; }
@@ -1237,7 +1239,7 @@ function liftChart(lift){
   }).join("");
   var first=pts[0], lastp=pts[pts.length-1], delta=lastp[1]-first[1];
   var badge=delta>0?'<span style="color:#3fae5a;font-weight:800;">+'+delta+' lbs</span>':'<span style="opacity:.7;font-weight:700;">holding, reps climbing</span>';
-  return '<div style="margin-bottom:14px;">'+
+  return '<div style="margin-bottom:8px;min-width:0;">'+
    '<div class="kv"><span class="k"><b>'+esc(lift.name)+'</b></span><span class="v">'+first[1]+' &rarr; '+lastp[1]+' lbs &nbsp;'+badge+'</span></div>'+
    '<svg viewBox="0 0 '+w+' '+ht+'" style="width:100%;height:auto;display:block;">'+
    '<polygon points="'+area+'" fill="rgba(212,175,55,.14)"/>'+
@@ -2276,7 +2278,7 @@ function fetchLiveSports(){
    a cached old page fetches fresh data.json, sees the mismatch, and
    reloads itself with a cache-busting query instead of showing the stale
    layout until GitHub's 10-minute cache expires. */
-var LAYOUT_VERSION = "2026-12-14-mac-refresh";
+var LAYOUT_VERSION = "2026-12-14-strength-fit";
 var lastLoadAt = 0;
 function loadData(){
   lastLoadAt = Date.now();
