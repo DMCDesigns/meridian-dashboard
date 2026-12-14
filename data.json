@@ -1,12 +1,12 @@
 {
   "app": "MERIDIAN standalone",
   "layout_version": "2026-12-14-decisions-done2",
-  "generated_at": "2026-12-14T13:14:41-08:00",
-  "generated_at_label": "2026-12-14 13:14 PT",
+  "generated_at": "2026-12-14T13:29:51-08:00",
+  "generated_at_label": "2026-12-14 13:29 PT",
   "timezone": "America/Los_Angeles",
   "today": {
     "available": true,
-    "updated_at": "2026-12-14 13:14 PT",
+    "updated_at": "2026-12-14 13:29 PT",
     "date_label": "Monday, December 14, 2026",
     "weekday": "Monday",
     "classes": "Philosophy 9:30 to 10:50 AM, English 12:45 to 2:05 PM, Communications 2:15 to 3:35 PM, Statistics 5:15 to 7:20 PM. Out the door 8:00 AM.",
@@ -16,16 +16,16 @@
   },
   "weather": {
     "available": true,
-    "updated_at": "2026-12-14 13:00 PT",
+    "updated_at": "2026-12-14 13:29 PT",
     "temp_f": 75.1,
-    "feels_like_f": 69.2,
+    "feels_like_f": 68.6,
     "humidity_pct": 19,
-    "wind_mph": 4.1,
+    "wind_mph": 5.6,
     "code": 0,
     "days": [
       {
         "date": "2026-12-14",
-        "high": 76.1,
+        "high": 75.1,
         "low": 47.3,
         "precip_pct": 0,
         "code": 0
@@ -45,11 +45,11 @@
         "code": 3
       }
     ],
-    "source": "Open-Meteo, live fetch (live fetch failed, showing last good value)"
+    "source": "Open-Meteo, live fetch"
   },
   "olympus": {
     "available": true,
-    "updated_at": "2026-12-14 13:14 PT",
+    "updated_at": "2026-12-14 13:29 PT",
     "price": 29360.53,
     "previous": 29360.53,
     "change_pct": 0.0,
@@ -132,7 +132,7 @@
   },
   "money": {
     "available": true,
-    "updated_at": "2026-12-14 13:14 PT",
+    "updated_at": "2026-12-14 13:29 PT",
     "checking": 131.69,
     "savings": 280.0,
     "credit_card_owed": 190.62,
@@ -305,7 +305,7 @@
   },
   "school": {
     "available": true,
-    "updated_at": "2026-12-14 13:14 PT",
+    "updated_at": "2026-12-14 13:29 PT",
     "deadlines": [
       {
         "course": "STAT C1000",
@@ -392,7 +392,7 @@
   },
   "gym": {
     "available": true,
-    "updated_at": "2026-12-14 13:14 PT",
+    "updated_at": "2026-12-14 13:29 PT",
     "plan": "Christmas transformation, Dec 7 to Dec 25, 2026",
     "reveal": "2026-12-25",
     "sessions_total": 13,
@@ -767,7 +767,7 @@
   },
   "monkey": {
     "available": true,
-    "updated_at": "2026-12-14 13:14 PT",
+    "updated_at": "2026-12-14 13:29 PT",
     "name": "Pablo",
     "health": 80,
     "state": "thriving",
@@ -851,7 +851,7 @@
   },
   "meals": {
     "available": true,
-    "updated_at": "2026-12-14 13:14 PT",
+    "updated_at": "2026-12-14 13:29 PT",
     "plan_range": "Dec 5 to Dec 21, 2026",
     "today": null,
     "next_days": [],
@@ -874,7 +874,7 @@
   },
   "picks": {
     "available": true,
-    "updated_at": "2026-12-14 13:14 PT",
+    "updated_at": "2026-12-14 13:29 PT",
     "model_status": "No piece of the model suite has a proven edge vs real book lines. Do not bet real money on it. Closest lead: NFL targets under-only, 58.1 to 58.6% win, needs about 500 flagged unders (at about 251).",
     "today_model_picks": [],
     "today_model_note": "Dec 11: no model picks issued. New model versions are paused until the book-line collection has 4 to 6 weeks of data.",
@@ -905,56 +905,56 @@
   },
   "feed": {
     "available": true,
-    "updated_at": "2026-12-14 13:14 PT",
+    "updated_at": "2026-12-14 13:29 PT",
     "items": [
       {
-        "day": "Mon Dec 14",
-        "kicker": "Your two branches",
         "category": "Work",
-        "title": "BofA lists a South Market Relationship Banker role",
-        "excerpt": "Bank of America's Los Angeles South Market posting is live, and your application packet is still unsubmitted."
-      },
-      {
         "day": "Mon Dec 14",
-        "kicker": "Monday night volume",
+        "excerpt": "Bank of America's Los Angeles South Market posting is live, and your application packet is still unsubmitted.",
+        "kicker": "Your two branches",
+        "title": "BofA lists a South Market Relationship Banker role"
+      },
+      {
         "category": "Fantasy football",
-        "title": "Jakobi Meyers projects for 69 receiving yards tonight",
-        "excerpt": "Parker Washington will miss tonight's game for Jacksonville. VSiN leans over Jakobi Meyers at 52.5 receiving yards."
+        "day": "Mon Dec 14",
+        "excerpt": "Parker Washington will miss tonight's game for Jacksonville. VSiN leans over Jakobi Meyers at 52.5 receiving yards.",
+        "kicker": "Monday night volume",
+        "title": "Jakobi Meyers projects for 69 receiving yards tonight"
       },
       {
-        "day": "Sun Dec 13",
-        "kicker": "Before Monday hits",
         "category": "Education",
-        "title": "Padilla's Dec. 14 peer review is on Zoom",
-        "excerpt": "Padilla sent the Zoom invite Sunday evening for Monday's second peer review."
+        "day": "Sun Dec 13",
+        "excerpt": "Padilla sent the Zoom invite Sunday evening for Monday's second peer review.",
+        "kicker": "Before Monday hits",
+        "title": "Padilla's Dec. 14 peer review is on Zoom"
       },
       {
-        "day": "Sun Dec 13",
-        "kicker": "Gifts, by Thursday",
         "category": "Shopping",
-        "title": "USPS Ground Advantage Christmas cutoff is Dec. 17",
-        "excerpt": "USPS recommends Ground Advantage and First-Class Mail go out by Thursday, December 17 for expected delivery by Christmas."
+        "day": "Sun Dec 13",
+        "excerpt": "USPS recommends Ground Advantage and First-Class Mail go out by Thursday, December 17 for expected delivery by Christmas.",
+        "kicker": "Gifts, by Thursday",
+        "title": "USPS Ground Advantage Christmas cutoff is Dec. 17"
       },
       {
-        "day": "Sun Dec 13",
-        "kicker": "Court date moved",
         "category": "Legal",
-        "title": "California moves Kalshi injunction hearing to Dec. 18",
-        "excerpt": "The December 18 hearing asks the judge to set the preliminary injunction schedule."
+        "day": "Sun Dec 13",
+        "excerpt": "The December 18 hearing asks the judge to set the preliminary injunction schedule.",
+        "kicker": "Court date moved",
+        "title": "California moves Kalshi injunction hearing to Dec. 18"
       },
       {
-        "day": "Sun Dec 13",
-        "kicker": "Bottom half counts",
         "category": "Fitness",
-        "title": "Preacher curls are hardest at the bottom",
-        "excerpt": "Seat set so armpits rest on the pad, elbows planted shoulder-width apart, lower under control."
+        "day": "Sun Dec 13",
+        "excerpt": "Seat set so armpits rest on the pad, elbows planted shoulder-width apart, lower under control.",
+        "kicker": "Bottom half counts",
+        "title": "Preacher curls are hardest at the bottom"
       }
     ],
-    "source": "Muse Feed, snapshot 2026-12-14 10:16 PT"
+    "source": "Muse Feed, snapshot 2026-12-14 13:29 PT"
   },
   "sports": {
     "available": true,
-    "updated_at": "2026-12-14 13:14 PT",
+    "updated_at": "2026-12-14 13:29 PT",
     "leagues": {
       "nfl": {
         "available": true,
@@ -2777,7 +2777,7 @@
             "name": "Buffalo Sabres at Ottawa Senators",
             "date": "2026-12-14T19:00Z",
             "status": "In Progress",
-            "detail": "13:09 - 3rd Period",
+            "detail": "6:18 - 3rd Period",
             "teams": [
               {
                 "name": "Ottawa Senators",
@@ -2789,7 +2789,7 @@
               {
                 "name": "Buffalo Sabres",
                 "short": "Sabres",
-                "score": "2",
+                "score": "3",
                 "home": false,
                 "winner": false
               }
@@ -3294,7 +3294,7 @@
   },
   "bets": {
     "available": true,
-    "updated_at": "2026-12-14 13:14 PT",
+    "updated_at": "2026-12-14 13:29 PT",
     "bets": [
       {
         "id": 168,
@@ -3394,7 +3394,7 @@
   },
   "scout": {
     "available": true,
-    "updated_at": "2026-12-14 13:14 PT",
+    "updated_at": "2026-12-14 13:29 PT",
     "source": "SCOUT watch, updated 2026-12-14 10:20 PT",
     "artists": [
       {
@@ -3436,7 +3436,7 @@
   },
   "city": {
     "available": true,
-    "updated_at": "2026-12-14 13:14 PT",
+    "updated_at": "2026-12-14 13:29 PT",
     "score": 2772,
     "stage": "Megalopolis",
     "unlocked": [
@@ -3498,7 +3498,7 @@
   },
   "tasks": {
     "available": true,
-    "updated_at": "2026-12-14 13:14 PT",
+    "updated_at": "2026-12-14 13:29 PT",
     "source": "MEMORY.md commitments, Dec 6, 2026",
     "open_decisions": [
       {
@@ -3571,7 +3571,7 @@
   },
   "paycheck": {
     "available": true,
-    "updated_at": "2026-12-14 13:14 PT",
+    "updated_at": "2026-12-14 13:29 PT",
     "week_label": "Week of Dec 14 to Dec 20",
     "shifts": [
       {
