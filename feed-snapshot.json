@@ -1,12 +1,47 @@
-{"updated_at": "2026-12-14 10:16 PT", "items": [
-{"day": "Mon Dec 14", "kicker": "Your two branches", "category": "Work", "title": "BofA lists a South Market Relationship Banker role", "excerpt": "Bank of America's Los Angeles South Market posting is live, and your application packet is still unsubmitted."},
-{"day": "Mon Dec 14", "kicker": "Monday night volume", "category": "Fantasy football", "title": "Jakobi Meyers projects for 69 receiving yards tonight", "excerpt": "Parker Washington will miss tonight's game for Jacksonville. VSiN leans over Jakobi Meyers at 52.5 receiving yards."},
-{"day": "Sun Dec 13", "kicker": "Before Monday hits", "category": "Education", "title": "Padilla's Dec. 14 peer review is on Zoom", "excerpt": "Padilla sent the Zoom invite Sunday evening for Monday's second peer review."},
-{"day": "Sun Dec 13", "kicker": "Gifts, by Thursday", "category": "Shopping", "title": "USPS Ground Advantage Christmas cutoff is Dec. 17", "excerpt": "USPS recommends Ground Advantage and First-Class Mail go out by Thursday, December 17 for expected delivery by Christmas."},
-{"day": "Sun Dec 13", "kicker": "Court date moved", "category": "Legal", "title": "California moves Kalshi injunction hearing to Dec. 18", "excerpt": "The December 18 hearing asks the judge to set the preliminary injunction schedule."},
-{"day": "Sun Dec 13", "kicker": "Bottom half counts", "category": "Fitness", "title": "Preacher curls are hardest at the bottom", "excerpt": "Seat set so armpits rest on the pad, elbows planted shoulder-width apart, lower under control."},
-{"day": "Sat Dec 12", "kicker": "Two late nights", "category": "Education", "title": "SMC Library stays open until midnight Dec. 14 and 15", "excerpt": "The SMC Library will have coffee available in the evening while supplies last."},
-{"day": "Sat Dec 12", "kicker": "Tonight's two legs", "category": "Sports", "title": "UFC 335 main card starts at 6 p.m. PT tonight", "excerpt": "The main card streams on Paramount+, with King Green and Alex Pereira on it."},
-{"day": "Sat Dec 12", "kicker": "First deadline up", "category": "Education", "title": "$500 Innovation in Education Scholarship closes Dec 20", "excerpt": "A decide-or-drop deadline that could pass quietly during finals week."},
-{"day": "Sat Dec 12", "kicker": "Before you leave", "category": "Live events", "title": "Screenshots won't get you into John Summit tonight", "excerpt": "Your ticket needs to be in your phone wallet before you head out."}
-]}
+{
+ "updated_at": "2026-12-14 10:16 PT",
+ "items": [
+  {
+   "day": "Mon Dec 14",
+   "kicker": "Your two branches",
+   "category": "Work",
+   "title": "BofA lists a South Market Relationship Banker role",
+   "excerpt": "Bank of America's Los Angeles South Market posting is live, and your application packet is still unsubmitted."
+  },
+  {
+   "day": "Mon Dec 14",
+   "kicker": "Monday night volume",
+   "category": "Fantasy football",
+   "title": "Jakobi Meyers projects for 69 receiving yards tonight",
+   "excerpt": "Parker Washington will miss tonight's game for Jacksonville. VSiN leans over Jakobi Meyers at 52.5 receiving yards."
+  },
+  {
+   "day": "Sun Dec 13",
+   "kicker": "Before Monday hits",
+   "category": "Education",
+   "title": "Padilla's Dec. 14 peer review is on Zoom",
+   "excerpt": "Padilla sent the Zoom invite Sunday evening for Monday's second peer review."
+  },
+  {
+   "day": "Sun Dec 13",
+   "kicker": "Gifts, by Thursday",
+   "category": "Shopping",
+   "title": "USPS Ground Advantage Christmas cutoff is Dec. 17",
+   "excerpt": "USPS recommends Ground Advantage and First-Class Mail go out by Thursday, December 17 for expected delivery by Christmas."
+  },
+  {
+   "day": "Sun Dec 13",
+   "kicker": "Court date moved",
+   "category": "Legal",
+   "title": "California moves Kalshi injunction hearing to Dec. 18",
+   "excerpt": "The December 18 hearing asks the judge to set the preliminary injunction schedule."
+  },
+  {
+   "day": "Sun Dec 13",
+   "kicker": "Bottom half counts",
+   "category": "Fitness",
+   "title": "Preacher curls are hardest at the bottom",
+   "excerpt": "Seat set so armpits rest on the pad, elbows planted shoulder-width apart, lower under control."
+  }
+ ]
+}
