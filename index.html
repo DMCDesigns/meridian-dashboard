@@ -172,6 +172,7 @@
     .wrap > *{min-width:0;}
     header, .counts, .band, .money-row, .foot, .quick-actions, .sign{grid-column:1 / -1;}
     section.span2{grid-column:1 / -1;}
+    .feat-grid[data-view="gym"]{grid-column:1 / -1; grid-template-columns:minmax(340px,5fr) minmax(0,7fr);}
     .big{font-size:48px;}
   }
   /* ---------- Mac, wide: three columns, intentional spans ---------- */
@@ -365,7 +366,7 @@
 .nba-action{font-size:26px;font-weight:800;line-height:1.15;margin:6px 0}
 .nba-why{opacity:.85;font-size:14px}
 .feat-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:14px;margin:14px 0;align-items:start}
-#strength-body{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:2px 18px}
+#strength-body{display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:2px 18px}
 #strength-body>.note{grid-column:1/-1}
 .verse{font-size:19px;line-height:1.45;font-weight:600}
 .verse-ref{opacity:.7;font-size:13px;margin-top:6px}
@@ -2278,7 +2279,7 @@ function fetchLiveSports(){
    a cached old page fetches fresh data.json, sees the mismatch, and
    reloads itself with a cache-busting query instead of showing the stale
    layout until GitHub's 10-minute cache expires. */
-var LAYOUT_VERSION = "2026-12-14-strength-fit";
+var LAYOUT_VERSION = "2026-12-14-strength-fit2";
 var lastLoadAt = 0;
 function loadData(){
   lastLoadAt = Date.now();
