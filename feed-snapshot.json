@@ -1,1 +1,75 @@
-{"items":[{"category":"Work","day":"Mon Dec 14","excerpt":"Bank of America's Los Angeles South Market posting is live, and your application packet is still unsubmitted.","kicker":"Your two branches","title":"BofA lists a South Market Relationship Banker role"},{"category":"Fantasy football","day":"Mon Dec 14","excerpt":"Parker Washington will miss tonight's game for Jacksonville. VSiN leans over Jakobi Meyers at 52.5 receiving yards.","kicker":"Monday night volume","title":"Jakobi Meyers projects for 69 receiving yards tonight"},{"category":"Education","day":"Sun Dec 13","excerpt":"Padilla sent the Zoom invite Sunday evening for Monday's second peer review.","kicker":"Before Monday hits","title":"Padilla's Dec. 14 peer review is on Zoom"},{"category":"Shopping","day":"Sun Dec 13","excerpt":"USPS recommends Ground Advantage and First-Class Mail go out by Thursday, December 17 for expected delivery by Christmas.","kicker":"Gifts, by Thursday","title":"USPS Ground Advantage Christmas cutoff is Dec. 17"},{"category":"Legal","day":"Sun Dec 13","excerpt":"The December 18 hearing asks the judge to set the preliminary injunction schedule.","kicker":"Court date moved","title":"California moves Kalshi injunction hearing to Dec. 18"},{"category":"Fitness","day":"Sun Dec 13","excerpt":"Seat set so armpits rest on the pad, elbows planted shoulder-width apart, lower under control.","kicker":"Bottom half counts","title":"Preacher curls are hardest at the bottom"},{"category":"Education","day":"Sat Dec 12","excerpt":"The SMC Library will have coffee available in the evening while supplies last. Both late nights land right before your Wednesday deadlines.","kicker":"Two late nights","title":"SMC Library stays open until midnight Dec. 14 and 15"},{"category":"Sports","day":"Sat Dec 12","excerpt":"The main card streams on Paramount+, with King Green and Alex Pereira both fighting on it.","kicker":"Tonight's two legs","title":"UFC 335 main card starts at 6 p.m. PT tonight"},{"category":"Education","day":"Sat Dec 12","excerpt":"Fastweb's December 12 deadline alert lists the scholarship from provider LA Tutors 123.","kicker":"First deadline up","title":"$500 Innovation in Education Scholarship closes Dec 20"},{"category":"Live events","day":"Sat Dec 12","excerpt":"Your ticket needs to be in your phone wallet before you head out, because the Coliseum does not accept screenshots.","kicker":"Before you leave","title":"Screenshots won't get you into John Summit tonight"}],"updated_at":"2026-12-14 13:29 PT"}
+{
+  "updated_at": "2026-12-14 16:45 PT",
+  "items": [
+    {
+      "day": "Mon Dec 14",
+      "kicker": "Late clearances",
+      "category": "NBA",
+      "title": "Draymond Green and Gary Payton Jr. cleared for Memphis",
+      "excerpt": "Both Warriors moved from questionable to available for tonight's game at Memphis. Stephen Curry is in Golden State's projected starting five for the 5:00 PM PT tip."
+    },
+    {
+      "category": "Work",
+      "day": "Mon Dec 14",
+      "excerpt": "Bank of America's Los Angeles South Market posting is live, and your application packet is still unsubmitted.",
+      "kicker": "Your two branches",
+      "title": "BofA lists a South Market Relationship Banker role"
+    },
+    {
+      "category": "Fantasy football",
+      "day": "Mon Dec 14",
+      "excerpt": "Parker Washington will miss tonight's game for Jacksonville. VSiN leans over Jakobi Meyers at 52.5 receiving yards.",
+      "kicker": "Monday night volume",
+      "title": "Jakobi Meyers projects for 69 receiving yards tonight"
+    },
+    {
+      "category": "Education",
+      "day": "Sun Dec 13",
+      "excerpt": "Padilla sent the Zoom invite Sunday evening for Monday's second peer review.",
+      "kicker": "Before Monday hits",
+      "title": "Padilla's Dec. 14 peer review is on Zoom"
+    },
+    {
+      "category": "Shopping",
+      "day": "Sun Dec 13",
+      "excerpt": "USPS recommends Ground Advantage and First-Class Mail go out by Thursday, December 17 for expected delivery by Christmas.",
+      "kicker": "Gifts, by Thursday",
+      "title": "USPS Ground Advantage Christmas cutoff is Dec. 17"
+    },
+    {
+      "category": "Legal",
+      "day": "Sun Dec 13",
+      "excerpt": "The December 18 hearing asks the judge to set the preliminary injunction schedule.",
+      "kicker": "Court date moved",
+      "title": "California moves Kalshi injunction hearing to Dec. 18"
+    },
+    {
+      "category": "Fitness",
+      "day": "Sun Dec 13",
+      "excerpt": "Seat set so armpits rest on the pad, elbows planted shoulder-width apart, lower under control.",
+      "kicker": "Bottom half counts",
+      "title": "Preacher curls are hardest at the bottom"
+    },
+    {
+      "category": "Education",
+      "day": "Sat Dec 12",
+      "excerpt": "The SMC Library will have coffee available in the evening while supplies last. Both late nights land right before your Wednesday deadlines.",
+      "kicker": "Two late nights",
+      "title": "SMC Library stays open until midnight Dec. 14 and 15"
+    },
+    {
+      "category": "Sports",
+      "day": "Sat Dec 12",
+      "excerpt": "The main card streams on Paramount+, with King Green and Alex Pereira both fighting on it.",
+      "kicker": "Tonight's two legs",
+      "title": "UFC 335 main card starts at 6 p.m. PT tonight"
+    },
+    {
+      "category": "Education",
+      "day": "Sat Dec 12",
+      "excerpt": "Fastweb's December 12 deadline alert lists the scholarship from provider LA Tutors 123.",
+      "kicker": "First deadline up",
+      "title": "$500 Innovation in Education Scholarship closes Dec 20"
+    }
+  ]
+}
