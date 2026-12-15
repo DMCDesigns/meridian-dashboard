@@ -1,6 +1,13 @@
 {
-  "updated_at": "2026-12-14 20:00 PT",
+  "updated_at": "2026-12-15 02:00 PT",
   "items": [
+    {
+      "day": "Tue Dec 15",
+      "kicker": "Before Friday's hearing",
+      "category": "Sports betting",
+      "title": "Ninth Circuit rejects Kalshi bid to pause Nevada ruling",
+      "excerpt": "The court on Monday, December 14, refused to hold its Nevada ruling while Kalshi seeks Supreme Court review. Sports betting lawyer Daniel Wallach said the denial could bolster California's pending case ahead of its December 18 hearing."
+    },
     {
       "day": "Mon Dec 14",
       "kicker": "Before it locks",
@@ -63,13 +70,6 @@
       "excerpt": "The SMC Library will have coffee available in the evening while supplies last. Both late nights land right before your Wednesday deadlines.",
       "kicker": "Two late nights",
       "title": "SMC Library stays open until midnight Dec. 14 and 15"
-    },
-    {
-      "category": "Sports",
-      "day": "Sat Dec 12",
-      "excerpt": "The main card streams on Paramount+, with King Green and Alex Pereira both fighting on it.",
-      "kicker": "Tonight's two legs",
-      "title": "UFC 335 main card starts at 6 p.m. PT tonight"
     }
   ]
 }
