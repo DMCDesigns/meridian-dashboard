@@ -1,6 +1,13 @@
 {
-  "updated_at": "2026-12-14 16:45 PT",
+  "updated_at": "2026-12-14 20:00 PT",
   "items": [
+    {
+      "day": "Mon Dec 14",
+      "kicker": "Before it locks",
+      "category": "Education",
+      "title": "PHILOS participation grade needs a check by Tuesday morning",
+      "excerpt": "Amber Katherine updated your PHILOS 7 participation grade this morning to credit your 3 allowed iClicker absences. A reply is due within 24 hours of her 7:22 AM message if the Canvas gradebook looks wrong."
+    },
     {
       "day": "Mon Dec 14",
       "kicker": "Late clearances",
@@ -63,13 +70,6 @@
       "excerpt": "The main card streams on Paramount+, with King Green and Alex Pereira both fighting on it.",
       "kicker": "Tonight's two legs",
       "title": "UFC 335 main card starts at 6 p.m. PT tonight"
-    },
-    {
-      "category": "Education",
-      "day": "Sat Dec 12",
-      "excerpt": "Fastweb's December 12 deadline alert lists the scholarship from provider LA Tutors 123.",
-      "kicker": "First deadline up",
-      "title": "$500 Innovation in Education Scholarship closes Dec 20"
     }
   ]
 }
