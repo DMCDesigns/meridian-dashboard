@@ -1,12 +1,12 @@
 {
   "app": "MERIDIAN standalone",
   "layout_version": "2026-12-14-decisions-done2",
-  "generated_at": "2026-12-14T20:44:48-08:00",
-  "generated_at_label": "2026-12-14 20:44 PT",
+  "generated_at": "2026-12-14T20:45:35-08:00",
+  "generated_at_label": "2026-12-14 20:45 PT",
   "timezone": "America/Los_Angeles",
   "today": {
     "available": true,
-    "updated_at": "2026-12-14 20:44 PT",
+    "updated_at": "2026-12-14 20:45 PT",
     "date_label": "Monday, December 14, 2026",
     "weekday": "Monday",
     "classes": "Philosophy 9:30 to 10:50 AM, English 12:45 to 2:05 PM, Communications 2:15 to 3:35 PM, Statistics 5:15 to 7:20 PM. Out the door 8:00 AM.",
@@ -16,11 +16,11 @@
   },
   "weather": {
     "available": true,
-    "updated_at": "2026-12-14 20:44 PT",
-    "temp_f": 58.8,
-    "feels_like_f": 54.1,
-    "humidity_pct": 42,
-    "wind_mph": 3.4,
+    "updated_at": "2026-12-14 20:45 PT",
+    "temp_f": 58.5,
+    "feels_like_f": 53.9,
+    "humidity_pct": 44,
+    "wind_mph": 3.6,
     "code": 0,
     "days": [
       {
@@ -49,7 +49,7 @@
   },
   "olympus": {
     "available": true,
-    "updated_at": "2026-12-14 20:44 PT",
+    "updated_at": "2026-12-14 20:45 PT",
     "price": 29360.53,
     "previous": 29360.53,
     "change_pct": 0.0,
@@ -132,7 +132,7 @@
   },
   "money": {
     "available": true,
-    "updated_at": "2026-12-14 20:44 PT",
+    "updated_at": "2026-12-14 20:45 PT",
     "checking": 131.69,
     "savings": 280.0,
     "credit_card_owed": 190.62,
@@ -305,7 +305,7 @@
   },
   "school": {
     "available": true,
-    "updated_at": "2026-12-14 20:44 PT",
+    "updated_at": "2026-12-14 20:45 PT",
     "deadlines": [
       {
         "course": "STAT C1000",
@@ -393,7 +393,7 @@
   },
   "gym": {
     "available": true,
-    "updated_at": "2026-12-14 20:44 PT",
+    "updated_at": "2026-12-14 20:45 PT",
     "plan": "Christmas transformation, Dec 7 to Dec 25, 2026",
     "reveal": "2026-12-25",
     "sessions_total": 13,
@@ -768,7 +768,7 @@
   },
   "monkey": {
     "available": true,
-    "updated_at": "2026-12-14 20:44 PT",
+    "updated_at": "2026-12-14 20:45 PT",
     "name": "Pablo",
     "health": 80,
     "state": "thriving",
@@ -852,7 +852,7 @@
   },
   "meals": {
     "available": true,
-    "updated_at": "2026-12-14 20:44 PT",
+    "updated_at": "2026-12-14 20:45 PT",
     "plan_range": "Dec 5 to Dec 21, 2026",
     "today": null,
     "next_days": [],
@@ -875,7 +875,7 @@
   },
   "picks": {
     "available": true,
-    "updated_at": "2026-12-14 20:44 PT",
+    "updated_at": "2026-12-14 20:45 PT",
     "model_status": "No piece of the model suite has a proven edge vs real book lines. Do not bet real money on it. Closest lead: NFL targets under-only, 58.1 to 58.6% win, needs about 500 flagged unders (at about 251).",
     "today_model_picks": [],
     "today_model_note": "Dec 11: no model picks issued. New model versions are paused until the book-line collection has 4 to 6 weeks of data.",
@@ -906,7 +906,7 @@
   },
   "feed": {
     "available": true,
-    "updated_at": "2026-12-14 20:44 PT",
+    "updated_at": "2026-12-14 20:45 PT",
     "items": [
       {
         "day": "Mon Dec 14",
@@ -969,7 +969,7 @@
   },
   "sports": {
     "available": true,
-    "updated_at": "2026-12-14 20:44 PT",
+    "updated_at": "2026-12-14 20:45 PT",
     "leagues": {
       "nfl": {
         "available": true,
@@ -2763,7 +2763,7 @@
             "name": "New Orleans Pelicans at Los Angeles Lakers",
             "date": "2026-12-15T03:00Z",
             "status": "In Progress",
-            "detail": "2:18 - 3rd Quarter",
+            "detail": "1:32 - 3rd Quarter",
             "teams": [
               {
                 "name": "Los Angeles Lakers",
@@ -3309,84 +3309,8 @@
   },
   "bets": {
     "available": true,
-    "updated_at": "2026-12-14 20:44 PT",
-    "bets": [
-      {
-        "id": 168,
-        "platform": "Polymarket",
-        "market": "Coby White 2+ threes @75% + Davion Mitchell 2+ threes @57% combo 2.24x",
-        "stake": 26.99,
-        "odds_pct": 45,
-        "to_win": 60.58,
-        "game": "TOR @ CHA / MIA @ CHI",
-        "event": "Raptors Hornets Heat Bulls",
-        "start_label": "Today 4:00 PM PT",
-        "status": "Not started",
-        "detail": "Today 4:00 PM PT",
-        "score": null,
-        "clock": null,
-        "live_data": false,
-        "prop": {
-          "player": null,
-          "stat": null,
-          "threshold": null,
-          "made": null,
-          "attempted": null,
-          "needed": null,
-          "prob_pct": null
-        }
-      },
-      {
-        "id": 169,
-        "platform": "Polymarket",
-        "market": "Jenkins 15+ pts @58% + Diabate 10+ reb @57% + Curry 20+ pts @73% combo 4.00x",
-        "stake": 10.0,
-        "odds_pct": 25,
-        "to_win": 40.01,
-        "game": "BKN @ DET / TOR @ CHA / GSW @ MEM",
-        "event": "Nets Pistons Raptors Hornets Warriors Grizzlies",
-        "start_label": "Today 4:00 PM PT",
-        "status": "Not started",
-        "detail": "Today 4:00 PM PT",
-        "score": null,
-        "clock": null,
-        "live_data": false,
-        "prop": {
-          "player": null,
-          "stat": null,
-          "threshold": null,
-          "made": null,
-          "attempted": null,
-          "needed": null,
-          "prob_pct": null
-        }
-      },
-      {
-        "id": 170,
-        "platform": "Polymarket",
-        "market": "Edgecombe 2+ ast @91% + Randle 15+ pts @84% + Durant 15+ pts @80% + Missi 4+ reb @79% combo 1.97x",
-        "stake": 10.88,
-        "odds_pct": 51,
-        "to_win": 21.4,
-        "game": "PHI @ ORL / BKN @ DET / NYK @ HOU / NO @ LAL",
-        "event": "76ers Magic Nets Pistons Knicks Rockets Pelicans Lakers",
-        "start_label": "Today 4:00 PM PT",
-        "status": "Not started",
-        "detail": "Today 4:00 PM PT",
-        "score": null,
-        "clock": null,
-        "live_data": false,
-        "prop": {
-          "player": null,
-          "stat": null,
-          "threshold": null,
-          "made": null,
-          "attempted": null,
-          "needed": null,
-          "prob_pct": null
-        }
-      }
-    ],
+    "updated_at": "2026-12-14 20:45 PT",
+    "bets": [],
     "settled_pending": [
       {
         "id": 134,
@@ -3409,7 +3333,7 @@
   },
   "scout": {
     "available": true,
-    "updated_at": "2026-12-14 20:44 PT",
+    "updated_at": "2026-12-14 20:45 PT",
     "source": "SCOUT watch, updated 2026-12-14 10:20 PT",
     "artists": [
       {
@@ -3451,7 +3375,7 @@
   },
   "city": {
     "available": true,
-    "updated_at": "2026-12-14 20:44 PT",
+    "updated_at": "2026-12-14 20:45 PT",
     "score": 2772,
     "stage": "Megalopolis",
     "unlocked": [
@@ -3513,7 +3437,7 @@
   },
   "tasks": {
     "available": true,
-    "updated_at": "2026-12-14 20:44 PT",
+    "updated_at": "2026-12-14 20:45 PT",
     "source": "MEMORY.md commitments, Dec 6, 2026",
     "open_decisions": [
       {
@@ -3586,7 +3510,7 @@
   },
   "paycheck": {
     "available": true,
-    "updated_at": "2026-12-14 20:44 PT",
+    "updated_at": "2026-12-14 20:45 PT",
     "week_label": "Week of Dec 14 to Dec 20",
     "shifts": [
       {
