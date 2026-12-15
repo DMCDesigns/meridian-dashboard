@@ -1,12 +1,12 @@
 {
   "app": "MERIDIAN standalone",
   "layout_version": "2026-12-14-decisions-done2",
-  "generated_at": "2026-12-14T18:44:39-08:00",
-  "generated_at_label": "2026-12-14 18:44 PT",
+  "generated_at": "2026-12-14T18:59:57-08:00",
+  "generated_at_label": "2026-12-14 18:59 PT",
   "timezone": "America/Los_Angeles",
   "today": {
     "available": true,
-    "updated_at": "2026-12-14 18:44 PT",
+    "updated_at": "2026-12-14 18:59 PT",
     "date_label": "Monday, December 14, 2026",
     "weekday": "Monday",
     "classes": "Philosophy 9:30 to 10:50 AM, English 12:45 to 2:05 PM, Communications 2:15 to 3:35 PM, Statistics 5:15 to 7:20 PM. Out the door 8:00 AM.",
@@ -16,11 +16,11 @@
   },
   "weather": {
     "available": true,
-    "updated_at": "2026-12-14 18:44 PT",
-    "temp_f": 62.3,
-    "feels_like_f": 58.7,
-    "humidity_pct": 52,
-    "wind_mph": 5.0,
+    "updated_at": "2026-12-14 18:59 PT",
+    "temp_f": 61.8,
+    "feels_like_f": 58.2,
+    "humidity_pct": 54,
+    "wind_mph": 5.5,
     "code": 0,
     "days": [
       {
@@ -49,7 +49,7 @@
   },
   "olympus": {
     "available": true,
-    "updated_at": "2026-12-14 18:44 PT",
+    "updated_at": "2026-12-14 18:59 PT",
     "price": 29360.53,
     "previous": 29360.53,
     "change_pct": 0.0,
@@ -132,7 +132,7 @@
   },
   "money": {
     "available": true,
-    "updated_at": "2026-12-14 18:44 PT",
+    "updated_at": "2026-12-14 18:59 PT",
     "checking": 131.69,
     "savings": 280.0,
     "credit_card_owed": 190.62,
@@ -305,7 +305,7 @@
   },
   "school": {
     "available": true,
-    "updated_at": "2026-12-14 18:44 PT",
+    "updated_at": "2026-12-14 18:59 PT",
     "deadlines": [
       {
         "course": "STAT C1000",
@@ -393,7 +393,7 @@
   },
   "gym": {
     "available": true,
-    "updated_at": "2026-12-14 18:44 PT",
+    "updated_at": "2026-12-14 18:59 PT",
     "plan": "Christmas transformation, Dec 7 to Dec 25, 2026",
     "reveal": "2026-12-25",
     "sessions_total": 13,
@@ -768,7 +768,7 @@
   },
   "monkey": {
     "available": true,
-    "updated_at": "2026-12-14 18:44 PT",
+    "updated_at": "2026-12-14 18:59 PT",
     "name": "Pablo",
     "health": 80,
     "state": "thriving",
@@ -852,7 +852,7 @@
   },
   "meals": {
     "available": true,
-    "updated_at": "2026-12-14 18:44 PT",
+    "updated_at": "2026-12-14 18:59 PT",
     "plan_range": "Dec 5 to Dec 21, 2026",
     "today": null,
     "next_days": [],
@@ -875,7 +875,7 @@
   },
   "picks": {
     "available": true,
-    "updated_at": "2026-12-14 18:44 PT",
+    "updated_at": "2026-12-14 18:59 PT",
     "model_status": "No piece of the model suite has a proven edge vs real book lines. Do not bet real money on it. Closest lead: NFL targets under-only, 58.1 to 58.6% win, needs about 500 flagged unders (at about 251).",
     "today_model_picks": [],
     "today_model_note": "Dec 11: no model picks issued. New model versions are paused until the book-line collection has 4 to 6 weeks of data.",
@@ -906,7 +906,7 @@
   },
   "feed": {
     "available": true,
-    "updated_at": "2026-12-14 18:44 PT",
+    "updated_at": "2026-12-14 18:59 PT",
     "items": [
       {
         "day": "Mon Dec 14",
@@ -962,7 +962,7 @@
   },
   "sports": {
     "available": true,
-    "updated_at": "2026-12-14 18:44 PT",
+    "updated_at": "2026-12-14 18:59 PT",
     "leagues": {
       "nfl": {
         "available": true,
@@ -971,8 +971,8 @@
             "id": "401873123",
             "name": "Pittsburgh Steelers at Jacksonville Jaguars",
             "date": "2026-12-15T01:15Z",
-            "status": "Halftime",
-            "detail": "Halftime",
+            "status": "In Progress",
+            "detail": "14:54 - 3rd Quarter",
             "teams": [
               {
                 "name": "Jacksonville Jaguars",
@@ -2594,20 +2594,20 @@
             "id": "401910107",
             "name": "Washington Wizards at Boston Celtics",
             "date": "2026-12-15T00:30Z",
-            "status": "In Progress",
-            "detail": "5:59 - 4th Quarter",
+            "status": "Final",
+            "detail": "Final",
             "teams": [
               {
                 "name": "Boston Celtics",
                 "short": "Celtics",
-                "score": "119",
+                "score": "134",
                 "home": true,
-                "winner": false
+                "winner": true
               },
               {
                 "name": "Washington Wizards",
                 "short": "Wizards",
-                "score": "91",
+                "score": "103",
                 "home": false,
                 "winner": false
               }
@@ -2618,19 +2618,19 @@
             "name": "Miami Heat at Chicago Bulls",
             "date": "2026-12-15T01:00Z",
             "status": "In Progress",
-            "detail": "6:36 - 3rd Quarter",
+            "detail": "0.0 - 3rd Quarter",
             "teams": [
               {
                 "name": "Chicago Bulls",
                 "short": "Bulls",
-                "score": "69",
+                "score": "90",
                 "home": true,
                 "winner": false
               },
               {
                 "name": "Miami Heat",
                 "short": "Heat",
-                "score": "87",
+                "score": "102",
                 "home": false,
                 "winner": false
               }
@@ -2641,19 +2641,19 @@
             "name": "Milwaukee Bucks at Dallas Mavericks",
             "date": "2026-12-15T01:00Z",
             "status": "In Progress",
-            "detail": "52.0 - 3rd Quarter",
+            "detail": "7:41 - 4th Quarter",
             "teams": [
               {
                 "name": "Dallas Mavericks",
                 "short": "Mavericks",
-                "score": "85",
+                "score": "97",
                 "home": true,
                 "winner": false
               },
               {
                 "name": "Milwaukee Bucks",
                 "short": "Bucks",
-                "score": "71",
+                "score": "78",
                 "home": false,
                 "winner": false
               }
@@ -2664,19 +2664,19 @@
             "name": "Golden State Warriors at Memphis Grizzlies",
             "date": "2026-12-15T01:00Z",
             "status": "In Progress",
-            "detail": "4:36 - 3rd Quarter",
+            "detail": "54.1 - 3rd Quarter",
             "teams": [
               {
                 "name": "Memphis Grizzlies",
                 "short": "Grizzlies",
-                "score": "90",
+                "score": "99",
                 "home": true,
                 "winner": false
               },
               {
                 "name": "Golden State Warriors",
                 "short": "Warriors",
-                "score": "85",
+                "score": "94",
                 "home": false,
                 "winner": false
               }
@@ -2686,8 +2686,8 @@
             "id": "401910111",
             "name": "New York Knicks at Houston Rockets",
             "date": "2026-12-15T01:30Z",
-            "status": "In Progress",
-            "detail": "26.1 - 2nd Quarter",
+            "status": "Halftime",
+            "detail": "Halftime",
             "teams": [
               {
                 "name": "Houston Rockets",
@@ -2710,19 +2710,19 @@
             "name": "Atlanta Hawks at Phoenix Suns",
             "date": "2026-12-15T02:00Z",
             "status": "In Progress",
-            "detail": "10:34 - 2nd Quarter",
+            "detail": "3:39 - 2nd Quarter",
             "teams": [
               {
                 "name": "Phoenix Suns",
                 "short": "Suns",
-                "score": "30",
+                "score": "55",
                 "home": true,
                 "winner": false
               },
               {
                 "name": "Atlanta Hawks",
                 "short": "Hawks",
-                "score": "36",
+                "score": "48",
                 "home": false,
                 "winner": false
               }
@@ -2732,20 +2732,20 @@
             "id": "401910113",
             "name": "Minnesota Timberwolves at Utah Jazz",
             "date": "2026-12-15T02:00Z",
-            "status": "End of Period",
-            "detail": "End of 1st Quarter",
+            "status": "In Progress",
+            "detail": "3:34 - 2nd Quarter",
             "teams": [
               {
                 "name": "Utah Jazz",
                 "short": "Jazz",
-                "score": "23",
+                "score": "38",
                 "home": true,
                 "winner": false
               },
               {
                 "name": "Minnesota Timberwolves",
                 "short": "Timberwolves",
-                "score": "35",
+                "score": "57",
                 "home": false,
                 "winner": false
               }
@@ -2807,15 +2807,15 @@
             "id": "401892927",
             "name": "Florida Panthers at Philadelphia Flyers",
             "date": "2026-12-15T00:00Z",
-            "status": "In Progress",
-            "detail": "1:52 - OT",
+            "status": "Final",
+            "detail": "Final/SO",
             "teams": [
               {
                 "name": "Philadelphia Flyers",
                 "short": "Flyers",
-                "score": "3",
+                "score": "4",
                 "home": true,
-                "winner": false
+                "winner": true
               },
               {
                 "name": "Florida Panthers",
@@ -2831,7 +2831,7 @@
             "name": "Edmonton Oilers at Montreal Canadiens",
             "date": "2026-12-15T00:30Z",
             "status": "In Progress",
-            "detail": "15:39 - 3rd Period",
+            "detail": "7:26 - 3rd Period",
             "teams": [
               {
                 "name": "Montreal Canadiens",
@@ -2853,8 +2853,8 @@
             "id": "401892929",
             "name": "Utah Mammoth at Colorado Avalanche",
             "date": "2026-12-15T02:00Z",
-            "status": "End of Period",
-            "detail": "End of 1st Period",
+            "status": "In Progress",
+            "detail": "20:00 - 2nd Period",
             "teams": [
               {
                 "name": "Colorado Avalanche",
@@ -3302,7 +3302,7 @@
   },
   "bets": {
     "available": true,
-    "updated_at": "2026-12-14 18:44 PT",
+    "updated_at": "2026-12-14 18:59 PT",
     "bets": [
       {
         "id": 168,
@@ -3402,7 +3402,7 @@
   },
   "scout": {
     "available": true,
-    "updated_at": "2026-12-14 18:44 PT",
+    "updated_at": "2026-12-14 18:59 PT",
     "source": "SCOUT watch, updated 2026-12-14 10:20 PT",
     "artists": [
       {
@@ -3444,7 +3444,7 @@
   },
   "city": {
     "available": true,
-    "updated_at": "2026-12-14 18:44 PT",
+    "updated_at": "2026-12-14 18:59 PT",
     "score": 2772,
     "stage": "Megalopolis",
     "unlocked": [
@@ -3506,7 +3506,7 @@
   },
   "tasks": {
     "available": true,
-    "updated_at": "2026-12-14 18:44 PT",
+    "updated_at": "2026-12-14 18:59 PT",
     "source": "MEMORY.md commitments, Dec 6, 2026",
     "open_decisions": [
       {
@@ -3579,7 +3579,7 @@
   },
   "paycheck": {
     "available": true,
-    "updated_at": "2026-12-14 18:44 PT",
+    "updated_at": "2026-12-14 18:59 PT",
     "week_label": "Week of Dec 14 to Dec 20",
     "shifts": [
       {
