@@ -1,12 +1,12 @@
 {
   "app": "MERIDIAN standalone",
   "layout_version": "2026-12-15-pizza-protein",
-  "generated_at": "2026-12-15T20:44:48-08:00",
-  "generated_at_label": "2026-12-15 20:44 PT",
+  "generated_at": "2026-12-15T21:02:21-08:00",
+  "generated_at_label": "2026-12-15 21:02 PT",
   "timezone": "America/Los_Angeles",
   "today": {
     "available": true,
-    "updated_at": "2026-12-15 20:44 PT",
+    "updated_at": "2026-12-15 21:02 PT",
     "date_label": "Tuesday, December 15, 2026",
     "weekday": "Tuesday",
     "classes": "Film 8:30 AM to 12:35 PM. Out the door 7:00 AM.",
@@ -16,19 +16,19 @@
   },
   "weather": {
     "available": true,
-    "updated_at": "2026-12-15 20:44 PT",
-    "temp_f": 58.9,
-    "feels_like_f": 52.9,
-    "humidity_pct": 39,
-    "wind_mph": 6.1,
-    "code": 1,
+    "updated_at": "2026-12-15 21:02 PT",
+    "temp_f": 57.8,
+    "feels_like_f": 51.9,
+    "humidity_pct": 42,
+    "wind_mph": 6.0,
+    "code": 0,
     "days": [
       {
         "date": "2026-12-15",
         "high": 75.7,
         "low": 48.2,
         "precip_pct": 0,
-        "code": 1
+        "code": 0
       },
       {
         "date": "2026-12-16",
@@ -49,7 +49,7 @@
   },
   "olympus": {
     "available": true,
-    "updated_at": "2026-12-15 20:44 PT",
+    "updated_at": "2026-12-15 21:02 PT",
     "price": 29360.53,
     "previous": 29360.53,
     "change_pct": 0.0,
@@ -132,7 +132,7 @@
   },
   "money": {
     "available": true,
-    "updated_at": "2026-12-15 20:44 PT",
+    "updated_at": "2026-12-15 21:02 PT",
     "checking": 131.69,
     "savings": 280.0,
     "credit_card_owed": 190.62,
@@ -305,7 +305,7 @@
   },
   "school": {
     "available": true,
-    "updated_at": "2026-12-15 20:44 PT",
+    "updated_at": "2026-12-15 21:02 PT",
     "deadlines": [
       {
         "course": "FILM 1",
@@ -384,7 +384,7 @@
   },
   "gym": {
     "available": true,
-    "updated_at": "2026-12-15 20:44 PT",
+    "updated_at": "2026-12-15 21:02 PT",
     "plan": "Christmas transformation, Dec 7 to Dec 25, 2026",
     "reveal": "2026-12-25",
     "sessions_total": 13,
@@ -698,7 +698,7 @@
   },
   "monkey": {
     "available": true,
-    "updated_at": "2026-12-15 20:44 PT",
+    "updated_at": "2026-12-15 21:02 PT",
     "name": "Pablo",
     "health": 79,
     "state": "content",
@@ -782,7 +782,7 @@
   },
   "meals": {
     "available": true,
-    "updated_at": "2026-12-15 20:44 PT",
+    "updated_at": "2026-12-15 21:02 PT",
     "plan_range": "Dec 5 to Dec 21, 2026",
     "today": null,
     "next_days": [],
@@ -805,7 +805,7 @@
   },
   "picks": {
     "available": true,
-    "updated_at": "2026-12-15 20:44 PT",
+    "updated_at": "2026-12-15 21:02 PT",
     "model_status": "No piece of the model suite has a proven edge vs real book lines. Do not bet real money on it. Closest lead: NFL targets under-only, 58.1 to 58.6% win, needs about 500 flagged unders (at about 251).",
     "today_model_picks": [],
     "today_model_note": "Dec 11: no model picks issued. New model versions are paused until the book-line collection has 4 to 6 weeks of data.",
@@ -836,7 +836,7 @@
   },
   "feed": {
     "available": true,
-    "updated_at": "2026-12-15 20:44 PT",
+    "updated_at": "2026-12-15 21:02 PT",
     "items": [
       {
         "category": "Fantasy football",
@@ -885,7 +885,7 @@
   },
   "sports": {
     "available": true,
-    "updated_at": "2026-12-15 20:44 PT",
+    "updated_at": "2026-12-15 21:02 PT",
     "leagues": {
       "nfl": {
         "available": true,
@@ -1246,12 +1246,12 @@
             "name": "Buffalo Bulls at North Texas Mean Green",
             "date": "2026-12-16T02:00Z",
             "status": "In Progress",
-            "detail": "0:17 - 3rd Quarter",
+            "detail": "9:11 - 4th Quarter",
             "teams": [
               {
                 "name": "North Texas Mean Green",
                 "short": "North Texas",
-                "score": "28",
+                "score": "34",
                 "home": true,
                 "winner": false
               },
@@ -2471,20 +2471,20 @@
             "id": "401910116",
             "name": "Denver Nuggets at Portland Trail Blazers",
             "date": "2026-12-16T04:00Z",
-            "status": "End of Period",
-            "detail": "End of 1st Quarter",
+            "status": "In Progress",
+            "detail": "3:24 - 2nd Quarter",
             "teams": [
               {
                 "name": "Portland Trail Blazers",
                 "short": "Trail Blazers",
-                "score": "26",
+                "score": "40",
                 "home": true,
                 "winner": false
               },
               {
                 "name": "Denver Nuggets",
                 "short": "Nuggets",
-                "score": "24",
+                "score": "48",
                 "home": false,
                 "winner": false
               }
@@ -2707,8 +2707,8 @@
             "id": "401892940",
             "name": "New York Islanders at Utah Mammoth",
             "date": "2026-12-16T02:00Z",
-            "status": "In Progress",
-            "detail": "3:30 - OT",
+            "status": "Final",
+            "detail": "Final/OT",
             "teams": [
               {
                 "name": "Utah Mammoth",
@@ -2720,9 +2720,9 @@
               {
                 "name": "New York Islanders",
                 "short": "Islanders",
-                "score": "2",
+                "score": "3",
                 "home": false,
-                "winner": false
+                "winner": true
               }
             ]
           },
@@ -2731,7 +2731,7 @@
             "name": "Washington Capitals at Dallas Stars",
             "date": "2026-12-16T02:30Z",
             "status": "In Progress",
-            "detail": "19:14 - 3rd Period",
+            "detail": "10:15 - 3rd Period",
             "teams": [
               {
                 "name": "Dallas Stars",
@@ -2743,7 +2743,7 @@
               {
                 "name": "Washington Capitals",
                 "short": "Capitals",
-                "score": "2",
+                "score": "3",
                 "home": false,
                 "winner": false
               }
@@ -3156,7 +3156,7 @@
   },
   "bets": {
     "available": true,
-    "updated_at": "2026-12-15 20:44 PT",
+    "updated_at": "2026-12-15 21:02 PT",
     "bets": [],
     "settled_pending": [
       {
@@ -3180,7 +3180,7 @@
   },
   "scout": {
     "available": true,
-    "updated_at": "2026-12-15 20:44 PT",
+    "updated_at": "2026-12-15 21:02 PT",
     "source": "SCOUT watch, updated 2026-12-14 10:20 PT",
     "artists": [
       {
@@ -3222,7 +3222,7 @@
   },
   "city": {
     "available": true,
-    "updated_at": "2026-12-15 20:44 PT",
+    "updated_at": "2026-12-15 21:02 PT",
     "score": 2772,
     "stage": "Megalopolis",
     "unlocked": [
@@ -3284,7 +3284,7 @@
   },
   "tasks": {
     "available": true,
-    "updated_at": "2026-12-15 20:44 PT",
+    "updated_at": "2026-12-15 21:02 PT",
     "source": "MEMORY.md commitments, Dec 6, 2026",
     "open_decisions": [
       {
@@ -3357,7 +3357,7 @@
   },
   "paycheck": {
     "available": true,
-    "updated_at": "2026-12-15 20:44 PT",
+    "updated_at": "2026-12-15 21:02 PT",
     "week_label": "Week of Dec 14 to Dec 20",
     "shifts": [
       {
@@ -3365,7 +3365,7 @@
         "label": "Tue 2:30 PM to 10:00 PM",
         "hours": 7.0,
         "lunch_deducted": 0.5,
-        "earned_hours": 6.25,
+        "earned_hours": 6.54,
         "status": "on shift now"
       },
       {
@@ -3393,7 +3393,7 @@
         "status": "upcoming"
       }
     ],
-    "hours_done": 6.25,
+    "hours_done": 6.54,
     "hours_scheduled": 26.0,
     "source": "Apple Calendar Sweetgreen shifts via iPhone sync, automatic"
   },
