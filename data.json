@@ -1,12 +1,12 @@
 {
   "app": "MERIDIAN standalone",
   "layout_version": "2026-12-15-pizza-protein",
-  "generated_at": "2026-12-16T16:15:04-08:00",
-  "generated_at_label": "2026-12-16 16:15 PT",
+  "generated_at": "2026-12-16T16:29:59-08:00",
+  "generated_at_label": "2026-12-16 16:29 PT",
   "timezone": "America/Los_Angeles",
   "today": {
     "available": true,
-    "updated_at": "2026-12-16 16:15 PT",
+    "updated_at": "2026-12-16 16:29 PT",
     "date_label": "Wednesday, December 16, 2026",
     "weekday": "Wednesday",
     "classes": "Philosophy 9:30 to 10:50 AM, English 12:45 to 2:05 PM, Communications 2:15 to 3:35 PM, Statistics 5:15 to 7:20 PM. Out the door 8:00 AM.",
@@ -16,11 +16,11 @@
   },
   "weather": {
     "available": true,
-    "updated_at": "2026-12-16 16:15 PT",
-    "temp_f": 69.5,
-    "feels_like_f": 66.4,
-    "humidity_pct": 44,
-    "wind_mph": 5.1,
+    "updated_at": "2026-12-16 16:29 PT",
+    "temp_f": 67.8,
+    "feels_like_f": 64.9,
+    "humidity_pct": 46,
+    "wind_mph": 4.4,
     "code": 0,
     "days": [
       {
@@ -49,7 +49,7 @@
   },
   "olympus": {
     "available": true,
-    "updated_at": "2026-12-16 16:15 PT",
+    "updated_at": "2026-12-16 16:29 PT",
     "price": 29360.53,
     "previous": 29360.53,
     "change_pct": 0.0,
@@ -132,7 +132,7 @@
   },
   "money": {
     "available": true,
-    "updated_at": "2026-12-16 16:15 PT",
+    "updated_at": "2026-12-16 16:29 PT",
     "checking": 131.69,
     "savings": 280.0,
     "credit_card_owed": 190.62,
@@ -305,7 +305,7 @@
   },
   "school": {
     "available": true,
-    "updated_at": "2026-12-16 16:15 PT",
+    "updated_at": "2026-12-16 16:29 PT",
     "deadlines": [
       {
         "course": "ENGL C1001",
@@ -375,7 +375,7 @@
   },
   "gym": {
     "available": true,
-    "updated_at": "2026-12-16 16:15 PT",
+    "updated_at": "2026-12-16 16:29 PT",
     "plan": "Christmas transformation, Dec 7 to Dec 25, 2026",
     "reveal": "2026-12-25",
     "sessions_total": 13,
@@ -732,7 +732,7 @@
   },
   "monkey": {
     "available": true,
-    "updated_at": "2026-12-16 16:15 PT",
+    "updated_at": "2026-12-16 16:29 PT",
     "name": "Pablo",
     "health": 78,
     "state": "content",
@@ -816,7 +816,7 @@
   },
   "meals": {
     "available": true,
-    "updated_at": "2026-12-16 16:15 PT",
+    "updated_at": "2026-12-16 16:29 PT",
     "plan_range": "Dec 5 to Dec 21, 2026",
     "today": null,
     "next_days": [],
@@ -839,7 +839,7 @@
   },
   "picks": {
     "available": true,
-    "updated_at": "2026-12-16 16:15 PT",
+    "updated_at": "2026-12-16 16:29 PT",
     "model_status": "No piece of the model suite has a proven edge vs real book lines. Do not bet real money on it. Closest lead: NFL targets under-only, 58.1 to 58.6% win, needs about 500 flagged unders (at about 251).",
     "today_model_picks": [],
     "today_model_note": "Dec 11: no model picks issued. New model versions are paused until the book-line collection has 4 to 6 weeks of data.",
@@ -870,7 +870,7 @@
   },
   "feed": {
     "available": true,
-    "updated_at": "2026-12-16 16:15 PT",
+    "updated_at": "2026-12-16 16:29 PT",
     "items": [
       {
         "category": "Sports betting",
@@ -912,7 +912,7 @@
   },
   "sports": {
     "available": true,
-    "updated_at": "2026-12-16 16:15 PT",
+    "updated_at": "2026-12-16 16:29 PT",
     "leagues": {
       "nfl": {
         "available": true,
@@ -2523,19 +2523,19 @@
             "name": "Washington Wizards at Boston Celtics",
             "date": "2026-12-17T00:00Z",
             "status": "In Progress",
-            "detail": "10:38 - 1st Quarter",
+            "detail": "4:06 - 1st Quarter",
             "teams": [
               {
                 "name": "Boston Celtics",
                 "short": "Celtics",
-                "score": "4",
+                "score": "25",
                 "home": true,
                 "winner": false
               },
               {
                 "name": "Washington Wizards",
                 "short": "Wizards",
-                "score": "2",
+                "score": "19",
                 "home": false,
                 "winner": false
               }
@@ -2546,19 +2546,19 @@
             "name": "LA Clippers at Charlotte Hornets",
             "date": "2026-12-17T00:00Z",
             "status": "In Progress",
-            "detail": "8:28 - 1st Quarter",
+            "detail": "2:59 - 1st Quarter",
             "teams": [
               {
                 "name": "Charlotte Hornets",
                 "short": "Hornets",
-                "score": "8",
+                "score": "24",
                 "home": true,
                 "winner": false
               },
               {
                 "name": "LA Clippers",
                 "short": "Clippers",
-                "score": "12",
+                "score": "23",
                 "home": false,
                 "winner": false
               }
@@ -2569,19 +2569,19 @@
             "name": "Phoenix Suns at Detroit Pistons",
             "date": "2026-12-17T00:00Z",
             "status": "In Progress",
-            "detail": "9:23 - 1st Quarter",
+            "detail": "4:30 - 1st Quarter",
             "teams": [
               {
                 "name": "Detroit Pistons",
                 "short": "Pistons",
-                "score": "8",
+                "score": "16",
                 "home": true,
                 "winner": false
               },
               {
                 "name": "Phoenix Suns",
                 "short": "Suns",
-                "score": "3",
+                "score": "12",
                 "home": false,
                 "winner": false
               }
@@ -2592,19 +2592,19 @@
             "name": "Golden State Warriors at Indiana Pacers",
             "date": "2026-12-17T00:00Z",
             "status": "In Progress",
-            "detail": "9:29 - 1st Quarter",
+            "detail": "2:34 - 1st Quarter",
             "teams": [
               {
                 "name": "Indiana Pacers",
                 "short": "Pacers",
-                "score": "5",
+                "score": "24",
                 "home": true,
                 "winner": false
               },
               {
                 "name": "Golden State Warriors",
                 "short": "Warriors",
-                "score": "5",
+                "score": "19",
                 "home": false,
                 "winner": false
               }
@@ -2615,19 +2615,19 @@
             "name": "Cleveland Cavaliers at Orlando Magic",
             "date": "2026-12-17T00:00Z",
             "status": "In Progress",
-            "detail": "9:21 - 1st Quarter",
+            "detail": "4:16 - 1st Quarter",
             "teams": [
               {
                 "name": "Orlando Magic",
                 "short": "Magic",
-                "score": "0",
+                "score": "9",
                 "home": true,
                 "winner": false
               },
               {
                 "name": "Cleveland Cavaliers",
                 "short": "Cavaliers",
-                "score": "2",
+                "score": "23",
                 "home": false,
                 "winner": false
               }
@@ -3322,7 +3322,7 @@
   },
   "bets": {
     "available": true,
-    "updated_at": "2026-12-16 16:15 PT",
+    "updated_at": "2026-12-16 16:29 PT",
     "bets": [],
     "settled_pending": [
       {
@@ -3346,7 +3346,7 @@
   },
   "scout": {
     "available": true,
-    "updated_at": "2026-12-16 16:15 PT",
+    "updated_at": "2026-12-16 16:29 PT",
     "source": "SCOUT watch, updated 2026-12-14 10:20 PT",
     "artists": [
       {
@@ -3388,7 +3388,7 @@
   },
   "city": {
     "available": true,
-    "updated_at": "2026-12-16 16:15 PT",
+    "updated_at": "2026-12-16 16:29 PT",
     "score": 2772,
     "stage": "Megalopolis",
     "unlocked": [
@@ -3450,7 +3450,7 @@
   },
   "tasks": {
     "available": true,
-    "updated_at": "2026-12-16 16:15 PT",
+    "updated_at": "2026-12-16 16:29 PT",
     "source": "MEMORY.md commitments, Dec 6, 2026",
     "open_decisions": [
       {
@@ -3523,7 +3523,7 @@
   },
   "paycheck": {
     "available": true,
-    "updated_at": "2026-12-16 16:15 PT",
+    "updated_at": "2026-12-16 16:29 PT",
     "week_label": "Week of Dec 14 to Dec 20",
     "shifts": [
       {
