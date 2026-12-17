@@ -1,12 +1,12 @@
 {
   "app": "MERIDIAN standalone",
   "layout_version": "2026-12-15-pizza-protein",
-  "generated_at": "2026-12-17T13:30:04-08:00",
-  "generated_at_label": "2026-12-17 13:30 PT",
+  "generated_at": "2026-12-17T13:45:49-08:00",
+  "generated_at_label": "2026-12-17 13:45 PT",
   "timezone": "America/Los_Angeles",
   "today": {
     "available": true,
-    "updated_at": "2026-12-17 13:30 PT",
+    "updated_at": "2026-12-17 13:45 PT",
     "date_label": "Thursday, December 17, 2026",
     "weekday": "Thursday",
     "classes": "No classes. Work day, usual pattern.",
@@ -45,11 +45,11 @@
         "code": 0
       }
     ],
-    "source": "Open-Meteo, live fetch"
+    "source": "Open-Meteo, live fetch (live fetch failed, showing last good value)"
   },
   "olympus": {
     "available": true,
-    "updated_at": "2026-12-17 13:30 PT",
+    "updated_at": "2026-12-17 13:45 PT",
     "price": 29360.53,
     "previous": 29360.53,
     "change_pct": 0.0,
@@ -132,7 +132,7 @@
   },
   "money": {
     "available": true,
-    "updated_at": "2026-12-17 13:30 PT",
+    "updated_at": "2026-12-17 13:45 PT",
     "checking": 131.69,
     "savings": 280.0,
     "credit_card_owed": 190.62,
@@ -151,148 +151,148 @@
     "history": [
       {
         "date": "2026-11-18",
-        "net": 322.52,
+        "net": 302.52,
         "change": -87.01
       },
       {
         "date": "2026-11-19",
-        "net": 889.32,
+        "net": 869.32,
         "change": 566.8
       },
       {
         "date": "2026-11-20",
-        "net": 778.3,
+        "net": 758.3,
         "change": -111.02
       },
       {
         "date": "2026-11-21",
-        "net": 778.3,
+        "net": 758.3,
         "change": 0.0
       },
       {
         "date": "2026-11-22",
-        "net": 773.3,
+        "net": 753.3,
         "change": -5.0
       },
       {
         "date": "2026-11-23",
-        "net": 1160.31,
+        "net": 1140.31,
         "change": 387.01
       },
       {
         "date": "2026-11-24",
-        "net": 1134.88,
+        "net": 1114.88,
         "change": -25.43
       },
       {
         "date": "2026-11-25",
-        "net": 1646.98,
+        "net": 1626.98,
         "change": 512.1
       },
       {
         "date": "2026-11-26",
-        "net": 1646.98,
+        "net": 1626.98,
         "change": 0.0
       },
       {
         "date": "2026-11-27",
-        "net": 1432.87,
+        "net": 1412.87,
         "change": -214.11
       },
       {
         "date": "2026-11-28",
-        "net": 1432.87,
+        "net": 1412.87,
         "change": 0.0
       },
       {
         "date": "2026-11-29",
-        "net": 1418.46,
+        "net": 1398.46,
         "change": -14.41
       },
       {
         "date": "2026-11-30",
-        "net": 1327.63,
+        "net": 1307.63,
         "change": -90.83
       },
       {
         "date": "2026-12-01",
-        "net": 1324.43,
+        "net": 1304.43,
         "change": -3.2
       },
       {
         "date": "2026-12-02",
-        "net": 161.48,
+        "net": 141.48,
         "change": -1162.95
       },
       {
         "date": "2026-12-03",
-        "net": 217.31,
+        "net": 197.31,
         "change": 55.83
       },
       {
         "date": "2026-12-04",
-        "net": 108.66,
+        "net": 88.66,
         "change": -108.65
       },
       {
         "date": "2026-12-05",
-        "net": 108.66,
+        "net": 88.66,
         "change": 0.0
       },
       {
         "date": "2026-12-06",
-        "net": 203.18,
+        "net": 183.18,
         "change": 94.52
       },
       {
         "date": "2026-12-07",
-        "net": 10.84,
+        "net": -9.16,
         "change": -192.34
       },
       {
         "date": "2026-12-08",
-        "net": -87.51,
+        "net": -107.51,
         "change": -98.35
       },
       {
         "date": "2026-12-09",
-        "net": -94.34,
+        "net": -114.34,
         "change": -6.83
       },
       {
         "date": "2026-12-10",
-        "net": 467.88,
+        "net": 447.88,
         "change": 562.22
       },
       {
         "date": "2026-12-11",
-        "net": 288.9,
+        "net": 268.9,
         "change": -178.98
       },
       {
         "date": "2026-12-12",
-        "net": 288.9,
+        "net": 268.9,
         "change": 0.0
       },
       {
         "date": "2026-12-13",
-        "net": 282.96,
+        "net": 262.96,
         "change": -5.94
       },
       {
         "date": "2026-12-14",
-        "net": 235.96,
+        "net": 215.96,
         "change": -47.0
       },
       {
         "date": "2026-12-15",
-        "net": 221.07,
+        "net": 201.07,
         "change": -14.89
       },
       {
         "date": "2026-12-16",
         "net": 221.07,
-        "change": 0.0
+        "change": 20.0
       },
       {
         "date": "2026-12-17",
@@ -305,7 +305,7 @@
   },
   "school": {
     "available": true,
-    "updated_at": "2026-12-17 13:30 PT",
+    "updated_at": "2026-12-17 13:45 PT",
     "deadlines": [
       {
         "course": "STAT C1000",
@@ -346,7 +346,7 @@
   },
   "gym": {
     "available": true,
-    "updated_at": "2026-12-17 13:30 PT",
+    "updated_at": "2026-12-17 13:45 PT",
     "plan": "Christmas transformation, Dec 7 to Dec 25, 2026",
     "reveal": "2026-12-25",
     "sessions_total": 13,
@@ -721,7 +721,7 @@
   },
   "monkey": {
     "available": true,
-    "updated_at": "2026-12-17 13:30 PT",
+    "updated_at": "2026-12-17 13:45 PT",
     "name": "Pablo",
     "health": 58,
     "state": "hungry",
@@ -805,7 +805,7 @@
   },
   "meals": {
     "available": true,
-    "updated_at": "2026-12-17 13:30 PT",
+    "updated_at": "2026-12-17 13:45 PT",
     "plan_range": "Dec 5 to Dec 21, 2026",
     "today": null,
     "next_days": [],
@@ -828,7 +828,7 @@
   },
   "picks": {
     "available": true,
-    "updated_at": "2026-12-17 13:30 PT",
+    "updated_at": "2026-12-17 13:45 PT",
     "model_status": "No piece of the model suite has a proven edge vs real book lines. Do not bet real money on it. Closest lead: NFL targets under-only, 58.1 to 58.6% win, needs about 500 flagged unders (at about 251).",
     "today_model_picks": [],
     "today_model_note": "Dec 11: no model picks issued. New model versions are paused until the book-line collection has 4 to 6 weeks of data.",
@@ -859,7 +859,7 @@
   },
   "feed": {
     "available": true,
-    "updated_at": "2026-12-17 13:30 PT",
+    "updated_at": "2026-12-17 13:45 PT",
     "items": [
       {
         "day": "Thu Dec 17",
@@ -901,7 +901,7 @@
   },
   "sports": {
     "available": true,
-    "updated_at": "2026-12-17 13:30 PT",
+    "updated_at": "2026-12-17 13:45 PT",
     "leagues": {
       "nfl": {
         "available": true,
@@ -3173,7 +3173,7 @@
   },
   "bets": {
     "available": true,
-    "updated_at": "2026-12-17 13:30 PT",
+    "updated_at": "2026-12-17 13:45 PT",
     "bets": [],
     "settled_pending": [
       {
@@ -3197,7 +3197,7 @@
   },
   "scout": {
     "available": true,
-    "updated_at": "2026-12-17 13:30 PT",
+    "updated_at": "2026-12-17 13:45 PT",
     "source": "SCOUT watch, updated 2026-12-14 10:20 PT",
     "artists": [
       {
@@ -3239,7 +3239,7 @@
   },
   "city": {
     "available": true,
-    "updated_at": "2026-12-17 13:30 PT",
+    "updated_at": "2026-12-17 13:45 PT",
     "score": 2772,
     "stage": "Megalopolis",
     "unlocked": [
@@ -3301,7 +3301,7 @@
   },
   "tasks": {
     "available": true,
-    "updated_at": "2026-12-17 13:30 PT",
+    "updated_at": "2026-12-17 13:45 PT",
     "source": "MEMORY.md commitments, Dec 6, 2026",
     "open_decisions": [
       {
@@ -3374,7 +3374,7 @@
   },
   "paycheck": {
     "available": true,
-    "updated_at": "2026-12-17 13:30 PT",
+    "updated_at": "2026-12-17 13:45 PT",
     "week_label": "Week of Dec 14 to Dec 20",
     "shifts": [
       {
@@ -3390,7 +3390,7 @@
         "label": "Thu 8:00 AM to 2:30 PM",
         "hours": 6.0,
         "lunch_deducted": 0.5,
-        "earned_hours": 5.5,
+        "earned_hours": 5.76,
         "status": "on shift now"
       },
       {
@@ -3410,7 +3410,7 @@
         "status": "upcoming"
       }
     ],
-    "hours_done": 12.5,
+    "hours_done": 12.76,
     "hours_scheduled": 26.0,
     "source": "Apple Calendar Sweetgreen shifts via iPhone sync, automatic"
   },
