@@ -1,12 +1,12 @@
 {
   "app": "MERIDIAN standalone",
   "layout_version": "2026-12-15-pizza-protein",
-  "generated_at": "2026-12-17T04:32:27-08:00",
-  "generated_at_label": "2026-12-17 04:32 PT",
+  "generated_at": "2026-12-17T04:48:33-08:00",
+  "generated_at_label": "2026-12-17 04:48 PT",
   "timezone": "America/Los_Angeles",
   "today": {
     "available": true,
-    "updated_at": "2026-12-17 04:32 PT",
+    "updated_at": "2026-12-17 04:48 PT",
     "date_label": "Thursday, December 17, 2026",
     "weekday": "Thursday",
     "classes": "No classes. Work day, usual pattern.",
@@ -45,11 +45,11 @@
         "code": 0
       }
     ],
-    "source": "Open-Meteo, live fetch (live fetch failed, showing last good value) (live fetch failed, showing last good value) (live fetch failed, showing last good value) (live fetch failed, showing last good value) (live fetch failed, showing last good value) (live fetch failed, showing last good value)"
+    "source": "Open-Meteo, live fetch (live fetch failed, showing last good value) (live fetch failed, showing last good value) (live fetch failed, showing last good value) (live fetch failed, showing last good value) (live fetch failed, showing last good value) (live fetch failed, showing last good value) (live fetch failed, showing last good value)"
   },
   "olympus": {
     "available": true,
-    "updated_at": "2026-12-17 04:32 PT",
+    "updated_at": "2026-12-17 04:48 PT",
     "price": 29360.53,
     "previous": 29360.53,
     "change_pct": 0.0,
@@ -132,7 +132,7 @@
   },
   "money": {
     "available": true,
-    "updated_at": "2026-12-17 04:32 PT",
+    "updated_at": "2026-12-17 04:48 PT",
     "checking": 131.69,
     "savings": 280.0,
     "credit_card_owed": 190.62,
@@ -305,7 +305,7 @@
   },
   "school": {
     "available": true,
-    "updated_at": "2026-12-17 04:32 PT",
+    "updated_at": "2026-12-17 04:48 PT",
     "deadlines": [
       {
         "course": "ENGL C1001",
@@ -354,7 +354,7 @@
   },
   "gym": {
     "available": true,
-    "updated_at": "2026-12-17 04:32 PT",
+    "updated_at": "2026-12-17 04:48 PT",
     "plan": "Christmas transformation, Dec 7 to Dec 25, 2026",
     "reveal": "2026-12-25",
     "sessions_total": 13,
@@ -729,7 +729,7 @@
   },
   "monkey": {
     "available": true,
-    "updated_at": "2026-12-17 04:32 PT",
+    "updated_at": "2026-12-17 04:48 PT",
     "name": "Pablo",
     "health": 53,
     "state": "hungry",
@@ -813,7 +813,7 @@
   },
   "meals": {
     "available": true,
-    "updated_at": "2026-12-17 04:32 PT",
+    "updated_at": "2026-12-17 04:48 PT",
     "plan_range": "Dec 5 to Dec 21, 2026",
     "today": null,
     "next_days": [],
@@ -836,7 +836,7 @@
   },
   "picks": {
     "available": true,
-    "updated_at": "2026-12-17 04:32 PT",
+    "updated_at": "2026-12-17 04:48 PT",
     "model_status": "No piece of the model suite has a proven edge vs real book lines. Do not bet real money on it. Closest lead: NFL targets under-only, 58.1 to 58.6% win, needs about 500 flagged unders (at about 251).",
     "today_model_picks": [],
     "today_model_note": "Dec 11: no model picks issued. New model versions are paused until the book-line collection has 4 to 6 weeks of data.",
@@ -867,7 +867,7 @@
   },
   "feed": {
     "available": true,
-    "updated_at": "2026-12-17 04:32 PT",
+    "updated_at": "2026-12-17 04:48 PT",
     "items": [
       {
         "day": "Thu Dec 17",
@@ -909,7 +909,7 @@
   },
   "sports": {
     "available": true,
-    "updated_at": "2026-12-17 04:32 PT",
+    "updated_at": "2026-12-17 04:48 PT",
     "leagues": {
       "nfl": {
         "available": true,
@@ -3319,7 +3319,7 @@
   },
   "bets": {
     "available": true,
-    "updated_at": "2026-12-17 04:32 PT",
+    "updated_at": "2026-12-17 04:48 PT",
     "bets": [],
     "settled_pending": [
       {
@@ -3343,7 +3343,7 @@
   },
   "scout": {
     "available": true,
-    "updated_at": "2026-12-17 04:32 PT",
+    "updated_at": "2026-12-17 04:48 PT",
     "source": "SCOUT watch, updated 2026-12-14 10:20 PT",
     "artists": [
       {
@@ -3385,7 +3385,7 @@
   },
   "city": {
     "available": true,
-    "updated_at": "2026-12-17 04:32 PT",
+    "updated_at": "2026-12-17 04:48 PT",
     "score": 2772,
     "stage": "Megalopolis",
     "unlocked": [
@@ -3447,7 +3447,7 @@
   },
   "tasks": {
     "available": true,
-    "updated_at": "2026-12-17 04:32 PT",
+    "updated_at": "2026-12-17 04:48 PT",
     "source": "MEMORY.md commitments, Dec 6, 2026",
     "open_decisions": [
       {
@@ -3520,7 +3520,7 @@
   },
   "paycheck": {
     "available": true,
-    "updated_at": "2026-12-17 04:32 PT",
+    "updated_at": "2026-12-17 04:48 PT",
     "week_label": "Week of Dec 14 to Dec 20",
     "shifts": [
       {
