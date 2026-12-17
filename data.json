@@ -1,12 +1,12 @@
 {
   "app": "MERIDIAN standalone",
   "layout_version": "2026-12-15-pizza-protein",
-  "generated_at": "2026-12-16T19:45:04-08:00",
-  "generated_at_label": "2026-12-16 19:45 PT",
+  "generated_at": "2026-12-16T20:00:09-08:00",
+  "generated_at_label": "2026-12-16 20:00 PT",
   "timezone": "America/Los_Angeles",
   "today": {
     "available": true,
-    "updated_at": "2026-12-16 19:45 PT",
+    "updated_at": "2026-12-16 20:00 PT",
     "date_label": "Wednesday, December 16, 2026",
     "weekday": "Wednesday",
     "classes": "Philosophy 9:30 to 10:50 AM, English 12:45 to 2:05 PM, Communications 2:15 to 3:35 PM, Statistics 5:15 to 7:20 PM. Out the door 8:00 AM.",
@@ -16,11 +16,11 @@
   },
   "weather": {
     "available": true,
-    "updated_at": "2026-12-16 19:45 PT",
-    "temp_f": 59.6,
-    "feels_like_f": 58.9,
-    "humidity_pct": 76,
-    "wind_mph": 3.1,
+    "updated_at": "2026-12-16 20:00 PT",
+    "temp_f": 59.4,
+    "feels_like_f": 57.9,
+    "humidity_pct": 67,
+    "wind_mph": 2.6,
     "code": 0,
     "days": [
       {
@@ -49,7 +49,7 @@
   },
   "olympus": {
     "available": true,
-    "updated_at": "2026-12-16 19:45 PT",
+    "updated_at": "2026-12-16 20:00 PT",
     "price": 29360.53,
     "previous": 29360.53,
     "change_pct": 0.0,
@@ -132,7 +132,7 @@
   },
   "money": {
     "available": true,
-    "updated_at": "2026-12-16 19:45 PT",
+    "updated_at": "2026-12-16 20:00 PT",
     "checking": 131.69,
     "savings": 280.0,
     "credit_card_owed": 190.62,
@@ -305,7 +305,7 @@
   },
   "school": {
     "available": true,
-    "updated_at": "2026-12-16 19:45 PT",
+    "updated_at": "2026-12-16 20:00 PT",
     "deadlines": [
       {
         "course": "ENGL C1001",
@@ -376,7 +376,7 @@
   },
   "gym": {
     "available": true,
-    "updated_at": "2026-12-16 19:45 PT",
+    "updated_at": "2026-12-16 20:00 PT",
     "plan": "Christmas transformation, Dec 7 to Dec 25, 2026",
     "reveal": "2026-12-25",
     "sessions_total": 13,
@@ -733,7 +733,7 @@
   },
   "monkey": {
     "available": true,
-    "updated_at": "2026-12-16 19:45 PT",
+    "updated_at": "2026-12-16 20:00 PT",
     "name": "Pablo",
     "health": 78,
     "state": "content",
@@ -817,7 +817,7 @@
   },
   "meals": {
     "available": true,
-    "updated_at": "2026-12-16 19:45 PT",
+    "updated_at": "2026-12-16 20:00 PT",
     "plan_range": "Dec 5 to Dec 21, 2026",
     "today": null,
     "next_days": [],
@@ -840,7 +840,7 @@
   },
   "picks": {
     "available": true,
-    "updated_at": "2026-12-16 19:45 PT",
+    "updated_at": "2026-12-16 20:00 PT",
     "model_status": "No piece of the model suite has a proven edge vs real book lines. Do not bet real money on it. Closest lead: NFL targets under-only, 58.1 to 58.6% win, needs about 500 flagged unders (at about 251).",
     "today_model_picks": [],
     "today_model_note": "Dec 11: no model picks issued. New model versions are paused until the book-line collection has 4 to 6 weeks of data.",
@@ -871,49 +871,56 @@
   },
   "feed": {
     "available": true,
-    "updated_at": "2026-12-16 19:45 PT",
+    "updated_at": "2026-12-16 20:00 PT",
     "items": [
       {
-        "category": "Sports betting",
         "day": "Wed Dec 16",
-        "excerpt": "Dylan Garand will start for the Rangers after Joonas Korpisalo played Tuesday night in New Jersey. New York also skipped its morning skate, which is the tired-legs setup your unsubmitted Flyers leg wanted.",
+        "kicker": "Don't ease me in",
+        "category": "Fantasy football",
+        "title": "Parker Washington will fully participate in practice this week",
+        "excerpt": "Liam Coen said Washington is on track to play against the Texans on Sunday. You can keep Jaylen Waddle as the backup plan instead of moving him in now."
+      },
+      {
+        "day": "Wed Dec 16",
         "kicker": "Before puck drop",
-        "title": "Rangers turn to Garand on back-to-back at Flyers"
+        "category": "Sports betting",
+        "title": "Rangers turn to Garand on back-to-back at Flyers",
+        "excerpt": "Dylan Garand will start for the Rangers after Joonas Korpisalo played Tuesday night in New Jersey. New York also skipped its morning skate, which is the tired-legs setup your unsubmitted Flyers leg wanted."
       },
       {
-        "category": "Fantasy football",
         "day": "Wed Dec 16",
-        "excerpt": "Marks and Jawhar Jordan each played half of Houston's snaps in Week 14. That split caps Marks as a flex play, even with David Montgomery out for the season.",
         "kicker": "Flex check, Week 15",
-        "title": "Woody Marks is splitting Houston's backfield evenly"
-      },
-      {
-        "category": "Sports betting",
-        "day": "Wed Dec 16",
-        "excerpt": "Bones Hyland played 25 minutes off the bench in Monday's win over the Jazz. He takes on a more prominent role again if Shannon remains out.",
-        "kicker": "Hyland's minutes swing",
-        "title": "Terrence Shannon Jr. is questionable Wednesday against the Lakers"
-      },
-      {
         "category": "Fantasy football",
-        "day": "Tue Dec 15",
-        "excerpt": "James Palmer reported Tampa Bay is already preparing to be without Irving against the Saints. Sean Tucker would be the lead back if Irving misses, so keep the insurance add you already made ready to start.",
-        "kicker": "Your Tucker insurance",
-        "title": "Bucs preparing to be without Bucky Irving in Week 15"
+        "title": "Woody Marks is splitting Houston's backfield evenly",
+        "excerpt": "Marks and Jawhar Jordan each played half of Houston's snaps in Week 14. That split caps Marks as a flex play, even with David Montgomery out for the season."
       },
       {
+        "day": "Wed Dec 16",
+        "kicker": "Hyland's minutes swing",
         "category": "Sports betting",
+        "title": "Terrence Shannon Jr. is questionable Wednesday against the Lakers",
+        "excerpt": "Bones Hyland played 25 minutes off the bench in Monday's win over the Jazz. He takes on a more prominent role again if Shannon remains out."
+      },
+      {
         "day": "Tue Dec 15",
-        "excerpt": "The court on Monday, December 14, refused to hold its Nevada ruling while Kalshi seeks Supreme Court review. Sports betting lawyer Daniel Wallach said the denial could bolster California's pending case ahead of its December 18 hearing.",
+        "kicker": "Your Tucker insurance",
+        "category": "Fantasy football",
+        "title": "Bucs preparing to be without Bucky Irving in Week 15",
+        "excerpt": "James Palmer reported Tampa Bay is already preparing to be without Irving against the Saints. Sean Tucker would be the lead back if Irving misses, so keep the insurance add you already made ready to start."
+      },
+      {
+        "day": "Tue Dec 15",
         "kicker": "Before Friday's hearing",
-        "title": "Ninth Circuit rejects Kalshi bid to pause Nevada ruling"
+        "category": "Sports betting",
+        "title": "Ninth Circuit rejects Kalshi bid to pause Nevada ruling",
+        "excerpt": "The court on Monday, December 14, refused to hold its Nevada ruling while Kalshi seeks Supreme Court review. Sports betting lawyer Daniel Wallach said the denial could bolster California's pending case ahead of its December 18 hearing."
       }
     ],
-    "source": "Muse Feed, snapshot 2026-12-16 15:14 PT"
+    "source": "Muse Feed, snapshot 2026-12-16 20:00 PT"
   },
   "sports": {
     "available": true,
-    "updated_at": "2026-12-16 19:45 PT",
+    "updated_at": "2026-12-16 20:00 PT",
     "leagues": {
       "nfl": {
         "available": true,
@@ -1320,15 +1327,15 @@
             "id": "401932016",
             "name": "South Alabama Jaguars at Fresno State Bulldogs",
             "date": "2026-12-17T00:30Z",
-            "status": "In Progress",
-            "detail": "2:00 - 4th Quarter",
+            "status": "Final",
+            "detail": "Final",
             "teams": [
               {
                 "name": "Fresno State Bulldogs",
                 "short": "Fresno St",
                 "score": "38",
                 "home": true,
-                "winner": false
+                "winner": true
               },
               {
                 "name": "South Alabama Jaguars",
@@ -2730,8 +2737,8 @@
             "id": "401910126",
             "name": "New York Knicks at New Orleans Pelicans",
             "date": "2026-12-17T01:00Z",
-            "status": "In Progress",
-            "detail": "29.1 - 4th Quarter",
+            "status": "Final",
+            "detail": "Final",
             "teams": [
               {
                 "name": "New Orleans Pelicans",
@@ -2745,7 +2752,7 @@
                 "short": "Knicks",
                 "score": "114",
                 "home": false,
-                "winner": false
+                "winner": true
               }
             ]
           },
@@ -2777,19 +2784,19 @@
             "name": "Milwaukee Bucks at Houston Rockets",
             "date": "2026-12-17T01:30Z",
             "status": "In Progress",
-            "detail": "6:05 - 4th Quarter",
+            "detail": "30.8 - 4th Quarter",
             "teams": [
               {
                 "name": "Houston Rockets",
                 "short": "Rockets",
-                "score": "107",
+                "score": "120",
                 "home": true,
                 "winner": false
               },
               {
                 "name": "Milwaukee Bucks",
                 "short": "Bucks",
-                "score": "84",
+                "score": "107",
                 "home": false,
                 "winner": false
               }
@@ -2799,20 +2806,20 @@
             "id": "401910129",
             "name": "Los Angeles Lakers at Minnesota Timberwolves",
             "date": "2026-12-17T02:47Z",
-            "status": "In Progress",
-            "detail": "1:03 - 2nd Quarter",
+            "status": "Halftime",
+            "detail": "Halftime",
             "teams": [
               {
                 "name": "Minnesota Timberwolves",
                 "short": "Timberwolves",
-                "score": "54",
+                "score": "57",
                 "home": true,
                 "winner": false
               },
               {
                 "name": "Los Angeles Lakers",
                 "short": "Lakers",
-                "score": "63",
+                "score": "67",
                 "home": false,
                 "winner": false
               }
@@ -2874,8 +2881,8 @@
             "id": "401892944",
             "name": "Vancouver Canucks at Anaheim Ducks",
             "date": "2026-12-17T02:00Z",
-            "status": "In Progress",
-            "detail": "2:14 - 2nd Period",
+            "status": "End of Period",
+            "detail": "End of 2nd Period",
             "teams": [
               {
                 "name": "Anaheim Ducks",
@@ -2897,8 +2904,8 @@
             "id": "401892945",
             "name": "San Jose Sharks at Vegas Golden Knights",
             "date": "2026-12-17T03:00Z",
-            "status": "In Progress",
-            "detail": "3:59 - 1st Period",
+            "status": "End of Period",
+            "detail": "End of 1st Period",
             "teams": [
               {
                 "name": "Vegas Golden Knights",
@@ -3323,7 +3330,7 @@
   },
   "bets": {
     "available": true,
-    "updated_at": "2026-12-16 19:45 PT",
+    "updated_at": "2026-12-16 20:00 PT",
     "bets": [],
     "settled_pending": [
       {
@@ -3347,7 +3354,7 @@
   },
   "scout": {
     "available": true,
-    "updated_at": "2026-12-16 19:45 PT",
+    "updated_at": "2026-12-16 20:00 PT",
     "source": "SCOUT watch, updated 2026-12-14 10:20 PT",
     "artists": [
       {
@@ -3389,7 +3396,7 @@
   },
   "city": {
     "available": true,
-    "updated_at": "2026-12-16 19:45 PT",
+    "updated_at": "2026-12-16 20:00 PT",
     "score": 2772,
     "stage": "Megalopolis",
     "unlocked": [
@@ -3451,7 +3458,7 @@
   },
   "tasks": {
     "available": true,
-    "updated_at": "2026-12-16 19:45 PT",
+    "updated_at": "2026-12-16 20:00 PT",
     "source": "MEMORY.md commitments, Dec 6, 2026",
     "open_decisions": [
       {
@@ -3524,7 +3531,7 @@
   },
   "paycheck": {
     "available": true,
-    "updated_at": "2026-12-16 19:45 PT",
+    "updated_at": "2026-12-16 20:00 PT",
     "week_label": "Week of Dec 14 to Dec 20",
     "shifts": [
       {
