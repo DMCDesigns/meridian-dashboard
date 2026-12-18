@@ -1,12 +1,12 @@
 {
   "app": "MERIDIAN standalone",
   "layout_version": "2026-12-15-pizza-protein",
-  "generated_at": "2026-12-17T19:45:07-08:00",
-  "generated_at_label": "2026-12-17 19:45 PT",
+  "generated_at": "2026-12-17T20:00:18-08:00",
+  "generated_at_label": "2026-12-17 20:00 PT",
   "timezone": "America/Los_Angeles",
   "today": {
     "available": true,
-    "updated_at": "2026-12-17 19:45 PT",
+    "updated_at": "2026-12-17 20:00 PT",
     "date_label": "Thursday, December 17, 2026",
     "weekday": "Thursday",
     "classes": "No classes. Work day, usual pattern.",
@@ -45,11 +45,11 @@
         "code": 3
       }
     ],
-    "source": "Open-Meteo, live fetch"
+    "source": "Open-Meteo, live fetch (live fetch failed, showing last good value)"
   },
   "olympus": {
     "available": true,
-    "updated_at": "2026-12-17 19:45 PT",
+    "updated_at": "2026-12-17 20:00 PT",
     "price": 29360.53,
     "previous": 29360.53,
     "change_pct": 0.0,
@@ -132,7 +132,7 @@
   },
   "money": {
     "available": true,
-    "updated_at": "2026-12-17 19:45 PT",
+    "updated_at": "2026-12-17 20:00 PT",
     "checking": 131.69,
     "savings": 280.0,
     "credit_card_owed": 190.62,
@@ -305,7 +305,7 @@
   },
   "school": {
     "available": true,
-    "updated_at": "2026-12-17 19:45 PT",
+    "updated_at": "2026-12-17 20:00 PT",
     "deadlines": [
       {
         "course": "STAT C1000",
@@ -346,7 +346,7 @@
   },
   "gym": {
     "available": true,
-    "updated_at": "2026-12-17 19:45 PT",
+    "updated_at": "2026-12-17 20:00 PT",
     "plan": "Christmas transformation, Dec 7 to Dec 25, 2026",
     "reveal": "2026-12-25",
     "sessions_total": 13,
@@ -721,7 +721,7 @@
   },
   "monkey": {
     "available": true,
-    "updated_at": "2026-12-17 19:45 PT",
+    "updated_at": "2026-12-17 20:00 PT",
     "name": "Pablo",
     "health": 58,
     "state": "hungry",
@@ -805,7 +805,7 @@
   },
   "meals": {
     "available": true,
-    "updated_at": "2026-12-17 19:45 PT",
+    "updated_at": "2026-12-17 20:00 PT",
     "plan_range": "Dec 5 to Dec 21, 2026",
     "today": null,
     "next_days": [],
@@ -828,7 +828,7 @@
   },
   "picks": {
     "available": true,
-    "updated_at": "2026-12-17 19:45 PT",
+    "updated_at": "2026-12-17 20:00 PT",
     "model_status": "No piece of the model suite has a proven edge vs real book lines. Do not bet real money on it. Closest lead: NFL targets under-only, 58.1 to 58.6% win, needs about 500 flagged unders (at about 251).",
     "today_model_picks": [],
     "today_model_note": "Dec 11: no model picks issued. New model versions are paused until the book-line collection has 4 to 6 weeks of data.",
@@ -859,56 +859,63 @@
   },
   "feed": {
     "available": true,
-    "updated_at": "2026-12-17 19:45 PT",
+    "updated_at": "2026-12-17 20:00 PT",
     "items": [
       {
-        "category": "Fantasy football",
         "day": "Thu Dec 17",
-        "excerpt": "Evans is active for Week 15 despite the Achilles tendinitis that left his status in doubt. He stays in your Sleeper lineup tonight as a high-upside WR3.",
+        "kicker": "Check your door",
+        "category": "Housing",
+        "title": "Lorenzo inspections start tomorrow on the 7th floor",
+        "excerpt": "The Lorenzo emailed today that staff will inspect all 7th-floor units from December 18 through December 24, between 9:00 AM and 6:00 PM. A Notice to Enter was posted on your unit door today."
+      },
+      {
+        "day": "Thu Dec 17",
         "kicker": "Thursday lineup check",
-        "title": "Mike Evans is active against the Chargers tonight"
+        "category": "Fantasy football",
+        "title": "Mike Evans is active against the Chargers tonight",
+        "excerpt": "Evans is active for Week 15 despite the Achilles tendinitis that left his status in doubt. He stays in your Sleeper lineup tonight as a high-upside WR3."
       },
       {
-        "category": "Sports betting",
         "day": "Thu Dec 17",
-        "excerpt": "He played 35 minutes Wednesday in his return from a two-game absence. The Lakers end the week with a Friday-Saturday back-to-back, and he may play only one of the two.",
         "kicker": "Calf check passed",
-        "title": "Luka Don\u010di\u0107 goes off for 31-point first quarter"
+        "category": "Sports betting",
+        "title": "Luka Don\u010di\u0107 goes off for 31-point first quarter",
+        "excerpt": "He played 35 minutes Wednesday in his return from a two-game absence. The Lakers end the week with a Friday-Saturday back-to-back, and he may play only one of the two."
       },
       {
-        "category": "Fantasy football",
         "day": "Wed Dec 16",
-        "excerpt": "Liam Coen said Washington is on track to play against the Texans on Sunday. You can keep Jaylen Waddle as the backup plan instead of moving him in now.",
         "kicker": "Don't ease me in",
-        "title": "Parker Washington will fully participate in practice this week"
-      },
-      {
-        "category": "Sports betting",
-        "day": "Wed Dec 16",
-        "excerpt": "Dylan Garand will start for the Rangers after Joonas Korpisalo played Tuesday night in New Jersey. New York also skipped its morning skate, which is the tired-legs setup your unsubmitted Flyers leg wanted.",
-        "kicker": "Before puck drop",
-        "title": "Rangers turn to Garand on back-to-back at Flyers"
-      },
-      {
         "category": "Fantasy football",
-        "day": "Wed Dec 16",
-        "excerpt": "Marks and Jawhar Jordan each played half of Houston's snaps in Week 14. That split caps Marks as a flex play, even with David Montgomery out for the season.",
-        "kicker": "Flex check, Week 15",
-        "title": "Woody Marks is splitting Houston's backfield evenly"
+        "title": "Parker Washington will fully participate in practice this week",
+        "excerpt": "Liam Coen said Washington is on track to play against the Texans on Sunday. You can keep Jaylen Waddle as the backup plan instead of moving him in now."
       },
       {
-        "category": "Sports betting",
         "day": "Wed Dec 16",
-        "excerpt": "Bones Hyland played 25 minutes off the bench in Monday's win over the Jazz. He takes on a more prominent role again if Shannon remains out.",
+        "kicker": "Before puck drop",
+        "category": "Sports betting",
+        "title": "Rangers turn to Garand on back-to-back at Flyers",
+        "excerpt": "Dylan Garand will start for the Rangers after Joonas Korpisalo played Tuesday night in New Jersey. New York also skipped its morning skate, which is the tired-legs setup your unsubmitted Flyers leg wanted."
+      },
+      {
+        "day": "Wed Dec 16",
+        "kicker": "Flex check, Week 15",
+        "category": "Fantasy football",
+        "title": "Woody Marks is splitting Houston's backfield evenly",
+        "excerpt": "Marks and Jawhar Jordan each played half of Houston's snaps in Week 14. That split caps Marks as a flex play, even with David Montgomery out for the season."
+      },
+      {
+        "day": "Wed Dec 16",
         "kicker": "Hyland's minutes swing",
-        "title": "Terrence Shannon Jr. is questionable Wednesday against the Lakers"
+        "category": "Sports betting",
+        "title": "Terrence Shannon Jr. is questionable Wednesday against the Lakers",
+        "excerpt": "Bones Hyland played 25 minutes off the bench in Monday's win over the Jazz. He takes on a more prominent role again if Shannon remains out."
       }
     ],
-    "source": "Muse Feed, snapshot 2026-12-17 17:30 PT"
+    "source": "Muse Feed, snapshot 2026-12-17 20:00 PT"
   },
   "sports": {
     "available": true,
-    "updated_at": "2026-12-17 19:45 PT",
+    "updated_at": "2026-12-17 20:00 PT",
     "leagues": {
       "nfl": {
         "available": true,
@@ -918,7 +925,7 @@
             "name": "San Francisco 49ers at Los Angeles Chargers",
             "date": "2026-12-18T01:15Z",
             "status": "In Progress",
-            "detail": "14:14 - 4th Quarter",
+            "detail": "5:49 - 4th Quarter",
             "teams": [
               {
                 "name": "Los Angeles Chargers",
@@ -2565,19 +2572,19 @@
             "name": "Atlanta Hawks at Denver Nuggets",
             "date": "2026-12-18T02:00Z",
             "status": "In Progress",
-            "detail": "3:11 - 3rd Quarter",
+            "detail": "10:07 - 4th Quarter",
             "teams": [
               {
                 "name": "Denver Nuggets",
                 "short": "Nuggets",
-                "score": "85",
+                "score": "93",
                 "home": true,
                 "winner": false
               },
               {
                 "name": "Atlanta Hawks",
                 "short": "Hawks",
-                "score": "82",
+                "score": "97",
                 "home": false,
                 "winner": false
               }
@@ -2731,15 +2738,15 @@
             "id": "401892952",
             "name": "Dallas Stars at Edmonton Oilers",
             "date": "2026-12-18T01:00Z",
-            "status": "In Progress",
-            "detail": "0:13 - 3rd Period",
+            "status": "Final",
+            "detail": "Final",
             "teams": [
               {
                 "name": "Edmonton Oilers",
                 "short": "Oilers",
                 "score": "5",
                 "home": true,
-                "winner": false
+                "winner": true
               },
               {
                 "name": "Dallas Stars",
@@ -2754,7 +2761,7 @@
             "id": "401892953",
             "name": "Carolina Hurricanes at Utah Mammoth",
             "date": "2026-12-18T02:00Z",
-            "status": "In Progress",
+            "status": "End of Period",
             "detail": "End of 2nd Period",
             "teams": [
               {
@@ -3180,7 +3187,7 @@
   },
   "bets": {
     "available": true,
-    "updated_at": "2026-12-17 19:45 PT",
+    "updated_at": "2026-12-17 20:00 PT",
     "bets": [],
     "settled_pending": [
       {
@@ -3204,7 +3211,7 @@
   },
   "scout": {
     "available": true,
-    "updated_at": "2026-12-17 19:45 PT",
+    "updated_at": "2026-12-17 20:00 PT",
     "source": "SCOUT watch, updated 2026-12-14 10:20 PT",
     "artists": [
       {
@@ -3246,7 +3253,7 @@
   },
   "city": {
     "available": true,
-    "updated_at": "2026-12-17 19:45 PT",
+    "updated_at": "2026-12-17 20:00 PT",
     "score": 2772,
     "stage": "Megalopolis",
     "unlocked": [
@@ -3308,7 +3315,7 @@
   },
   "tasks": {
     "available": true,
-    "updated_at": "2026-12-17 19:45 PT",
+    "updated_at": "2026-12-17 20:00 PT",
     "source": "MEMORY.md commitments, Dec 6, 2026",
     "open_decisions": [
       {
@@ -3381,7 +3388,7 @@
   },
   "paycheck": {
     "available": true,
-    "updated_at": "2026-12-17 19:45 PT",
+    "updated_at": "2026-12-17 20:00 PT",
     "week_label": "Week of Dec 14 to Dec 20",
     "shifts": [
       {
