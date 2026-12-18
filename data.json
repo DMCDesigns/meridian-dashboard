@@ -1,12 +1,12 @@
 {
   "app": "MERIDIAN standalone",
   "layout_version": "2026-12-15-pizza-protein",
-  "generated_at": "2026-12-17T17:15:51-08:00",
-  "generated_at_label": "2026-12-17 17:15 PT",
+  "generated_at": "2026-12-17T17:31:17-08:00",
+  "generated_at_label": "2026-12-17 17:31 PT",
   "timezone": "America/Los_Angeles",
   "today": {
     "available": true,
-    "updated_at": "2026-12-17 17:15 PT",
+    "updated_at": "2026-12-17 17:31 PT",
     "date_label": "Thursday, December 17, 2026",
     "weekday": "Thursday",
     "classes": "No classes. Work day, usual pattern.",
@@ -16,11 +16,11 @@
   },
   "weather": {
     "available": true,
-    "updated_at": "2026-12-17 17:15 PT",
-    "temp_f": 64.1,
-    "feels_like_f": 60.1,
-    "humidity_pct": 43,
-    "wind_mph": 4.3,
+    "updated_at": "2026-12-17 17:31 PT",
+    "temp_f": 62.9,
+    "feels_like_f": 59.6,
+    "humidity_pct": 52,
+    "wind_mph": 4.8,
     "code": 0,
     "days": [
       {
@@ -49,7 +49,7 @@
   },
   "olympus": {
     "available": true,
-    "updated_at": "2026-12-17 17:15 PT",
+    "updated_at": "2026-12-17 17:31 PT",
     "price": 29360.53,
     "previous": 29360.53,
     "change_pct": 0.0,
@@ -132,7 +132,7 @@
   },
   "money": {
     "available": true,
-    "updated_at": "2026-12-17 17:15 PT",
+    "updated_at": "2026-12-17 17:31 PT",
     "checking": 131.69,
     "savings": 280.0,
     "credit_card_owed": 190.62,
@@ -305,7 +305,7 @@
   },
   "school": {
     "available": true,
-    "updated_at": "2026-12-17 17:15 PT",
+    "updated_at": "2026-12-17 17:31 PT",
     "deadlines": [
       {
         "course": "STAT C1000",
@@ -346,7 +346,7 @@
   },
   "gym": {
     "available": true,
-    "updated_at": "2026-12-17 17:15 PT",
+    "updated_at": "2026-12-17 17:31 PT",
     "plan": "Christmas transformation, Dec 7 to Dec 25, 2026",
     "reveal": "2026-12-25",
     "sessions_total": 13,
@@ -721,7 +721,7 @@
   },
   "monkey": {
     "available": true,
-    "updated_at": "2026-12-17 17:15 PT",
+    "updated_at": "2026-12-17 17:31 PT",
     "name": "Pablo",
     "health": 58,
     "state": "hungry",
@@ -805,7 +805,7 @@
   },
   "meals": {
     "available": true,
-    "updated_at": "2026-12-17 17:15 PT",
+    "updated_at": "2026-12-17 17:31 PT",
     "plan_range": "Dec 5 to Dec 21, 2026",
     "today": null,
     "next_days": [],
@@ -828,7 +828,7 @@
   },
   "picks": {
     "available": true,
-    "updated_at": "2026-12-17 17:15 PT",
+    "updated_at": "2026-12-17 17:31 PT",
     "model_status": "No piece of the model suite has a proven edge vs real book lines. Do not bet real money on it. Closest lead: NFL targets under-only, 58.1 to 58.6% win, needs about 500 flagged unders (at about 251).",
     "today_model_picks": [],
     "today_model_note": "Dec 11: no model picks issued. New model versions are paused until the book-line collection has 4 to 6 weeks of data.",
@@ -859,49 +859,56 @@
   },
   "feed": {
     "available": true,
-    "updated_at": "2026-12-17 17:15 PT",
+    "updated_at": "2026-12-17 17:31 PT",
     "items": [
       {
+        "category": "Fantasy football",
         "day": "Thu Dec 17",
+        "excerpt": "Evans is active for Week 15 despite the Achilles tendinitis that left his status in doubt. He stays in your Sleeper lineup tonight as a high-upside WR3.",
+        "kicker": "Thursday lineup check",
+        "title": "Mike Evans is active against the Chargers tonight"
+      },
+      {
+        "category": "Sports betting",
+        "day": "Thu Dec 17",
+        "excerpt": "He played 35 minutes Wednesday in his return from a two-game absence. The Lakers end the week with a Friday-Saturday back-to-back, and he may play only one of the two.",
         "kicker": "Calf check passed",
-        "category": "Sports betting",
-        "title": "Luka Don\u010di\u0107 goes off for 31-point first quarter",
-        "excerpt": "He played 35 minutes Wednesday in his return from a two-game absence. The Lakers end the week with a Friday-Saturday back-to-back, and he may play only one of the two."
+        "title": "Luka Don\u010di\u0107 goes off for 31-point first quarter"
       },
       {
+        "category": "Fantasy football",
         "day": "Wed Dec 16",
+        "excerpt": "Liam Coen said Washington is on track to play against the Texans on Sunday. You can keep Jaylen Waddle as the backup plan instead of moving him in now.",
         "kicker": "Don't ease me in",
-        "category": "Fantasy football",
-        "title": "Parker Washington will fully participate in practice this week",
-        "excerpt": "Liam Coen said Washington is on track to play against the Texans on Sunday. You can keep Jaylen Waddle as the backup plan instead of moving him in now."
+        "title": "Parker Washington will fully participate in practice this week"
       },
       {
+        "category": "Sports betting",
         "day": "Wed Dec 16",
+        "excerpt": "Dylan Garand will start for the Rangers after Joonas Korpisalo played Tuesday night in New Jersey. New York also skipped its morning skate, which is the tired-legs setup your unsubmitted Flyers leg wanted.",
         "kicker": "Before puck drop",
-        "category": "Sports betting",
-        "title": "Rangers turn to Garand on back-to-back at Flyers",
-        "excerpt": "Dylan Garand will start for the Rangers after Joonas Korpisalo played Tuesday night in New Jersey. New York also skipped its morning skate, which is the tired-legs setup your unsubmitted Flyers leg wanted."
+        "title": "Rangers turn to Garand on back-to-back at Flyers"
       },
       {
-        "day": "Wed Dec 16",
-        "kicker": "Flex check, Week 15",
         "category": "Fantasy football",
-        "title": "Woody Marks is splitting Houston's backfield evenly",
-        "excerpt": "Marks and Jawhar Jordan each played half of Houston's snaps in Week 14. That split caps Marks as a flex play, even with David Montgomery out for the season."
+        "day": "Wed Dec 16",
+        "excerpt": "Marks and Jawhar Jordan each played half of Houston's snaps in Week 14. That split caps Marks as a flex play, even with David Montgomery out for the season.",
+        "kicker": "Flex check, Week 15",
+        "title": "Woody Marks is splitting Houston's backfield evenly"
       },
       {
-        "day": "Wed Dec 16",
-        "kicker": "Hyland's minutes swing",
         "category": "Sports betting",
-        "title": "Terrence Shannon Jr. is questionable Wednesday against the Lakers",
-        "excerpt": "Bones Hyland played 25 minutes off the bench in Monday's win over the Jazz. He takes on a more prominent role again if Shannon remains out."
+        "day": "Wed Dec 16",
+        "excerpt": "Bones Hyland played 25 minutes off the bench in Monday's win over the Jazz. He takes on a more prominent role again if Shannon remains out.",
+        "kicker": "Hyland's minutes swing",
+        "title": "Terrence Shannon Jr. is questionable Wednesday against the Lakers"
       }
     ],
-    "source": "Muse Feed, snapshot 2026-12-17 02:00 PT"
+    "source": "Muse Feed, snapshot 2026-12-17 17:30 PT"
   },
   "sports": {
     "available": true,
-    "updated_at": "2026-12-17 17:15 PT",
+    "updated_at": "2026-12-17 17:31 PT",
     "leagues": {
       "nfl": {
         "available": true,
@@ -910,8 +917,8 @@
             "id": "401873124",
             "name": "San Francisco 49ers at Los Angeles Chargers",
             "date": "2026-12-18T01:15Z",
-            "status": "Scheduled",
-            "detail": "Thu, December 17th at 8:15 PM EST",
+            "status": "In Progress",
+            "detail": "10:36 - 1st Quarter",
             "teams": [
               {
                 "name": "Los Angeles Chargers",
@@ -923,7 +930,7 @@
               {
                 "name": "San Francisco 49ers",
                 "short": "49ers",
-                "score": "0",
+                "score": "7",
                 "home": false,
                 "winner": false
               }
@@ -2511,20 +2518,20 @@
             "id": "401910130",
             "name": "Portland Trail Blazers at Indiana Pacers",
             "date": "2026-12-18T00:00Z",
-            "status": "Halftime",
-            "detail": "Halftime",
+            "status": "In Progress",
+            "detail": "8:51 - 3rd Quarter",
             "teams": [
               {
                 "name": "Indiana Pacers",
                 "short": "Pacers",
-                "score": "47",
+                "score": "57",
                 "home": true,
                 "winner": false
               },
               {
                 "name": "Portland Trail Blazers",
                 "short": "Trail Blazers",
-                "score": "62",
+                "score": "65",
                 "home": false,
                 "winner": false
               }
@@ -2534,20 +2541,20 @@
             "id": "401910131",
             "name": "Dallas Mavericks at Philadelphia 76ers",
             "date": "2026-12-18T00:00Z",
-            "status": "Halftime",
-            "detail": "Halftime",
+            "status": "In Progress",
+            "detail": "7:21 - 3rd Quarter",
             "teams": [
               {
                 "name": "Philadelphia 76ers",
                 "short": "76ers",
-                "score": "59",
+                "score": "66",
                 "home": true,
                 "winner": false
               },
               {
                 "name": "Dallas Mavericks",
                 "short": "Mavericks",
-                "score": "55",
+                "score": "72",
                 "home": false,
                 "winner": false
               }
@@ -2587,7 +2594,7 @@
             "name": "St. Louis Blues at Boston Bruins",
             "date": "2026-12-18T00:00Z",
             "status": "In Progress",
-            "detail": "9:55 - 2nd Period",
+            "detail": "3:13 - 2nd Period",
             "teams": [
               {
                 "name": "Boston Bruins",
@@ -2599,7 +2606,7 @@
               {
                 "name": "St. Louis Blues",
                 "short": "Blues",
-                "score": "3",
+                "score": "5",
                 "home": false,
                 "winner": false
               }
@@ -2610,7 +2617,7 @@
             "name": "Calgary Flames at Tampa Bay Lightning",
             "date": "2026-12-18T00:00Z",
             "status": "In Progress",
-            "detail": "11:55 - 2nd Period",
+            "detail": "4:36 - 2nd Period",
             "teams": [
               {
                 "name": "Tampa Bay Lightning",
@@ -2622,7 +2629,7 @@
               {
                 "name": "Calgary Flames",
                 "short": "Flames",
-                "score": "1",
+                "score": "2",
                 "home": false,
                 "winner": false
               }
@@ -2633,7 +2640,7 @@
             "name": "Los Angeles Kings at Pittsburgh Penguins",
             "date": "2026-12-18T00:00Z",
             "status": "In Progress",
-            "detail": "15:07 - 2nd Period",
+            "detail": "8:54 - 2nd Period",
             "teams": [
               {
                 "name": "Pittsburgh Penguins",
@@ -2656,7 +2663,7 @@
             "name": "Detroit Red Wings at Washington Capitals",
             "date": "2026-12-18T00:00Z",
             "status": "In Progress",
-            "detail": "11:06 - 2nd Period",
+            "detail": "3:41 - 2nd Period",
             "teams": [
               {
                 "name": "Washington Capitals",
@@ -2679,12 +2686,12 @@
             "name": "Seattle Kraken at Columbus Blue Jackets",
             "date": "2026-12-18T00:00Z",
             "status": "In Progress",
-            "detail": "11:53 - 2nd Period",
+            "detail": "4:43 - 2nd Period",
             "teams": [
               {
                 "name": "Columbus Blue Jackets",
                 "short": "Blue Jackets",
-                "score": "1",
+                "score": "3",
                 "home": true,
                 "winner": false
               },
@@ -2701,8 +2708,8 @@
             "id": "401892948",
             "name": "Toronto Maple Leafs at New Jersey Devils",
             "date": "2026-12-18T00:30Z",
-            "status": "End of Period",
-            "detail": "End of 1st Period",
+            "status": "In Progress",
+            "detail": "19:47 - 2nd Period",
             "teams": [
               {
                 "name": "New Jersey Devils",
@@ -2725,12 +2732,12 @@
             "name": "Dallas Stars at Edmonton Oilers",
             "date": "2026-12-18T01:00Z",
             "status": "In Progress",
-            "detail": "14:20 - 1st Period",
+            "detail": "8:12 - 1st Period",
             "teams": [
               {
                 "name": "Edmonton Oilers",
                 "short": "Oilers",
-                "score": "0",
+                "score": "1",
                 "home": true,
                 "winner": false
               },
@@ -3173,7 +3180,7 @@
   },
   "bets": {
     "available": true,
-    "updated_at": "2026-12-17 17:15 PT",
+    "updated_at": "2026-12-17 17:31 PT",
     "bets": [],
     "settled_pending": [
       {
@@ -3197,7 +3204,7 @@
   },
   "scout": {
     "available": true,
-    "updated_at": "2026-12-17 17:15 PT",
+    "updated_at": "2026-12-17 17:31 PT",
     "source": "SCOUT watch, updated 2026-12-14 10:20 PT",
     "artists": [
       {
@@ -3239,7 +3246,7 @@
   },
   "city": {
     "available": true,
-    "updated_at": "2026-12-17 17:15 PT",
+    "updated_at": "2026-12-17 17:31 PT",
     "score": 2772,
     "stage": "Megalopolis",
     "unlocked": [
@@ -3301,7 +3308,7 @@
   },
   "tasks": {
     "available": true,
-    "updated_at": "2026-12-17 17:15 PT",
+    "updated_at": "2026-12-17 17:31 PT",
     "source": "MEMORY.md commitments, Dec 6, 2026",
     "open_decisions": [
       {
@@ -3374,7 +3381,7 @@
   },
   "paycheck": {
     "available": true,
-    "updated_at": "2026-12-17 17:15 PT",
+    "updated_at": "2026-12-17 17:31 PT",
     "week_label": "Week of Dec 14 to Dec 20",
     "shifts": [
       {
