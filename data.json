@@ -1,12 +1,12 @@
 {
   "app": "MERIDIAN standalone",
   "layout_version": "2026-12-15-pizza-protein",
-  "generated_at": "2026-12-19T13:44:43-08:00",
-  "generated_at_label": "2026-12-19 13:44 PT",
+  "generated_at": "2026-12-19T13:59:49-08:00",
+  "generated_at_label": "2026-12-19 13:59 PT",
   "timezone": "America/Los_Angeles",
   "today": {
     "available": true,
-    "updated_at": "2026-12-19 13:44 PT",
+    "updated_at": "2026-12-19 13:59 PT",
     "date_label": "Saturday, December 19, 2026",
     "weekday": "Saturday",
     "classes": "No classes. Work day, usual pattern.",
@@ -16,11 +16,11 @@
   },
   "weather": {
     "available": true,
-    "updated_at": "2026-12-19 13:44 PT",
-    "temp_f": 78.7,
-    "feels_like_f": 74.2,
-    "humidity_pct": 23,
-    "wind_mph": 3.8,
+    "updated_at": "2026-12-19 13:59 PT",
+    "temp_f": 78.9,
+    "feels_like_f": 74.4,
+    "humidity_pct": 22,
+    "wind_mph": 3.5,
     "code": 0,
     "days": [
       {
@@ -34,7 +34,7 @@
         "date": "2026-12-20",
         "high": 65.4,
         "low": 53.8,
-        "precip_pct": 13,
+        "precip_pct": 14,
         "code": 61
       },
       {
@@ -49,7 +49,7 @@
   },
   "olympus": {
     "available": true,
-    "updated_at": "2026-12-19 13:44 PT",
+    "updated_at": "2026-12-19 13:59 PT",
     "price": 29360.53,
     "previous": 29360.53,
     "change_pct": 0.0,
@@ -132,7 +132,7 @@
   },
   "money": {
     "available": true,
-    "updated_at": "2026-12-19 13:44 PT",
+    "updated_at": "2026-12-19 13:59 PT",
     "checking": 131.69,
     "savings": 280.0,
     "credit_card_owed": 190.62,
@@ -151,148 +151,148 @@
     "history": [
       {
         "date": "2026-11-20",
-        "net": 258.58,
+        "net": 349.66,
         "change": -111.02
       },
       {
         "date": "2026-11-21",
-        "net": 258.58,
+        "net": 349.66,
         "change": 0.0
       },
       {
         "date": "2026-11-22",
-        "net": 253.58,
+        "net": 344.66,
         "change": -5.0
       },
       {
         "date": "2026-11-23",
-        "net": 640.59,
+        "net": 731.67,
         "change": 387.01
       },
       {
         "date": "2026-11-24",
-        "net": 615.16,
+        "net": 706.24,
         "change": -25.43
       },
       {
         "date": "2026-11-25",
-        "net": 1127.26,
+        "net": 1218.34,
         "change": 512.1
       },
       {
         "date": "2026-11-26",
-        "net": 1127.26,
+        "net": 1218.34,
         "change": 0.0
       },
       {
         "date": "2026-11-27",
-        "net": 913.15,
+        "net": 1004.23,
         "change": -214.11
       },
       {
         "date": "2026-11-28",
-        "net": 913.15,
+        "net": 1004.23,
         "change": 0.0
       },
       {
         "date": "2026-11-29",
-        "net": 898.74,
+        "net": 989.82,
         "change": -14.41
       },
       {
         "date": "2026-11-30",
-        "net": 807.91,
+        "net": 898.99,
         "change": -90.83
       },
       {
         "date": "2026-12-01",
-        "net": 804.71,
+        "net": 895.79,
         "change": -3.2
       },
       {
         "date": "2026-12-02",
-        "net": -358.24,
+        "net": -267.16,
         "change": -1162.95
       },
       {
         "date": "2026-12-03",
-        "net": -302.41,
+        "net": -211.33,
         "change": 55.83
       },
       {
         "date": "2026-12-04",
-        "net": -411.06,
+        "net": -319.98,
         "change": -108.65
       },
       {
         "date": "2026-12-05",
-        "net": -411.06,
+        "net": -319.98,
         "change": 0.0
       },
       {
         "date": "2026-12-06",
-        "net": -316.54,
+        "net": -225.46,
         "change": 94.52
       },
       {
         "date": "2026-12-07",
-        "net": -508.88,
+        "net": -417.8,
         "change": -192.34
       },
       {
         "date": "2026-12-08",
-        "net": -607.23,
+        "net": -516.15,
         "change": -98.35
       },
       {
         "date": "2026-12-09",
-        "net": -614.06,
+        "net": -522.98,
         "change": -6.83
       },
       {
         "date": "2026-12-10",
-        "net": -51.84,
+        "net": 39.24,
         "change": 562.22
       },
       {
         "date": "2026-12-11",
-        "net": -230.82,
+        "net": -139.74,
         "change": -178.98
       },
       {
         "date": "2026-12-12",
-        "net": -230.82,
+        "net": -139.74,
         "change": 0.0
       },
       {
         "date": "2026-12-13",
-        "net": -236.76,
+        "net": -145.68,
         "change": -5.94
       },
       {
         "date": "2026-12-14",
-        "net": -283.76,
+        "net": -192.68,
         "change": -47.0
       },
       {
         "date": "2026-12-15",
-        "net": -298.65,
+        "net": -207.57,
         "change": -14.89
       },
       {
         "date": "2026-12-16",
-        "net": -278.65,
+        "net": -187.57,
         "change": 20.0
       },
       {
         "date": "2026-12-17",
-        "net": 221.07,
+        "net": 312.15,
         "change": 499.72
       },
       {
         "date": "2026-12-18",
         "net": 221.07,
-        "change": 0.0
+        "change": -91.08
       },
       {
         "date": "2026-12-19",
@@ -305,7 +305,7 @@
   },
   "school": {
     "available": true,
-    "updated_at": "2026-12-19 13:44 PT",
+    "updated_at": "2026-12-19 13:59 PT",
     "deadlines": [
       {
         "course": "STAT C1000",
@@ -346,7 +346,7 @@
   },
   "gym": {
     "available": true,
-    "updated_at": "2026-12-19 13:44 PT",
+    "updated_at": "2026-12-19 13:59 PT",
     "plan": "Christmas transformation, Dec 7 to Dec 25, 2026",
     "reveal": "2026-12-25",
     "sessions_total": 13,
@@ -703,7 +703,7 @@
   },
   "monkey": {
     "available": true,
-    "updated_at": "2026-12-19 13:44 PT",
+    "updated_at": "2026-12-19 13:59 PT",
     "name": "Pablo",
     "health": 28,
     "state": "starving",
@@ -787,7 +787,7 @@
   },
   "meals": {
     "available": true,
-    "updated_at": "2026-12-19 13:44 PT",
+    "updated_at": "2026-12-19 13:59 PT",
     "plan_range": "Dec 5 to Dec 21, 2026",
     "today": null,
     "next_days": [],
@@ -810,7 +810,7 @@
   },
   "picks": {
     "available": true,
-    "updated_at": "2026-12-19 13:44 PT",
+    "updated_at": "2026-12-19 13:59 PT",
     "model_status": "No piece of the model suite has a proven edge vs real book lines. Do not bet real money on it. Closest lead: NFL targets under-only, 58.1 to 58.6% win, needs about 500 flagged unders (at about 251).",
     "today_model_picks": [],
     "today_model_note": "Dec 11: no model picks issued. New model versions are paused until the book-line collection has 4 to 6 weeks of data.",
@@ -841,7 +841,7 @@
   },
   "feed": {
     "available": true,
-    "updated_at": "2026-12-19 13:44 PT",
+    "updated_at": "2026-12-19 13:59 PT",
     "items": [
       {
         "day": "Sat Dec 19",
@@ -890,7 +890,7 @@
   },
   "sports": {
     "available": true,
-    "updated_at": "2026-12-19 13:44 PT",
+    "updated_at": "2026-12-19 13:59 PT",
     "leagues": {
       "nfl": {
         "available": true,
@@ -1298,7 +1298,7 @@
             "name": "Boise State Broncos at Texas Longhorns",
             "date": "2026-12-19T20:30Z",
             "status": "In Progress",
-            "detail": "7:57 - 2nd Quarter",
+            "detail": "2:00 - 2nd Quarter",
             "teams": [
               {
                 "name": "Texas Longhorns",
@@ -1321,7 +1321,7 @@
             "name": "South Dakota Coyotes at South Dakota State Jackrabbits",
             "date": "2026-12-19T21:00Z",
             "status": "In Progress",
-            "detail": "14:54 - 2nd Quarter",
+            "detail": "9:19 - 2nd Quarter",
             "teams": [
               {
                 "name": "South Dakota State Jackrabbits",
@@ -2645,7 +2645,7 @@
             "name": "Utah Mammoth at Edmonton Oilers",
             "date": "2026-12-19T20:30Z",
             "status": "In Progress",
-            "detail": "16:57 - 2nd Period",
+            "detail": "9:53 - 2nd Period",
             "teams": [
               {
                 "name": "Edmonton Oilers",
@@ -3208,7 +3208,7 @@
   },
   "bets": {
     "available": true,
-    "updated_at": "2026-12-19 13:44 PT",
+    "updated_at": "2026-12-19 13:59 PT",
     "bets": [],
     "settled_pending": [
       {
@@ -3232,7 +3232,7 @@
   },
   "scout": {
     "available": true,
-    "updated_at": "2026-12-19 13:44 PT",
+    "updated_at": "2026-12-19 13:59 PT",
     "source": "SCOUT watch, updated 2026-12-14 10:20 PT",
     "artists": [
       {
@@ -3274,7 +3274,7 @@
   },
   "city": {
     "available": true,
-    "updated_at": "2026-12-19 13:44 PT",
+    "updated_at": "2026-12-19 13:59 PT",
     "score": 2772,
     "stage": "Megalopolis",
     "unlocked": [
@@ -3336,7 +3336,7 @@
   },
   "tasks": {
     "available": true,
-    "updated_at": "2026-12-19 13:44 PT",
+    "updated_at": "2026-12-19 13:59 PT",
     "source": "MEMORY.md commitments, Dec 6, 2026",
     "open_decisions": [
       {
@@ -3409,7 +3409,7 @@
   },
   "paycheck": {
     "available": true,
-    "updated_at": "2026-12-19 13:44 PT",
+    "updated_at": "2026-12-19 13:59 PT",
     "week_label": "Week of Dec 14 to Dec 20",
     "shifts": [
       {
