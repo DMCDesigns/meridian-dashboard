@@ -1,12 +1,12 @@
 {
   "app": "MERIDIAN standalone",
   "layout_version": "2026-12-15-pizza-protein",
-  "generated_at": "2026-12-19T12:15:30-08:00",
-  "generated_at_label": "2026-12-19 12:15 PT",
+  "generated_at": "2026-12-19T12:31:02-08:00",
+  "generated_at_label": "2026-12-19 12:31 PT",
   "timezone": "America/Los_Angeles",
   "today": {
     "available": true,
-    "updated_at": "2026-12-19 12:15 PT",
+    "updated_at": "2026-12-19 12:31 PT",
     "date_label": "Saturday, December 19, 2026",
     "weekday": "Saturday",
     "classes": "No classes. Work day, usual pattern.",
@@ -45,11 +45,11 @@
         "code": 51
       }
     ],
-    "source": "Open-Meteo, live fetch"
+    "source": "Open-Meteo, live fetch (live fetch failed, showing last good value)"
   },
   "olympus": {
     "available": true,
-    "updated_at": "2026-12-19 12:15 PT",
+    "updated_at": "2026-12-19 12:31 PT",
     "price": 29360.53,
     "previous": 29360.53,
     "change_pct": 0.0,
@@ -132,7 +132,7 @@
   },
   "money": {
     "available": true,
-    "updated_at": "2026-12-19 12:15 PT",
+    "updated_at": "2026-12-19 12:31 PT",
     "checking": 131.69,
     "savings": 280.0,
     "credit_card_owed": 190.62,
@@ -305,7 +305,7 @@
   },
   "school": {
     "available": true,
-    "updated_at": "2026-12-19 12:15 PT",
+    "updated_at": "2026-12-19 12:31 PT",
     "deadlines": [
       {
         "course": "STAT C1000",
@@ -314,8 +314,7 @@
         "due_label": "Mon Dec 21, 12:00 PM",
         "points": "DONE Dec 11",
         "status": "done",
-        "days_left": 2,
-        "app_checked_done": "2026-12-11"
+        "days_left": 2
       },
       {
         "course": "STAT C1000",
@@ -346,7 +345,7 @@
   },
   "gym": {
     "available": true,
-    "updated_at": "2026-12-19 12:15 PT",
+    "updated_at": "2026-12-19 12:31 PT",
     "plan": "Christmas transformation, Dec 7 to Dec 25, 2026",
     "reveal": "2026-12-25",
     "sessions_total": 13,
@@ -703,9 +702,9 @@
   },
   "monkey": {
     "available": true,
-    "updated_at": "2026-12-19 12:15 PT",
+    "updated_at": "2026-12-19 12:31 PT",
     "name": "Pablo",
-    "health": 28,
+    "health": 26,
     "state": "starving",
     "state_label": "Starving",
     "state_note": "Thin and droopy. It needs a training day and a logged day, badly.",
@@ -715,10 +714,10 @@
         "date": "2026-12-12",
         "label": "Sat",
         "training_day": true,
-        "trained": 2,
+        "trained": null,
         "logged": true,
-        "fed": true,
-        "half": false,
+        "fed": false,
+        "half": true,
         "unknown": false
       },
       {
@@ -787,7 +786,7 @@
   },
   "meals": {
     "available": true,
-    "updated_at": "2026-12-19 12:15 PT",
+    "updated_at": "2026-12-19 12:31 PT",
     "plan_range": "Dec 5 to Dec 21, 2026",
     "today": null,
     "next_days": [],
@@ -810,7 +809,7 @@
   },
   "picks": {
     "available": true,
-    "updated_at": "2026-12-19 12:15 PT",
+    "updated_at": "2026-12-19 12:31 PT",
     "model_status": "No piece of the model suite has a proven edge vs real book lines. Do not bet real money on it. Closest lead: NFL targets under-only, 58.1 to 58.6% win, needs about 500 flagged unders (at about 251).",
     "today_model_picks": [],
     "today_model_note": "Dec 11: no model picks issued. New model versions are paused until the book-line collection has 4 to 6 weeks of data.",
@@ -841,7 +840,7 @@
   },
   "feed": {
     "available": true,
-    "updated_at": "2026-12-19 12:15 PT",
+    "updated_at": "2026-12-19 12:31 PT",
     "items": [
       {
         "day": "Sat Dec 19",
@@ -886,11 +885,11 @@
         "excerpt": "The right calf contusion has him questionable for the front end of a back-to-back. That leaves any Luka prop ungradeable until the Lakers clear him."
       }
     ],
-    "source": "Muse Feed, snapshot 2026-12-19 10:30 PT"
+    "source": "Muse Feed, snapshot 2026-12-19 12:30 PT"
   },
   "sports": {
     "available": true,
-    "updated_at": "2026-12-19 12:15 PT",
+    "updated_at": "2026-12-19 12:31 PT",
     "leagues": {
       "nfl": {
         "available": true,
@@ -1298,19 +1297,19 @@
             "name": "Iowa Hawkeyes at Tennessee Volunteers",
             "date": "2026-12-19T17:00Z",
             "status": "In Progress",
-            "detail": "7:39 - 4th Quarter",
+            "detail": "2:00 - 4th Quarter",
             "teams": [
               {
                 "name": "Tennessee Volunteers",
                 "short": "Tennessee",
-                "score": "23",
+                "score": "24",
                 "home": true,
                 "winner": false
               },
               {
                 "name": "Iowa Hawkeyes",
                 "short": "Iowa",
-                "score": "19",
+                "score": "25",
                 "home": false,
                 "winner": false
               }
@@ -2622,7 +2621,7 @@
             "name": "Calgary Flames at Florida Panthers",
             "date": "2026-12-19T18:00Z",
             "status": "In Progress",
-            "detail": "11:57 - 3rd Period",
+            "detail": "4:43 - 3rd Period",
             "teams": [
               {
                 "name": "Florida Panthers",
@@ -3208,7 +3207,7 @@
   },
   "bets": {
     "available": true,
-    "updated_at": "2026-12-19 12:15 PT",
+    "updated_at": "2026-12-19 12:31 PT",
     "bets": [],
     "settled_pending": [
       {
@@ -3232,7 +3231,7 @@
   },
   "scout": {
     "available": true,
-    "updated_at": "2026-12-19 12:15 PT",
+    "updated_at": "2026-12-19 12:31 PT",
     "source": "SCOUT watch, updated 2026-12-14 10:20 PT",
     "artists": [
       {
@@ -3274,7 +3273,7 @@
   },
   "city": {
     "available": true,
-    "updated_at": "2026-12-19 12:15 PT",
+    "updated_at": "2026-12-19 12:31 PT",
     "score": 2772,
     "stage": "Megalopolis",
     "unlocked": [
@@ -3336,7 +3335,7 @@
   },
   "tasks": {
     "available": true,
-    "updated_at": "2026-12-19 12:15 PT",
+    "updated_at": "2026-12-19 12:31 PT",
     "source": "MEMORY.md commitments, Dec 6, 2026",
     "open_decisions": [
       {
@@ -3409,7 +3408,7 @@
   },
   "paycheck": {
     "available": true,
-    "updated_at": "2026-12-19 12:15 PT",
+    "updated_at": "2026-12-19 12:31 PT",
     "week_label": "Week of Dec 14 to Dec 20",
     "shifts": [
       {
