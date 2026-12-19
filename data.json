@@ -1,12 +1,12 @@
 {
   "app": "MERIDIAN standalone",
   "layout_version": "2026-12-15-pizza-protein",
-  "generated_at": "2026-12-18T20:59:51-08:00",
-  "generated_at_label": "2026-12-18 20:59 PT",
+  "generated_at": "2026-12-18T21:14:56-08:00",
+  "generated_at_label": "2026-12-18 21:14 PT",
   "timezone": "America/Los_Angeles",
   "today": {
     "available": true,
-    "updated_at": "2026-12-18 20:59 PT",
+    "updated_at": "2026-12-18 21:14 PT",
     "date_label": "Friday, December 18, 2026",
     "weekday": "Friday",
     "classes": "No classes. Work day, usual pattern.",
@@ -45,11 +45,11 @@
         "code": 51
       }
     ],
-    "source": "Open-Meteo, live fetch (live fetch failed, showing last good value)"
+    "source": "Open-Meteo, live fetch (live fetch failed, showing last good value) (live fetch failed, showing last good value)"
   },
   "olympus": {
     "available": true,
-    "updated_at": "2026-12-18 20:59 PT",
+    "updated_at": "2026-12-18 21:14 PT",
     "price": 29360.53,
     "previous": 29360.53,
     "change_pct": 0.0,
@@ -132,7 +132,7 @@
   },
   "money": {
     "available": true,
-    "updated_at": "2026-12-18 20:59 PT",
+    "updated_at": "2026-12-18 21:14 PT",
     "checking": 131.69,
     "savings": 280.0,
     "credit_card_owed": 190.62,
@@ -305,7 +305,7 @@
   },
   "school": {
     "available": true,
-    "updated_at": "2026-12-18 20:59 PT",
+    "updated_at": "2026-12-18 21:14 PT",
     "deadlines": [
       {
         "course": "STAT C1000",
@@ -346,7 +346,7 @@
   },
   "gym": {
     "available": true,
-    "updated_at": "2026-12-18 20:59 PT",
+    "updated_at": "2026-12-18 21:14 PT",
     "plan": "Christmas transformation, Dec 7 to Dec 25, 2026",
     "reveal": "2026-12-25",
     "sessions_total": 13,
@@ -703,7 +703,7 @@
   },
   "monkey": {
     "available": true,
-    "updated_at": "2026-12-18 20:59 PT",
+    "updated_at": "2026-12-18 21:14 PT",
     "name": "Pablo",
     "health": 41,
     "state": "hungry",
@@ -787,7 +787,7 @@
   },
   "meals": {
     "available": true,
-    "updated_at": "2026-12-18 20:59 PT",
+    "updated_at": "2026-12-18 21:14 PT",
     "plan_range": "Dec 5 to Dec 21, 2026",
     "today": null,
     "next_days": [],
@@ -810,7 +810,7 @@
   },
   "picks": {
     "available": true,
-    "updated_at": "2026-12-18 20:59 PT",
+    "updated_at": "2026-12-18 21:14 PT",
     "model_status": "No piece of the model suite has a proven edge vs real book lines. Do not bet real money on it. Closest lead: NFL targets under-only, 58.1 to 58.6% win, needs about 500 flagged unders (at about 251).",
     "today_model_picks": [],
     "today_model_note": "Dec 11: no model picks issued. New model versions are paused until the book-line collection has 4 to 6 weeks of data.",
@@ -841,7 +841,7 @@
   },
   "feed": {
     "available": true,
-    "updated_at": "2026-12-18 20:59 PT",
+    "updated_at": "2026-12-18 21:14 PT",
     "items": [
       {
         "category": "Sports betting",
@@ -890,34 +890,11 @@
   },
   "sports": {
     "available": true,
-    "updated_at": "2026-12-18 20:59 PT",
+    "updated_at": "2026-12-18 21:14 PT",
     "leagues": {
       "nfl": {
         "available": true,
         "games": [
-          {
-            "id": "401873124",
-            "name": "San Francisco 49ers at Los Angeles Chargers",
-            "date": "2026-12-18T01:15Z",
-            "status": "Final",
-            "detail": "Final",
-            "teams": [
-              {
-                "name": "Los Angeles Chargers",
-                "short": "Chargers",
-                "score": "21",
-                "home": true,
-                "winner": false
-              },
-              {
-                "name": "San Francisco 49ers",
-                "short": "49ers",
-                "score": "31",
-                "home": false,
-                "winner": true
-              }
-            ]
-          },
           {
             "id": "401873125",
             "name": "Seattle Seahawks at Philadelphia Eagles",
@@ -961,6 +938,29 @@
                 "score": "0",
                 "home": false,
                 "winner": false
+              }
+            ]
+          },
+          {
+            "id": "401873124",
+            "name": "San Francisco 49ers at Los Angeles Chargers",
+            "date": "2026-12-18T01:15Z",
+            "status": "Final",
+            "detail": "Final",
+            "teams": [
+              {
+                "name": "Los Angeles Chargers",
+                "short": "Chargers",
+                "score": "21",
+                "home": true,
+                "winner": false
+              },
+              {
+                "name": "San Francisco 49ers",
+                "short": "49ers",
+                "score": "31",
+                "home": false,
+                "winner": true
               }
             ]
           },
@@ -1294,167 +1294,6 @@
         "available": true,
         "games": [
           {
-            "id": "401874295",
-            "name": "Indiana Hoosiers at BYU Cougars",
-            "date": "2026-12-19T01:00Z",
-            "status": "Final",
-            "detail": "Final",
-            "teams": [
-              {
-                "name": "BYU Cougars",
-                "short": "BYU",
-                "score": "31",
-                "home": true,
-                "winner": true
-              },
-              {
-                "name": "Indiana Hoosiers",
-                "short": "Indiana",
-                "score": "21",
-                "home": false,
-                "winner": false
-              }
-            ]
-          },
-          {
-            "id": "401874406",
-            "name": "Cincinnati Bearcats at Alabama Crimson Tide",
-            "date": "2026-12-18T19:30Z",
-            "status": "Final",
-            "detail": "Final",
-            "teams": [
-              {
-                "name": "Alabama Crimson Tide",
-                "short": "Alabama",
-                "score": "37",
-                "home": true,
-                "winner": true
-              },
-              {
-                "name": "Cincinnati Bearcats",
-                "short": "Cincinnati",
-                "score": "27",
-                "home": false,
-                "winner": false
-              }
-            ]
-          },
-          {
-            "id": "401874405",
-            "name": "UConn Huskies at Florida Atlantic Owls",
-            "date": "2026-12-18T16:00Z",
-            "status": "Final",
-            "detail": "Final",
-            "teams": [
-              {
-                "name": "Florida Atlantic Owls",
-                "short": "FAU",
-                "score": "17",
-                "home": true,
-                "winner": false
-              },
-              {
-                "name": "UConn Huskies",
-                "short": "UConn",
-                "score": "42",
-                "home": false,
-                "winner": true
-              }
-            ]
-          },
-          {
-            "id": "401874421",
-            "name": "Prairie View A&M Panthers at South Carolina State Bulldogs",
-            "date": "2026-12-12T17:00Z",
-            "status": "Final",
-            "detail": "Final",
-            "teams": [
-              {
-                "name": "South Carolina State Bulldogs",
-                "short": "SC State",
-                "score": "34",
-                "home": true,
-                "winner": false
-              },
-              {
-                "name": "Prairie View A&M Panthers",
-                "short": "Prairie View",
-                "score": "51",
-                "home": false,
-                "winner": true
-              }
-            ]
-          },
-          {
-            "id": "401874403",
-            "name": "Kennesaw State Owls at Tulsa Golden Hurricane",
-            "date": "2026-12-15T22:30Z",
-            "status": "Final",
-            "detail": "Final",
-            "teams": [
-              {
-                "name": "Tulsa Golden Hurricane",
-                "short": "Tulsa",
-                "score": "29",
-                "home": true,
-                "winner": true
-              },
-              {
-                "name": "Kennesaw State Owls",
-                "short": "Kennesaw St",
-                "score": "23",
-                "home": false,
-                "winner": false
-              }
-            ]
-          },
-          {
-            "id": "401874404",
-            "name": "Buffalo Bulls at North Texas Mean Green",
-            "date": "2026-12-16T02:00Z",
-            "status": "Final",
-            "detail": "Final",
-            "teams": [
-              {
-                "name": "North Texas Mean Green",
-                "short": "North Texas",
-                "score": "44",
-                "home": true,
-                "winner": true
-              },
-              {
-                "name": "Buffalo Bulls",
-                "short": "Buffalo",
-                "score": "35",
-                "home": false,
-                "winner": false
-              }
-            ]
-          },
-          {
-            "id": "401932016",
-            "name": "South Alabama Jaguars at Fresno State Bulldogs",
-            "date": "2026-12-17T00:30Z",
-            "status": "Final",
-            "detail": "Final",
-            "teams": [
-              {
-                "name": "Fresno State Bulldogs",
-                "short": "Fresno St",
-                "score": "38",
-                "home": true,
-                "winner": true
-              },
-              {
-                "name": "South Alabama Jaguars",
-                "short": "South Alabama",
-                "score": "7",
-                "home": false,
-                "winner": false
-              }
-            ]
-          },
-          {
             "id": "401874296",
             "name": "Iowa Hawkeyes at Tennessee Volunteers",
             "date": "2026-12-19T17:00Z",
@@ -1566,6 +1405,167 @@
                 "score": "0",
                 "home": false,
                 "winner": false
+              }
+            ]
+          },
+          {
+            "id": "401874421",
+            "name": "Prairie View A&M Panthers at South Carolina State Bulldogs",
+            "date": "2026-12-12T17:00Z",
+            "status": "Final",
+            "detail": "Final",
+            "teams": [
+              {
+                "name": "South Carolina State Bulldogs",
+                "short": "SC State",
+                "score": "34",
+                "home": true,
+                "winner": false
+              },
+              {
+                "name": "Prairie View A&M Panthers",
+                "short": "Prairie View",
+                "score": "51",
+                "home": false,
+                "winner": true
+              }
+            ]
+          },
+          {
+            "id": "401874403",
+            "name": "Kennesaw State Owls at Tulsa Golden Hurricane",
+            "date": "2026-12-15T22:30Z",
+            "status": "Final",
+            "detail": "Final",
+            "teams": [
+              {
+                "name": "Tulsa Golden Hurricane",
+                "short": "Tulsa",
+                "score": "29",
+                "home": true,
+                "winner": true
+              },
+              {
+                "name": "Kennesaw State Owls",
+                "short": "Kennesaw St",
+                "score": "23",
+                "home": false,
+                "winner": false
+              }
+            ]
+          },
+          {
+            "id": "401874404",
+            "name": "Buffalo Bulls at North Texas Mean Green",
+            "date": "2026-12-16T02:00Z",
+            "status": "Final",
+            "detail": "Final",
+            "teams": [
+              {
+                "name": "North Texas Mean Green",
+                "short": "North Texas",
+                "score": "44",
+                "home": true,
+                "winner": true
+              },
+              {
+                "name": "Buffalo Bulls",
+                "short": "Buffalo",
+                "score": "35",
+                "home": false,
+                "winner": false
+              }
+            ]
+          },
+          {
+            "id": "401932016",
+            "name": "South Alabama Jaguars at Fresno State Bulldogs",
+            "date": "2026-12-17T00:30Z",
+            "status": "Final",
+            "detail": "Final",
+            "teams": [
+              {
+                "name": "Fresno State Bulldogs",
+                "short": "Fresno St",
+                "score": "38",
+                "home": true,
+                "winner": true
+              },
+              {
+                "name": "South Alabama Jaguars",
+                "short": "South Alabama",
+                "score": "7",
+                "home": false,
+                "winner": false
+              }
+            ]
+          },
+          {
+            "id": "401874295",
+            "name": "Indiana Hoosiers at BYU Cougars",
+            "date": "2026-12-19T01:00Z",
+            "status": "Final",
+            "detail": "Final",
+            "teams": [
+              {
+                "name": "BYU Cougars",
+                "short": "BYU",
+                "score": "31",
+                "home": true,
+                "winner": true
+              },
+              {
+                "name": "Indiana Hoosiers",
+                "short": "Indiana",
+                "score": "21",
+                "home": false,
+                "winner": false
+              }
+            ]
+          },
+          {
+            "id": "401874406",
+            "name": "Cincinnati Bearcats at Alabama Crimson Tide",
+            "date": "2026-12-18T19:30Z",
+            "status": "Final",
+            "detail": "Final",
+            "teams": [
+              {
+                "name": "Alabama Crimson Tide",
+                "short": "Alabama",
+                "score": "37",
+                "home": true,
+                "winner": true
+              },
+              {
+                "name": "Cincinnati Bearcats",
+                "short": "Cincinnati",
+                "score": "27",
+                "home": false,
+                "winner": false
+              }
+            ]
+          },
+          {
+            "id": "401874405",
+            "name": "UConn Huskies at Florida Atlantic Owls",
+            "date": "2026-12-18T16:00Z",
+            "status": "Final",
+            "detail": "Final",
+            "teams": [
+              {
+                "name": "Florida Atlantic Owls",
+                "short": "FAU",
+                "score": "17",
+                "home": true,
+                "winner": false
+              },
+              {
+                "name": "UConn Huskies",
+                "short": "UConn",
+                "score": "42",
+                "home": false,
+                "winner": true
               }
             ]
           },
@@ -2920,8 +2920,8 @@
             "id": "401892959",
             "name": "Carolina Hurricanes at Colorado Avalanche",
             "date": "2026-12-19T02:00Z",
-            "status": "In Progress",
-            "detail": "0:16 - OT",
+            "status": "Final",
+            "detail": "Final/OT",
             "teams": [
               {
                 "name": "Colorado Avalanche",
@@ -2933,9 +2933,9 @@
               {
                 "name": "Carolina Hurricanes",
                 "short": "Hurricanes",
-                "score": "3",
+                "score": "4",
                 "home": false,
-                "winner": false
+                "winner": true
               }
             ]
           },
@@ -2944,12 +2944,12 @@
             "name": "New York Islanders at Vegas Golden Knights",
             "date": "2026-12-19T03:00Z",
             "status": "In Progress",
-            "detail": "20:00 - 3rd Period",
+            "detail": "11:01 - 3rd Period",
             "teams": [
               {
                 "name": "Vegas Golden Knights",
                 "short": "Golden Knights",
-                "score": "0",
+                "score": "1",
                 "home": true,
                 "winner": false
               },
@@ -3369,7 +3369,7 @@
   },
   "bets": {
     "available": true,
-    "updated_at": "2026-12-18 20:59 PT",
+    "updated_at": "2026-12-18 21:14 PT",
     "bets": [],
     "settled_pending": [
       {
@@ -3393,7 +3393,7 @@
   },
   "scout": {
     "available": true,
-    "updated_at": "2026-12-18 20:59 PT",
+    "updated_at": "2026-12-18 21:14 PT",
     "source": "SCOUT watch, updated 2026-12-14 10:20 PT",
     "artists": [
       {
@@ -3435,7 +3435,7 @@
   },
   "city": {
     "available": true,
-    "updated_at": "2026-12-18 20:59 PT",
+    "updated_at": "2026-12-18 21:14 PT",
     "score": 2772,
     "stage": "Megalopolis",
     "unlocked": [
@@ -3497,7 +3497,7 @@
   },
   "tasks": {
     "available": true,
-    "updated_at": "2026-12-18 20:59 PT",
+    "updated_at": "2026-12-18 21:14 PT",
     "source": "MEMORY.md commitments, Dec 6, 2026",
     "open_decisions": [
       {
@@ -3570,7 +3570,7 @@
   },
   "paycheck": {
     "available": true,
-    "updated_at": "2026-12-18 20:59 PT",
+    "updated_at": "2026-12-18 21:14 PT",
     "week_label": "Week of Dec 14 to Dec 20",
     "shifts": [
       {
@@ -3595,7 +3595,7 @@
         "hours": 6.5,
         "lunch_deducted": 0.5,
         "earned_hours": 6.5,
-        "status": "on shift now"
+        "status": "worked"
       },
       {
         "day": "Sat Dec 19",
