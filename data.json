@@ -1,12 +1,12 @@
 {
   "app": "MERIDIAN standalone",
   "layout_version": "2026-12-15-pizza-protein",
-  "generated_at": "2026-12-19T19:45:21-08:00",
-  "generated_at_label": "2026-12-19 19:45 PT",
+  "generated_at": "2026-12-19T20:00:34-08:00",
+  "generated_at_label": "2026-12-19 20:00 PT",
   "timezone": "America/Los_Angeles",
   "today": {
     "available": true,
-    "updated_at": "2026-12-19 19:45 PT",
+    "updated_at": "2026-12-19 20:00 PT",
     "date_label": "Saturday, December 19, 2026",
     "weekday": "Saturday",
     "classes": "No classes. Work day, usual pattern.",
@@ -16,11 +16,11 @@
   },
   "weather": {
     "available": true,
-    "updated_at": "2026-12-19 19:45 PT",
-    "temp_f": 60.7,
-    "feels_like_f": 60.6,
+    "updated_at": "2026-12-19 20:00 PT",
+    "temp_f": 60.6,
+    "feels_like_f": 59.9,
     "humidity_pct": 67,
-    "wind_mph": 0.0,
+    "wind_mph": 1.4,
     "code": 0,
     "days": [
       {
@@ -49,7 +49,7 @@
   },
   "olympus": {
     "available": true,
-    "updated_at": "2026-12-19 19:45 PT",
+    "updated_at": "2026-12-19 20:00 PT",
     "price": 29360.53,
     "previous": 29360.53,
     "change_pct": 0.0,
@@ -132,7 +132,7 @@
   },
   "money": {
     "available": true,
-    "updated_at": "2026-12-19 19:45 PT",
+    "updated_at": "2026-12-19 20:00 PT",
     "checking": 131.69,
     "savings": 280.0,
     "credit_card_owed": 190.62,
@@ -305,7 +305,7 @@
   },
   "school": {
     "available": true,
-    "updated_at": "2026-12-19 19:45 PT",
+    "updated_at": "2026-12-19 20:00 PT",
     "deadlines": [
       {
         "course": "STAT C1000",
@@ -346,7 +346,7 @@
   },
   "gym": {
     "available": true,
-    "updated_at": "2026-12-19 19:45 PT",
+    "updated_at": "2026-12-19 20:00 PT",
     "plan": "Christmas transformation, Dec 7 to Dec 25, 2026",
     "reveal": "2026-12-25",
     "sessions_total": 13,
@@ -703,7 +703,7 @@
   },
   "monkey": {
     "available": true,
-    "updated_at": "2026-12-19 19:45 PT",
+    "updated_at": "2026-12-19 20:00 PT",
     "name": "Pablo",
     "health": 28,
     "state": "starving",
@@ -787,7 +787,7 @@
   },
   "meals": {
     "available": true,
-    "updated_at": "2026-12-19 19:45 PT",
+    "updated_at": "2026-12-19 20:00 PT",
     "plan_range": "Dec 5 to Dec 21, 2026",
     "today": null,
     "next_days": [],
@@ -810,7 +810,7 @@
   },
   "picks": {
     "available": true,
-    "updated_at": "2026-12-19 19:45 PT",
+    "updated_at": "2026-12-19 20:00 PT",
     "model_status": "No piece of the model suite has a proven edge vs real book lines. Do not bet real money on it. Closest lead: NFL targets under-only, 58.1 to 58.6% win, needs about 500 flagged unders (at about 251).",
     "today_model_picks": [],
     "today_model_note": "Dec 11: no model picks issued. New model versions are paused until the book-line collection has 4 to 6 weeks of data.",
@@ -841,8 +841,15 @@
   },
   "feed": {
     "available": true,
-    "updated_at": "2026-12-19 19:45 PT",
+    "updated_at": "2026-12-19 20:00 PT",
     "items": [
+      {
+        "day": "Sat Dec 19",
+        "kicker": "Price moved",
+        "category": "Sports betting",
+        "title": "Books price Javonte Williams at 64% to score Sunday",
+        "excerpt": "The anytime touchdown board checked tonight has Williams as Dallas' most likely scorer against the Rams. That price sits well above the 56-cent buy level from your earlier grade, so the value case needs a drop to come back."
+      },
       {
         "day": "Sat Dec 19",
         "kicker": "The side quest",
@@ -886,11 +893,11 @@
         "excerpt": "The right calf contusion has him questionable for the front end of a back-to-back. That leaves any Luka prop ungradeable until the Lakers clear him."
       }
     ],
-    "source": "Muse Feed, snapshot 2026-12-19 12:30 PT"
+    "source": "Muse Feed, snapshot 2026-12-19 20:00 PT"
   },
   "sports": {
     "available": true,
-    "updated_at": "2026-12-19 19:45 PT",
+    "updated_at": "2026-12-19 20:00 PT",
     "leagues": {
       "nfl": {
         "available": true,
@@ -900,19 +907,19 @@
             "name": "Chicago Bears at Buffalo Bills",
             "date": "2026-12-20T01:20Z",
             "status": "In Progress",
-            "detail": "12:31 - 4th Quarter",
+            "detail": "7:58 - 4th Quarter",
             "teams": [
               {
                 "name": "Buffalo Bills",
                 "short": "Bills",
-                "score": "17",
+                "score": "24",
                 "home": true,
                 "winner": false
               },
               {
                 "name": "Chicago Bears",
                 "short": "Bears",
-                "score": "14",
+                "score": "20",
                 "home": false,
                 "winner": false
               }
@@ -1298,12 +1305,12 @@
             "name": "Texas Tech Red Raiders at Miami Hurricanes",
             "date": "2026-12-20T00:30Z",
             "status": "In Progress",
-            "detail": "9:14 - 4th Quarter",
+            "detail": "3:20 - 4th Quarter",
             "teams": [
               {
                 "name": "Miami Hurricanes",
                 "short": "Miami",
-                "score": "14",
+                "score": "17",
                 "home": true,
                 "winner": false
               },
@@ -1321,19 +1328,19 @@
             "name": "Stephen F. Austin Lumberjacks at Montana State Bobcats",
             "date": "2026-12-20T01:00Z",
             "status": "In Progress",
-            "detail": "11:51 - 4th Quarter",
+            "detail": "3:50 - 4th Quarter",
             "teams": [
               {
                 "name": "Montana State Bobcats",
                 "short": "Montana St",
-                "score": "18",
+                "score": "25",
                 "home": true,
                 "winner": false
               },
               {
                 "name": "Stephen F. Austin Lumberjacks",
                 "short": "SF Austin",
-                "score": "14",
+                "score": "20",
                 "home": false,
                 "winner": false
               }
@@ -2473,12 +2480,12 @@
             "name": "Texas Tech Red Raiders at Miami Hurricanes",
             "date": "2026-12-20T00:30Z",
             "status": "In Progress",
-            "detail": "9:14 - 4th Quarter",
+            "detail": "3:20 - 4th Quarter",
             "teams": [
               {
                 "name": "Miami Hurricanes",
                 "short": "Miami",
-                "score": "14",
+                "score": "17",
                 "home": true,
                 "winner": false
               },
@@ -2569,20 +2576,20 @@
             "id": "401910148",
             "name": "Los Angeles Lakers at Denver Nuggets",
             "date": "2026-12-20T02:00Z",
-            "status": "In Progress",
-            "detail": "3:54 - 3rd Quarter",
+            "status": "End of Period",
+            "detail": "End of 3rd Quarter",
             "teams": [
               {
                 "name": "Denver Nuggets",
                 "short": "Nuggets",
-                "score": "81",
+                "score": "86",
                 "home": true,
                 "winner": false
               },
               {
                 "name": "Los Angeles Lakers",
                 "short": "Lakers",
-                "score": "80",
+                "score": "84",
                 "home": false,
                 "winner": false
               }
@@ -2782,8 +2789,8 @@
             "id": "401892969",
             "name": "San Jose Sharks at Vancouver Canucks",
             "date": "2026-12-20T03:00Z",
-            "status": "In Progress",
-            "detail": "3:19 - 1st Period",
+            "status": "End of Period",
+            "detail": "End of 1st Period",
             "teams": [
               {
                 "name": "Vancouver Canucks",
@@ -3208,7 +3215,7 @@
   },
   "bets": {
     "available": true,
-    "updated_at": "2026-12-19 19:45 PT",
+    "updated_at": "2026-12-19 20:00 PT",
     "bets": [],
     "settled_pending": [
       {
@@ -3232,7 +3239,7 @@
   },
   "scout": {
     "available": true,
-    "updated_at": "2026-12-19 19:45 PT",
+    "updated_at": "2026-12-19 20:00 PT",
     "source": "SCOUT watch, updated 2026-12-14 10:20 PT",
     "artists": [
       {
@@ -3274,7 +3281,7 @@
   },
   "city": {
     "available": true,
-    "updated_at": "2026-12-19 19:45 PT",
+    "updated_at": "2026-12-19 20:00 PT",
     "score": 2772,
     "stage": "Megalopolis",
     "unlocked": [
@@ -3336,7 +3343,7 @@
   },
   "tasks": {
     "available": true,
-    "updated_at": "2026-12-19 19:45 PT",
+    "updated_at": "2026-12-19 20:00 PT",
     "source": "MEMORY.md commitments, Dec 6, 2026",
     "open_decisions": [
       {
@@ -3409,7 +3416,7 @@
   },
   "paycheck": {
     "available": true,
-    "updated_at": "2026-12-19 19:45 PT",
+    "updated_at": "2026-12-19 20:00 PT",
     "week_label": "Week of Dec 14 to Dec 20",
     "shifts": [
       {
@@ -3441,11 +3448,11 @@
         "label": "Sat 2:00 PM to 9:00 PM",
         "hours": 6.5,
         "lunch_deducted": 0.5,
-        "earned_hours": 5.76,
+        "earned_hours": 6.01,
         "status": "on shift now"
       }
     ],
-    "hours_done": 25.26,
+    "hours_done": 25.51,
     "hours_scheduled": 26.0,
     "source": "Apple Calendar Sweetgreen shifts via iPhone sync, automatic"
   },
