@@ -1,12 +1,12 @@
 {
   "app": "MERIDIAN standalone",
   "layout_version": "2026-12-15-pizza-protein",
-  "generated_at": "2026-12-20T01:44:37-08:00",
-  "generated_at_label": "2026-12-20 01:44 PT",
+  "generated_at": "2026-12-20T02:00:01-08:00",
+  "generated_at_label": "2026-12-20 02:00 PT",
   "timezone": "America/Los_Angeles",
   "today": {
     "available": true,
-    "updated_at": "2026-12-20 01:44 PT",
+    "updated_at": "2026-12-20 02:00 PT",
     "date_label": "Sunday, December 20, 2026",
     "weekday": "Sunday",
     "classes": "No classes. Rest day.",
@@ -16,11 +16,11 @@
   },
   "weather": {
     "available": true,
-    "updated_at": "2026-12-20 01:44 PT",
-    "temp_f": 52.3,
-    "feels_like_f": 48.7,
-    "humidity_pct": 80,
-    "wind_mph": 6.1,
+    "updated_at": "2026-12-20 02:00 PT",
+    "temp_f": 52.7,
+    "feels_like_f": 49.3,
+    "humidity_pct": 81,
+    "wind_mph": 6.2,
     "code": 0,
     "days": [
       {
@@ -49,7 +49,7 @@
   },
   "olympus": {
     "available": true,
-    "updated_at": "2026-12-20 01:44 PT",
+    "updated_at": "2026-12-20 02:00 PT",
     "price": 29360.53,
     "previous": 29360.53,
     "change_pct": 0.0,
@@ -132,7 +132,7 @@
   },
   "money": {
     "available": true,
-    "updated_at": "2026-12-20 01:44 PT",
+    "updated_at": "2026-12-20 02:00 PT",
     "checking": 131.69,
     "savings": 280.0,
     "credit_card_owed": 190.62,
@@ -305,7 +305,7 @@
   },
   "school": {
     "available": true,
-    "updated_at": "2026-12-20 01:44 PT",
+    "updated_at": "2026-12-20 02:00 PT",
     "deadlines": [
       {
         "course": "STAT C1000",
@@ -346,7 +346,7 @@
   },
   "gym": {
     "available": true,
-    "updated_at": "2026-12-20 01:44 PT",
+    "updated_at": "2026-12-20 02:00 PT",
     "plan": "Christmas transformation, Dec 7 to Dec 25, 2026",
     "reveal": "2026-12-25",
     "sessions_total": 13,
@@ -660,7 +660,7 @@
   },
   "monkey": {
     "available": true,
-    "updated_at": "2026-12-20 01:44 PT",
+    "updated_at": "2026-12-20 02:00 PT",
     "name": "Pablo",
     "health": 16,
     "state": "stinky",
@@ -744,7 +744,7 @@
   },
   "meals": {
     "available": true,
-    "updated_at": "2026-12-20 01:44 PT",
+    "updated_at": "2026-12-20 02:00 PT",
     "plan_range": "Dec 5 to Dec 21, 2026",
     "today": null,
     "next_days": [],
@@ -767,7 +767,7 @@
   },
   "picks": {
     "available": true,
-    "updated_at": "2026-12-20 01:44 PT",
+    "updated_at": "2026-12-20 02:00 PT",
     "model_status": "No piece of the model suite has a proven edge vs real book lines. Do not bet real money on it. Closest lead: NFL targets under-only, 58.1 to 58.6% win, needs about 500 flagged unders (at about 251).",
     "today_model_picks": [],
     "today_model_note": "Dec 11: no model picks issued. New model versions are paused until the book-line collection has 4 to 6 weeks of data.",
@@ -798,42 +798,49 @@
   },
   "feed": {
     "available": true,
-    "updated_at": "2026-12-20 01:44 PT",
+    "updated_at": "2026-12-20 02:00 PT",
     "items": [
       {
-        "day": "Sat Dec 19",
-        "kicker": "One last ride",
+        "category": "Fitness",
+        "day": "Sun Dec 20",
+        "excerpt": "Instagram's summary of Jim Stoppani's clip says a collapsed-looking flex often comes from not engaging the triceps, the biceps' antagonist muscle. Start with the arm extended, contract the triceps, and keep that tension on while you flex the biceps.",
+        "kicker": "Pose, not pump",
+        "title": "Contracting your triceps makes a biceps flex look fuller"
+      },
+      {
         "category": "College football",
-        "title": "USC moves toward Las Vegas Bowl with 2027 in view",
-        "excerpt": "Jayden Maiava will lead USC against Ole Miss in the Las Vegas Bowl on Dec 31. Lincoln Riley also hopes freshman Jonas Williams gets snaps in Las Vegas."
+        "day": "Sat Dec 19",
+        "excerpt": "Jayden Maiava will lead USC against Ole Miss in the Las Vegas Bowl on Dec 31. Lincoln Riley also hopes freshman Jonas Williams gets snaps in Las Vegas.",
+        "kicker": "One last ride",
+        "title": "USC moves toward Las Vegas Bowl with 2027 in view"
       },
       {
-        "day": "Sat Dec 19",
-        "kicker": "Price moved",
         "category": "Sports betting",
-        "title": "Books price Javonte Williams at 64% to score Sunday",
-        "excerpt": "The anytime touchdown board checked tonight has Williams as Dallas' most likely scorer against the Rams. That price sits well above the 56-cent buy level from your earlier grade, so the value case needs a drop to come back."
+        "day": "Sat Dec 19",
+        "excerpt": "The anytime touchdown board checked tonight has Williams as Dallas' most likely scorer against the Rams. That price sits well above the 56-cent buy level from your earlier grade, so the value case needs a drop to come back.",
+        "kicker": "Price moved",
+        "title": "Books price Javonte Williams at 64% to score Sunday"
       },
       {
-        "day": "Sat Dec 19",
-        "kicker": "The side quest",
         "category": "Combat sports",
-        "title": "O'Malley's RAF debut is tonight at 5 p.m. PT",
-        "excerpt": "The card airs live on Fox Nation. DraftKings lists O'Malley at -225 against Marlon Moraes at +185, a real price for a first wrestling match."
+        "day": "Sat Dec 19",
+        "excerpt": "The card airs live on Fox Nation. DraftKings lists O'Malley at -225 against Marlon Moraes at +185, a real price for a first wrestling match.",
+        "kicker": "The side quest",
+        "title": "O'Malley's RAF debut is tonight at 5 p.m. PT"
       },
       {
-        "day": "Sat Dec 19",
-        "kicker": "Tucker, with a catch",
         "category": "Fantasy football",
-        "title": "Bucky Irving will not play in Week 15",
-        "excerpt": "ESPN expects Sean Tucker to see the bulk of Tampa Bay's ground work with Irving out. The catch is offensive coordinator Zac Robinson calling the rotation \"fluid,\" so Tucker's workload is not locked in."
+        "day": "Sat Dec 19",
+        "excerpt": "ESPN expects Sean Tucker to see the bulk of Tampa Bay's ground work with Irving out. The catch is offensive coordinator Zac Robinson calling the rotation \"fluid,\" so Tucker's workload is not locked in.",
+        "kicker": "Tucker, with a catch",
+        "title": "Bucky Irving will not play in Week 15"
       }
     ],
-    "source": "Muse Feed, snapshot 2026-12-19 21:15 PT"
+    "source": "Muse Feed, snapshot 2026-12-20 02:00 PT"
   },
   "sports": {
     "available": true,
-    "updated_at": "2026-12-20 01:44 PT",
+    "updated_at": "2026-12-20 02:00 PT",
     "leagues": {
       "nfl": {
         "available": true,
@@ -3197,7 +3204,7 @@
   },
   "bets": {
     "available": true,
-    "updated_at": "2026-12-20 01:44 PT",
+    "updated_at": "2026-12-20 02:00 PT",
     "bets": [],
     "settled_pending": [
       {
@@ -3221,7 +3228,7 @@
   },
   "scout": {
     "available": true,
-    "updated_at": "2026-12-20 01:44 PT",
+    "updated_at": "2026-12-20 02:00 PT",
     "source": "SCOUT watch, updated 2026-12-14 10:20 PT",
     "artists": [
       {
@@ -3263,7 +3270,7 @@
   },
   "city": {
     "available": true,
-    "updated_at": "2026-12-20 01:44 PT",
+    "updated_at": "2026-12-20 02:00 PT",
     "score": 2772,
     "stage": "Megalopolis",
     "unlocked": [
@@ -3325,7 +3332,7 @@
   },
   "tasks": {
     "available": true,
-    "updated_at": "2026-12-20 01:44 PT",
+    "updated_at": "2026-12-20 02:00 PT",
     "source": "MEMORY.md commitments, Dec 6, 2026",
     "open_decisions": [
       {
@@ -3398,7 +3405,7 @@
   },
   "paycheck": {
     "available": true,
-    "updated_at": "2026-12-20 01:44 PT",
+    "updated_at": "2026-12-20 02:00 PT",
     "week_label": "Week of Dec 14 to Dec 20",
     "shifts": [
       {
