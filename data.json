@@ -1,35 +1,28 @@
 {
   "app": "MERIDIAN standalone",
   "layout_version": "2026-12-15-pizza-protein",
-  "generated_at": "2026-12-19T23:59:35-08:00",
-  "generated_at_label": "2026-12-19 23:59 PT",
+  "generated_at": "2026-12-20T00:14:55-08:00",
+  "generated_at_label": "2026-12-20 00:14 PT",
   "timezone": "America/Los_Angeles",
   "today": {
     "available": true,
-    "updated_at": "2026-12-19 23:59 PT",
-    "date_label": "Saturday, December 19, 2026",
-    "weekday": "Saturday",
-    "classes": "No classes. Work day, usual pattern.",
-    "gym": "Cardio + Arms + Abs",
+    "updated_at": "2026-12-20 00:14 PT",
+    "date_label": "Sunday, December 20, 2026",
+    "weekday": "Sunday",
+    "classes": "No classes. Rest day.",
+    "gym": null,
     "work": "Sweetgreen, Beverly/Wilshire. Usual pattern: afternoon and evening shifts Tue, Thu, Fri, Sat, Sun.",
     "source": "MEMORY.md class schedule and Christmas plan"
   },
   "weather": {
     "available": true,
-    "updated_at": "2026-12-19 23:59 PT",
-    "temp_f": 55.2,
-    "feels_like_f": 52.6,
-    "humidity_pct": 75,
-    "wind_mph": 4.3,
+    "updated_at": "2026-12-20 00:14 PT",
+    "temp_f": 56.2,
+    "feels_like_f": 54.3,
+    "humidity_pct": 76,
+    "wind_mph": 3.8,
     "code": 3,
     "days": [
-      {
-        "date": "2026-12-19",
-        "high": 79.7,
-        "low": 51.4,
-        "precip_pct": 0,
-        "code": 0
-      },
       {
         "date": "2026-12-20",
         "high": 69.0,
@@ -43,13 +36,20 @@
         "low": 48.8,
         "precip_pct": 56,
         "code": 61
+      },
+      {
+        "date": "2026-12-22",
+        "high": 60.5,
+        "low": 48.4,
+        "precip_pct": 0,
+        "code": 1
       }
     ],
     "source": "Open-Meteo, live fetch"
   },
   "olympus": {
     "available": true,
-    "updated_at": "2026-12-19 23:59 PT",
+    "updated_at": "2026-12-20 00:14 PT",
     "price": 29360.53,
     "previous": 29360.53,
     "change_pct": 0.0,
@@ -132,7 +132,7 @@
   },
   "money": {
     "available": true,
-    "updated_at": "2026-12-19 23:59 PT",
+    "updated_at": "2026-12-20 00:14 PT",
     "checking": 131.69,
     "savings": 280.0,
     "credit_card_owed": 190.62,
@@ -149,11 +149,6 @@
     "polymarket": 47.87,
     "polymarket_in_bet": 47.87,
     "history": [
-      {
-        "date": "2026-11-20",
-        "net": 349.66,
-        "change": -111.02
-      },
       {
         "date": "2026-11-21",
         "net": 349.66,
@@ -298,6 +293,11 @@
         "date": "2026-12-19",
         "net": 221.07,
         "change": 0.0
+      },
+      {
+        "date": "2026-12-20",
+        "net": 221.07,
+        "change": 0.0
       }
     ],
     "history_source": "Plaid transactions, last 30 days (posted only). Balances can lag the bank, so levels are approximate; daily changes are the posted flows.",
@@ -305,7 +305,7 @@
   },
   "school": {
     "available": true,
-    "updated_at": "2026-12-19 23:59 PT",
+    "updated_at": "2026-12-20 00:14 PT",
     "deadlines": [
       {
         "course": "STAT C1000",
@@ -314,7 +314,7 @@
         "due_label": "Mon Dec 21, 12:00 PM",
         "points": "DONE Dec 11",
         "status": "done",
-        "days_left": 2,
+        "days_left": 1,
         "app_checked_done": "2026-12-11"
       },
       {
@@ -324,7 +324,7 @@
         "due_label": "Mon Dec 21, 3:30 to 6:30 PM",
         "points": "150 pts, 25%, replaces lowest exam if all taken",
         "status": "upcoming",
-        "days_left": 2
+        "days_left": 1
       }
     ],
     "grades": {
@@ -346,57 +346,14 @@
   },
   "gym": {
     "available": true,
-    "updated_at": "2026-12-19 23:59 PT",
+    "updated_at": "2026-12-20 00:14 PT",
     "plan": "Christmas transformation, Dec 7 to Dec 25, 2026",
     "reveal": "2026-12-25",
     "sessions_total": 13,
-    "sessions_done": 9,
-    "sessions_remaining": 4,
-    "today_session": "Cardio + Arms + Abs",
-    "today_template": [
-      {
-        "name": "Machine Preacher Curls",
-        "sets": 4,
-        "reps": "10",
-        "weight": "50 lbs"
-      },
-      {
-        "name": "Dumbbell Hammer Curls",
-        "sets": 3,
-        "reps": "10",
-        "weight": "30 lbs"
-      },
-      {
-        "name": "Cable Curls",
-        "sets": 3,
-        "reps": "12",
-        "weight": "30 lbs"
-      },
-      {
-        "name": "Triceps Pushdown",
-        "sets": 3,
-        "reps": "10",
-        "weight": "40 lbs"
-      },
-      {
-        "name": "Machine Cable Crunch",
-        "sets": 4,
-        "reps": "15",
-        "weight": "35 lbs"
-      },
-      {
-        "name": "Seated Machine Crunch",
-        "sets": 3,
-        "reps": "12",
-        "weight": "40 lbs"
-      },
-      {
-        "name": "Treadmill",
-        "sets": 1,
-        "reps": "15 min",
-        "weight": "incline 12, speed 3"
-      }
-    ],
+    "sessions_done": 10,
+    "sessions_remaining": 3,
+    "today_session": null,
+    "today_template": null,
     "templates": {
       "Upper + Biceps + Abs": [
         {
@@ -612,8 +569,8 @@
       ]
     },
     "next_session": {
-      "date": "2026-12-19",
-      "name": "Cardio + Arms + Abs"
+      "date": "2026-12-21",
+      "name": "Upper + Biceps + Abs (exam day, morning, do not exhaust)"
     },
     "last_logged_session": "12/9",
     "last_logged_note": "Last logged session: 12/9.",
@@ -703,24 +660,14 @@
   },
   "monkey": {
     "available": true,
-    "updated_at": "2026-12-19 23:59 PT",
+    "updated_at": "2026-12-20 00:14 PT",
     "name": "Pablo",
-    "health": 28,
-    "state": "starving",
-    "state_label": "Starving",
-    "state_note": "Thin and droopy. It needs a training day and a logged day, badly.",
+    "health": 16,
+    "state": "stinky",
+    "state_label": "Stinky",
+    "state_note": "Neglected for days. It smells. Two good days in a row cleans it up.",
     "streak": 0,
     "days": [
-      {
-        "date": "2026-12-12",
-        "label": "Sat",
-        "training_day": true,
-        "trained": 2,
-        "logged": true,
-        "fed": true,
-        "half": false,
-        "unknown": false
-      },
       {
         "date": "2026-12-13",
         "label": "Sun",
@@ -780,14 +727,24 @@
         "fed": false,
         "half": false,
         "unknown": false
+      },
+      {
+        "date": "2026-12-19",
+        "label": "Sat",
+        "training_day": true,
+        "trained": null,
+        "logged": null,
+        "fed": false,
+        "half": false,
+        "unknown": false
       }
     ],
-    "today_needs": "Today: train cardio + arms + abs and log your food.",
+    "today_needs": "Today: rest day, no workout owed and log your food.",
     "source": "consistency-log.md (trained/logged per day) + Christmas plan + app check-offs (Firebase)"
   },
   "meals": {
     "available": true,
-    "updated_at": "2026-12-19 23:59 PT",
+    "updated_at": "2026-12-20 00:14 PT",
     "plan_range": "Dec 5 to Dec 21, 2026",
     "today": null,
     "next_days": [],
@@ -810,7 +767,7 @@
   },
   "picks": {
     "available": true,
-    "updated_at": "2026-12-19 23:59 PT",
+    "updated_at": "2026-12-20 00:14 PT",
     "model_status": "No piece of the model suite has a proven edge vs real book lines. Do not bet real money on it. Closest lead: NFL targets under-only, 58.1 to 58.6% win, needs about 500 flagged unders (at about 251).",
     "today_model_picks": [],
     "today_model_note": "Dec 11: no model picks issued. New model versions are paused until the book-line collection has 4 to 6 weeks of data.",
@@ -841,7 +798,7 @@
   },
   "feed": {
     "available": true,
-    "updated_at": "2026-12-19 23:59 PT",
+    "updated_at": "2026-12-20 00:14 PT",
     "items": [
       {
         "day": "Sat Dec 19",
@@ -870,41 +827,13 @@
         "category": "Fantasy football",
         "title": "Bucky Irving will not play in Week 15",
         "excerpt": "ESPN expects Sean Tucker to see the bulk of Tampa Bay's ground work with Irving out. The catch is offensive coordinator Zac Robinson calling the rotation \"fluid,\" so Tucker's workload is not locked in."
-      },
-      {
-        "day": "Fri Dec 18",
-        "kicker": "Suga on the mat",
-        "category": "Combat sports",
-        "title": "Sean O'Malley believes he can outwrestle Merab Dvalishvili",
-        "excerpt": "O'Malley lost both of his UFC fights to Dvalishvili. He has wrestled only five or six times in preparation for Saturday's RAF debut against Marlon Moraes."
-      },
-      {
-        "day": "Fri Dec 18",
-        "kicker": "Hearing sidestepped",
-        "category": "Sports betting",
-        "title": "Kalshi moves California lawsuit to federal court",
-        "excerpt": "Kalshi filed its notice of removal on December 17, a day before the date California had reserved for its fast-track injunction request. The state hearing now listed for December 23 cannot go ahead while the case sits in federal court."
-      },
-      {
-        "day": "Fri Dec 18",
-        "kicker": "Open door",
-        "category": "Account security",
-        "title": "Any logged-in user can write to your MERIDIAN database",
-        "excerpt": "Firebase's December 17 notice says any logged-in user can read and write your whole MERIDIAN Realtime Database. The fix is tightening those security rules before someone with the database address modifies or deletes your data."
-      },
-      {
-        "day": "Fri Dec 18",
-        "kicker": "Calf tag returns",
-        "category": "Sports betting",
-        "title": "Luka Don\u010di\u0107 is questionable for tonight's Timberwolves rematch",
-        "excerpt": "The right calf contusion has him questionable for the front end of a back-to-back. That leaves any Luka prop ungradeable until the Lakers clear him."
       }
     ],
     "source": "Muse Feed, snapshot 2026-12-19 21:15 PT"
   },
   "sports": {
     "available": true,
-    "updated_at": "2026-12-19 23:59 PT",
+    "updated_at": "2026-12-20 00:14 PT",
     "leagues": {
       "nfl": {
         "available": true,
@@ -3268,7 +3197,7 @@
   },
   "bets": {
     "available": true,
-    "updated_at": "2026-12-19 23:59 PT",
+    "updated_at": "2026-12-20 00:14 PT",
     "bets": [],
     "settled_pending": [
       {
@@ -3292,7 +3221,7 @@
   },
   "scout": {
     "available": true,
-    "updated_at": "2026-12-19 23:59 PT",
+    "updated_at": "2026-12-20 00:14 PT",
     "source": "SCOUT watch, updated 2026-12-14 10:20 PT",
     "artists": [
       {
@@ -3334,7 +3263,7 @@
   },
   "city": {
     "available": true,
-    "updated_at": "2026-12-19 23:59 PT",
+    "updated_at": "2026-12-20 00:14 PT",
     "score": 2772,
     "stage": "Megalopolis",
     "unlocked": [
@@ -3396,7 +3325,7 @@
   },
   "tasks": {
     "available": true,
-    "updated_at": "2026-12-19 23:59 PT",
+    "updated_at": "2026-12-20 00:14 PT",
     "source": "MEMORY.md commitments, Dec 6, 2026",
     "open_decisions": [
       {
@@ -3469,7 +3398,7 @@
   },
   "paycheck": {
     "available": true,
-    "updated_at": "2026-12-19 23:59 PT",
+    "updated_at": "2026-12-20 00:14 PT",
     "week_label": "Week of Dec 14 to Dec 20",
     "shifts": [
       {
@@ -3513,17 +3442,17 @@
     "stat_final": {
       "label": "STAT C1000 final exam",
       "date": "2026-12-21",
-      "days_left": 2
+      "days_left": 1
     },
     "christmas_reveal": {
       "label": "Christmas",
       "date": "2026-12-25",
-      "days_left": 6
+      "days_left": 5
     },
     "fall_done": {
       "label": "Fall semester done",
       "date": "2026-12-21",
-      "days_left": 2
+      "days_left": 1
     }
   },
   "meta": {
