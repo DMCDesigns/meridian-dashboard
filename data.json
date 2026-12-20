@@ -1,12 +1,12 @@
 {
   "app": "MERIDIAN standalone",
   "layout_version": "2026-12-15-pizza-protein",
-  "generated_at": "2026-12-19T16:44:52-08:00",
-  "generated_at_label": "2026-12-19 16:44 PT",
+  "generated_at": "2026-12-19T16:59:52-08:00",
+  "generated_at_label": "2026-12-19 16:59 PT",
   "timezone": "America/Los_Angeles",
   "today": {
     "available": true,
-    "updated_at": "2026-12-19 16:44 PT",
+    "updated_at": "2026-12-19 16:59 PT",
     "date_label": "Saturday, December 19, 2026",
     "weekday": "Saturday",
     "classes": "No classes. Work day, usual pattern.",
@@ -16,11 +16,11 @@
   },
   "weather": {
     "available": true,
-    "updated_at": "2026-12-19 16:44 PT",
-    "temp_f": 69.9,
-    "feels_like_f": 69.5,
-    "humidity_pct": 60,
-    "wind_mph": 5.1,
+    "updated_at": "2026-12-19 16:59 PT",
+    "temp_f": 68.1,
+    "feels_like_f": 67.8,
+    "humidity_pct": 64,
+    "wind_mph": 4.9,
     "code": 0,
     "days": [
       {
@@ -49,7 +49,7 @@
   },
   "olympus": {
     "available": true,
-    "updated_at": "2026-12-19 16:44 PT",
+    "updated_at": "2026-12-19 16:59 PT",
     "price": 29360.53,
     "previous": 29360.53,
     "change_pct": 0.0,
@@ -132,7 +132,7 @@
   },
   "money": {
     "available": true,
-    "updated_at": "2026-12-19 16:44 PT",
+    "updated_at": "2026-12-19 16:59 PT",
     "checking": 131.69,
     "savings": 280.0,
     "credit_card_owed": 190.62,
@@ -305,7 +305,7 @@
   },
   "school": {
     "available": true,
-    "updated_at": "2026-12-19 16:44 PT",
+    "updated_at": "2026-12-19 16:59 PT",
     "deadlines": [
       {
         "course": "STAT C1000",
@@ -346,7 +346,7 @@
   },
   "gym": {
     "available": true,
-    "updated_at": "2026-12-19 16:44 PT",
+    "updated_at": "2026-12-19 16:59 PT",
     "plan": "Christmas transformation, Dec 7 to Dec 25, 2026",
     "reveal": "2026-12-25",
     "sessions_total": 13,
@@ -703,7 +703,7 @@
   },
   "monkey": {
     "available": true,
-    "updated_at": "2026-12-19 16:44 PT",
+    "updated_at": "2026-12-19 16:59 PT",
     "name": "Pablo",
     "health": 28,
     "state": "starving",
@@ -787,7 +787,7 @@
   },
   "meals": {
     "available": true,
-    "updated_at": "2026-12-19 16:44 PT",
+    "updated_at": "2026-12-19 16:59 PT",
     "plan_range": "Dec 5 to Dec 21, 2026",
     "today": null,
     "next_days": [],
@@ -810,7 +810,7 @@
   },
   "picks": {
     "available": true,
-    "updated_at": "2026-12-19 16:44 PT",
+    "updated_at": "2026-12-19 16:59 PT",
     "model_status": "No piece of the model suite has a proven edge vs real book lines. Do not bet real money on it. Closest lead: NFL targets under-only, 58.1 to 58.6% win, needs about 500 flagged unders (at about 251).",
     "today_model_picks": [],
     "today_model_note": "Dec 11: no model picks issued. New model versions are paused until the book-line collection has 4 to 6 weeks of data.",
@@ -841,7 +841,7 @@
   },
   "feed": {
     "available": true,
-    "updated_at": "2026-12-19 16:44 PT",
+    "updated_at": "2026-12-19 16:59 PT",
     "items": [
       {
         "day": "Sat Dec 19",
@@ -890,7 +890,7 @@
   },
   "sports": {
     "available": true,
-    "updated_at": "2026-12-19 16:44 PT",
+    "updated_at": "2026-12-19 16:59 PT",
     "leagues": {
       "nfl": {
         "available": true,
@@ -899,8 +899,8 @@
             "id": "401873125",
             "name": "Seattle Seahawks at Philadelphia Eagles",
             "date": "2026-12-19T22:00Z",
-            "status": "In Progress",
-            "detail": "2:00 - 4th Quarter",
+            "status": "Final",
+            "detail": "Final",
             "teams": [
               {
                 "name": "Philadelphia Eagles",
@@ -912,9 +912,9 @@
               {
                 "name": "Seattle Seahawks",
                 "short": "Seahawks",
-                "score": "22",
+                "score": "25",
                 "home": false,
-                "winner": false
+                "winner": true
               }
             ]
           },
@@ -1294,6 +1294,29 @@
         "available": true,
         "games": [
           {
+            "id": "401874298",
+            "name": "Texas Tech Red Raiders at Miami Hurricanes",
+            "date": "2026-12-20T00:30Z",
+            "status": "In Progress",
+            "detail": "8:56 - 1st Quarter",
+            "teams": [
+              {
+                "name": "Miami Hurricanes",
+                "short": "Miami",
+                "score": "0",
+                "home": true,
+                "winner": false
+              },
+              {
+                "name": "Texas Tech Red Raiders",
+                "short": "Texas Tech",
+                "score": "0",
+                "home": false,
+                "winner": false
+              }
+            ]
+          },
+          {
             "id": "401874297",
             "name": "Boise State Broncos at Texas Longhorns",
             "date": "2026-12-19T20:30Z",
@@ -1357,29 +1380,6 @@
                 "name": "South Dakota Coyotes",
                 "short": "South Dakota",
                 "score": "14",
-                "home": false,
-                "winner": false
-              }
-            ]
-          },
-          {
-            "id": "401874298",
-            "name": "Texas Tech Red Raiders at Miami Hurricanes",
-            "date": "2026-12-20T00:30Z",
-            "status": "In Progress",
-            "detail": "14:15 - 1st Quarter",
-            "teams": [
-              {
-                "name": "Miami Hurricanes",
-                "short": "Miami",
-                "score": "0",
-                "home": true,
-                "winner": false
-              },
-              {
-                "name": "Texas Tech Red Raiders",
-                "short": "Texas Tech",
-                "score": "0",
                 "home": false,
                 "winner": false
               }
@@ -2473,7 +2473,7 @@
             "name": "Texas Tech Red Raiders at Miami Hurricanes",
             "date": "2026-12-20T00:30Z",
             "status": "In Progress",
-            "detail": "14:15 - 1st Quarter",
+            "detail": "8:56 - 1st Quarter",
             "teams": [
               {
                 "name": "Miami Hurricanes",
@@ -2501,19 +2501,19 @@
             "name": "Portland Trail Blazers at Charlotte Hornets",
             "date": "2026-12-19T23:00Z",
             "status": "In Progress",
-            "detail": "2:30 - 3rd Quarter",
+            "detail": "8:36 - 4th Quarter",
             "teams": [
               {
                 "name": "Charlotte Hornets",
                 "short": "Hornets",
-                "score": "82",
+                "score": "91",
                 "home": true,
                 "winner": false
               },
               {
                 "name": "Portland Trail Blazers",
                 "short": "Trail Blazers",
-                "score": "75",
+                "score": "85",
                 "home": false,
                 "winner": false
               }
@@ -2524,19 +2524,19 @@
             "name": "Orlando Magic at Atlanta Hawks",
             "date": "2026-12-20T00:00Z",
             "status": "In Progress",
-            "detail": "9:14 - 2nd Quarter",
+            "detail": "2:36 - 2nd Quarter",
             "teams": [
               {
                 "name": "Atlanta Hawks",
                 "short": "Hawks",
-                "score": "27",
+                "score": "47",
                 "home": true,
                 "winner": false
               },
               {
                 "name": "Orlando Magic",
                 "short": "Magic",
-                "score": "25",
+                "score": "44",
                 "home": false,
                 "winner": false
               }
@@ -2667,8 +2667,8 @@
             "id": "401892964",
             "name": "Tampa Bay Lightning at Toronto Maple Leafs",
             "date": "2026-12-20T00:00Z",
-            "status": "In Progress",
-            "detail": "5:30 - 1st Period",
+            "status": "End of Period",
+            "detail": "End of 1st Period",
             "teams": [
               {
                 "name": "Toronto Maple Leafs",
@@ -2680,7 +2680,7 @@
               {
                 "name": "Tampa Bay Lightning",
                 "short": "Lightning",
-                "score": "1",
+                "score": "2",
                 "home": false,
                 "winner": false
               }
@@ -2690,8 +2690,8 @@
             "id": "401892965",
             "name": "St. Louis Blues at Washington Capitals",
             "date": "2026-12-20T00:00Z",
-            "status": "In Progress",
-            "detail": "0:50 - 1st Period",
+            "status": "End of Period",
+            "detail": "End of 1st Period",
             "teams": [
               {
                 "name": "Washington Capitals",
@@ -2713,13 +2713,13 @@
             "id": "401892966",
             "name": "Los Angeles Kings at Columbus Blue Jackets",
             "date": "2026-12-20T00:00Z",
-            "status": "In Progress",
-            "detail": "1:48 - 1st Period",
+            "status": "End of Period",
+            "detail": "End of 1st Period",
             "teams": [
               {
                 "name": "Columbus Blue Jackets",
                 "short": "Blue Jackets",
-                "score": "0",
+                "score": "1",
                 "home": true,
                 "winner": false
               },
@@ -2736,8 +2736,8 @@
             "id": "401892967",
             "name": "Montreal Canadiens at Minnesota Wild",
             "date": "2026-12-20T00:00Z",
-            "status": "In Progress",
-            "detail": "4:05 - 1st Period",
+            "status": "End of Period",
+            "detail": "End of 1st Period",
             "teams": [
               {
                 "name": "Minnesota Wild",
@@ -2759,8 +2759,8 @@
             "id": "401892968",
             "name": "Dallas Stars at Winnipeg Jets",
             "date": "2026-12-20T00:00Z",
-            "status": "In Progress",
-            "detail": "3:29 - 1st Period",
+            "status": "End of Period",
+            "detail": "End of 1st Period",
             "teams": [
               {
                 "name": "Winnipeg Jets",
@@ -3208,7 +3208,7 @@
   },
   "bets": {
     "available": true,
-    "updated_at": "2026-12-19 16:44 PT",
+    "updated_at": "2026-12-19 16:59 PT",
     "bets": [],
     "settled_pending": [
       {
@@ -3232,7 +3232,7 @@
   },
   "scout": {
     "available": true,
-    "updated_at": "2026-12-19 16:44 PT",
+    "updated_at": "2026-12-19 16:59 PT",
     "source": "SCOUT watch, updated 2026-12-14 10:20 PT",
     "artists": [
       {
@@ -3274,7 +3274,7 @@
   },
   "city": {
     "available": true,
-    "updated_at": "2026-12-19 16:44 PT",
+    "updated_at": "2026-12-19 16:59 PT",
     "score": 2772,
     "stage": "Megalopolis",
     "unlocked": [
@@ -3336,7 +3336,7 @@
   },
   "tasks": {
     "available": true,
-    "updated_at": "2026-12-19 16:44 PT",
+    "updated_at": "2026-12-19 16:59 PT",
     "source": "MEMORY.md commitments, Dec 6, 2026",
     "open_decisions": [
       {
@@ -3409,7 +3409,7 @@
   },
   "paycheck": {
     "available": true,
-    "updated_at": "2026-12-19 16:44 PT",
+    "updated_at": "2026-12-19 16:59 PT",
     "week_label": "Week of Dec 14 to Dec 20",
     "shifts": [
       {
@@ -3441,11 +3441,11 @@
         "label": "Sat 2:00 PM to 9:00 PM",
         "hours": 6.5,
         "lunch_deducted": 0.5,
-        "earned_hours": 2.75,
+        "earned_hours": 3.0,
         "status": "on shift now"
       }
     ],
-    "hours_done": 22.25,
+    "hours_done": 22.5,
     "hours_scheduled": 26.0,
     "source": "Apple Calendar Sweetgreen shifts via iPhone sync, automatic"
   },
