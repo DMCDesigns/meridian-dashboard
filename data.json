@@ -1,12 +1,12 @@
 {
   "app": "MERIDIAN standalone",
   "layout_version": "2026-12-15-pizza-protein",
-  "generated_at": "2026-12-20T07:59:46-08:00",
-  "generated_at_label": "2026-12-20 07:59 PT",
+  "generated_at": "2026-12-20T08:14:45-08:00",
+  "generated_at_label": "2026-12-20 08:14 PT",
   "timezone": "America/Los_Angeles",
   "today": {
     "available": true,
-    "updated_at": "2026-12-20 07:59 PT",
+    "updated_at": "2026-12-20 08:14 PT",
     "date_label": "Sunday, December 20, 2026",
     "weekday": "Sunday",
     "classes": "No classes. Rest day.",
@@ -16,25 +16,25 @@
   },
   "weather": {
     "available": true,
-    "updated_at": "2026-12-20 07:59 PT",
-    "temp_f": 53.6,
-    "feels_like_f": 49.3,
-    "humidity_pct": 63,
-    "wind_mph": 5.1,
+    "updated_at": "2026-12-20 08:14 PT",
+    "temp_f": 54.7,
+    "feels_like_f": 50.8,
+    "humidity_pct": 64,
+    "wind_mph": 5.0,
     "code": 2,
     "days": [
       {
         "date": "2026-12-20",
         "high": 68.3,
         "low": 50.4,
-        "precip_pct": 24,
+        "precip_pct": 20,
         "code": 51
       },
       {
         "date": "2026-12-21",
         "high": 60.5,
         "low": 44.5,
-        "precip_pct": 66,
+        "precip_pct": 53,
         "code": 63
       },
       {
@@ -49,7 +49,7 @@
   },
   "olympus": {
     "available": true,
-    "updated_at": "2026-12-20 07:59 PT",
+    "updated_at": "2026-12-20 08:14 PT",
     "price": 29360.53,
     "previous": 29360.53,
     "change_pct": 0.0,
@@ -132,7 +132,7 @@
   },
   "money": {
     "available": true,
-    "updated_at": "2026-12-20 07:59 PT",
+    "updated_at": "2026-12-20 08:14 PT",
     "checking": 131.69,
     "savings": 280.0,
     "credit_card_owed": 190.62,
@@ -305,7 +305,7 @@
   },
   "school": {
     "available": true,
-    "updated_at": "2026-12-20 07:59 PT",
+    "updated_at": "2026-12-20 08:14 PT",
     "deadlines": [
       {
         "course": "STAT C1000",
@@ -346,7 +346,7 @@
   },
   "gym": {
     "available": true,
-    "updated_at": "2026-12-20 07:59 PT",
+    "updated_at": "2026-12-20 08:14 PT",
     "plan": "Christmas transformation, Dec 7 to Dec 25, 2026",
     "reveal": "2026-12-25",
     "sessions_total": 13,
@@ -660,7 +660,7 @@
   },
   "monkey": {
     "available": true,
-    "updated_at": "2026-12-20 07:59 PT",
+    "updated_at": "2026-12-20 08:14 PT",
     "name": "Pablo",
     "health": 16,
     "state": "stinky",
@@ -744,7 +744,7 @@
   },
   "meals": {
     "available": true,
-    "updated_at": "2026-12-20 07:59 PT",
+    "updated_at": "2026-12-20 08:14 PT",
     "plan_range": "Dec 5 to Dec 21, 2026",
     "today": null,
     "next_days": [],
@@ -767,7 +767,7 @@
   },
   "picks": {
     "available": true,
-    "updated_at": "2026-12-20 07:59 PT",
+    "updated_at": "2026-12-20 08:14 PT",
     "model_status": "No piece of the model suite has a proven edge vs real book lines. Do not bet real money on it. Closest lead: NFL targets under-only, 58.1 to 58.6% win, needs about 500 flagged unders (at about 251).",
     "today_model_picks": [],
     "today_model_note": "Dec 11: no model picks issued. New model versions are paused until the book-line collection has 4 to 6 weeks of data.",
@@ -798,7 +798,7 @@
   },
   "feed": {
     "available": true,
-    "updated_at": "2026-12-20 07:59 PT",
+    "updated_at": "2026-12-20 08:14 PT",
     "items": [
       {
         "category": "Fitness",
@@ -840,7 +840,7 @@
   },
   "sports": {
     "available": true,
-    "updated_at": "2026-12-20 07:59 PT",
+    "updated_at": "2026-12-20 08:14 PT",
     "leagues": {
       "nfl": {
         "available": true,
@@ -2493,94 +2493,232 @@
         "available": true,
         "games": [
           {
-            "id": "401910145",
-            "name": "Portland Trail Blazers at Charlotte Hornets",
-            "date": "2026-12-19T23:00Z",
-            "status": "Final",
-            "detail": "Final/OT",
+            "id": "401910149",
+            "name": "Washington Wizards at Brooklyn Nets",
+            "date": "2026-12-20T20:00Z",
+            "status": "Scheduled",
+            "detail": "Sun, December 20th at 3:00 PM EST",
             "teams": [
               {
-                "name": "Charlotte Hornets",
-                "short": "Hornets",
-                "score": "108",
+                "name": "Brooklyn Nets",
+                "short": "Nets",
+                "score": "0",
                 "home": true,
                 "winner": false
               },
               {
-                "name": "Portland Trail Blazers",
-                "short": "Trail Blazers",
-                "score": "119",
+                "name": "Washington Wizards",
+                "short": "Wizards",
+                "score": "0",
                 "home": false,
-                "winner": true
+                "winner": false
               }
             ]
           },
           {
-            "id": "401910146",
-            "name": "Orlando Magic at Atlanta Hawks",
-            "date": "2026-12-20T00:00Z",
-            "status": "Final",
-            "detail": "Final",
+            "id": "401910150",
+            "name": "Houston Rockets at Toronto Raptors",
+            "date": "2026-12-20T20:30Z",
+            "status": "Scheduled",
+            "detail": "Sun, December 20th at 3:30 PM EST",
+            "teams": [
+              {
+                "name": "Toronto Raptors",
+                "short": "Raptors",
+                "score": "0",
+                "home": true,
+                "winner": false
+              },
+              {
+                "name": "Houston Rockets",
+                "short": "Rockets",
+                "score": "0",
+                "home": false,
+                "winner": false
+              }
+            ]
+          },
+          {
+            "id": "401910151",
+            "name": "Phoenix Suns at Memphis Grizzlies",
+            "date": "2026-12-20T21:00Z",
+            "status": "Scheduled",
+            "detail": "Sun, December 20th at 4:00 PM EST",
+            "teams": [
+              {
+                "name": "Memphis Grizzlies",
+                "short": "Grizzlies",
+                "score": "0",
+                "home": true,
+                "winner": false
+              },
+              {
+                "name": "Phoenix Suns",
+                "short": "Suns",
+                "score": "0",
+                "home": false,
+                "winner": false
+              }
+            ]
+          },
+          {
+            "id": "401910152",
+            "name": "Utah Jazz at Cleveland Cavaliers",
+            "date": "2026-12-20T23:00Z",
+            "status": "Scheduled",
+            "detail": "Sun, December 20th at 6:00 PM EST",
+            "teams": [
+              {
+                "name": "Cleveland Cavaliers",
+                "short": "Cavaliers",
+                "score": "0",
+                "home": true,
+                "winner": false
+              },
+              {
+                "name": "Utah Jazz",
+                "short": "Jazz",
+                "score": "0",
+                "home": false,
+                "winner": false
+              }
+            ]
+          },
+          {
+            "id": "401910153",
+            "name": "Sacramento Kings at Miami Heat",
+            "date": "2026-12-20T23:00Z",
+            "status": "Scheduled",
+            "detail": "Sun, December 20th at 6:00 PM EST",
+            "teams": [
+              {
+                "name": "Miami Heat",
+                "short": "Heat",
+                "score": "0",
+                "home": true,
+                "winner": false
+              },
+              {
+                "name": "Sacramento Kings",
+                "short": "Kings",
+                "score": "0",
+                "home": false,
+                "winner": false
+              }
+            ]
+          },
+          {
+            "id": "401910154",
+            "name": "Oklahoma City Thunder at Atlanta Hawks",
+            "date": "2026-12-21T00:00Z",
+            "status": "Scheduled",
+            "detail": "Sun, December 20th at 7:00 PM EST",
             "teams": [
               {
                 "name": "Atlanta Hawks",
                 "short": "Hawks",
-                "score": "99",
+                "score": "0",
                 "home": true,
-                "winner": true
+                "winner": false
               },
               {
-                "name": "Orlando Magic",
-                "short": "Magic",
-                "score": "91",
+                "name": "Oklahoma City Thunder",
+                "short": "Thunder",
+                "score": "0",
                 "home": false,
                 "winner": false
               }
             ]
           },
           {
-            "id": "401910147",
-            "name": "Chicago Bulls at Dallas Mavericks",
-            "date": "2026-12-20T01:00Z",
-            "status": "Final",
-            "detail": "Final",
+            "id": "401910155",
+            "name": "San Antonio Spurs at New Orleans Pelicans",
+            "date": "2026-12-21T00:00Z",
+            "status": "Scheduled",
+            "detail": "Sun, December 20th at 7:00 PM EST",
             "teams": [
               {
-                "name": "Dallas Mavericks",
-                "short": "Mavericks",
-                "score": "128",
+                "name": "New Orleans Pelicans",
+                "short": "Pelicans",
+                "score": "0",
                 "home": true,
-                "winner": true
+                "winner": false
               },
               {
-                "name": "Chicago Bulls",
-                "short": "Bulls",
-                "score": "107",
+                "name": "San Antonio Spurs",
+                "short": "Spurs",
+                "score": "0",
                 "home": false,
                 "winner": false
               }
             ]
           },
           {
-            "id": "401910148",
-            "name": "Los Angeles Lakers at Denver Nuggets",
-            "date": "2026-12-20T02:00Z",
-            "status": "Final",
-            "detail": "Final",
+            "id": "401910156",
+            "name": "Detroit Pistons at Boston Celtics",
+            "date": "2026-12-21T01:00Z",
+            "status": "Scheduled",
+            "detail": "Sun, December 20th at 8:00 PM EST",
             "teams": [
               {
-                "name": "Denver Nuggets",
-                "short": "Nuggets",
-                "score": "106",
+                "name": "Boston Celtics",
+                "short": "Celtics",
+                "score": "0",
                 "home": true,
                 "winner": false
               },
               {
-                "name": "Los Angeles Lakers",
-                "short": "Lakers",
-                "score": "114",
+                "name": "Detroit Pistons",
+                "short": "Pistons",
+                "score": "0",
                 "home": false,
-                "winner": true
+                "winner": false
+              }
+            ]
+          },
+          {
+            "id": "401910157",
+            "name": "Golden State Warriors at Milwaukee Bucks",
+            "date": "2026-12-21T01:00Z",
+            "status": "Scheduled",
+            "detail": "Sun, December 20th at 8:00 PM EST",
+            "teams": [
+              {
+                "name": "Milwaukee Bucks",
+                "short": "Bucks",
+                "score": "0",
+                "home": true,
+                "winner": false
+              },
+              {
+                "name": "Golden State Warriors",
+                "short": "Warriors",
+                "score": "0",
+                "home": false,
+                "winner": false
+              }
+            ]
+          },
+          {
+            "id": "401910158",
+            "name": "Indiana Pacers at LA Clippers",
+            "date": "2026-12-21T03:00Z",
+            "status": "Scheduled",
+            "detail": "Sun, December 20th at 10:00 PM EST",
+            "teams": [
+              {
+                "name": "LA Clippers",
+                "short": "Clippers",
+                "score": "0",
+                "home": true,
+                "winner": false
+              },
+              {
+                "name": "Indiana Pacers",
+                "short": "Pacers",
+                "score": "0",
+                "home": false,
+                "winner": false
               }
             ]
           }
@@ -3204,7 +3342,7 @@
   },
   "bets": {
     "available": true,
-    "updated_at": "2026-12-20 07:59 PT",
+    "updated_at": "2026-12-20 08:14 PT",
     "bets": [],
     "settled_pending": [
       {
@@ -3228,7 +3366,7 @@
   },
   "scout": {
     "available": true,
-    "updated_at": "2026-12-20 07:59 PT",
+    "updated_at": "2026-12-20 08:14 PT",
     "source": "SCOUT watch, updated 2026-12-14 10:20 PT",
     "artists": [
       {
@@ -3270,7 +3408,7 @@
   },
   "city": {
     "available": true,
-    "updated_at": "2026-12-20 07:59 PT",
+    "updated_at": "2026-12-20 08:14 PT",
     "score": 2772,
     "stage": "Megalopolis",
     "unlocked": [
@@ -3332,7 +3470,7 @@
   },
   "tasks": {
     "available": true,
-    "updated_at": "2026-12-20 07:59 PT",
+    "updated_at": "2026-12-20 08:14 PT",
     "source": "MEMORY.md commitments, Dec 6, 2026",
     "open_decisions": [
       {
@@ -3405,7 +3543,7 @@
   },
   "paycheck": {
     "available": true,
-    "updated_at": "2026-12-20 07:59 PT",
+    "updated_at": "2026-12-20 08:14 PT",
     "week_label": "Week of Dec 14 to Dec 20",
     "shifts": [
       {
