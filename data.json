@@ -1,12 +1,12 @@
 {
   "app": "MERIDIAN standalone",
   "layout_version": "2026-12-15-pizza-protein",
-  "generated_at": "2026-12-20T12:01:14-08:00",
-  "generated_at_label": "2026-12-20 12:01 PT",
+  "generated_at": "2026-12-20T12:14:44-08:00",
+  "generated_at_label": "2026-12-20 12:14 PT",
   "timezone": "America/Los_Angeles",
   "today": {
     "available": true,
-    "updated_at": "2026-12-20 12:01 PT",
+    "updated_at": "2026-12-20 12:14 PT",
     "date_label": "Sunday, December 20, 2026",
     "weekday": "Sunday",
     "classes": "No classes. Rest day.",
@@ -45,11 +45,11 @@
         "code": 1
       }
     ],
-    "source": "Open-Meteo, live fetch"
+    "source": "Open-Meteo, live fetch (live fetch failed, showing last good value)"
   },
   "olympus": {
     "available": true,
-    "updated_at": "2026-12-20 12:01 PT",
+    "updated_at": "2026-12-20 12:14 PT",
     "price": 29360.53,
     "previous": 29360.53,
     "change_pct": 0.0,
@@ -132,7 +132,7 @@
   },
   "money": {
     "available": true,
-    "updated_at": "2026-12-20 12:01 PT",
+    "updated_at": "2026-12-20 12:14 PT",
     "checking": 131.69,
     "savings": 280.0,
     "credit_card_owed": 190.62,
@@ -305,7 +305,7 @@
   },
   "school": {
     "available": true,
-    "updated_at": "2026-12-20 12:01 PT",
+    "updated_at": "2026-12-20 12:14 PT",
     "deadlines": [
       {
         "course": "STAT C1000",
@@ -346,7 +346,7 @@
   },
   "gym": {
     "available": true,
-    "updated_at": "2026-12-20 12:01 PT",
+    "updated_at": "2026-12-20 12:14 PT",
     "plan": "Christmas transformation, Dec 7 to Dec 25, 2026",
     "reveal": "2026-12-25",
     "sessions_total": 13,
@@ -660,7 +660,7 @@
   },
   "monkey": {
     "available": true,
-    "updated_at": "2026-12-20 12:01 PT",
+    "updated_at": "2026-12-20 12:14 PT",
     "name": "Pablo",
     "health": 16,
     "state": "stinky",
@@ -744,7 +744,7 @@
   },
   "meals": {
     "available": true,
-    "updated_at": "2026-12-20 12:01 PT",
+    "updated_at": "2026-12-20 12:14 PT",
     "plan_range": "Dec 5 to Dec 21, 2026",
     "today": null,
     "next_days": [],
@@ -767,7 +767,7 @@
   },
   "picks": {
     "available": true,
-    "updated_at": "2026-12-20 12:01 PT",
+    "updated_at": "2026-12-20 12:14 PT",
     "model_status": "No piece of the model suite has a proven edge vs real book lines. Do not bet real money on it. Closest lead: NFL targets under-only, 58.1 to 58.6% win, needs about 500 flagged unders (at about 251).",
     "today_model_picks": [],
     "today_model_note": "Dec 11: no model picks issued. New model versions are paused until the book-line collection has 4 to 6 weeks of data.",
@@ -798,7 +798,7 @@
   },
   "feed": {
     "available": true,
-    "updated_at": "2026-12-20 12:01 PT",
+    "updated_at": "2026-12-20 12:14 PT",
     "items": [
       {
         "category": "Fitness",
@@ -840,7 +840,7 @@
   },
   "sports": {
     "available": true,
-    "updated_at": "2026-12-20 12:01 PT",
+    "updated_at": "2026-12-20 12:14 PT",
     "leagues": {
       "nfl": {
         "available": true,
@@ -849,8 +849,8 @@
             "id": "401873133",
             "name": "Miami Dolphins at Green Bay Packers",
             "date": "2026-12-20T18:00Z",
-            "status": "In Progress",
-            "detail": "5:28 - 3rd Quarter",
+            "status": "End of Period",
+            "detail": "End of 3rd Quarter",
             "teams": [
               {
                 "name": "Green Bay Packers",
@@ -873,7 +873,7 @@
             "name": "Indianapolis Colts at Tennessee Titans",
             "date": "2026-12-20T18:00Z",
             "status": "In Progress",
-            "detail": "9:30 - 3rd Quarter",
+            "detail": "3:49 - 3rd Quarter",
             "teams": [
               {
                 "name": "Tennessee Titans",
@@ -896,7 +896,7 @@
             "name": "Cleveland Browns at New York Giants",
             "date": "2026-12-20T18:00Z",
             "status": "In Progress",
-            "detail": "5:52 - 3rd Quarter",
+            "detail": "15:00 - 4th Quarter",
             "teams": [
               {
                 "name": "New York Giants",
@@ -919,7 +919,7 @@
             "name": "Baltimore Ravens at Pittsburgh Steelers",
             "date": "2026-12-20T18:00Z",
             "status": "In Progress",
-            "detail": "7:29 - 3rd Quarter",
+            "detail": "2:10 - 3rd Quarter",
             "teams": [
               {
                 "name": "Pittsburgh Steelers",
@@ -942,7 +942,7 @@
             "name": "New Orleans Saints at Tampa Bay Buccaneers",
             "date": "2026-12-20T18:00Z",
             "status": "In Progress",
-            "detail": "6:58 - 3rd Quarter",
+            "detail": "2:10 - 3rd Quarter",
             "teams": [
               {
                 "name": "Tampa Bay Buccaneers",
@@ -954,7 +954,7 @@
               {
                 "name": "New Orleans Saints",
                 "short": "Saints",
-                "score": "6",
+                "score": "12",
                 "home": false,
                 "winner": false
               }
@@ -965,7 +965,7 @@
             "name": "Atlanta Falcons at Washington Commanders",
             "date": "2026-12-20T18:00Z",
             "status": "In Progress",
-            "detail": "4:25 - 3rd Quarter",
+            "detail": "15:00 - 4th Quarter",
             "teams": [
               {
                 "name": "Washington Commanders",
@@ -977,7 +977,7 @@
               {
                 "name": "Atlanta Falcons",
                 "short": "Falcons",
-                "score": "7",
+                "score": "14",
                 "home": false,
                 "winner": false
               }
@@ -988,12 +988,12 @@
             "name": "Cincinnati Bengals at Carolina Panthers",
             "date": "2026-12-20T18:00Z",
             "status": "In Progress",
-            "detail": "12:43 - 3rd Quarter",
+            "detail": "6:49 - 3rd Quarter",
             "teams": [
               {
                 "name": "Carolina Panthers",
                 "short": "Panthers",
-                "score": "31",
+                "score": "38",
                 "home": true,
                 "winner": false
               },
@@ -1011,7 +1011,7 @@
             "name": "Jacksonville Jaguars at Houston Texans",
             "date": "2026-12-20T18:00Z",
             "status": "In Progress",
-            "detail": "13:38 - 3rd Quarter",
+            "detail": "6:48 - 3rd Quarter",
             "teams": [
               {
                 "name": "Houston Texans",
@@ -2496,20 +2496,20 @@
             "id": "401910149",
             "name": "Washington Wizards at Brooklyn Nets",
             "date": "2026-12-20T20:00Z",
-            "status": "Scheduled",
-            "detail": "Sun, December 20th at 3:00 PM EST",
+            "status": "In Progress",
+            "detail": "9:14 - 1st Quarter",
             "teams": [
               {
                 "name": "Brooklyn Nets",
                 "short": "Nets",
-                "score": "0",
+                "score": "5",
                 "home": true,
                 "winner": false
               },
               {
                 "name": "Washington Wizards",
                 "short": "Wizards",
-                "score": "0",
+                "score": "9",
                 "home": false,
                 "winner": false
               }
@@ -2756,7 +2756,7 @@
             "name": "Philadelphia Flyers at Boston Bruins",
             "date": "2026-12-20T18:00Z",
             "status": "In Progress",
-            "detail": "20:00 - 3rd Period",
+            "detail": "12:28 - 3rd Period",
             "teams": [
               {
                 "name": "Boston Bruins",
@@ -3342,7 +3342,7 @@
   },
   "bets": {
     "available": true,
-    "updated_at": "2026-12-20 12:01 PT",
+    "updated_at": "2026-12-20 12:14 PT",
     "bets": [],
     "settled_pending": [
       {
@@ -3366,7 +3366,7 @@
   },
   "scout": {
     "available": true,
-    "updated_at": "2026-12-20 12:01 PT",
+    "updated_at": "2026-12-20 12:14 PT",
     "source": "SCOUT watch, updated 2026-12-14 10:20 PT",
     "artists": [
       {
@@ -3408,7 +3408,7 @@
   },
   "city": {
     "available": true,
-    "updated_at": "2026-12-20 12:01 PT",
+    "updated_at": "2026-12-20 12:14 PT",
     "score": 2772,
     "stage": "Megalopolis",
     "unlocked": [
@@ -3470,7 +3470,7 @@
   },
   "tasks": {
     "available": true,
-    "updated_at": "2026-12-20 12:01 PT",
+    "updated_at": "2026-12-20 12:14 PT",
     "source": "MEMORY.md commitments, Dec 6, 2026",
     "open_decisions": [
       {
@@ -3543,7 +3543,7 @@
   },
   "paycheck": {
     "available": true,
-    "updated_at": "2026-12-20 12:01 PT",
+    "updated_at": "2026-12-20 12:14 PT",
     "week_label": "Week of Dec 14 to Dec 20",
     "shifts": [
       {
