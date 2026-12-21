@@ -1,12 +1,12 @@
 {
   "app": "MERIDIAN standalone",
   "layout_version": "2026-12-15-pizza-protein",
-  "generated_at": "2026-12-21T14:14:55-08:00",
-  "generated_at_label": "2026-12-21 14:14 PT",
+  "generated_at": "2026-12-21T14:30:49-08:00",
+  "generated_at_label": "2026-12-21 14:30 PT",
   "timezone": "America/Los_Angeles",
   "today": {
     "available": true,
-    "updated_at": "2026-12-21 14:14 PT",
+    "updated_at": "2026-12-21 14:30 PT",
     "date_label": "Monday, December 21, 2026",
     "weekday": "Monday",
     "classes": "Philosophy 9:30 to 10:50 AM, English 12:45 to 2:05 PM, Communications 2:15 to 3:35 PM, Statistics 5:15 to 7:20 PM. Out the door 8:00 AM.",
@@ -16,11 +16,11 @@
   },
   "weather": {
     "available": true,
-    "updated_at": "2026-12-21 14:14 PT",
-    "temp_f": 63.2,
-    "feels_like_f": 54.6,
-    "humidity_pct": 35,
-    "wind_mph": 12.4,
+    "updated_at": "2026-12-21 14:30 PT",
+    "temp_f": 62.7,
+    "feels_like_f": 53.5,
+    "humidity_pct": 32,
+    "wind_mph": 13.0,
     "code": 3,
     "days": [
       {
@@ -49,7 +49,7 @@
   },
   "olympus": {
     "available": true,
-    "updated_at": "2026-12-21 14:14 PT",
+    "updated_at": "2026-12-21 14:30 PT",
     "price": 29360.53,
     "previous": 29360.53,
     "change_pct": 0.0,
@@ -132,7 +132,7 @@
   },
   "money": {
     "available": true,
-    "updated_at": "2026-12-21 14:14 PT",
+    "updated_at": "2026-12-21 14:30 PT",
     "checking": 131.69,
     "savings": 280.0,
     "credit_card_owed": 190.62,
@@ -305,7 +305,7 @@
   },
   "school": {
     "available": true,
-    "updated_at": "2026-12-21 14:14 PT",
+    "updated_at": "2026-12-21 14:30 PT",
     "deadlines": [
       {
         "course": "STAT C1000",
@@ -346,7 +346,7 @@
   },
   "gym": {
     "available": true,
-    "updated_at": "2026-12-21 14:14 PT",
+    "updated_at": "2026-12-21 14:30 PT",
     "plan": "Christmas transformation, Dec 7 to Dec 25, 2026",
     "reveal": "2026-12-25",
     "sessions_total": 13,
@@ -721,7 +721,7 @@
   },
   "monkey": {
     "available": true,
-    "updated_at": "2026-12-21 14:14 PT",
+    "updated_at": "2026-12-21 14:30 PT",
     "name": "Pablo",
     "health": 8,
     "state": "stinky",
@@ -805,7 +805,7 @@
   },
   "meals": {
     "available": true,
-    "updated_at": "2026-12-21 14:14 PT",
+    "updated_at": "2026-12-21 14:30 PT",
     "plan_range": "Dec 5 to Dec 21, 2026",
     "today": null,
     "next_days": [],
@@ -828,7 +828,7 @@
   },
   "picks": {
     "available": true,
-    "updated_at": "2026-12-21 14:14 PT",
+    "updated_at": "2026-12-21 14:30 PT",
     "model_status": "No piece of the model suite has a proven edge vs real book lines. Do not bet real money on it. Closest lead: NFL targets under-only, 58.1 to 58.6% win, needs about 500 flagged unders (at about 251).",
     "today_model_picks": [],
     "today_model_note": "Dec 11: no model picks issued. New model versions are paused until the book-line collection has 4 to 6 weeks of data.",
@@ -859,49 +859,56 @@
   },
   "feed": {
     "available": true,
-    "updated_at": "2026-12-21 14:14 PT",
+    "updated_at": "2026-12-21 14:30 PT",
     "items": [
       {
-        "day": "Mon Dec 21",
-        "kicker": "Backfield cleared",
-        "category": "Sports betting",
-        "title": "Stevenson is New England's clear RB1 tonight",
-        "excerpt": "TreVeyon Henderson remains out for Monday night at Kansas City. The Chiefs have allowed lead running backs 110 or more combined yards in each of their last three games."
-      },
-      {
-        "day": "Mon Dec 21",
-        "kicker": "Check the gate",
-        "category": "Jobs",
-        "title": "LA Zoo keeper applications close Tuesday at 4 p.m.",
-        "excerpt": "The part-time hoofstock posting pays $28.55 an hour. It requires a year of paid exotic-animal care or an equivalent training path, so that requirement decides whether it is worth your Tuesday."
-      },
-      {
-        "day": "Sun Dec 20",
-        "kicker": "After finals",
         "category": "Education",
-        "title": "$25,000 Live M\u00e1s Scholarship closes January 5",
-        "excerpt": "Fastweb's December 19 deadline list names Taco Bell Corp. as the provider of the Live M\u00e1s Scholarship. It is the largest award on that list by a wide margin."
+        "day": "Mon Dec 21",
+        "excerpt": "Amber Katherine's Canvas announcement this afternoon asks you to check the gradebook for errors. She posts the grades tomorrow, which makes today the window to flag anything wrong.",
+        "kicker": "Before she posts",
+        "title": "PHILOS 7 final grades are posted for your check"
       },
       {
-        "day": "Sun Dec 20",
-        "kicker": "Last leg standing",
         "category": "Sports betting",
-        "title": "Hockenson expected to play Sunday night",
-        "excerpt": "He was back to full practice Friday after a chest injury and illness limited him earlier in the week. Your 20+ receiving leg now waits only on the official inactives around 3:50 PT."
+        "day": "Mon Dec 21",
+        "excerpt": "TreVeyon Henderson remains out for Monday night at Kansas City. The Chiefs have allowed lead running backs 110 or more combined yards in each of their last three games.",
+        "kicker": "Backfield cleared",
+        "title": "Stevenson is New England's clear RB1 tonight"
       },
       {
+        "category": "Jobs",
+        "day": "Mon Dec 21",
+        "excerpt": "The part-time hoofstock posting pays $28.55 an hour. It requires a year of paid exotic-animal care or an equivalent training path, so that requirement decides whether it is worth your Tuesday.",
+        "kicker": "Check the gate",
+        "title": "LA Zoo keeper applications close Tuesday at 4 p.m."
+      },
+      {
+        "category": "Education",
         "day": "Sun Dec 20",
-        "kicker": "Pose, not pump",
+        "excerpt": "Fastweb's December 19 deadline list names Taco Bell Corp. as the provider of the Live M\u00e1s Scholarship. It is the largest award on that list by a wide margin.",
+        "kicker": "After finals",
+        "title": "$25,000 Live M\u00e1s Scholarship closes January 5"
+      },
+      {
+        "category": "Sports betting",
+        "day": "Sun Dec 20",
+        "excerpt": "He was back to full practice Friday after a chest injury and illness limited him earlier in the week. Your 20+ receiving leg now waits only on the official inactives around 3:50 PT.",
+        "kicker": "Last leg standing",
+        "title": "Hockenson expected to play Sunday night"
+      },
+      {
         "category": "Fitness",
-        "title": "Contracting your triceps makes a biceps flex look fuller",
-        "excerpt": "Instagram's summary of Jim Stoppani's clip says a collapsed-looking flex often comes from not engaging the triceps, the biceps' antagonist muscle. Start with the arm extended, contract the triceps, and keep that tension on while you flex the biceps."
+        "day": "Sun Dec 20",
+        "excerpt": "Instagram's summary of Jim Stoppani's clip says a collapsed-looking flex often comes from not engaging the triceps, the biceps' antagonist muscle. Start with the arm extended, contract the triceps, and keep that tension on while you flex the biceps.",
+        "kicker": "Pose, not pump",
+        "title": "Contracting your triceps makes a biceps flex look fuller"
       }
     ],
-    "source": "Muse Feed, snapshot 2026-12-21 14:01 PT"
+    "source": "Muse Feed, snapshot 2026-12-21 14:30 PT"
   },
   "sports": {
     "available": true,
-    "updated_at": "2026-12-21 14:14 PT",
+    "updated_at": "2026-12-21 14:30 PT",
     "leagues": {
       "nfl": {
         "available": true,
@@ -1309,12 +1316,12 @@
             "name": "Western Michigan Broncos at Texas State Bobcats",
             "date": "2026-12-21T19:30Z",
             "status": "In Progress",
-            "detail": "3:42 - 3rd Quarter",
+            "detail": "13:18 - 4th Quarter",
             "teams": [
               {
                 "name": "Texas State Bobcats",
                 "short": "Texas St",
-                "score": "44",
+                "score": "51",
                 "home": true,
                 "winner": false
               },
@@ -3311,7 +3318,7 @@
   },
   "bets": {
     "available": true,
-    "updated_at": "2026-12-21 14:14 PT",
+    "updated_at": "2026-12-21 14:30 PT",
     "bets": [],
     "settled_pending": [
       {
@@ -3335,7 +3342,7 @@
   },
   "scout": {
     "available": true,
-    "updated_at": "2026-12-21 14:14 PT",
+    "updated_at": "2026-12-21 14:30 PT",
     "source": "SCOUT watch, updated 2026-12-14 10:20 PT",
     "artists": [
       {
@@ -3377,7 +3384,7 @@
   },
   "city": {
     "available": true,
-    "updated_at": "2026-12-21 14:14 PT",
+    "updated_at": "2026-12-21 14:30 PT",
     "score": 2772,
     "stage": "Megalopolis",
     "unlocked": [
@@ -3439,7 +3446,7 @@
   },
   "tasks": {
     "available": true,
-    "updated_at": "2026-12-21 14:14 PT",
+    "updated_at": "2026-12-21 14:30 PT",
     "source": "MEMORY.md commitments, Dec 6, 2026",
     "open_decisions": [
       {
@@ -3512,7 +3519,7 @@
   },
   "paycheck": {
     "available": true,
-    "updated_at": "2026-12-21 14:14 PT",
+    "updated_at": "2026-12-21 14:30 PT",
     "week_label": "Week of Dec 21 to Dec 27",
     "shifts": [],
     "hours_done": 0.0,
