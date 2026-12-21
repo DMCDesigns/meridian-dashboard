@@ -1,12 +1,12 @@
 {
   "app": "MERIDIAN standalone",
   "layout_version": "2026-12-15-pizza-protein",
-  "generated_at": "2026-12-20T15:44:58-08:00",
-  "generated_at_label": "2026-12-20 15:44 PT",
+  "generated_at": "2026-12-20T16:00:18-08:00",
+  "generated_at_label": "2026-12-20 16:00 PT",
   "timezone": "America/Los_Angeles",
   "today": {
     "available": true,
-    "updated_at": "2026-12-20 15:44 PT",
+    "updated_at": "2026-12-20 16:00 PT",
     "date_label": "Sunday, December 20, 2026",
     "weekday": "Sunday",
     "classes": "No classes. Rest day.",
@@ -45,11 +45,11 @@
         "code": 1
       }
     ],
-    "source": "Open-Meteo, live fetch (live fetch failed, showing last good value) (live fetch failed, showing last good value)"
+    "source": "Open-Meteo, live fetch (live fetch failed, showing last good value) (live fetch failed, showing last good value) (live fetch failed, showing last good value)"
   },
   "olympus": {
     "available": true,
-    "updated_at": "2026-12-20 15:44 PT",
+    "updated_at": "2026-12-20 16:00 PT",
     "price": 29360.53,
     "previous": 29360.53,
     "change_pct": 0.0,
@@ -132,7 +132,7 @@
   },
   "money": {
     "available": true,
-    "updated_at": "2026-12-20 15:44 PT",
+    "updated_at": "2026-12-20 16:00 PT",
     "checking": 131.69,
     "savings": 280.0,
     "credit_card_owed": 190.62,
@@ -305,7 +305,7 @@
   },
   "school": {
     "available": true,
-    "updated_at": "2026-12-20 15:44 PT",
+    "updated_at": "2026-12-20 16:00 PT",
     "deadlines": [
       {
         "course": "STAT C1000",
@@ -314,8 +314,7 @@
         "due_label": "Mon Dec 21, 12:00 PM",
         "points": "DONE Dec 11",
         "status": "done",
-        "days_left": 1,
-        "app_checked_done": "2026-12-11"
+        "days_left": 1
       },
       {
         "course": "STAT C1000",
@@ -346,7 +345,7 @@
   },
   "gym": {
     "available": true,
-    "updated_at": "2026-12-20 15:44 PT",
+    "updated_at": "2026-12-20 16:00 PT",
     "plan": "Christmas transformation, Dec 7 to Dec 25, 2026",
     "reveal": "2026-12-25",
     "sessions_total": 13,
@@ -660,7 +659,7 @@
   },
   "monkey": {
     "available": true,
-    "updated_at": "2026-12-20 15:44 PT",
+    "updated_at": "2026-12-20 16:00 PT",
     "name": "Pablo",
     "health": 16,
     "state": "stinky",
@@ -744,7 +743,7 @@
   },
   "meals": {
     "available": true,
-    "updated_at": "2026-12-20 15:44 PT",
+    "updated_at": "2026-12-20 16:00 PT",
     "plan_range": "Dec 5 to Dec 21, 2026",
     "today": null,
     "next_days": [],
@@ -767,7 +766,7 @@
   },
   "picks": {
     "available": true,
-    "updated_at": "2026-12-20 15:44 PT",
+    "updated_at": "2026-12-20 16:00 PT",
     "model_status": "No piece of the model suite has a proven edge vs real book lines. Do not bet real money on it. Closest lead: NFL targets under-only, 58.1 to 58.6% win, needs about 500 flagged unders (at about 251).",
     "today_model_picks": [],
     "today_model_note": "Dec 11: no model picks issued. New model versions are paused until the book-line collection has 4 to 6 weeks of data.",
@@ -798,7 +797,7 @@
   },
   "feed": {
     "available": true,
-    "updated_at": "2026-12-20 15:44 PT",
+    "updated_at": "2026-12-20 16:00 PT",
     "items": [
       {
         "day": "Sun Dec 20",
@@ -847,7 +846,7 @@
   },
   "sports": {
     "available": true,
-    "updated_at": "2026-12-20 15:44 PT",
+    "updated_at": "2026-12-20 16:00 PT",
     "leagues": {
       "nfl": {
         "available": true,
@@ -857,12 +856,12 @@
             "name": "New York Jets at Arizona Cardinals",
             "date": "2026-12-20T21:05Z",
             "status": "In Progress",
-            "detail": "8:58 - 4th Quarter",
+            "detail": "3:51 - 4th Quarter",
             "teams": [
               {
                 "name": "Arizona Cardinals",
                 "short": "Cardinals",
-                "score": "7",
+                "score": "14",
                 "home": true,
                 "winner": false
               },
@@ -880,12 +879,12 @@
             "name": "Denver Broncos at Las Vegas Raiders",
             "date": "2026-12-20T21:25Z",
             "status": "In Progress",
-            "detail": "15:00 - 4th Quarter",
+            "detail": "8:50 - 4th Quarter",
             "teams": [
               {
                 "name": "Las Vegas Raiders",
                 "short": "Raiders",
-                "score": "27",
+                "score": "30",
                 "home": true,
                 "winner": false
               },
@@ -903,19 +902,19 @@
             "name": "Dallas Cowboys at Los Angeles Rams",
             "date": "2026-12-20T21:25Z",
             "status": "In Progress",
-            "detail": "12:54 - 4th Quarter",
+            "detail": "5:13 - 4th Quarter",
             "teams": [
               {
                 "name": "Los Angeles Rams",
                 "short": "Rams",
-                "score": "23",
+                "score": "30",
                 "home": true,
                 "winner": false
               },
               {
                 "name": "Dallas Cowboys",
                 "short": "Cowboys",
-                "score": "13",
+                "score": "20",
                 "home": false,
                 "winner": false
               }
@@ -1227,19 +1226,19 @@
             "name": "Dallas Cowboys at Los Angeles Rams",
             "date": "2026-12-20T21:25Z",
             "status": "In Progress",
-            "detail": "12:54 - 4th Quarter",
+            "detail": "5:13 - 4th Quarter",
             "teams": [
               {
                 "name": "Los Angeles Rams",
                 "short": "Rams",
-                "score": "23",
+                "score": "30",
                 "home": true,
                 "winner": false
               },
               {
                 "name": "Dallas Cowboys",
                 "short": "Cowboys",
-                "score": "13",
+                "score": "20",
                 "home": false,
                 "winner": false
               }
@@ -2573,19 +2572,19 @@
             "name": "Utah Jazz at Cleveland Cavaliers",
             "date": "2026-12-20T23:00Z",
             "status": "In Progress",
-            "detail": "11:19 - 2nd Quarter",
+            "detail": "3:30 - 2nd Quarter",
             "teams": [
               {
                 "name": "Cleveland Cavaliers",
                 "short": "Cavaliers",
-                "score": "25",
+                "score": "57",
                 "home": true,
                 "winner": false
               },
               {
                 "name": "Utah Jazz",
                 "short": "Jazz",
-                "score": "33",
+                "score": "52",
                 "home": false,
                 "winner": false
               }
@@ -2596,19 +2595,19 @@
             "name": "Sacramento Kings at Miami Heat",
             "date": "2026-12-20T23:00Z",
             "status": "In Progress",
-            "detail": "8:18 - 2nd Quarter",
+            "detail": "2:14 - 2nd Quarter",
             "teams": [
               {
                 "name": "Miami Heat",
                 "short": "Heat",
-                "score": "43",
+                "score": "60",
                 "home": true,
                 "winner": false
               },
               {
                 "name": "Sacramento Kings",
                 "short": "Kings",
-                "score": "29",
+                "score": "48",
                 "home": false,
                 "winner": false
               }
@@ -2785,8 +2784,8 @@
             "id": "401892971",
             "name": "Tampa Bay Lightning at Detroit Red Wings",
             "date": "2026-12-20T22:00Z",
-            "status": "End of Period",
-            "detail": "End of 2nd Period",
+            "status": "In Progress",
+            "detail": "19:41 - 3rd Period",
             "teams": [
               {
                 "name": "Detroit Red Wings",
@@ -2831,8 +2830,8 @@
             "id": "401892972",
             "name": "Los Angeles Kings at Buffalo Sabres",
             "date": "2026-12-20T23:00Z",
-            "status": "In Progress",
-            "detail": "1:30 - 1st Period",
+            "status": "End of Period",
+            "detail": "End of 1st Period",
             "teams": [
               {
                 "name": "Buffalo Sabres",
@@ -3349,7 +3348,7 @@
   },
   "bets": {
     "available": true,
-    "updated_at": "2026-12-20 15:44 PT",
+    "updated_at": "2026-12-20 16:00 PT",
     "bets": [],
     "settled_pending": [
       {
@@ -3373,7 +3372,7 @@
   },
   "scout": {
     "available": true,
-    "updated_at": "2026-12-20 15:44 PT",
+    "updated_at": "2026-12-20 16:00 PT",
     "source": "SCOUT watch, updated 2026-12-14 10:20 PT",
     "artists": [
       {
@@ -3415,7 +3414,7 @@
   },
   "city": {
     "available": true,
-    "updated_at": "2026-12-20 15:44 PT",
+    "updated_at": "2026-12-20 16:00 PT",
     "score": 2772,
     "stage": "Megalopolis",
     "unlocked": [
@@ -3477,7 +3476,7 @@
   },
   "tasks": {
     "available": true,
-    "updated_at": "2026-12-20 15:44 PT",
+    "updated_at": "2026-12-20 16:00 PT",
     "source": "MEMORY.md commitments, Dec 6, 2026",
     "open_decisions": [
       {
@@ -3550,7 +3549,7 @@
   },
   "paycheck": {
     "available": true,
-    "updated_at": "2026-12-20 15:44 PT",
+    "updated_at": "2026-12-20 16:00 PT",
     "week_label": "Week of Dec 14 to Dec 20",
     "shifts": [
       {
