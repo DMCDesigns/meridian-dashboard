@@ -1,12 +1,12 @@
 {
   "app": "MERIDIAN standalone",
   "layout_version": "2026-12-15-pizza-protein",
-  "generated_at": "2026-12-21T02:29:45-08:00",
-  "generated_at_label": "2026-12-21 02:29 PT",
+  "generated_at": "2026-12-21T02:44:36-08:00",
+  "generated_at_label": "2026-12-21 02:44 PT",
   "timezone": "America/Los_Angeles",
   "today": {
     "available": true,
-    "updated_at": "2026-12-21 02:29 PT",
+    "updated_at": "2026-12-21 02:44 PT",
     "date_label": "Monday, December 21, 2026",
     "weekday": "Monday",
     "classes": "Philosophy 9:30 to 10:50 AM, English 12:45 to 2:05 PM, Communications 2:15 to 3:35 PM, Statistics 5:15 to 7:20 PM. Out the door 8:00 AM.",
@@ -16,19 +16,19 @@
   },
   "weather": {
     "available": true,
-    "updated_at": "2026-12-21 02:29 PT",
+    "updated_at": "2026-12-21 02:44 PT",
     "temp_f": 58.0,
-    "feels_like_f": 57.1,
+    "feels_like_f": 57.5,
     "humidity_pct": 86,
-    "wind_mph": 5.1,
+    "wind_mph": 4.3,
     "code": 3,
     "days": [
       {
         "date": "2026-12-21",
-        "high": 61.2,
+        "high": 60.9,
         "low": 45.8,
         "precip_pct": 41,
-        "code": 53
+        "code": 51
       },
       {
         "date": "2026-12-22",
@@ -49,7 +49,7 @@
   },
   "olympus": {
     "available": true,
-    "updated_at": "2026-12-21 02:29 PT",
+    "updated_at": "2026-12-21 02:44 PT",
     "price": 29360.53,
     "previous": 29360.53,
     "change_pct": 0.0,
@@ -132,7 +132,7 @@
   },
   "money": {
     "available": true,
-    "updated_at": "2026-12-21 02:29 PT",
+    "updated_at": "2026-12-21 02:44 PT",
     "checking": 131.69,
     "savings": 280.0,
     "credit_card_owed": 190.62,
@@ -305,7 +305,7 @@
   },
   "school": {
     "available": true,
-    "updated_at": "2026-12-21 02:29 PT",
+    "updated_at": "2026-12-21 02:44 PT",
     "deadlines": [
       {
         "course": "STAT C1000",
@@ -314,8 +314,7 @@
         "due_label": "Mon Dec 21, 12:00 PM",
         "points": "DONE Dec 11",
         "status": "done",
-        "days_left": 0,
-        "app_checked_done": "2026-12-11"
+        "days_left": 0
       },
       {
         "course": "STAT C1000",
@@ -346,7 +345,7 @@
   },
   "gym": {
     "available": true,
-    "updated_at": "2026-12-21 02:29 PT",
+    "updated_at": "2026-12-21 02:44 PT",
     "plan": "Christmas transformation, Dec 7 to Dec 25, 2026",
     "reveal": "2026-12-25",
     "sessions_total": 13,
@@ -721,7 +720,7 @@
   },
   "monkey": {
     "available": true,
-    "updated_at": "2026-12-21 02:29 PT",
+    "updated_at": "2026-12-21 02:44 PT",
     "name": "Pablo",
     "health": 8,
     "state": "stinky",
@@ -805,7 +804,7 @@
   },
   "meals": {
     "available": true,
-    "updated_at": "2026-12-21 02:29 PT",
+    "updated_at": "2026-12-21 02:44 PT",
     "plan_range": "Dec 5 to Dec 21, 2026",
     "today": null,
     "next_days": [],
@@ -828,7 +827,7 @@
   },
   "picks": {
     "available": true,
-    "updated_at": "2026-12-21 02:29 PT",
+    "updated_at": "2026-12-21 02:44 PT",
     "model_status": "No piece of the model suite has a proven edge vs real book lines. Do not bet real money on it. Closest lead: NFL targets under-only, 58.1 to 58.6% win, needs about 500 flagged unders (at about 251).",
     "today_model_picks": [],
     "today_model_note": "Dec 11: no model picks issued. New model versions are paused until the book-line collection has 4 to 6 weeks of data.",
@@ -859,7 +858,7 @@
   },
   "feed": {
     "available": true,
-    "updated_at": "2026-12-21 02:29 PT",
+    "updated_at": "2026-12-21 02:44 PT",
     "items": [
       {
         "day": "Mon Dec 21",
@@ -894,7 +893,7 @@
   },
   "sports": {
     "available": true,
-    "updated_at": "2026-12-21 02:29 PT",
+    "updated_at": "2026-12-21 02:44 PT",
     "leagues": {
       "nfl": {
         "available": true,
@@ -3396,7 +3395,7 @@
   },
   "bets": {
     "available": true,
-    "updated_at": "2026-12-21 02:29 PT",
+    "updated_at": "2026-12-21 02:44 PT",
     "bets": [],
     "settled_pending": [
       {
@@ -3420,7 +3419,7 @@
   },
   "scout": {
     "available": true,
-    "updated_at": "2026-12-21 02:29 PT",
+    "updated_at": "2026-12-21 02:44 PT",
     "source": "SCOUT watch, updated 2026-12-14 10:20 PT",
     "artists": [
       {
@@ -3462,7 +3461,7 @@
   },
   "city": {
     "available": true,
-    "updated_at": "2026-12-21 02:29 PT",
+    "updated_at": "2026-12-21 02:44 PT",
     "score": 2772,
     "stage": "Megalopolis",
     "unlocked": [
@@ -3524,7 +3523,7 @@
   },
   "tasks": {
     "available": true,
-    "updated_at": "2026-12-21 02:29 PT",
+    "updated_at": "2026-12-21 02:44 PT",
     "source": "MEMORY.md commitments, Dec 6, 2026",
     "open_decisions": [
       {
@@ -3597,7 +3596,7 @@
   },
   "paycheck": {
     "available": true,
-    "updated_at": "2026-12-21 02:29 PT",
+    "updated_at": "2026-12-21 02:44 PT",
     "week_label": "Week of Dec 21 to Dec 27",
     "shifts": [],
     "hours_done": 0.0,
