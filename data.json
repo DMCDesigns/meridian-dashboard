@@ -1,12 +1,12 @@
 {
   "app": "MERIDIAN standalone",
   "layout_version": "2026-12-15-pizza-protein",
-  "generated_at": "2026-12-21T13:45:48-08:00",
-  "generated_at_label": "2026-12-21 13:45 PT",
+  "generated_at": "2026-12-21T14:01:40-08:00",
+  "generated_at_label": "2026-12-21 14:01 PT",
   "timezone": "America/Los_Angeles",
   "today": {
     "available": true,
-    "updated_at": "2026-12-21 13:45 PT",
+    "updated_at": "2026-12-21 14:01 PT",
     "date_label": "Monday, December 21, 2026",
     "weekday": "Monday",
     "classes": "Philosophy 9:30 to 10:50 AM, English 12:45 to 2:05 PM, Communications 2:15 to 3:35 PM, Statistics 5:15 to 7:20 PM. Out the door 8:00 AM.",
@@ -16,12 +16,12 @@
   },
   "weather": {
     "available": true,
-    "updated_at": "2026-12-21 13:45 PT",
-    "temp_f": 63.5,
-    "feels_like_f": 56.1,
+    "updated_at": "2026-12-21 14:01 PT",
+    "temp_f": 63.2,
+    "feels_like_f": 54.6,
     "humidity_pct": 35,
-    "wind_mph": 9.8,
-    "code": 1,
+    "wind_mph": 12.4,
+    "code": 3,
     "days": [
       {
         "date": "2026-12-21",
@@ -49,7 +49,7 @@
   },
   "olympus": {
     "available": true,
-    "updated_at": "2026-12-21 13:45 PT",
+    "updated_at": "2026-12-21 14:01 PT",
     "price": 29360.53,
     "previous": 29360.53,
     "change_pct": 0.0,
@@ -132,7 +132,7 @@
   },
   "money": {
     "available": true,
-    "updated_at": "2026-12-21 13:45 PT",
+    "updated_at": "2026-12-21 14:01 PT",
     "checking": 131.69,
     "savings": 280.0,
     "credit_card_owed": 190.62,
@@ -151,148 +151,148 @@
     "history": [
       {
         "date": "2026-11-22",
-        "net": 344.66,
+        "net": 385.78,
         "change": -5.0
       },
       {
         "date": "2026-11-23",
-        "net": 731.67,
+        "net": 772.79,
         "change": 387.01
       },
       {
         "date": "2026-11-24",
-        "net": 706.24,
+        "net": 747.36,
         "change": -25.43
       },
       {
         "date": "2026-11-25",
-        "net": 1218.34,
+        "net": 1259.46,
         "change": 512.1
       },
       {
         "date": "2026-11-26",
-        "net": 1218.34,
+        "net": 1259.46,
         "change": 0.0
       },
       {
         "date": "2026-11-27",
-        "net": 1004.23,
+        "net": 1045.35,
         "change": -214.11
       },
       {
         "date": "2026-11-28",
-        "net": 1004.23,
+        "net": 1045.35,
         "change": 0.0
       },
       {
         "date": "2026-11-29",
-        "net": 989.82,
+        "net": 1030.94,
         "change": -14.41
       },
       {
         "date": "2026-11-30",
-        "net": 898.99,
+        "net": 940.11,
         "change": -90.83
       },
       {
         "date": "2026-12-01",
-        "net": 895.79,
+        "net": 936.91,
         "change": -3.2
       },
       {
         "date": "2026-12-02",
-        "net": -267.16,
+        "net": -226.04,
         "change": -1162.95
       },
       {
         "date": "2026-12-03",
-        "net": -211.33,
+        "net": -170.21,
         "change": 55.83
       },
       {
         "date": "2026-12-04",
-        "net": -319.98,
+        "net": -278.86,
         "change": -108.65
       },
       {
         "date": "2026-12-05",
-        "net": -319.98,
+        "net": -278.86,
         "change": 0.0
       },
       {
         "date": "2026-12-06",
-        "net": -225.46,
+        "net": -184.34,
         "change": 94.52
       },
       {
         "date": "2026-12-07",
-        "net": -417.8,
+        "net": -376.68,
         "change": -192.34
       },
       {
         "date": "2026-12-08",
-        "net": -516.15,
+        "net": -475.03,
         "change": -98.35
       },
       {
         "date": "2026-12-09",
-        "net": -522.98,
+        "net": -481.86,
         "change": -6.83
       },
       {
         "date": "2026-12-10",
-        "net": 39.24,
+        "net": 80.36,
         "change": 562.22
       },
       {
         "date": "2026-12-11",
-        "net": -139.74,
+        "net": -98.62,
         "change": -178.98
       },
       {
         "date": "2026-12-12",
-        "net": -139.74,
+        "net": -98.62,
         "change": 0.0
       },
       {
         "date": "2026-12-13",
-        "net": -145.68,
+        "net": -104.56,
         "change": -5.94
       },
       {
         "date": "2026-12-14",
-        "net": -192.68,
+        "net": -151.56,
         "change": -47.0
       },
       {
         "date": "2026-12-15",
-        "net": -207.57,
+        "net": -166.45,
         "change": -14.89
       },
       {
         "date": "2026-12-16",
-        "net": -187.57,
+        "net": -146.45,
         "change": 20.0
       },
       {
         "date": "2026-12-17",
-        "net": 312.15,
+        "net": 353.27,
         "change": 499.72
       },
       {
         "date": "2026-12-18",
-        "net": 221.07,
+        "net": 262.19,
         "change": -91.08
       },
       {
         "date": "2026-12-19",
-        "net": 221.07,
+        "net": 262.19,
         "change": 0.0
       },
       {
         "date": "2026-12-20",
         "net": 221.07,
-        "change": 0.0
+        "change": -41.12
       },
       {
         "date": "2026-12-21",
@@ -305,7 +305,7 @@
   },
   "school": {
     "available": true,
-    "updated_at": "2026-12-21 13:45 PT",
+    "updated_at": "2026-12-21 14:01 PT",
     "deadlines": [
       {
         "course": "STAT C1000",
@@ -346,7 +346,7 @@
   },
   "gym": {
     "available": true,
-    "updated_at": "2026-12-21 13:45 PT",
+    "updated_at": "2026-12-21 14:01 PT",
     "plan": "Christmas transformation, Dec 7 to Dec 25, 2026",
     "reveal": "2026-12-25",
     "sessions_total": 13,
@@ -721,7 +721,7 @@
   },
   "monkey": {
     "available": true,
-    "updated_at": "2026-12-21 13:45 PT",
+    "updated_at": "2026-12-21 14:01 PT",
     "name": "Pablo",
     "health": 8,
     "state": "stinky",
@@ -805,7 +805,7 @@
   },
   "meals": {
     "available": true,
-    "updated_at": "2026-12-21 13:45 PT",
+    "updated_at": "2026-12-21 14:01 PT",
     "plan_range": "Dec 5 to Dec 21, 2026",
     "today": null,
     "next_days": [],
@@ -828,7 +828,7 @@
   },
   "picks": {
     "available": true,
-    "updated_at": "2026-12-21 13:45 PT",
+    "updated_at": "2026-12-21 14:01 PT",
     "model_status": "No piece of the model suite has a proven edge vs real book lines. Do not bet real money on it. Closest lead: NFL targets under-only, 58.1 to 58.6% win, needs about 500 flagged unders (at about 251).",
     "today_model_picks": [],
     "today_model_note": "Dec 11: no model picks issued. New model versions are paused until the book-line collection has 4 to 6 weeks of data.",
@@ -859,7 +859,7 @@
   },
   "feed": {
     "available": true,
-    "updated_at": "2026-12-21 13:45 PT",
+    "updated_at": "2026-12-21 14:01 PT",
     "items": [
       {
         "day": "Mon Dec 21",
@@ -897,11 +897,11 @@
         "excerpt": "Instagram's summary of Jim Stoppani's clip says a collapsed-looking flex often comes from not engaging the triceps, the biceps' antagonist muscle. Start with the arm extended, contract the triceps, and keep that tension on while you flex the biceps."
       }
     ],
-    "source": "Muse Feed, snapshot 2026-12-21 12:00 PT"
+    "source": "Muse Feed, snapshot 2026-12-21 14:01 PT"
   },
   "sports": {
     "available": true,
-    "updated_at": "2026-12-21 13:45 PT",
+    "updated_at": "2026-12-21 14:01 PT",
     "leagues": {
       "nfl": {
         "available": true,
@@ -1309,7 +1309,7 @@
             "name": "Western Michigan Broncos at Texas State Bobcats",
             "date": "2026-12-21T19:30Z",
             "status": "In Progress",
-            "detail": "13:33 - 3rd Quarter",
+            "detail": "7:56 - 3rd Quarter",
             "teams": [
               {
                 "name": "Texas State Bobcats",
@@ -3311,7 +3311,7 @@
   },
   "bets": {
     "available": true,
-    "updated_at": "2026-12-21 13:45 PT",
+    "updated_at": "2026-12-21 14:01 PT",
     "bets": [],
     "settled_pending": [
       {
@@ -3335,7 +3335,7 @@
   },
   "scout": {
     "available": true,
-    "updated_at": "2026-12-21 13:45 PT",
+    "updated_at": "2026-12-21 14:01 PT",
     "source": "SCOUT watch, updated 2026-12-14 10:20 PT",
     "artists": [
       {
@@ -3377,7 +3377,7 @@
   },
   "city": {
     "available": true,
-    "updated_at": "2026-12-21 13:45 PT",
+    "updated_at": "2026-12-21 14:01 PT",
     "score": 2772,
     "stage": "Megalopolis",
     "unlocked": [
@@ -3439,7 +3439,7 @@
   },
   "tasks": {
     "available": true,
-    "updated_at": "2026-12-21 13:45 PT",
+    "updated_at": "2026-12-21 14:01 PT",
     "source": "MEMORY.md commitments, Dec 6, 2026",
     "open_decisions": [
       {
@@ -3512,7 +3512,7 @@
   },
   "paycheck": {
     "available": true,
-    "updated_at": "2026-12-21 13:45 PT",
+    "updated_at": "2026-12-21 14:01 PT",
     "week_label": "Week of Dec 21 to Dec 27",
     "shifts": [],
     "hours_done": 0.0,
