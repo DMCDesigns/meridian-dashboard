@@ -1,12 +1,12 @@
 {
   "app": "MERIDIAN standalone",
   "layout_version": "2026-12-15-pizza-protein",
-  "generated_at": "2026-12-22T14:00:24-08:00",
-  "generated_at_label": "2026-12-22 14:00 PT",
+  "generated_at": "2026-12-22T14:14:57-08:00",
+  "generated_at_label": "2026-12-22 14:14 PT",
   "timezone": "America/Los_Angeles",
   "today": {
     "available": true,
-    "updated_at": "2026-12-22 14:00 PT",
+    "updated_at": "2026-12-22 14:14 PT",
     "date_label": "Tuesday, December 22, 2026",
     "weekday": "Tuesday",
     "classes": "Film 8:30 AM to 12:35 PM. Out the door 7:00 AM.",
@@ -45,11 +45,11 @@
         "code": 3
       }
     ],
-    "source": "Open-Meteo, live fetch"
+    "source": "Open-Meteo, live fetch (live fetch failed, showing last good value)"
   },
   "olympus": {
     "available": true,
-    "updated_at": "2026-12-22 14:00 PT",
+    "updated_at": "2026-12-22 14:14 PT",
     "price": 29360.53,
     "previous": 29360.53,
     "change_pct": 0.0,
@@ -132,7 +132,7 @@
   },
   "money": {
     "available": true,
-    "updated_at": "2026-12-22 14:00 PT",
+    "updated_at": "2026-12-22 14:14 PT",
     "checking": 131.69,
     "savings": 280.0,
     "credit_card_owed": 190.62,
@@ -151,148 +151,148 @@
     "history": [
       {
         "date": "2026-11-23",
-        "net": 772.79,
+        "net": 897.26,
         "change": 387.01
       },
       {
         "date": "2026-11-24",
-        "net": 747.36,
+        "net": 871.83,
         "change": -25.43
       },
       {
         "date": "2026-11-25",
-        "net": 1259.46,
+        "net": 1383.93,
         "change": 512.1
       },
       {
         "date": "2026-11-26",
-        "net": 1259.46,
+        "net": 1383.93,
         "change": 0.0
       },
       {
         "date": "2026-11-27",
-        "net": 1045.35,
+        "net": 1169.82,
         "change": -214.11
       },
       {
         "date": "2026-11-28",
-        "net": 1045.35,
+        "net": 1169.82,
         "change": 0.0
       },
       {
         "date": "2026-11-29",
-        "net": 1030.94,
+        "net": 1155.41,
         "change": -14.41
       },
       {
         "date": "2026-11-30",
-        "net": 940.11,
+        "net": 1064.58,
         "change": -90.83
       },
       {
         "date": "2026-12-01",
-        "net": 936.91,
+        "net": 1061.38,
         "change": -3.2
       },
       {
         "date": "2026-12-02",
-        "net": -226.04,
+        "net": -101.57,
         "change": -1162.95
       },
       {
         "date": "2026-12-03",
-        "net": -170.21,
+        "net": -45.74,
         "change": 55.83
       },
       {
         "date": "2026-12-04",
-        "net": -278.86,
+        "net": -154.39,
         "change": -108.65
       },
       {
         "date": "2026-12-05",
-        "net": -278.86,
+        "net": -154.39,
         "change": 0.0
       },
       {
         "date": "2026-12-06",
-        "net": -184.34,
+        "net": -59.87,
         "change": 94.52
       },
       {
         "date": "2026-12-07",
-        "net": -376.68,
+        "net": -252.21,
         "change": -192.34
       },
       {
         "date": "2026-12-08",
-        "net": -475.03,
+        "net": -350.56,
         "change": -98.35
       },
       {
         "date": "2026-12-09",
-        "net": -481.86,
+        "net": -357.39,
         "change": -6.83
       },
       {
         "date": "2026-12-10",
-        "net": 80.36,
+        "net": 204.83,
         "change": 562.22
       },
       {
         "date": "2026-12-11",
-        "net": -98.62,
+        "net": 25.85,
         "change": -178.98
       },
       {
         "date": "2026-12-12",
-        "net": -98.62,
+        "net": 25.85,
         "change": 0.0
       },
       {
         "date": "2026-12-13",
-        "net": -104.56,
+        "net": 19.91,
         "change": -5.94
       },
       {
         "date": "2026-12-14",
-        "net": -151.56,
+        "net": -27.09,
         "change": -47.0
       },
       {
         "date": "2026-12-15",
-        "net": -166.45,
+        "net": -41.98,
         "change": -14.89
       },
       {
         "date": "2026-12-16",
-        "net": -146.45,
+        "net": -21.98,
         "change": 20.0
       },
       {
         "date": "2026-12-17",
-        "net": 353.27,
+        "net": 477.74,
         "change": 499.72
       },
       {
         "date": "2026-12-18",
-        "net": 262.19,
+        "net": 386.66,
         "change": -91.08
       },
       {
         "date": "2026-12-19",
-        "net": 262.19,
+        "net": 386.66,
         "change": 0.0
       },
       {
         "date": "2026-12-20",
-        "net": 221.07,
+        "net": 345.54,
         "change": -41.12
       },
       {
         "date": "2026-12-21",
         "net": 221.07,
-        "change": 0.0
+        "change": -124.47
       },
       {
         "date": "2026-12-22",
@@ -305,7 +305,7 @@
   },
   "school": {
     "available": true,
-    "updated_at": "2026-12-22 14:00 PT",
+    "updated_at": "2026-12-22 14:14 PT",
     "deadlines": [],
     "grades": {
       "COM ST 21": "98.43% A",
@@ -326,7 +326,7 @@
   },
   "gym": {
     "available": true,
-    "updated_at": "2026-12-22 14:00 PT",
+    "updated_at": "2026-12-22 14:14 PT",
     "plan": "Christmas transformation, Dec 7 to Dec 25, 2026",
     "reveal": "2026-12-25",
     "sessions_total": 13,
@@ -640,7 +640,7 @@
   },
   "monkey": {
     "available": true,
-    "updated_at": "2026-12-22 14:00 PT",
+    "updated_at": "2026-12-22 14:14 PT",
     "name": "Pablo",
     "health": 3,
     "state": "stinky",
@@ -724,7 +724,7 @@
   },
   "meals": {
     "available": true,
-    "updated_at": "2026-12-22 14:00 PT",
+    "updated_at": "2026-12-22 14:14 PT",
     "plan_range": "Dec 5 to Dec 21, 2026",
     "today": null,
     "next_days": [],
@@ -747,7 +747,7 @@
   },
   "picks": {
     "available": true,
-    "updated_at": "2026-12-22 14:00 PT",
+    "updated_at": "2026-12-22 14:14 PT",
     "model_status": "No piece of the model suite has a proven edge vs real book lines. Do not bet real money on it. Closest lead: NFL targets under-only, 58.1 to 58.6% win, needs about 500 flagged unders (at about 251).",
     "today_model_picks": [],
     "today_model_note": "Dec 11: no model picks issued. New model versions are paused until the book-line collection has 4 to 6 weeks of data.",
@@ -778,7 +778,7 @@
   },
   "feed": {
     "available": true,
-    "updated_at": "2026-12-22 14:00 PT",
+    "updated_at": "2026-12-22 14:14 PT",
     "items": [
       {
         "category": "Cars",
@@ -855,7 +855,7 @@
   },
   "sports": {
     "available": true,
-    "updated_at": "2026-12-22 14:00 PT",
+    "updated_at": "2026-12-22 14:14 PT",
     "leagues": {
       "nfl": {
         "available": true,
@@ -1259,6 +1259,29 @@
         "available": true,
         "games": [
           {
+            "id": "401874410",
+            "name": "Toledo Rockets at Georgia Southern Eagles",
+            "date": "2026-12-22T22:00Z",
+            "status": "In Progress",
+            "detail": "10:14 - 1st Quarter",
+            "teams": [
+              {
+                "name": "Georgia Southern Eagles",
+                "short": "GA Southern",
+                "score": "0",
+                "home": true,
+                "winner": false
+              },
+              {
+                "name": "Toledo Rockets",
+                "short": "Toledo",
+                "score": "0",
+                "home": false,
+                "winner": false
+              }
+            ]
+          },
+          {
             "id": "401874409",
             "name": "Delaware Blue Hens at Miami (OH) RedHawks",
             "date": "2026-12-22T18:30Z",
@@ -1276,29 +1299,6 @@
                 "name": "Delaware Blue Hens",
                 "short": "Delaware",
                 "score": "9",
-                "home": false,
-                "winner": false
-              }
-            ]
-          },
-          {
-            "id": "401874410",
-            "name": "Toledo Rockets at Georgia Southern Eagles",
-            "date": "2026-12-22T22:00Z",
-            "status": "Scheduled",
-            "detail": "Tue, December 22nd at 5:00 PM EST",
-            "teams": [
-              {
-                "name": "Georgia Southern Eagles",
-                "short": "GA Southern",
-                "score": "0",
-                "home": true,
-                "winner": false
-              },
-              {
-                "name": "Toledo Rockets",
-                "short": "Toledo",
-                "score": "0",
                 "home": false,
                 "winner": false
               }
@@ -3242,7 +3242,7 @@
   },
   "bets": {
     "available": true,
-    "updated_at": "2026-12-22 14:00 PT",
+    "updated_at": "2026-12-22 14:14 PT",
     "bets": [],
     "settled_pending": [
       {
@@ -3266,7 +3266,7 @@
   },
   "scout": {
     "available": true,
-    "updated_at": "2026-12-22 14:00 PT",
+    "updated_at": "2026-12-22 14:14 PT",
     "source": "SCOUT watch, updated 2026-12-14 10:20 PT",
     "artists": [
       {
@@ -3308,7 +3308,7 @@
   },
   "city": {
     "available": true,
-    "updated_at": "2026-12-22 14:00 PT",
+    "updated_at": "2026-12-22 14:14 PT",
     "score": 2772,
     "stage": "Megalopolis",
     "unlocked": [
@@ -3370,7 +3370,7 @@
   },
   "tasks": {
     "available": true,
-    "updated_at": "2026-12-22 14:00 PT",
+    "updated_at": "2026-12-22 14:14 PT",
     "source": "MEMORY.md commitments, Dec 6, 2026",
     "open_decisions": [
       {
@@ -3443,7 +3443,7 @@
   },
   "paycheck": {
     "available": true,
-    "updated_at": "2026-12-22 14:00 PT",
+    "updated_at": "2026-12-22 14:14 PT",
     "week_label": "Week of Dec 21 to Dec 27",
     "shifts": [],
     "hours_done": 0.0,
