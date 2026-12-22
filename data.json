@@ -1,12 +1,12 @@
 {
   "app": "MERIDIAN standalone",
   "layout_version": "2026-12-15-pizza-protein",
-  "generated_at": "2026-12-21T16:15:32-08:00",
-  "generated_at_label": "2026-12-21 16:15 PT",
+  "generated_at": "2026-12-21T16:31:55-08:00",
+  "generated_at_label": "2026-12-21 16:31 PT",
   "timezone": "America/Los_Angeles",
   "today": {
     "available": true,
-    "updated_at": "2026-12-21 16:15 PT",
+    "updated_at": "2026-12-21 16:31 PT",
     "date_label": "Monday, December 21, 2026",
     "weekday": "Monday",
     "classes": "Philosophy 9:30 to 10:50 AM, English 12:45 to 2:05 PM, Communications 2:15 to 3:35 PM, Statistics 5:15 to 7:20 PM. Out the door 8:00 AM.",
@@ -16,24 +16,24 @@
   },
   "weather": {
     "available": true,
-    "updated_at": "2026-12-21 16:15 PT",
-    "temp_f": 58.5,
-    "feels_like_f": 49.2,
-    "humidity_pct": 41,
-    "wind_mph": 14.1,
+    "updated_at": "2026-12-21 16:31 PT",
+    "temp_f": 59.5,
+    "feels_like_f": 50.7,
+    "humidity_pct": 40,
+    "wind_mph": 13.0,
     "code": 3,
     "days": [
       {
         "date": "2026-12-21",
         "high": 65.7,
-        "low": 48.4,
+        "low": 48.6,
         "precip_pct": 55,
         "code": 51
       },
       {
         "date": "2026-12-22",
         "high": 58.4,
-        "low": 43.0,
+        "low": 43.7,
         "precip_pct": 0,
         "code": 0
       },
@@ -49,7 +49,7 @@
   },
   "olympus": {
     "available": true,
-    "updated_at": "2026-12-21 16:15 PT",
+    "updated_at": "2026-12-21 16:31 PT",
     "price": 29360.53,
     "previous": 29360.53,
     "change_pct": 0.0,
@@ -132,7 +132,7 @@
   },
   "money": {
     "available": true,
-    "updated_at": "2026-12-21 16:15 PT",
+    "updated_at": "2026-12-21 16:31 PT",
     "checking": 131.69,
     "savings": 280.0,
     "credit_card_owed": 190.62,
@@ -305,7 +305,7 @@
   },
   "school": {
     "available": true,
-    "updated_at": "2026-12-21 16:15 PT",
+    "updated_at": "2026-12-21 16:31 PT",
     "deadlines": [
       {
         "course": "STAT C1000",
@@ -346,7 +346,7 @@
   },
   "gym": {
     "available": true,
-    "updated_at": "2026-12-21 16:15 PT",
+    "updated_at": "2026-12-21 16:31 PT",
     "plan": "Christmas transformation, Dec 7 to Dec 25, 2026",
     "reveal": "2026-12-25",
     "sessions_total": 13,
@@ -721,7 +721,7 @@
   },
   "monkey": {
     "available": true,
-    "updated_at": "2026-12-21 16:15 PT",
+    "updated_at": "2026-12-21 16:31 PT",
     "name": "Pablo",
     "health": 8,
     "state": "stinky",
@@ -805,7 +805,7 @@
   },
   "meals": {
     "available": true,
-    "updated_at": "2026-12-21 16:15 PT",
+    "updated_at": "2026-12-21 16:31 PT",
     "plan_range": "Dec 5 to Dec 21, 2026",
     "today": null,
     "next_days": [],
@@ -828,7 +828,7 @@
   },
   "picks": {
     "available": true,
-    "updated_at": "2026-12-21 16:15 PT",
+    "updated_at": "2026-12-21 16:31 PT",
     "model_status": "No piece of the model suite has a proven edge vs real book lines. Do not bet real money on it. Closest lead: NFL targets under-only, 58.1 to 58.6% win, needs about 500 flagged unders (at about 251).",
     "today_model_picks": [],
     "today_model_note": "Dec 11: no model picks issued. New model versions are paused until the book-line collection has 4 to 6 weeks of data.",
@@ -859,7 +859,7 @@
   },
   "feed": {
     "available": true,
-    "updated_at": "2026-12-21 16:15 PT",
+    "updated_at": "2026-12-21 16:31 PT",
     "items": [
       {
         "category": "Education",
@@ -908,7 +908,7 @@
   },
   "sports": {
     "available": true,
-    "updated_at": "2026-12-21 16:15 PT",
+    "updated_at": "2026-12-21 16:31 PT",
     "leagues": {
       "nfl": {
         "available": true,
@@ -2565,19 +2565,19 @@
             "name": "Philadelphia 76ers at Charlotte Hornets",
             "date": "2026-12-22T00:00Z",
             "status": "In Progress",
-            "detail": "10:08 - 1st Quarter",
+            "detail": "1:28 - 1st Quarter",
             "teams": [
               {
                 "name": "Charlotte Hornets",
                 "short": "Hornets",
-                "score": "2",
+                "score": "25",
                 "home": true,
                 "winner": false
               },
               {
                 "name": "Philadelphia 76ers",
                 "short": "76ers",
-                "score": "8",
+                "score": "30",
                 "home": false,
                 "winner": false
               }
@@ -2588,19 +2588,19 @@
             "name": "New York Knicks at Cleveland Cavaliers",
             "date": "2026-12-22T00:00Z",
             "status": "In Progress",
-            "detail": "9:38 - 1st Quarter",
+            "detail": "2:58 - 1st Quarter",
             "teams": [
               {
                 "name": "Cleveland Cavaliers",
                 "short": "Cavaliers",
-                "score": "8",
+                "score": "25",
                 "home": true,
                 "winner": false
               },
               {
                 "name": "New York Knicks",
                 "short": "Knicks",
-                "score": "4",
+                "score": "14",
                 "home": false,
                 "winner": false
               }
@@ -2611,19 +2611,19 @@
             "name": "Sacramento Kings at Orlando Magic",
             "date": "2026-12-22T00:00Z",
             "status": "In Progress",
-            "detail": "7:46 - 1st Quarter",
+            "detail": "52.4 - 1st Quarter",
             "teams": [
               {
                 "name": "Orlando Magic",
                 "short": "Magic",
-                "score": "16",
+                "score": "37",
                 "home": true,
                 "winner": false
               },
               {
                 "name": "Sacramento Kings",
                 "short": "Kings",
-                "score": "6",
+                "score": "21",
                 "home": false,
                 "winner": false
               }
@@ -2824,19 +2824,19 @@
             "name": "St. Louis Blues at Florida Panthers",
             "date": "2026-12-22T00:00Z",
             "status": "In Progress",
-            "detail": "14:53 - 1st Period",
+            "detail": "6:38 - 1st Period",
             "teams": [
               {
                 "name": "Florida Panthers",
                 "short": "Panthers",
-                "score": "0",
+                "score": "1",
                 "home": true,
                 "winner": false
               },
               {
                 "name": "St. Louis Blues",
                 "short": "Blues",
-                "score": "0",
+                "score": "1",
                 "home": false,
                 "winner": false
               }
@@ -2847,7 +2847,7 @@
             "name": "Columbus Blue Jackets at Philadelphia Flyers",
             "date": "2026-12-22T00:00Z",
             "status": "In Progress",
-            "detail": "14:40 - 1st Period",
+            "detail": "7:19 - 1st Period",
             "teams": [
               {
                 "name": "Philadelphia Flyers",
@@ -3318,7 +3318,7 @@
   },
   "bets": {
     "available": true,
-    "updated_at": "2026-12-21 16:15 PT",
+    "updated_at": "2026-12-21 16:31 PT",
     "bets": [],
     "settled_pending": [
       {
@@ -3342,7 +3342,7 @@
   },
   "scout": {
     "available": true,
-    "updated_at": "2026-12-21 16:15 PT",
+    "updated_at": "2026-12-21 16:31 PT",
     "source": "SCOUT watch, updated 2026-12-14 10:20 PT",
     "artists": [
       {
@@ -3384,7 +3384,7 @@
   },
   "city": {
     "available": true,
-    "updated_at": "2026-12-21 16:15 PT",
+    "updated_at": "2026-12-21 16:31 PT",
     "score": 2772,
     "stage": "Megalopolis",
     "unlocked": [
@@ -3446,7 +3446,7 @@
   },
   "tasks": {
     "available": true,
-    "updated_at": "2026-12-21 16:15 PT",
+    "updated_at": "2026-12-21 16:31 PT",
     "source": "MEMORY.md commitments, Dec 6, 2026",
     "open_decisions": [
       {
@@ -3519,7 +3519,7 @@
   },
   "paycheck": {
     "available": true,
-    "updated_at": "2026-12-21 16:15 PT",
+    "updated_at": "2026-12-21 16:31 PT",
     "week_label": "Week of Dec 21 to Dec 27",
     "shifts": [],
     "hours_done": 0.0,
