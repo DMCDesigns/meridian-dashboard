@@ -1,12 +1,12 @@
 {
   "app": "MERIDIAN standalone",
   "layout_version": "2026-12-15-pizza-protein",
-  "generated_at": "2026-12-22T13:44:59-08:00",
-  "generated_at_label": "2026-12-22 13:44 PT",
+  "generated_at": "2026-12-22T14:00:24-08:00",
+  "generated_at_label": "2026-12-22 14:00 PT",
   "timezone": "America/Los_Angeles",
   "today": {
     "available": true,
-    "updated_at": "2026-12-22 13:44 PT",
+    "updated_at": "2026-12-22 14:00 PT",
     "date_label": "Tuesday, December 22, 2026",
     "weekday": "Tuesday",
     "classes": "Film 8:30 AM to 12:35 PM. Out the door 7:00 AM.",
@@ -16,11 +16,11 @@
   },
   "weather": {
     "available": true,
-    "updated_at": "2026-12-22 13:44 PT",
-    "temp_f": 60.9,
-    "feels_like_f": 50.2,
-    "humidity_pct": 23,
-    "wind_mph": 13.4,
+    "updated_at": "2026-12-22 14:00 PT",
+    "temp_f": 60.7,
+    "feels_like_f": 50.0,
+    "humidity_pct": 25,
+    "wind_mph": 14.0,
     "code": 0,
     "days": [
       {
@@ -49,7 +49,7 @@
   },
   "olympus": {
     "available": true,
-    "updated_at": "2026-12-22 13:44 PT",
+    "updated_at": "2026-12-22 14:00 PT",
     "price": 29360.53,
     "previous": 29360.53,
     "change_pct": 0.0,
@@ -132,7 +132,7 @@
   },
   "money": {
     "available": true,
-    "updated_at": "2026-12-22 13:44 PT",
+    "updated_at": "2026-12-22 14:00 PT",
     "checking": 131.69,
     "savings": 280.0,
     "credit_card_owed": 190.62,
@@ -305,7 +305,7 @@
   },
   "school": {
     "available": true,
-    "updated_at": "2026-12-22 13:44 PT",
+    "updated_at": "2026-12-22 14:00 PT",
     "deadlines": [],
     "grades": {
       "COM ST 21": "98.43% A",
@@ -326,7 +326,7 @@
   },
   "gym": {
     "available": true,
-    "updated_at": "2026-12-22 13:44 PT",
+    "updated_at": "2026-12-22 14:00 PT",
     "plan": "Christmas transformation, Dec 7 to Dec 25, 2026",
     "reveal": "2026-12-25",
     "sessions_total": 13,
@@ -640,7 +640,7 @@
   },
   "monkey": {
     "available": true,
-    "updated_at": "2026-12-22 13:44 PT",
+    "updated_at": "2026-12-22 14:00 PT",
     "name": "Pablo",
     "health": 3,
     "state": "stinky",
@@ -724,7 +724,7 @@
   },
   "meals": {
     "available": true,
-    "updated_at": "2026-12-22 13:44 PT",
+    "updated_at": "2026-12-22 14:00 PT",
     "plan_range": "Dec 5 to Dec 21, 2026",
     "today": null,
     "next_days": [],
@@ -747,7 +747,7 @@
   },
   "picks": {
     "available": true,
-    "updated_at": "2026-12-22 13:44 PT",
+    "updated_at": "2026-12-22 14:00 PT",
     "model_status": "No piece of the model suite has a proven edge vs real book lines. Do not bet real money on it. Closest lead: NFL targets under-only, 58.1 to 58.6% win, needs about 500 flagged unders (at about 251).",
     "today_model_picks": [],
     "today_model_note": "Dec 11: no model picks issued. New model versions are paused until the book-line collection has 4 to 6 weeks of data.",
@@ -778,8 +778,15 @@
   },
   "feed": {
     "available": true,
-    "updated_at": "2026-12-22 13:44 PT",
+    "updated_at": "2026-12-22 14:00 PT",
     "items": [
+      {
+        "category": "Cars",
+        "day": "Tue Dec 22",
+        "excerpt": "California's $3,500 MyFirstEV discount for first-time EV buyers does not apply to a Model 3. CARB's manufacturer list, updated November 3, 2026, marks Tesla as closed with funds no longer available.",
+        "kicker": "No state discount",
+        "title": "Tesla's MyFirstEV funds are closed in California"
+      },
       {
         "category": "Sports betting",
         "day": "Tue Dec 22",
@@ -842,20 +849,13 @@
         "excerpt": "TreVeyon Henderson remains out for Monday night at Kansas City. The Chiefs have allowed lead running backs 110 or more combined yards in each of their last three games.",
         "kicker": "Backfield cleared",
         "title": "Stevenson is New England's clear RB1 tonight"
-      },
-      {
-        "category": "Jobs",
-        "day": "Mon Dec 21",
-        "excerpt": "The part-time hoofstock posting pays $28.55 an hour. It requires a year of paid exotic-animal care or an equivalent training path, so that requirement decides whether it is worth your Tuesday.",
-        "kicker": "Check the gate",
-        "title": "LA Zoo keeper applications close Tuesday at 4 p.m."
       }
     ],
-    "source": "Muse Feed, snapshot 2026-12-22 13:30 PT"
+    "source": "Muse Feed, snapshot 2026-12-22 14:00 PT"
   },
   "sports": {
     "available": true,
-    "updated_at": "2026-12-22 13:44 PT",
+    "updated_at": "2026-12-22 14:00 PT",
     "leagues": {
       "nfl": {
         "available": true,
@@ -1262,15 +1262,15 @@
             "id": "401874409",
             "name": "Delaware Blue Hens at Miami (OH) RedHawks",
             "date": "2026-12-22T18:30Z",
-            "status": "In Progress",
-            "detail": "4:51 - 4th Quarter",
+            "status": "Final",
+            "detail": "Final",
             "teams": [
               {
                 "name": "Miami (OH) RedHawks",
                 "short": "Miami OH",
                 "score": "28",
                 "home": true,
-                "winner": false
+                "winner": true
               },
               {
                 "name": "Delaware Blue Hens",
@@ -3242,7 +3242,7 @@
   },
   "bets": {
     "available": true,
-    "updated_at": "2026-12-22 13:44 PT",
+    "updated_at": "2026-12-22 14:00 PT",
     "bets": [],
     "settled_pending": [
       {
@@ -3266,7 +3266,7 @@
   },
   "scout": {
     "available": true,
-    "updated_at": "2026-12-22 13:44 PT",
+    "updated_at": "2026-12-22 14:00 PT",
     "source": "SCOUT watch, updated 2026-12-14 10:20 PT",
     "artists": [
       {
@@ -3308,7 +3308,7 @@
   },
   "city": {
     "available": true,
-    "updated_at": "2026-12-22 13:44 PT",
+    "updated_at": "2026-12-22 14:00 PT",
     "score": 2772,
     "stage": "Megalopolis",
     "unlocked": [
@@ -3370,7 +3370,7 @@
   },
   "tasks": {
     "available": true,
-    "updated_at": "2026-12-22 13:44 PT",
+    "updated_at": "2026-12-22 14:00 PT",
     "source": "MEMORY.md commitments, Dec 6, 2026",
     "open_decisions": [
       {
@@ -3443,7 +3443,7 @@
   },
   "paycheck": {
     "available": true,
-    "updated_at": "2026-12-22 13:44 PT",
+    "updated_at": "2026-12-22 14:00 PT",
     "week_label": "Week of Dec 21 to Dec 27",
     "shifts": [],
     "hours_done": 0.0,
