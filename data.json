@@ -1,16 +1,16 @@
 {
   "app": "MERIDIAN standalone",
   "layout_version": "2026-12-15-pizza-protein",
-  "generated_at": "2026-12-22T23:45:12-08:00",
-  "generated_at_label": "2026-12-22 23:45 PT",
+  "generated_at": "2026-12-23T00:00:15-08:00",
+  "generated_at_label": "2026-12-23 00:00 PT",
   "timezone": "America/Los_Angeles",
   "today": {
     "available": true,
-    "updated_at": "2026-12-22 23:45 PT",
-    "date_label": "Tuesday, December 22, 2026",
-    "weekday": "Tuesday",
-    "classes": "Film 8:30 AM to 12:35 PM. Out the door 7:00 AM.",
-    "gym": null,
+    "updated_at": "2026-12-23 00:00 PT",
+    "date_label": "Wednesday, December 23, 2026",
+    "weekday": "Wednesday",
+    "classes": "Philosophy 9:30 to 10:50 AM, English 12:45 to 2:05 PM, Communications 2:15 to 3:35 PM, Statistics 5:15 to 7:20 PM. Out the door 8:00 AM.",
+    "gym": "Legs + Abs + Cardio",
     "work": "Sweetgreen, Beverly/Wilshire. Usual pattern: afternoon and evening shifts Tue, Thu, Fri, Sat, Sun.",
     "source": "MEMORY.md class schedule and Christmas plan"
   },
@@ -45,11 +45,11 @@
         "code": 3
       }
     ],
-    "source": "Open-Meteo, live fetch"
+    "source": "Open-Meteo, live fetch (live fetch failed, showing last good value)"
   },
   "olympus": {
     "available": true,
-    "updated_at": "2026-12-22 23:45 PT",
+    "updated_at": "2026-12-23 00:00 PT",
     "price": 29360.53,
     "previous": 29360.53,
     "change_pct": 0.0,
@@ -132,7 +132,7 @@
   },
   "money": {
     "available": true,
-    "updated_at": "2026-12-22 23:45 PT",
+    "updated_at": "2026-12-23 00:00 PT",
     "checking": 131.69,
     "savings": 280.0,
     "credit_card_owed": 190.62,
@@ -149,11 +149,6 @@
     "polymarket": 47.87,
     "polymarket_in_bet": 47.87,
     "history": [
-      {
-        "date": "2026-11-23",
-        "net": 897.26,
-        "change": 387.01
-      },
       {
         "date": "2026-11-24",
         "net": 871.83,
@@ -298,6 +293,11 @@
         "date": "2026-12-22",
         "net": 221.07,
         "change": 0.0
+      },
+      {
+        "date": "2026-12-23",
+        "net": 221.07,
+        "change": 0.0
       }
     ],
     "history_source": "Plaid transactions, last 30 days (posted only). Balances can lag the bank, so levels are approximate; daily changes are the posted flows.",
@@ -305,7 +305,7 @@
   },
   "school": {
     "available": true,
-    "updated_at": "2026-12-22 23:45 PT",
+    "updated_at": "2026-12-23 00:00 PT",
     "deadlines": [],
     "grades": {
       "COM ST 21": "98.43% A",
@@ -326,14 +326,57 @@
   },
   "gym": {
     "available": true,
-    "updated_at": "2026-12-22 23:45 PT",
+    "updated_at": "2026-12-23 00:00 PT",
     "plan": "Christmas transformation, Dec 7 to Dec 25, 2026",
     "reveal": "2026-12-25",
     "sessions_total": 13,
     "sessions_done": 11,
     "sessions_remaining": 2,
-    "today_session": null,
-    "today_template": null,
+    "today_session": "Legs + Abs + Cardio",
+    "today_template": [
+      {
+        "name": "ISO Machine Leg Press",
+        "sets": 3,
+        "reps": "10",
+        "weight": "80 lbs"
+      },
+      {
+        "name": "ISO Machine Leg Curl",
+        "sets": 3,
+        "reps": "5, 4-sec hold",
+        "weight": "40 lbs"
+      },
+      {
+        "name": "ISO Leg Extension",
+        "sets": 3,
+        "reps": "5, 8-sec hold",
+        "weight": "30 lbs"
+      },
+      {
+        "name": "Calf Raises",
+        "sets": 4,
+        "reps": "20",
+        "weight": "two 50 lb dumbbells"
+      },
+      {
+        "name": "Seated Machine Crunch",
+        "sets": 3,
+        "reps": "12",
+        "weight": "40 lbs"
+      },
+      {
+        "name": "Machine Cable Crunch",
+        "sets": 3,
+        "reps": "15",
+        "weight": "35 lbs"
+      },
+      {
+        "name": "Treadmill",
+        "sets": 1,
+        "reps": "15 min",
+        "weight": "incline 12, speed 3"
+      }
+    ],
     "templates": {
       "Upper + Biceps + Abs": [
         {
@@ -640,24 +683,14 @@
   },
   "monkey": {
     "available": true,
-    "updated_at": "2026-12-22 23:45 PT",
+    "updated_at": "2026-12-23 00:00 PT",
     "name": "Pablo",
-    "health": 3,
+    "health": 0,
     "state": "stinky",
     "state_label": "Stinky",
     "state_note": "Neglected for days. It smells. Two good days in a row cleans it up.",
     "streak": 0,
     "days": [
-      {
-        "date": "2026-12-15",
-        "label": "Tue",
-        "training_day": false,
-        "trained": 1,
-        "logged": true,
-        "fed": true,
-        "half": false,
-        "unknown": false
-      },
       {
         "date": "2026-12-16",
         "label": "Wed",
@@ -717,14 +750,24 @@
         "fed": false,
         "half": false,
         "unknown": false
+      },
+      {
+        "date": "2026-12-22",
+        "label": "Tue",
+        "training_day": false,
+        "trained": null,
+        "logged": null,
+        "fed": false,
+        "half": false,
+        "unknown": false
       }
     ],
-    "today_needs": "Today: rest day, no workout owed and log your food.",
+    "today_needs": "Today: train legs + abs + cardio and log your food.",
     "source": "consistency-log.md (trained/logged per day) + Christmas plan + app check-offs (Firebase)"
   },
   "meals": {
     "available": true,
-    "updated_at": "2026-12-22 23:45 PT",
+    "updated_at": "2026-12-23 00:00 PT",
     "plan_range": "Dec 5 to Dec 21, 2026",
     "today": null,
     "next_days": [],
@@ -747,7 +790,7 @@
   },
   "picks": {
     "available": true,
-    "updated_at": "2026-12-22 23:45 PT",
+    "updated_at": "2026-12-23 00:00 PT",
     "model_status": "No piece of the model suite has a proven edge vs real book lines. Do not bet real money on it. Closest lead: NFL targets under-only, 58.1 to 58.6% win, needs about 500 flagged unders (at about 251).",
     "today_model_picks": [],
     "today_model_note": "Dec 11: no model picks issued. New model versions are paused until the book-line collection has 4 to 6 weeks of data.",
@@ -778,84 +821,84 @@
   },
   "feed": {
     "available": true,
-    "updated_at": "2026-12-22 23:45 PT",
+    "updated_at": "2026-12-23 00:00 PT",
     "items": [
       {
+        "category": "Weather",
         "day": "Tue Dec 22",
-        "kicker": "A place to start",
+        "excerpt": "Christmas Eve and Christmas Day are expected to stay dry in Los Angeles County, with temperatures below normal. A coastal flood advisory for Los Angeles County beaches runs through noon Saturday.",
+        "kicker": "Dry, not warm",
+        "title": "High winds, cold and king tides approach Christmas in SoCal"
+      },
+      {
         "category": "Podcasts",
-        "title": "David Senra interviews MrBeast inside Beast City",
-        "excerpt": "The 71-minute episode was recorded inside the city built in Greenville, North Carolina, to film season three of Beast Games. MrBeast says AI should free his team for creative work, not generate his videos."
+        "day": "Tue Dec 22",
+        "excerpt": "The 71-minute episode was recorded inside the city built in Greenville, North Carolina, to film season three of Beast Games. MrBeast says AI should free his team for creative work, not generate his videos.",
+        "kicker": "A place to start",
+        "title": "David Senra interviews MrBeast inside Beast City"
       },
       {
-        "day": "Tue Dec 22",
-        "kicker": "Semifinal ankle watch",
         "category": "Fantasy football",
-        "title": "Chase Brown is in real doubt for Week 16",
-        "excerpt": "Chase Brown was estimated as limited in Tuesday's walkthrough after a morning report put his Week 16 status in real doubt. If he cannot practice over the next couple of days, Samaje Perine would inherit Cincinnati's lead-back role against the Colts on Saturday."
+        "day": "Tue Dec 22",
+        "excerpt": "Chase Brown was estimated as limited in Tuesday's walkthrough after a morning report put his Week 16 status in real doubt. If he cannot practice over the next couple of days, Samaje Perine would inherit Cincinnati's lead-back role against the Colts on Saturday.",
+        "kicker": "Semifinal ankle watch",
+        "title": "Chase Brown is in real doubt for Week 16"
       },
       {
+        "category": "Jobs",
         "day": "Tue Dec 22",
+        "excerpt": "LinkedIn's job alert this morning lists a Specialist, Talent Relations opening with the Los Angeles Dodgers, on-site in Los Angeles. It also notes 11 school alumni at the club, which is a warmer door than a cold application usually gets.",
         "kicker": "Outside the box",
-        "category": "Jobs",
-        "title": "Dodgers talent role pays $27 to $30 an hour",
-        "excerpt": "LinkedIn's job alert this morning lists a Specialist, Talent Relations opening with the Los Angeles Dodgers, on-site in Los Angeles. It also notes 11 school alumni at the club, which is a warmer door than a cold application usually gets."
+        "title": "Dodgers talent role pays $27 to $30 an hour"
       },
       {
-        "day": "Tue Dec 22",
-        "kicker": "Some farewell tour",
         "category": "Music",
-        "title": "J. Cole's Fall-Off tour grossed $140 million",
-        "excerpt": "Billboard had already named Cole the highest-grossing hip-hop touring act of 2026 on numbers that stopped September 30. He has also walked back the retirement framing, saying he no longer wants an expiration date on his career."
+        "day": "Tue Dec 22",
+        "excerpt": "Billboard had already named Cole the highest-grossing hip-hop touring act of 2026 on numbers that stopped September 30. He has also walked back the retirement framing, saying he no longer wants an expiration date on his career.",
+        "kicker": "Some farewell tour",
+        "title": "J. Cole's Fall-Off tour grossed $140 million"
       },
       {
-        "day": "Tue Dec 22",
-        "kicker": "No state discount",
         "category": "Cars",
-        "title": "Tesla's MyFirstEV funds are closed in California",
-        "excerpt": "California's $3,500 MyFirstEV discount for first-time EV buyers does not apply to a Model 3. CARB's manufacturer list, updated November 3, 2026, marks Tesla as closed with funds no longer available."
+        "day": "Tue Dec 22",
+        "excerpt": "California's $3,500 MyFirstEV discount for first-time EV buyers does not apply to a Model 3. CARB's manufacturer list, updated November 3, 2026, marks Tesla as closed with funds no longer available.",
+        "kicker": "No state discount",
+        "title": "Tesla's MyFirstEV funds are closed in California"
       },
       {
-        "day": "Tue Dec 22",
-        "kicker": "Three offers, one pick",
         "category": "Sports betting",
-        "title": "Underdog lets you claim one of three promos",
-        "excerpt": "Underdog's email this morning asks you to claim one Wild Card promo. The $5 Free Pack is the only choice that does not need a paid entry to pay off."
+        "day": "Tue Dec 22",
+        "excerpt": "Underdog's email this morning asks you to claim one Wild Card promo. The $5 Free Pack is the only choice that does not need a paid entry to pay off.",
+        "kicker": "Three offers, one pick",
+        "title": "Underdog lets you claim one of three promos"
       },
       {
-        "day": "Tue Dec 22",
-        "kicker": "Beyond the games",
         "category": "Technology",
-        "title": "Peacock 3D movies land on Meta Quest with six new apps",
-        "excerpt": "More than 20 NBCUniversal titles are available in 3D through Peacock on Quest 3 and 3S. HBO Max and Paramount+ also landed on Quest this month, so two subscriptions you already have now work in the headset."
+        "day": "Tue Dec 22",
+        "excerpt": "More than 20 NBCUniversal titles are available in 3D through Peacock on Quest 3 and 3S. HBO Max and Paramount+ also landed on Quest this month, so two subscriptions you already have now work in the headset.",
+        "kicker": "Beyond the games",
+        "title": "Peacock 3D movies land on Meta Quest with six new apps"
       },
       {
+        "category": "Jobs",
         "day": "Tue Dec 22",
+        "excerpt": "The full-time Prepared Foods Department Supervisor role at the new Sepulveda Boulevard store pays $20.00 to $30.20 an hour. The experience gate is listed as desired: 12 or more months in retail.",
         "kicker": "New store, real ladder",
-        "category": "Jobs",
-        "title": "Whole Foods is hiring a prepared foods supervisor in Los Angeles",
-        "excerpt": "The full-time Prepared Foods Department Supervisor role at the new Sepulveda Boulevard store pays $20.00 to $30.20 an hour. The experience gate is listed as desired: 12 or more months in retail."
+        "title": "Whole Foods is hiring a prepared foods supervisor in Los Angeles"
       },
       {
-        "day": "Tue Dec 22",
-        "kicker": "Before the break",
         "category": "Education",
-        "title": "SMC counseling closes at 4:30 p.m. today",
-        "excerpt": "Wednesday is shorter still, with General Counseling ending at 2 p.m. Services then stay closed until January 4 at 8:30 a.m."
-      },
-      {
         "day": "Tue Dec 22",
-        "kicker": "Nine months in",
-        "category": "Jobs",
-        "title": "Marriott front-desk role pays $28.18, then $31.71",
-        "excerpt": "The full-time Guest Service Representative role is at 465 S La Cienega Blvd. The listing notes a flexible schedule."
+        "excerpt": "Wednesday is shorter still, with General Counseling ending at 2 p.m. Services then stay closed until January 4 at 8:30 a.m.",
+        "kicker": "Before the break",
+        "title": "SMC counseling closes at 4:30 p.m. today"
       }
     ],
-    "source": "Muse Feed, snapshot 2026-12-22 22:30 PT"
+    "source": "Muse Feed, snapshot 2026-12-23 00:00 PT"
   },
   "sports": {
     "available": true,
-    "updated_at": "2026-12-22 23:45 PT",
+    "updated_at": "2026-12-23 00:00 PT",
     "leagues": {
       "nfl": {
         "available": true,
@@ -3242,7 +3285,7 @@
   },
   "bets": {
     "available": true,
-    "updated_at": "2026-12-22 23:45 PT",
+    "updated_at": "2026-12-23 00:00 PT",
     "bets": [],
     "settled_pending": [
       {
@@ -3266,7 +3309,7 @@
   },
   "scout": {
     "available": true,
-    "updated_at": "2026-12-22 23:45 PT",
+    "updated_at": "2026-12-23 00:00 PT",
     "source": "SCOUT watch, updated 2026-12-14 10:20 PT",
     "artists": [
       {
@@ -3308,7 +3351,7 @@
   },
   "city": {
     "available": true,
-    "updated_at": "2026-12-22 23:45 PT",
+    "updated_at": "2026-12-23 00:00 PT",
     "score": 2772,
     "stage": "Megalopolis",
     "unlocked": [
@@ -3370,7 +3413,7 @@
   },
   "tasks": {
     "available": true,
-    "updated_at": "2026-12-22 23:45 PT",
+    "updated_at": "2026-12-23 00:00 PT",
     "source": "MEMORY.md commitments, Dec 6, 2026",
     "open_decisions": [
       {
@@ -3443,7 +3486,7 @@
   },
   "paycheck": {
     "available": true,
-    "updated_at": "2026-12-22 23:45 PT",
+    "updated_at": "2026-12-23 00:00 PT",
     "week_label": "Week of Dec 21 to Dec 27",
     "shifts": [],
     "hours_done": 0.0,
@@ -3454,17 +3497,17 @@
     "stat_final": {
       "label": "STAT C1000 final exam",
       "date": "2026-12-21",
-      "days_left": -1
+      "days_left": -2
     },
     "christmas_reveal": {
       "label": "Christmas",
       "date": "2026-12-25",
-      "days_left": 3
+      "days_left": 2
     },
     "fall_done": {
       "label": "Fall semester done",
       "date": "2026-12-21",
-      "days_left": -1
+      "days_left": -2
     }
   },
   "meta": {
