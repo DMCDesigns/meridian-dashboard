@@ -1,12 +1,12 @@
 {
   "app": "MERIDIAN standalone",
   "layout_version": "2026-12-15-pizza-protein",
-  "generated_at": "2026-12-23T11:44:57-08:00",
-  "generated_at_label": "2026-12-23 11:44 PT",
+  "generated_at": "2026-12-23T12:00:10-08:00",
+  "generated_at_label": "2026-12-23 12:00 PT",
   "timezone": "America/Los_Angeles",
   "today": {
     "available": true,
-    "updated_at": "2026-12-23 11:44 PT",
+    "updated_at": "2026-12-23 12:00 PT",
     "date_label": "Wednesday, December 23, 2026",
     "weekday": "Wednesday",
     "classes": "Philosophy 9:30 to 10:50 AM, English 12:45 to 2:05 PM, Communications 2:15 to 3:35 PM, Statistics 5:15 to 7:20 PM. Out the door 8:00 AM.",
@@ -16,11 +16,11 @@
   },
   "weather": {
     "available": true,
-    "updated_at": "2026-12-23 11:44 PT",
-    "temp_f": 59.8,
-    "feels_like_f": 52.9,
-    "humidity_pct": 17,
-    "wind_mph": 3.9,
+    "updated_at": "2026-12-23 12:00 PT",
+    "temp_f": 60.5,
+    "feels_like_f": 53.9,
+    "humidity_pct": 16,
+    "wind_mph": 3.1,
     "code": 0,
     "days": [
       {
@@ -32,15 +32,15 @@
       },
       {
         "date": "2026-12-24",
-        "high": 67.6,
-        "low": 44.7,
+        "high": 67.2,
+        "low": 44.1,
         "precip_pct": 0,
         "code": 3
       },
       {
         "date": "2026-12-25",
         "high": 63.4,
-        "low": 46.2,
+        "low": 46.1,
         "precip_pct": 2,
         "code": 2
       }
@@ -49,7 +49,7 @@
   },
   "olympus": {
     "available": true,
-    "updated_at": "2026-12-23 11:44 PT",
+    "updated_at": "2026-12-23 12:00 PT",
     "price": 29360.53,
     "previous": 29360.53,
     "change_pct": 0.0,
@@ -132,7 +132,7 @@
   },
   "money": {
     "available": true,
-    "updated_at": "2026-12-23 11:44 PT",
+    "updated_at": "2026-12-23 12:00 PT",
     "checking": 131.69,
     "savings": 280.0,
     "credit_card_owed": 190.62,
@@ -305,7 +305,7 @@
   },
   "school": {
     "available": true,
-    "updated_at": "2026-12-23 11:44 PT",
+    "updated_at": "2026-12-23 12:00 PT",
     "deadlines": [],
     "grades": {
       "COM ST 21": "98.07% A",
@@ -326,7 +326,7 @@
   },
   "gym": {
     "available": true,
-    "updated_at": "2026-12-23 11:44 PT",
+    "updated_at": "2026-12-23 12:00 PT",
     "plan": "Christmas transformation, Dec 7 to Dec 25, 2026",
     "reveal": "2026-12-25",
     "sessions_total": 13,
@@ -683,7 +683,7 @@
   },
   "monkey": {
     "available": true,
-    "updated_at": "2026-12-23 11:44 PT",
+    "updated_at": "2026-12-23 12:00 PT",
     "name": "Pablo",
     "health": 0,
     "state": "stinky",
@@ -767,7 +767,7 @@
   },
   "meals": {
     "available": true,
-    "updated_at": "2026-12-23 11:44 PT",
+    "updated_at": "2026-12-23 12:00 PT",
     "plan_range": "Dec 5 to Dec 21, 2026",
     "today": null,
     "next_days": [],
@@ -790,7 +790,7 @@
   },
   "picks": {
     "available": true,
-    "updated_at": "2026-12-23 11:44 PT",
+    "updated_at": "2026-12-23 12:00 PT",
     "model_status": "No piece of the model suite has a proven edge vs real book lines. Do not bet real money on it. Closest lead: NFL targets under-only, 58.1 to 58.6% win, needs about 500 flagged unders (at about 251).",
     "today_model_picks": [],
     "today_model_note": "Dec 11: no model picks issued. New model versions are paused until the book-line collection has 4 to 6 weeks of data.",
@@ -821,8 +821,15 @@
   },
   "feed": {
     "available": true,
-    "updated_at": "2026-12-23 11:44 PT",
+    "updated_at": "2026-12-23 12:00 PT",
     "items": [
+      {
+        "category": "MMA",
+        "day": "Wed Dec 23",
+        "excerpt": "He walked Marlon Moraes to the edge for step-outs until the winning points came with 13 seconds left Saturday. The Petr Yan title rematch he wants next still has no UFC date.",
+        "kicker": "Down big, still Suga",
+        "title": "O'Malley rallied from 7-1 down to win at RAF 16"
+      },
       {
         "category": "Jobs",
         "day": "Wed Dec 23",
@@ -885,20 +892,13 @@
         "excerpt": "LinkedIn's job alert this morning lists a Specialist, Talent Relations opening with the Los Angeles Dodgers, on-site in Los Angeles. It also notes 11 school alumni at the club, which is a warmer door than a cold application usually gets.",
         "kicker": "Outside the box",
         "title": "Dodgers talent role pays $27 to $30 an hour"
-      },
-      {
-        "category": "Music",
-        "day": "Tue Dec 22",
-        "excerpt": "Billboard had already named Cole the highest-grossing hip-hop touring act of 2026 on numbers that stopped September 30. He has also walked back the retirement framing, saying he no longer wants an expiration date on his career.",
-        "kicker": "Some farewell tour",
-        "title": "J. Cole's Fall-Off tour grossed $140 million"
       }
     ],
-    "source": "Muse Feed, snapshot 2026-12-23 10:00 PT"
+    "source": "Muse Feed, snapshot 2026-12-23 12:00 PT"
   },
   "sports": {
     "available": true,
-    "updated_at": "2026-12-23 11:44 PT",
+    "updated_at": "2026-12-23 12:00 PT",
     "leagues": {
       "nfl": {
         "available": true,
@@ -1306,19 +1306,19 @@
             "name": "Louisiana Ragin' Cajuns at Jacksonville State Gamecocks",
             "date": "2026-12-23T19:00Z",
             "status": "In Progress",
-            "detail": "13:25 - 2nd Quarter",
+            "detail": "8:55 - 2nd Quarter",
             "teams": [
               {
                 "name": "Jacksonville State Gamecocks",
                 "short": "Jax State",
-                "score": "3",
+                "score": "10",
                 "home": true,
                 "winner": false
               },
               {
                 "name": "Louisiana Ragin' Cajuns",
                 "short": "Louisiana",
-                "score": "7",
+                "score": "14",
                 "home": false,
                 "winner": false
               }
@@ -3561,7 +3561,7 @@
   },
   "bets": {
     "available": true,
-    "updated_at": "2026-12-23 11:44 PT",
+    "updated_at": "2026-12-23 12:00 PT",
     "bets": [],
     "settled_pending": [
       {
@@ -3585,7 +3585,7 @@
   },
   "scout": {
     "available": true,
-    "updated_at": "2026-12-23 11:44 PT",
+    "updated_at": "2026-12-23 12:00 PT",
     "source": "SCOUT watch, updated 2026-12-14 10:20 PT",
     "artists": [
       {
@@ -3627,7 +3627,7 @@
   },
   "city": {
     "available": true,
-    "updated_at": "2026-12-23 11:44 PT",
+    "updated_at": "2026-12-23 12:00 PT",
     "score": 2772,
     "stage": "Megalopolis",
     "unlocked": [
@@ -3689,7 +3689,7 @@
   },
   "tasks": {
     "available": true,
-    "updated_at": "2026-12-23 11:44 PT",
+    "updated_at": "2026-12-23 12:00 PT",
     "source": "MEMORY.md commitments, Dec 6, 2026",
     "open_decisions": [
       {
@@ -3762,7 +3762,7 @@
   },
   "paycheck": {
     "available": true,
-    "updated_at": "2026-12-23 11:44 PT",
+    "updated_at": "2026-12-23 12:00 PT",
     "week_label": "Week of Dec 21 to Dec 27",
     "shifts": [],
     "hours_done": 0.0,
