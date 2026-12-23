@@ -1,12 +1,12 @@
 {
   "app": "MERIDIAN standalone",
   "layout_version": "2026-12-15-pizza-protein",
-  "generated_at": "2026-12-22T18:30:03-08:00",
-  "generated_at_label": "2026-12-22 18:30 PT",
+  "generated_at": "2026-12-22T18:44:37-08:00",
+  "generated_at_label": "2026-12-22 18:44 PT",
   "timezone": "America/Los_Angeles",
   "today": {
     "available": true,
-    "updated_at": "2026-12-22 18:30 PT",
+    "updated_at": "2026-12-22 18:44 PT",
     "date_label": "Tuesday, December 22, 2026",
     "weekday": "Tuesday",
     "classes": "Film 8:30 AM to 12:35 PM. Out the door 7:00 AM.",
@@ -16,10 +16,10 @@
   },
   "weather": {
     "available": true,
-    "updated_at": "2026-12-22 18:30 PT",
+    "updated_at": "2026-12-22 18:44 PT",
     "temp_f": 51.2,
-    "feels_like_f": 42.4,
-    "humidity_pct": 26,
+    "feels_like_f": 42.6,
+    "humidity_pct": 28,
     "wind_mph": 7.6,
     "code": 0,
     "days": [
@@ -49,7 +49,7 @@
   },
   "olympus": {
     "available": true,
-    "updated_at": "2026-12-22 18:30 PT",
+    "updated_at": "2026-12-22 18:44 PT",
     "price": 29360.53,
     "previous": 29360.53,
     "change_pct": 0.0,
@@ -132,7 +132,7 @@
   },
   "money": {
     "available": true,
-    "updated_at": "2026-12-22 18:30 PT",
+    "updated_at": "2026-12-22 18:44 PT",
     "checking": 131.69,
     "savings": 280.0,
     "credit_card_owed": 190.62,
@@ -305,7 +305,7 @@
   },
   "school": {
     "available": true,
-    "updated_at": "2026-12-22 18:30 PT",
+    "updated_at": "2026-12-22 18:44 PT",
     "deadlines": [],
     "grades": {
       "COM ST 21": "98.43% A",
@@ -326,7 +326,7 @@
   },
   "gym": {
     "available": true,
-    "updated_at": "2026-12-22 18:30 PT",
+    "updated_at": "2026-12-22 18:44 PT",
     "plan": "Christmas transformation, Dec 7 to Dec 25, 2026",
     "reveal": "2026-12-25",
     "sessions_total": 13,
@@ -640,7 +640,7 @@
   },
   "monkey": {
     "available": true,
-    "updated_at": "2026-12-22 18:30 PT",
+    "updated_at": "2026-12-22 18:44 PT",
     "name": "Pablo",
     "health": 3,
     "state": "stinky",
@@ -724,7 +724,7 @@
   },
   "meals": {
     "available": true,
-    "updated_at": "2026-12-22 18:30 PT",
+    "updated_at": "2026-12-22 18:44 PT",
     "plan_range": "Dec 5 to Dec 21, 2026",
     "today": null,
     "next_days": [],
@@ -747,7 +747,7 @@
   },
   "picks": {
     "available": true,
-    "updated_at": "2026-12-22 18:30 PT",
+    "updated_at": "2026-12-22 18:44 PT",
     "model_status": "No piece of the model suite has a proven edge vs real book lines. Do not bet real money on it. Closest lead: NFL targets under-only, 58.1 to 58.6% win, needs about 500 flagged unders (at about 251).",
     "today_model_picks": [],
     "today_model_note": "Dec 11: no model picks issued. New model versions are paused until the book-line collection has 4 to 6 weeks of data.",
@@ -778,7 +778,7 @@
   },
   "feed": {
     "available": true,
-    "updated_at": "2026-12-22 18:30 PT",
+    "updated_at": "2026-12-22 18:44 PT",
     "items": [
       {
         "category": "Jobs",
@@ -855,7 +855,7 @@
   },
   "sports": {
     "available": true,
-    "updated_at": "2026-12-22 18:30 PT",
+    "updated_at": "2026-12-22 18:44 PT",
     "leagues": {
       "nfl": {
         "available": true,
@@ -1263,12 +1263,12 @@
             "name": "Arizona State Sun Devils at Washington Huskies",
             "date": "2026-12-23T01:40Z",
             "status": "In Progress",
-            "detail": "End of 1st Quarter",
+            "detail": "11:58 - 2nd Quarter",
             "teams": [
               {
                 "name": "Washington Huskies",
                 "short": "Washington",
-                "score": "14",
+                "score": "21",
                 "home": true,
                 "winner": false
               },
@@ -2511,20 +2511,20 @@
             "id": "401910169",
             "name": "Toronto Raptors at Washington Wizards",
             "date": "2026-12-23T00:00Z",
-            "status": "In Progress",
-            "detail": "1:48 - 4th Quarter",
+            "status": "Final",
+            "detail": "Final",
             "teams": [
               {
                 "name": "Washington Wizards",
                 "short": "Wizards",
-                "score": "97",
+                "score": "109",
                 "home": true,
-                "winner": false
+                "winner": true
               },
               {
                 "name": "Toronto Raptors",
                 "short": "Raptors",
-                "score": "95",
+                "score": "102",
                 "home": false,
                 "winner": false
               }
@@ -2534,20 +2534,20 @@
             "id": "401910170",
             "name": "Detroit Pistons at Oklahoma City Thunder",
             "date": "2026-12-23T01:00Z",
-            "status": "Halftime",
-            "detail": "Halftime",
+            "status": "In Progress",
+            "detail": "6:26 - 3rd Quarter",
             "teams": [
               {
                 "name": "Oklahoma City Thunder",
                 "short": "Thunder",
-                "score": "60",
+                "score": "76",
                 "home": true,
                 "winner": false
               },
               {
                 "name": "Detroit Pistons",
                 "short": "Pistons",
-                "score": "69",
+                "score": "87",
                 "home": false,
                 "winner": false
               }
@@ -2587,7 +2587,7 @@
             "name": "St. Louis Blues at Tampa Bay Lightning",
             "date": "2026-12-23T00:00Z",
             "status": "In Progress",
-            "detail": "8:35 - 3rd Period",
+            "detail": "0:52 - 3rd Period",
             "teams": [
               {
                 "name": "Tampa Bay Lightning",
@@ -2609,15 +2609,15 @@
             "id": "401892984",
             "name": "Boston Bruins at New York Islanders",
             "date": "2026-12-23T00:00Z",
-            "status": "In Progress",
-            "detail": "7:13 - 3rd Period",
+            "status": "Final",
+            "detail": "Final",
             "teams": [
               {
                 "name": "New York Islanders",
                 "short": "Islanders",
-                "score": "4",
+                "score": "5",
                 "home": true,
-                "winner": false
+                "winner": true
               },
               {
                 "name": "Boston Bruins",
@@ -2632,15 +2632,15 @@
             "id": "401892985",
             "name": "New Jersey Devils at New York Rangers",
             "date": "2026-12-23T00:00Z",
-            "status": "In Progress",
-            "detail": "4:18 - 3rd Period",
+            "status": "Final",
+            "detail": "Final",
             "teams": [
               {
                 "name": "New York Rangers",
                 "short": "Rangers",
                 "score": "3",
                 "home": true,
-                "winner": false
+                "winner": true
               },
               {
                 "name": "New Jersey Devils",
@@ -2655,8 +2655,8 @@
             "id": "401892986",
             "name": "Buffalo Sabres at Pittsburgh Penguins",
             "date": "2026-12-23T00:00Z",
-            "status": "In Progress",
-            "detail": "3:13 - 3rd Period",
+            "status": "Final",
+            "detail": "Final",
             "teams": [
               {
                 "name": "Pittsburgh Penguins",
@@ -2670,7 +2670,7 @@
                 "short": "Sabres",
                 "score": "4",
                 "home": false,
-                "winner": false
+                "winner": true
               }
             ]
           },
@@ -2678,15 +2678,15 @@
             "id": "401892987",
             "name": "Montreal Canadiens at Columbus Blue Jackets",
             "date": "2026-12-23T00:00Z",
-            "status": "In Progress",
-            "detail": "0:09 - 3rd Period",
+            "status": "Final",
+            "detail": "Final/OT",
             "teams": [
               {
                 "name": "Columbus Blue Jackets",
                 "short": "Blue Jackets",
-                "score": "3",
+                "score": "4",
                 "home": true,
-                "winner": false
+                "winner": true
               },
               {
                 "name": "Montreal Canadiens",
@@ -2701,15 +2701,15 @@
             "id": "401892988",
             "name": "Toronto Maple Leafs at Detroit Red Wings",
             "date": "2026-12-23T00:00Z",
-            "status": "In Progress",
-            "detail": "0:51 - 3rd Period",
+            "status": "Final",
+            "detail": "Final",
             "teams": [
               {
                 "name": "Detroit Red Wings",
                 "short": "Red Wings",
-                "score": "4",
+                "score": "6",
                 "home": true,
-                "winner": false
+                "winner": true
               },
               {
                 "name": "Toronto Maple Leafs",
@@ -2724,20 +2724,20 @@
             "id": "401892989",
             "name": "Winnipeg Jets at Nashville Predators",
             "date": "2026-12-23T01:00Z",
-            "status": "In Progress",
-            "detail": "6:43 - 2nd Period",
+            "status": "End of Period",
+            "detail": "End of 2nd Period",
             "teams": [
               {
                 "name": "Nashville Predators",
                 "short": "Predators",
-                "score": "0",
+                "score": "1",
                 "home": true,
                 "winner": false
               },
               {
                 "name": "Winnipeg Jets",
                 "short": "Jets",
-                "score": "1",
+                "score": "2",
                 "home": false,
                 "winner": false
               }
@@ -2748,7 +2748,7 @@
             "name": "Calgary Flames at Dallas Stars",
             "date": "2026-12-23T01:00Z",
             "status": "In Progress",
-            "detail": "8:05 - 2nd Period",
+            "detail": "1:22 - 2nd Period",
             "teams": [
               {
                 "name": "Dallas Stars",
@@ -2760,7 +2760,7 @@
               {
                 "name": "Calgary Flames",
                 "short": "Flames",
-                "score": "0",
+                "score": "1",
                 "home": false,
                 "winner": false
               }
@@ -2771,7 +2771,7 @@
             "name": "Los Angeles Kings at Minnesota Wild",
             "date": "2026-12-23T01:00Z",
             "status": "In Progress",
-            "detail": "12:57 - 2nd Period",
+            "detail": "5:09 - 2nd Period",
             "teams": [
               {
                 "name": "Minnesota Wild",
@@ -2783,7 +2783,7 @@
               {
                 "name": "Los Angeles Kings",
                 "short": "Kings",
-                "score": "6",
+                "score": "7",
                 "home": false,
                 "winner": false
               }
@@ -3242,7 +3242,7 @@
   },
   "bets": {
     "available": true,
-    "updated_at": "2026-12-22 18:30 PT",
+    "updated_at": "2026-12-22 18:44 PT",
     "bets": [],
     "settled_pending": [
       {
@@ -3266,7 +3266,7 @@
   },
   "scout": {
     "available": true,
-    "updated_at": "2026-12-22 18:30 PT",
+    "updated_at": "2026-12-22 18:44 PT",
     "source": "SCOUT watch, updated 2026-12-14 10:20 PT",
     "artists": [
       {
@@ -3308,7 +3308,7 @@
   },
   "city": {
     "available": true,
-    "updated_at": "2026-12-22 18:30 PT",
+    "updated_at": "2026-12-22 18:44 PT",
     "score": 2772,
     "stage": "Megalopolis",
     "unlocked": [
@@ -3370,7 +3370,7 @@
   },
   "tasks": {
     "available": true,
-    "updated_at": "2026-12-22 18:30 PT",
+    "updated_at": "2026-12-22 18:44 PT",
     "source": "MEMORY.md commitments, Dec 6, 2026",
     "open_decisions": [
       {
@@ -3443,7 +3443,7 @@
   },
   "paycheck": {
     "available": true,
-    "updated_at": "2026-12-22 18:30 PT",
+    "updated_at": "2026-12-22 18:44 PT",
     "week_label": "Week of Dec 21 to Dec 27",
     "shifts": [],
     "hours_done": 0.0,
