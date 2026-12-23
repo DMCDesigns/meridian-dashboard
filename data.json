@@ -1,12 +1,12 @@
 {
   "app": "MERIDIAN standalone",
   "layout_version": "2026-12-15-pizza-protein",
-  "generated_at": "2026-12-23T11:00:06-08:00",
-  "generated_at_label": "2026-12-23 11:00 PT",
+  "generated_at": "2026-12-23T11:14:32-08:00",
+  "generated_at_label": "2026-12-23 11:14 PT",
   "timezone": "America/Los_Angeles",
   "today": {
     "available": true,
-    "updated_at": "2026-12-23 11:00 PT",
+    "updated_at": "2026-12-23 11:14 PT",
     "date_label": "Wednesday, December 23, 2026",
     "weekday": "Wednesday",
     "classes": "Philosophy 9:30 to 10:50 AM, English 12:45 to 2:05 PM, Communications 2:15 to 3:35 PM, Statistics 5:15 to 7:20 PM. Out the door 8:00 AM.",
@@ -16,7 +16,7 @@
   },
   "weather": {
     "available": true,
-    "updated_at": "2026-12-23 11:00 PT",
+    "updated_at": "2026-12-23 11:14 PT",
     "temp_f": 58.9,
     "feels_like_f": 52.0,
     "humidity_pct": 18,
@@ -49,7 +49,7 @@
   },
   "olympus": {
     "available": true,
-    "updated_at": "2026-12-23 11:00 PT",
+    "updated_at": "2026-12-23 11:14 PT",
     "price": 29360.53,
     "previous": 29360.53,
     "change_pct": 0.0,
@@ -132,7 +132,7 @@
   },
   "money": {
     "available": true,
-    "updated_at": "2026-12-23 11:00 PT",
+    "updated_at": "2026-12-23 11:14 PT",
     "checking": 131.69,
     "savings": 280.0,
     "credit_card_owed": 190.62,
@@ -305,7 +305,7 @@
   },
   "school": {
     "available": true,
-    "updated_at": "2026-12-23 11:00 PT",
+    "updated_at": "2026-12-23 11:14 PT",
     "deadlines": [],
     "grades": {
       "COM ST 21": "98.07% A",
@@ -326,7 +326,7 @@
   },
   "gym": {
     "available": true,
-    "updated_at": "2026-12-23 11:00 PT",
+    "updated_at": "2026-12-23 11:14 PT",
     "plan": "Christmas transformation, Dec 7 to Dec 25, 2026",
     "reveal": "2026-12-25",
     "sessions_total": 13,
@@ -683,7 +683,7 @@
   },
   "monkey": {
     "available": true,
-    "updated_at": "2026-12-23 11:00 PT",
+    "updated_at": "2026-12-23 11:14 PT",
     "name": "Pablo",
     "health": 0,
     "state": "stinky",
@@ -767,7 +767,7 @@
   },
   "meals": {
     "available": true,
-    "updated_at": "2026-12-23 11:00 PT",
+    "updated_at": "2026-12-23 11:14 PT",
     "plan_range": "Dec 5 to Dec 21, 2026",
     "today": null,
     "next_days": [],
@@ -790,7 +790,7 @@
   },
   "picks": {
     "available": true,
-    "updated_at": "2026-12-23 11:00 PT",
+    "updated_at": "2026-12-23 11:14 PT",
     "model_status": "No piece of the model suite has a proven edge vs real book lines. Do not bet real money on it. Closest lead: NFL targets under-only, 58.1 to 58.6% win, needs about 500 flagged unders (at about 251).",
     "today_model_picks": [],
     "today_model_note": "Dec 11: no model picks issued. New model versions are paused until the book-line collection has 4 to 6 weeks of data.",
@@ -821,7 +821,7 @@
   },
   "feed": {
     "available": true,
-    "updated_at": "2026-12-23 11:00 PT",
+    "updated_at": "2026-12-23 11:14 PT",
     "items": [
       {
         "category": "Jobs",
@@ -898,7 +898,7 @@
   },
   "sports": {
     "available": true,
-    "updated_at": "2026-12-23 11:00 PT",
+    "updated_at": "2026-12-23 11:14 PT",
     "leagues": {
       "nfl": {
         "available": true,
@@ -1305,8 +1305,8 @@
             "id": "401874412",
             "name": "Louisiana Ragin' Cajuns at Jacksonville State Gamecocks",
             "date": "2026-12-23T19:00Z",
-            "status": "Scheduled",
-            "detail": "Wed, December 23rd at 2:00 PM EST",
+            "status": "In Progress",
+            "detail": "8:36 - 1st Quarter",
             "teams": [
               {
                 "name": "Jacksonville State Gamecocks",
@@ -1318,7 +1318,7 @@
               {
                 "name": "Louisiana Ragin' Cajuns",
                 "short": "Louisiana",
-                "score": "0",
+                "score": "7",
                 "home": false,
                 "winner": false
               }
@@ -3561,7 +3561,7 @@
   },
   "bets": {
     "available": true,
-    "updated_at": "2026-12-23 11:00 PT",
+    "updated_at": "2026-12-23 11:14 PT",
     "bets": [],
     "settled_pending": [
       {
@@ -3585,7 +3585,7 @@
   },
   "scout": {
     "available": true,
-    "updated_at": "2026-12-23 11:00 PT",
+    "updated_at": "2026-12-23 11:14 PT",
     "source": "SCOUT watch, updated 2026-12-14 10:20 PT",
     "artists": [
       {
@@ -3627,7 +3627,7 @@
   },
   "city": {
     "available": true,
-    "updated_at": "2026-12-23 11:00 PT",
+    "updated_at": "2026-12-23 11:14 PT",
     "score": 2772,
     "stage": "Megalopolis",
     "unlocked": [
@@ -3689,7 +3689,7 @@
   },
   "tasks": {
     "available": true,
-    "updated_at": "2026-12-23 11:00 PT",
+    "updated_at": "2026-12-23 11:14 PT",
     "source": "MEMORY.md commitments, Dec 6, 2026",
     "open_decisions": [
       {
@@ -3762,7 +3762,7 @@
   },
   "paycheck": {
     "available": true,
-    "updated_at": "2026-12-23 11:00 PT",
+    "updated_at": "2026-12-23 11:14 PT",
     "week_label": "Week of Dec 21 to Dec 27",
     "shifts": [],
     "hours_done": 0.0,
