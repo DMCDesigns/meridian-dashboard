@@ -1,12 +1,12 @@
 {
   "app": "MERIDIAN standalone",
   "layout_version": "2026-12-15-pizza-protein",
-  "generated_at": "2026-12-23T05:45:27-08:00",
-  "generated_at_label": "2026-12-23 05:45 PT",
+  "generated_at": "2026-12-23T06:00:25-08:00",
+  "generated_at_label": "2026-12-23 06:00 PT",
   "timezone": "America/Los_Angeles",
   "today": {
     "available": true,
-    "updated_at": "2026-12-23 05:45 PT",
+    "updated_at": "2026-12-23 06:00 PT",
     "date_label": "Wednesday, December 23, 2026",
     "weekday": "Wednesday",
     "classes": "Philosophy 9:30 to 10:50 AM, English 12:45 to 2:05 PM, Communications 2:15 to 3:35 PM, Statistics 5:15 to 7:20 PM. Out the door 8:00 AM.",
@@ -45,11 +45,11 @@
         "code": 3
       }
     ],
-    "source": "Open-Meteo, live fetch (live fetch failed, showing last good value)"
+    "source": "Open-Meteo, live fetch (live fetch failed, showing last good value) (live fetch failed, showing last good value)"
   },
   "olympus": {
     "available": true,
-    "updated_at": "2026-12-23 05:45 PT",
+    "updated_at": "2026-12-23 06:00 PT",
     "price": 29360.53,
     "previous": 29360.53,
     "change_pct": 0.0,
@@ -132,7 +132,7 @@
   },
   "money": {
     "available": true,
-    "updated_at": "2026-12-23 05:45 PT",
+    "updated_at": "2026-12-23 06:00 PT",
     "checking": 131.69,
     "savings": 280.0,
     "credit_card_owed": 190.62,
@@ -305,7 +305,7 @@
   },
   "school": {
     "available": true,
-    "updated_at": "2026-12-23 05:45 PT",
+    "updated_at": "2026-12-23 06:00 PT",
     "deadlines": [],
     "grades": {
       "COM ST 21": "98.43% A",
@@ -326,7 +326,7 @@
   },
   "gym": {
     "available": true,
-    "updated_at": "2026-12-23 05:45 PT",
+    "updated_at": "2026-12-23 06:00 PT",
     "plan": "Christmas transformation, Dec 7 to Dec 25, 2026",
     "reveal": "2026-12-25",
     "sessions_total": 13,
@@ -683,7 +683,7 @@
   },
   "monkey": {
     "available": true,
-    "updated_at": "2026-12-23 05:45 PT",
+    "updated_at": "2026-12-23 06:00 PT",
     "name": "Pablo",
     "health": 0,
     "state": "stinky",
@@ -767,7 +767,7 @@
   },
   "meals": {
     "available": true,
-    "updated_at": "2026-12-23 05:45 PT",
+    "updated_at": "2026-12-23 06:00 PT",
     "plan_range": "Dec 5 to Dec 21, 2026",
     "today": null,
     "next_days": [],
@@ -790,7 +790,7 @@
   },
   "picks": {
     "available": true,
-    "updated_at": "2026-12-23 05:45 PT",
+    "updated_at": "2026-12-23 06:00 PT",
     "model_status": "No piece of the model suite has a proven edge vs real book lines. Do not bet real money on it. Closest lead: NFL targets under-only, 58.1 to 58.6% win, needs about 500 flagged unders (at about 251).",
     "today_model_picks": [],
     "today_model_note": "Dec 11: no model picks issued. New model versions are paused until the book-line collection has 4 to 6 weeks of data.",
@@ -821,84 +821,84 @@
   },
   "feed": {
     "available": true,
-    "updated_at": "2026-12-23 05:45 PT",
+    "updated_at": "2026-12-23 06:00 PT",
     "items": [
       {
+        "category": "NBA",
         "day": "Wed Dec 23",
-        "kicker": "Winter kit, marked down",
+        "excerpt": "Philadelphia ruled James out Wednesday for low back and sciatica management. The 76ers may be saving him for Friday, when they visit the Lakers on Christmas Day in his first chance to face his former team.",
+        "kicker": "Christmas return watch",
+        "title": "LeBron James will sit out Wednesday vs. the Rockets"
+      },
+      {
         "category": "Shopping",
-        "title": "Gymshark winter sale is live at up to 50% off",
-        "excerpt": "The sale opened at 1am PST today, with selected products in the markdown. Check the discount before checkout, because anything marked down 60% or more is final sale and non-refundable."
-      },
-      {
         "day": "Wed Dec 23",
+        "excerpt": "The sale opened at 1am PST today, with selected products in the markdown. Check the discount before checkout, because anything marked down 60% or more is final sale and non-refundable.",
+        "kicker": "Winter kit, marked down",
+        "title": "Gymshark winter sale is live at up to 50% off"
+      },
+      {
+        "category": "Fantasy football",
+        "day": "Wed Dec 23",
+        "excerpt": "The Rams designated Adams to return from injured reserve on Tuesday, giving him a chance to play Christmas Day against the Seahawks. Sean McVay said Adams may not play his normal snap count if he is active.",
         "kicker": "Christmas night check",
-        "category": "Fantasy football",
-        "title": "Davante Adams was limited in Tuesday's walkthrough",
-        "excerpt": "The Rams designated Adams to return from injured reserve on Tuesday, giving him a chance to play Christmas Day against the Seahawks. Sean McVay said Adams may not play his normal snap count if he is active."
+        "title": "Davante Adams was limited in Tuesday's walkthrough"
       },
       {
-        "day": "Tue Dec 22",
-        "kicker": "Dry, not warm",
         "category": "Weather",
-        "title": "High winds, cold and king tides approach Christmas in SoCal",
-        "excerpt": "Christmas Eve and Christmas Day are expected to stay dry in Los Angeles County, with temperatures below normal. A coastal flood advisory for Los Angeles County beaches runs through noon Saturday."
+        "day": "Tue Dec 22",
+        "excerpt": "Christmas Eve and Christmas Day are expected to stay dry in Los Angeles County, with temperatures below normal. A coastal flood advisory for Los Angeles County beaches runs through noon Saturday.",
+        "kicker": "Dry, not warm",
+        "title": "High winds, cold and king tides approach Christmas in SoCal"
       },
       {
-        "day": "Tue Dec 22",
-        "kicker": "A place to start",
         "category": "Podcasts",
-        "title": "David Senra interviews MrBeast inside Beast City",
-        "excerpt": "The 71-minute episode was recorded inside the city built in Greenville, North Carolina, to film season three of Beast Games. MrBeast says AI should free his team for creative work, not generate his videos."
+        "day": "Tue Dec 22",
+        "excerpt": "The 71-minute episode was recorded inside the city built in Greenville, North Carolina, to film season three of Beast Games. MrBeast says AI should free his team for creative work, not generate his videos.",
+        "kicker": "A place to start",
+        "title": "David Senra interviews MrBeast inside Beast City"
       },
       {
-        "day": "Tue Dec 22",
-        "kicker": "Semifinal ankle watch",
         "category": "Fantasy football",
-        "title": "Chase Brown is in real doubt for Week 16",
-        "excerpt": "Chase Brown was estimated as limited in Tuesday's walkthrough after a morning report put his Week 16 status in real doubt. If he cannot practice over the next couple of days, Samaje Perine would inherit Cincinnati's lead-back role against the Colts on Saturday."
+        "day": "Tue Dec 22",
+        "excerpt": "Chase Brown was estimated as limited in Tuesday's walkthrough after a morning report put his Week 16 status in real doubt. If he cannot practice over the next couple of days, Samaje Perine would inherit Cincinnati's lead-back role against the Colts on Saturday.",
+        "kicker": "Semifinal ankle watch",
+        "title": "Chase Brown is in real doubt for Week 16"
       },
       {
-        "day": "Tue Dec 22",
-        "kicker": "Outside the box",
         "category": "Jobs",
-        "title": "Dodgers talent role pays $27 to $30 an hour",
-        "excerpt": "LinkedIn's job alert this morning lists a Specialist, Talent Relations opening with the Los Angeles Dodgers, on-site in Los Angeles. It also notes 11 school alumni at the club, which is a warmer door than a cold application usually gets."
+        "day": "Tue Dec 22",
+        "excerpt": "LinkedIn's job alert this morning lists a Specialist, Talent Relations opening with the Los Angeles Dodgers, on-site in Los Angeles. It also notes 11 school alumni at the club, which is a warmer door than a cold application usually gets.",
+        "kicker": "Outside the box",
+        "title": "Dodgers talent role pays $27 to $30 an hour"
       },
       {
-        "day": "Tue Dec 22",
-        "kicker": "Some farewell tour",
         "category": "Music",
-        "title": "J. Cole's Fall-Off tour grossed $140 million",
-        "excerpt": "Billboard had already named Cole the highest-grossing hip-hop touring act of 2026 on numbers that stopped September 30. He has also walked back the retirement framing, saying he no longer wants an expiration date on his career."
+        "day": "Tue Dec 22",
+        "excerpt": "Billboard had already named Cole the highest-grossing hip-hop touring act of 2026 on numbers that stopped September 30. He has also walked back the retirement framing, saying he no longer wants an expiration date on his career.",
+        "kicker": "Some farewell tour",
+        "title": "J. Cole's Fall-Off tour grossed $140 million"
       },
       {
-        "day": "Tue Dec 22",
-        "kicker": "No state discount",
         "category": "Cars",
-        "title": "Tesla's MyFirstEV funds are closed in California",
-        "excerpt": "California's $3,500 MyFirstEV discount for first-time EV buyers does not apply to a Model 3. CARB's manufacturer list, updated November 3, 2026, marks Tesla as closed with funds no longer available."
+        "day": "Tue Dec 22",
+        "excerpt": "California's $3,500 MyFirstEV discount for first-time EV buyers does not apply to a Model 3. CARB's manufacturer list, updated November 3, 2026, marks Tesla as closed with funds no longer available.",
+        "kicker": "No state discount",
+        "title": "Tesla's MyFirstEV funds are closed in California"
       },
       {
-        "day": "Tue Dec 22",
-        "kicker": "Three offers, one pick",
         "category": "Sports betting",
-        "title": "Underdog lets you claim one of three promos",
-        "excerpt": "Underdog's email this morning asks you to claim one Wild Card promo. The $5 Free Pack is the only choice that does not need a paid entry to pay off."
-      },
-      {
         "day": "Tue Dec 22",
-        "kicker": "Beyond the games",
-        "category": "Technology",
-        "title": "Peacock 3D movies land on Meta Quest with six new apps",
-        "excerpt": "More than 20 NBCUniversal titles are available in 3D through Peacock on Quest 3 and 3S. HBO Max and Paramount+ also landed on Quest this month, so two subscriptions you already have now work in the headset."
+        "excerpt": "Underdog's email this morning asks you to claim one Wild Card promo. The $5 Free Pack is the only choice that does not need a paid entry to pay off.",
+        "kicker": "Three offers, one pick",
+        "title": "Underdog lets you claim one of three promos"
       }
     ],
-    "source": "Muse Feed, snapshot 2026-12-23 03:59 PT"
+    "source": "Muse Feed, snapshot 2026-12-23 06:00 PT"
   },
   "sports": {
     "available": true,
-    "updated_at": "2026-12-23 05:45 PT",
+    "updated_at": "2026-12-23 06:00 PT",
     "leagues": {
       "nfl": {
         "available": true,
@@ -3285,7 +3285,7 @@
   },
   "bets": {
     "available": true,
-    "updated_at": "2026-12-23 05:45 PT",
+    "updated_at": "2026-12-23 06:00 PT",
     "bets": [],
     "settled_pending": [
       {
@@ -3309,7 +3309,7 @@
   },
   "scout": {
     "available": true,
-    "updated_at": "2026-12-23 05:45 PT",
+    "updated_at": "2026-12-23 06:00 PT",
     "source": "SCOUT watch, updated 2026-12-14 10:20 PT",
     "artists": [
       {
@@ -3351,7 +3351,7 @@
   },
   "city": {
     "available": true,
-    "updated_at": "2026-12-23 05:45 PT",
+    "updated_at": "2026-12-23 06:00 PT",
     "score": 2772,
     "stage": "Megalopolis",
     "unlocked": [
@@ -3413,7 +3413,7 @@
   },
   "tasks": {
     "available": true,
-    "updated_at": "2026-12-23 05:45 PT",
+    "updated_at": "2026-12-23 06:00 PT",
     "source": "MEMORY.md commitments, Dec 6, 2026",
     "open_decisions": [
       {
@@ -3486,7 +3486,7 @@
   },
   "paycheck": {
     "available": true,
-    "updated_at": "2026-12-23 05:45 PT",
+    "updated_at": "2026-12-23 06:00 PT",
     "week_label": "Week of Dec 21 to Dec 27",
     "shifts": [],
     "hours_done": 0.0,
