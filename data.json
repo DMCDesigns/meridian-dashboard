@@ -1,12 +1,12 @@
 {
   "app": "MERIDIAN standalone",
   "layout_version": "2026-12-15-pizza-protein",
-  "generated_at": "2026-12-22T18:44:37-08:00",
-  "generated_at_label": "2026-12-22 18:44 PT",
+  "generated_at": "2026-12-22T18:59:57-08:00",
+  "generated_at_label": "2026-12-22 18:59 PT",
   "timezone": "America/Los_Angeles",
   "today": {
     "available": true,
-    "updated_at": "2026-12-22 18:44 PT",
+    "updated_at": "2026-12-22 18:59 PT",
     "date_label": "Tuesday, December 22, 2026",
     "weekday": "Tuesday",
     "classes": "Film 8:30 AM to 12:35 PM. Out the door 7:00 AM.",
@@ -16,11 +16,11 @@
   },
   "weather": {
     "available": true,
-    "updated_at": "2026-12-22 18:44 PT",
-    "temp_f": 51.2,
-    "feels_like_f": 42.6,
+    "updated_at": "2026-12-22 18:59 PT",
+    "temp_f": 50.7,
+    "feels_like_f": 42.3,
     "humidity_pct": 28,
-    "wind_mph": 7.6,
+    "wind_mph": 6.9,
     "code": 0,
     "days": [
       {
@@ -41,7 +41,7 @@
         "date": "2026-12-24",
         "high": 65.6,
         "low": 43.3,
-        "precip_pct": 0,
+        "precip_pct": 1,
         "code": 3
       }
     ],
@@ -49,7 +49,7 @@
   },
   "olympus": {
     "available": true,
-    "updated_at": "2026-12-22 18:44 PT",
+    "updated_at": "2026-12-22 18:59 PT",
     "price": 29360.53,
     "previous": 29360.53,
     "change_pct": 0.0,
@@ -132,7 +132,7 @@
   },
   "money": {
     "available": true,
-    "updated_at": "2026-12-22 18:44 PT",
+    "updated_at": "2026-12-22 18:59 PT",
     "checking": 131.69,
     "savings": 280.0,
     "credit_card_owed": 190.62,
@@ -305,7 +305,7 @@
   },
   "school": {
     "available": true,
-    "updated_at": "2026-12-22 18:44 PT",
+    "updated_at": "2026-12-22 18:59 PT",
     "deadlines": [],
     "grades": {
       "COM ST 21": "98.43% A",
@@ -326,7 +326,7 @@
   },
   "gym": {
     "available": true,
-    "updated_at": "2026-12-22 18:44 PT",
+    "updated_at": "2026-12-22 18:59 PT",
     "plan": "Christmas transformation, Dec 7 to Dec 25, 2026",
     "reveal": "2026-12-25",
     "sessions_total": 13,
@@ -640,7 +640,7 @@
   },
   "monkey": {
     "available": true,
-    "updated_at": "2026-12-22 18:44 PT",
+    "updated_at": "2026-12-22 18:59 PT",
     "name": "Pablo",
     "health": 3,
     "state": "stinky",
@@ -724,7 +724,7 @@
   },
   "meals": {
     "available": true,
-    "updated_at": "2026-12-22 18:44 PT",
+    "updated_at": "2026-12-22 18:59 PT",
     "plan_range": "Dec 5 to Dec 21, 2026",
     "today": null,
     "next_days": [],
@@ -747,7 +747,7 @@
   },
   "picks": {
     "available": true,
-    "updated_at": "2026-12-22 18:44 PT",
+    "updated_at": "2026-12-22 18:59 PT",
     "model_status": "No piece of the model suite has a proven edge vs real book lines. Do not bet real money on it. Closest lead: NFL targets under-only, 58.1 to 58.6% win, needs about 500 flagged unders (at about 251).",
     "today_model_picks": [],
     "today_model_note": "Dec 11: no model picks issued. New model versions are paused until the book-line collection has 4 to 6 weeks of data.",
@@ -778,7 +778,7 @@
   },
   "feed": {
     "available": true,
-    "updated_at": "2026-12-22 18:44 PT",
+    "updated_at": "2026-12-22 18:59 PT",
     "items": [
       {
         "category": "Jobs",
@@ -855,7 +855,7 @@
   },
   "sports": {
     "available": true,
-    "updated_at": "2026-12-22 18:44 PT",
+    "updated_at": "2026-12-22 18:59 PT",
     "leagues": {
       "nfl": {
         "available": true,
@@ -1263,12 +1263,12 @@
             "name": "Arizona State Sun Devils at Washington Huskies",
             "date": "2026-12-23T01:40Z",
             "status": "In Progress",
-            "detail": "11:58 - 2nd Quarter",
+            "detail": "5:06 - 2nd Quarter",
             "teams": [
               {
                 "name": "Washington Huskies",
                 "short": "Washington",
-                "score": "21",
+                "score": "27",
                 "home": true,
                 "winner": false
               },
@@ -2534,20 +2534,20 @@
             "id": "401910170",
             "name": "Detroit Pistons at Oklahoma City Thunder",
             "date": "2026-12-23T01:00Z",
-            "status": "In Progress",
-            "detail": "6:26 - 3rd Quarter",
+            "status": "End of Period",
+            "detail": "End of 3rd Quarter",
             "teams": [
               {
                 "name": "Oklahoma City Thunder",
                 "short": "Thunder",
-                "score": "76",
+                "score": "95",
                 "home": true,
                 "winner": false
               },
               {
                 "name": "Detroit Pistons",
                 "short": "Pistons",
-                "score": "87",
+                "score": "104",
                 "home": false,
                 "winner": false
               }
@@ -2587,12 +2587,12 @@
             "name": "St. Louis Blues at Tampa Bay Lightning",
             "date": "2026-12-23T00:00Z",
             "status": "In Progress",
-            "detail": "0:52 - 3rd Period",
+            "detail": "In SO",
             "teams": [
               {
                 "name": "Tampa Bay Lightning",
                 "short": "Lightning",
-                "score": "0",
+                "score": "1",
                 "home": true,
                 "winner": false
               },
@@ -2724,8 +2724,8 @@
             "id": "401892989",
             "name": "Winnipeg Jets at Nashville Predators",
             "date": "2026-12-23T01:00Z",
-            "status": "End of Period",
-            "detail": "End of 2nd Period",
+            "status": "In Progress",
+            "detail": "19:07 - 3rd Period",
             "teams": [
               {
                 "name": "Nashville Predators",
@@ -2747,13 +2747,13 @@
             "id": "401892990",
             "name": "Calgary Flames at Dallas Stars",
             "date": "2026-12-23T01:00Z",
-            "status": "In Progress",
-            "detail": "1:22 - 2nd Period",
+            "status": "End of Period",
+            "detail": "End of 2nd Period",
             "teams": [
               {
                 "name": "Dallas Stars",
                 "short": "Stars",
-                "score": "3",
+                "score": "4",
                 "home": true,
                 "winner": false
               },
@@ -2770,8 +2770,8 @@
             "id": "401892991",
             "name": "Los Angeles Kings at Minnesota Wild",
             "date": "2026-12-23T01:00Z",
-            "status": "In Progress",
-            "detail": "5:09 - 2nd Period",
+            "status": "End of Period",
+            "detail": "End of 2nd Period",
             "teams": [
               {
                 "name": "Minnesota Wild",
@@ -2783,7 +2783,7 @@
               {
                 "name": "Los Angeles Kings",
                 "short": "Kings",
-                "score": "7",
+                "score": "8",
                 "home": false,
                 "winner": false
               }
@@ -2793,13 +2793,13 @@
             "id": "401892993",
             "name": "Vegas Golden Knights at Anaheim Ducks",
             "date": "2026-12-23T02:30Z",
-            "status": "Scheduled",
-            "detail": "Tue, December 22nd at 9:30 PM EST",
+            "status": "In Progress",
+            "detail": "11:49 - 1st Period",
             "teams": [
               {
                 "name": "Anaheim Ducks",
                 "short": "Ducks",
-                "score": "0",
+                "score": "1",
                 "home": true,
                 "winner": false
               },
@@ -2816,8 +2816,8 @@
             "id": "401892992",
             "name": "San Jose Sharks at Seattle Kraken",
             "date": "2026-12-23T02:40Z",
-            "status": "Scheduled",
-            "detail": "Tue, December 22nd at 9:40 PM EST",
+            "status": "In Progress",
+            "detail": "13:42 - 1st Period",
             "teams": [
               {
                 "name": "Seattle Kraken",
@@ -3242,7 +3242,7 @@
   },
   "bets": {
     "available": true,
-    "updated_at": "2026-12-22 18:44 PT",
+    "updated_at": "2026-12-22 18:59 PT",
     "bets": [],
     "settled_pending": [
       {
@@ -3266,7 +3266,7 @@
   },
   "scout": {
     "available": true,
-    "updated_at": "2026-12-22 18:44 PT",
+    "updated_at": "2026-12-22 18:59 PT",
     "source": "SCOUT watch, updated 2026-12-14 10:20 PT",
     "artists": [
       {
@@ -3308,7 +3308,7 @@
   },
   "city": {
     "available": true,
-    "updated_at": "2026-12-22 18:44 PT",
+    "updated_at": "2026-12-22 18:59 PT",
     "score": 2772,
     "stage": "Megalopolis",
     "unlocked": [
@@ -3370,7 +3370,7 @@
   },
   "tasks": {
     "available": true,
-    "updated_at": "2026-12-22 18:44 PT",
+    "updated_at": "2026-12-22 18:59 PT",
     "source": "MEMORY.md commitments, Dec 6, 2026",
     "open_decisions": [
       {
@@ -3443,7 +3443,7 @@
   },
   "paycheck": {
     "available": true,
-    "updated_at": "2026-12-22 18:44 PT",
+    "updated_at": "2026-12-22 18:59 PT",
     "week_label": "Week of Dec 21 to Dec 27",
     "shifts": [],
     "hours_done": 0.0,
