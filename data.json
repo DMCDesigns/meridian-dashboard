@@ -1,12 +1,12 @@
 {
   "app": "MERIDIAN standalone",
   "layout_version": "2026-12-15-pizza-protein",
-  "generated_at": "2026-12-22T20:59:40-08:00",
-  "generated_at_label": "2026-12-22 20:59 PT",
+  "generated_at": "2026-12-22T21:14:53-08:00",
+  "generated_at_label": "2026-12-22 21:14 PT",
   "timezone": "America/Los_Angeles",
   "today": {
     "available": true,
-    "updated_at": "2026-12-22 20:59 PT",
+    "updated_at": "2026-12-22 21:14 PT",
     "date_label": "Tuesday, December 22, 2026",
     "weekday": "Tuesday",
     "classes": "Film 8:30 AM to 12:35 PM. Out the door 7:00 AM.",
@@ -16,11 +16,11 @@
   },
   "weather": {
     "available": true,
-    "updated_at": "2026-12-22 20:59 PT",
-    "temp_f": 50.0,
+    "updated_at": "2026-12-22 21:14 PT",
+    "temp_f": 49.9,
     "feels_like_f": 40.3,
-    "humidity_pct": 28,
-    "wind_mph": 10.0,
+    "humidity_pct": 27,
+    "wind_mph": 9.7,
     "code": 0,
     "days": [
       {
@@ -49,7 +49,7 @@
   },
   "olympus": {
     "available": true,
-    "updated_at": "2026-12-22 20:59 PT",
+    "updated_at": "2026-12-22 21:14 PT",
     "price": 29360.53,
     "previous": 29360.53,
     "change_pct": 0.0,
@@ -132,7 +132,7 @@
   },
   "money": {
     "available": true,
-    "updated_at": "2026-12-22 20:59 PT",
+    "updated_at": "2026-12-22 21:14 PT",
     "checking": 131.69,
     "savings": 280.0,
     "credit_card_owed": 190.62,
@@ -305,7 +305,7 @@
   },
   "school": {
     "available": true,
-    "updated_at": "2026-12-22 20:59 PT",
+    "updated_at": "2026-12-22 21:14 PT",
     "deadlines": [],
     "grades": {
       "COM ST 21": "98.43% A",
@@ -326,7 +326,7 @@
   },
   "gym": {
     "available": true,
-    "updated_at": "2026-12-22 20:59 PT",
+    "updated_at": "2026-12-22 21:14 PT",
     "plan": "Christmas transformation, Dec 7 to Dec 25, 2026",
     "reveal": "2026-12-25",
     "sessions_total": 13,
@@ -640,7 +640,7 @@
   },
   "monkey": {
     "available": true,
-    "updated_at": "2026-12-22 20:59 PT",
+    "updated_at": "2026-12-22 21:14 PT",
     "name": "Pablo",
     "health": 3,
     "state": "stinky",
@@ -724,7 +724,7 @@
   },
   "meals": {
     "available": true,
-    "updated_at": "2026-12-22 20:59 PT",
+    "updated_at": "2026-12-22 21:14 PT",
     "plan_range": "Dec 5 to Dec 21, 2026",
     "today": null,
     "next_days": [],
@@ -747,7 +747,7 @@
   },
   "picks": {
     "available": true,
-    "updated_at": "2026-12-22 20:59 PT",
+    "updated_at": "2026-12-22 21:14 PT",
     "model_status": "No piece of the model suite has a proven edge vs real book lines. Do not bet real money on it. Closest lead: NFL targets under-only, 58.1 to 58.6% win, needs about 500 flagged unders (at about 251).",
     "today_model_picks": [],
     "today_model_note": "Dec 11: no model picks issued. New model versions are paused until the book-line collection has 4 to 6 weeks of data.",
@@ -778,7 +778,7 @@
   },
   "feed": {
     "available": true,
-    "updated_at": "2026-12-22 20:59 PT",
+    "updated_at": "2026-12-22 21:14 PT",
     "items": [
       {
         "day": "Tue Dec 22",
@@ -855,399 +855,399 @@
   },
   "sports": {
     "available": true,
-    "updated_at": "2026-12-22 20:59 PT",
+    "updated_at": "2026-12-22 21:14 PT",
     "leagues": {
       "nfl": {
         "available": true,
         "games": [
           {
-            "id": "401873124",
-            "name": "San Francisco 49ers at Los Angeles Chargers",
-            "date": "2026-12-18T01:15Z",
-            "status": "Final",
-            "detail": "Final",
-            "teams": [
-              {
-                "name": "Los Angeles Chargers",
-                "short": "Chargers",
-                "score": "21",
-                "home": true,
-                "winner": false
-              },
-              {
-                "name": "San Francisco 49ers",
-                "short": "49ers",
-                "score": "31",
-                "home": false,
-                "winner": true
-              }
-            ]
-          },
-          {
-            "id": "401873125",
-            "name": "Seattle Seahawks at Philadelphia Eagles",
-            "date": "2026-12-19T22:00Z",
-            "status": "Final",
-            "detail": "Final",
+            "id": "401873140",
+            "name": "Houston Texans at Philadelphia Eagles",
+            "date": "2026-12-25T01:15Z",
+            "status": "Scheduled",
+            "detail": "Thu, December 24th at 8:15 PM EST",
             "teams": [
               {
                 "name": "Philadelphia Eagles",
                 "short": "Eagles",
-                "score": "17",
+                "score": "0",
                 "home": true,
                 "winner": false
               },
               {
-                "name": "Seattle Seahawks",
-                "short": "Seahawks",
-                "score": "25",
+                "name": "Houston Texans",
+                "short": "Texans",
+                "score": "0",
                 "home": false,
-                "winner": true
+                "winner": false
               }
             ]
           },
           {
-            "id": "401873126",
-            "name": "Chicago Bears at Buffalo Bills",
-            "date": "2026-12-20T01:20Z",
-            "status": "Final",
-            "detail": "Final",
+            "id": "401873141",
+            "name": "Green Bay Packers at Chicago Bears",
+            "date": "2026-12-25T18:00Z",
+            "status": "Scheduled",
+            "detail": "Fri, December 25th at 1:00 PM EST",
             "teams": [
-              {
-                "name": "Buffalo Bills",
-                "short": "Bills",
-                "score": "34",
-                "home": true,
-                "winner": true
-              },
               {
                 "name": "Chicago Bears",
                 "short": "Bears",
-                "score": "28",
-                "home": false,
+                "score": "0",
+                "home": true,
                 "winner": false
-              }
-            ]
-          },
-          {
-            "id": "401873133",
-            "name": "Miami Dolphins at Green Bay Packers",
-            "date": "2026-12-20T18:00Z",
-            "status": "Final",
-            "detail": "Final",
-            "teams": [
+              },
               {
                 "name": "Green Bay Packers",
                 "short": "Packers",
-                "score": "28",
-                "home": true,
-                "winner": true
-              },
-              {
-                "name": "Miami Dolphins",
-                "short": "Dolphins",
-                "score": "7",
+                "score": "0",
                 "home": false,
                 "winner": false
               }
             ]
           },
           {
-            "id": "401873131",
-            "name": "Indianapolis Colts at Tennessee Titans",
-            "date": "2026-12-20T18:00Z",
-            "status": "Final",
-            "detail": "Final",
+            "id": "401873142",
+            "name": "Buffalo Bills at Denver Broncos",
+            "date": "2026-12-25T21:30Z",
+            "status": "Scheduled",
+            "detail": "Fri, December 25th at 4:30 PM EST",
             "teams": [
               {
-                "name": "Tennessee Titans",
-                "short": "Titans",
-                "score": "20",
+                "name": "Denver Broncos",
+                "short": "Broncos",
+                "score": "0",
                 "home": true,
-                "winner": true
+                "winner": false
               },
+              {
+                "name": "Buffalo Bills",
+                "short": "Bills",
+                "score": "0",
+                "home": false,
+                "winner": false
+              }
+            ]
+          },
+          {
+            "id": "401873143",
+            "name": "Los Angeles Rams at Seattle Seahawks",
+            "date": "2026-12-26T01:15Z",
+            "status": "Scheduled",
+            "detail": "Fri, December 25th at 8:15 PM EST",
+            "teams": [
+              {
+                "name": "Seattle Seahawks",
+                "short": "Seahawks",
+                "score": "0",
+                "home": true,
+                "winner": false
+              },
+              {
+                "name": "Los Angeles Rams",
+                "short": "Rams",
+                "score": "0",
+                "home": false,
+                "winner": false
+              }
+            ]
+          },
+          {
+            "id": "401873145",
+            "name": "Cincinnati Bengals at Indianapolis Colts",
+            "date": "2026-12-26T21:30Z",
+            "status": "Scheduled",
+            "detail": "Sat, December 26th at 4:30 PM EST",
+            "teams": [
               {
                 "name": "Indianapolis Colts",
                 "short": "Colts",
-                "score": "14",
-                "home": false,
-                "winner": false
-              }
-            ]
-          },
-          {
-            "id": "401873130",
-            "name": "Cleveland Browns at New York Giants",
-            "date": "2026-12-20T18:00Z",
-            "status": "Final",
-            "detail": "Final",
-            "teams": [
-              {
-                "name": "New York Giants",
-                "short": "Giants",
-                "score": "21",
-                "home": true,
-                "winner": true
-              },
-              {
-                "name": "Cleveland Browns",
-                "short": "Browns",
-                "score": "13",
-                "home": false,
-                "winner": false
-              }
-            ]
-          },
-          {
-            "id": "401873128",
-            "name": "Baltimore Ravens at Pittsburgh Steelers",
-            "date": "2026-12-20T18:00Z",
-            "status": "Final",
-            "detail": "Final/OT",
-            "teams": [
-              {
-                "name": "Pittsburgh Steelers",
-                "short": "Steelers",
-                "score": "13",
+                "score": "0",
                 "home": true,
                 "winner": false
-              },
-              {
-                "name": "Baltimore Ravens",
-                "short": "Ravens",
-                "score": "13",
-                "home": false,
-                "winner": false
-              }
-            ]
-          },
-          {
-            "id": "401873134",
-            "name": "New Orleans Saints at Tampa Bay Buccaneers",
-            "date": "2026-12-20T18:00Z",
-            "status": "Final",
-            "detail": "Final",
-            "teams": [
-              {
-                "name": "Tampa Bay Buccaneers",
-                "short": "Buccaneers",
-                "score": "20",
-                "home": true,
-                "winner": false
-              },
-              {
-                "name": "New Orleans Saints",
-                "short": "Saints",
-                "score": "32",
-                "home": false,
-                "winner": true
-              }
-            ]
-          },
-          {
-            "id": "401873127",
-            "name": "Atlanta Falcons at Washington Commanders",
-            "date": "2026-12-20T18:00Z",
-            "status": "Final",
-            "detail": "Final",
-            "teams": [
-              {
-                "name": "Washington Commanders",
-                "short": "Commanders",
-                "score": "21",
-                "home": true,
-                "winner": false
-              },
-              {
-                "name": "Atlanta Falcons",
-                "short": "Falcons",
-                "score": "22",
-                "home": false,
-                "winner": true
-              }
-            ]
-          },
-          {
-            "id": "401873129",
-            "name": "Cincinnati Bengals at Carolina Panthers",
-            "date": "2026-12-20T18:00Z",
-            "status": "Final",
-            "detail": "Final",
-            "teams": [
-              {
-                "name": "Carolina Panthers",
-                "short": "Panthers",
-                "score": "45",
-                "home": true,
-                "winner": true
               },
               {
                 "name": "Cincinnati Bengals",
                 "short": "Bengals",
-                "score": "20",
+                "score": "0",
                 "home": false,
                 "winner": false
               }
             ]
           },
           {
-            "id": "401873132",
-            "name": "Jacksonville Jaguars at Houston Texans",
-            "date": "2026-12-20T18:00Z",
-            "status": "Final",
-            "detail": "Final",
-            "teams": [
-              {
-                "name": "Houston Texans",
-                "short": "Texans",
-                "score": "10",
-                "home": true,
-                "winner": false
-              },
-              {
-                "name": "Jacksonville Jaguars",
-                "short": "Jaguars",
-                "score": "16",
-                "home": false,
-                "winner": true
-              }
-            ]
-          },
-          {
-            "id": "401873135",
-            "name": "New York Jets at Arizona Cardinals",
-            "date": "2026-12-20T21:05Z",
-            "status": "Final",
-            "detail": "Final",
-            "teams": [
-              {
-                "name": "Arizona Cardinals",
-                "short": "Cardinals",
-                "score": "14",
-                "home": true,
-                "winner": false
-              },
-              {
-                "name": "New York Jets",
-                "short": "Jets",
-                "score": "35",
-                "home": false,
-                "winner": true
-              }
-            ]
-          },
-          {
-            "id": "401873137",
-            "name": "Denver Broncos at Las Vegas Raiders",
-            "date": "2026-12-20T21:25Z",
-            "status": "Final",
-            "detail": "Final",
-            "teams": [
-              {
-                "name": "Las Vegas Raiders",
-                "short": "Raiders",
-                "score": "30",
-                "home": true,
-                "winner": false
-              },
-              {
-                "name": "Denver Broncos",
-                "short": "Broncos",
-                "score": "31",
-                "home": false,
-                "winner": true
-              }
-            ]
-          },
-          {
-            "id": "401873136",
-            "name": "Dallas Cowboys at Los Angeles Rams",
-            "date": "2026-12-20T21:25Z",
-            "status": "Final",
-            "detail": "Final",
-            "teams": [
-              {
-                "name": "Los Angeles Rams",
-                "short": "Rams",
-                "score": "30",
-                "home": true,
-                "winner": true
-              },
-              {
-                "name": "Dallas Cowboys",
-                "short": "Cowboys",
-                "score": "23",
-                "home": false,
-                "winner": false
-              }
-            ]
-          },
-          {
-            "id": "401873138",
-            "name": "Detroit Lions at Minnesota Vikings",
-            "date": "2026-12-21T01:20Z",
-            "status": "Final",
-            "detail": "Final",
+            "id": "401873147",
+            "name": "Washington Commanders at Minnesota Vikings",
+            "date": "2026-12-27T01:00Z",
+            "status": "Scheduled",
+            "detail": "Sat, December 26th at 8:00 PM EST",
             "teams": [
               {
                 "name": "Minnesota Vikings",
                 "short": "Vikings",
-                "score": "24",
+                "score": "0",
                 "home": true,
                 "winner": false
               },
               {
-                "name": "Detroit Lions",
-                "short": "Lions",
-                "score": "27",
+                "name": "Washington Commanders",
+                "short": "Commanders",
+                "score": "0",
                 "home": false,
-                "winner": true
+                "winner": false
               }
             ]
           },
           {
-            "id": "401873139",
-            "name": "New England Patriots at Kansas City Chiefs",
-            "date": "2026-12-22T01:15Z",
-            "status": "Final",
-            "detail": "Final",
+            "id": "401873146",
+            "name": "Tampa Bay Buccaneers at Atlanta Falcons",
+            "date": "2026-12-27T18:00Z",
+            "status": "Scheduled",
+            "detail": "Sun, December 27th at 1:00 PM EST",
             "teams": [
               {
-                "name": "Kansas City Chiefs",
-                "short": "Chiefs",
-                "score": "20",
+                "name": "Atlanta Falcons",
+                "short": "Falcons",
+                "score": "0",
+                "home": true,
+                "winner": false
+              },
+              {
+                "name": "Tampa Bay Buccaneers",
+                "short": "Buccaneers",
+                "score": "0",
+                "home": false,
+                "winner": false
+              }
+            ]
+          },
+          {
+            "id": "401873150",
+            "name": "Los Angeles Chargers at Miami Dolphins",
+            "date": "2026-12-27T18:00Z",
+            "status": "Scheduled",
+            "detail": "Sun, December 27th at 1:00 PM EST",
+            "teams": [
+              {
+                "name": "Miami Dolphins",
+                "short": "Dolphins",
+                "score": "0",
+                "home": true,
+                "winner": false
+              },
+              {
+                "name": "Los Angeles Chargers",
+                "short": "Chargers",
+                "score": "0",
+                "home": false,
+                "winner": false
+              }
+            ]
+          },
+          {
+            "id": "401873148",
+            "name": "Arizona Cardinals at New Orleans Saints",
+            "date": "2026-12-27T18:00Z",
+            "status": "Scheduled",
+            "detail": "Sun, December 27th at 1:00 PM EST",
+            "teams": [
+              {
+                "name": "New Orleans Saints",
+                "short": "Saints",
+                "score": "0",
+                "home": true,
+                "winner": false
+              },
+              {
+                "name": "Arizona Cardinals",
+                "short": "Cardinals",
+                "score": "0",
+                "home": false,
+                "winner": false
+              }
+            ]
+          },
+          {
+            "id": "401873151",
+            "name": "New England Patriots at New York Jets",
+            "date": "2026-12-27T18:00Z",
+            "status": "Scheduled",
+            "detail": "Sun, December 27th at 1:00 PM EST",
+            "teams": [
+              {
+                "name": "New York Jets",
+                "short": "Jets",
+                "score": "0",
                 "home": true,
                 "winner": false
               },
               {
                 "name": "New England Patriots",
                 "short": "Patriots",
-                "score": "23",
+                "score": "0",
                 "home": false,
-                "winner": true
+                "winner": false
+              }
+            ]
+          },
+          {
+            "id": "401873144",
+            "name": "Carolina Panthers at Pittsburgh Steelers",
+            "date": "2026-12-27T18:00Z",
+            "status": "Scheduled",
+            "detail": "Sun, December 27th at 1:00 PM EST",
+            "teams": [
+              {
+                "name": "Pittsburgh Steelers",
+                "short": "Steelers",
+                "score": "0",
+                "home": true,
+                "winner": false
+              },
+              {
+                "name": "Carolina Panthers",
+                "short": "Panthers",
+                "score": "0",
+                "home": false,
+                "winner": false
+              }
+            ]
+          },
+          {
+            "id": "401873149",
+            "name": "Cleveland Browns at Baltimore Ravens",
+            "date": "2026-12-27T18:00Z",
+            "status": "Scheduled",
+            "detail": "Sun, December 27th at 1:00 PM EST",
+            "teams": [
+              {
+                "name": "Baltimore Ravens",
+                "short": "Ravens",
+                "score": "0",
+                "home": true,
+                "winner": false
+              },
+              {
+                "name": "Cleveland Browns",
+                "short": "Browns",
+                "score": "0",
+                "home": false,
+                "winner": false
+              }
+            ]
+          },
+          {
+            "id": "401873152",
+            "name": "Tennessee Titans at Las Vegas Raiders",
+            "date": "2026-12-27T21:05Z",
+            "status": "Scheduled",
+            "detail": "Sun, December 27th at 4:05 PM EST",
+            "teams": [
+              {
+                "name": "Las Vegas Raiders",
+                "short": "Raiders",
+                "score": "0",
+                "home": true,
+                "winner": false
+              },
+              {
+                "name": "Tennessee Titans",
+                "short": "Titans",
+                "score": "0",
+                "home": false,
+                "winner": false
+              }
+            ]
+          },
+          {
+            "id": "401873153",
+            "name": "San Francisco 49ers at Kansas City Chiefs",
+            "date": "2026-12-27T21:25Z",
+            "status": "Scheduled",
+            "detail": "Sun, December 27th at 4:25 PM EST",
+            "teams": [
+              {
+                "name": "Kansas City Chiefs",
+                "short": "Chiefs",
+                "score": "0",
+                "home": true,
+                "winner": false
+              },
+              {
+                "name": "San Francisco 49ers",
+                "short": "49ers",
+                "score": "0",
+                "home": false,
+                "winner": false
+              }
+            ]
+          },
+          {
+            "id": "401873154",
+            "name": "Jacksonville Jaguars at Dallas Cowboys",
+            "date": "2026-12-28T01:20Z",
+            "status": "Scheduled",
+            "detail": "Sun, December 27th at 8:20 PM EST",
+            "teams": [
+              {
+                "name": "Dallas Cowboys",
+                "short": "Cowboys",
+                "score": "0",
+                "home": true,
+                "winner": false
+              },
+              {
+                "name": "Jacksonville Jaguars",
+                "short": "Jaguars",
+                "score": "0",
+                "home": false,
+                "winner": false
+              }
+            ]
+          },
+          {
+            "id": "401873155",
+            "name": "New York Giants at Detroit Lions",
+            "date": "2026-12-29T01:15Z",
+            "status": "Scheduled",
+            "detail": "Mon, December 28th at 8:15 PM EST",
+            "teams": [
+              {
+                "name": "Detroit Lions",
+                "short": "Lions",
+                "score": "0",
+                "home": true,
+                "winner": false
+              },
+              {
+                "name": "New York Giants",
+                "short": "Giants",
+                "score": "0",
+                "home": false,
+                "winner": false
               }
             ]
           }
         ],
         "my_teams": [
           {
-            "id": "401873136",
-            "name": "Dallas Cowboys at Los Angeles Rams",
-            "date": "2026-12-20T21:25Z",
-            "status": "Final",
-            "detail": "Final",
+            "id": "401873154",
+            "name": "Jacksonville Jaguars at Dallas Cowboys",
+            "date": "2026-12-28T01:20Z",
+            "status": "Scheduled",
+            "detail": "Sun, December 27th at 8:20 PM EST",
             "teams": [
-              {
-                "name": "Los Angeles Rams",
-                "short": "Rams",
-                "score": "30",
-                "home": true,
-                "winner": true
-              },
               {
                 "name": "Dallas Cowboys",
                 "short": "Cowboys",
-                "score": "23",
+                "score": "0",
+                "home": true,
+                "winner": false
+              },
+              {
+                "name": "Jacksonville Jaguars",
+                "short": "Jaguars",
+                "score": "0",
                 "home": false,
                 "winner": false
               }
@@ -1259,69 +1259,92 @@
         "available": true,
         "games": [
           {
-            "id": "401874411",
-            "name": "Arizona State Sun Devils at Washington Huskies",
-            "date": "2026-12-23T01:40Z",
-            "status": "In Progress",
-            "detail": "1:56 - 4th Quarter",
+            "id": "401874412",
+            "name": "Louisiana Ragin' Cajuns at Jacksonville State Gamecocks",
+            "date": "2026-12-23T19:00Z",
+            "status": "Scheduled",
+            "detail": "Wed, December 23rd at 2:00 PM EST",
             "teams": [
               {
-                "name": "Washington Huskies",
-                "short": "Washington",
-                "score": "41",
+                "name": "Jacksonville State Gamecocks",
+                "short": "Jax State",
+                "score": "0",
                 "home": true,
                 "winner": false
               },
               {
-                "name": "Arizona State Sun Devils",
-                "short": "Arizona St",
-                "score": "23",
+                "name": "Louisiana Ragin' Cajuns",
+                "short": "Louisiana",
+                "score": "0",
                 "home": false,
                 "winner": false
               }
             ]
           },
           {
-            "id": "401874409",
-            "name": "Delaware Blue Hens at Miami (OH) RedHawks",
-            "date": "2026-12-22T18:30Z",
-            "status": "Final",
-            "detail": "Final",
+            "id": "401874413",
+            "name": "UTSA Roadrunners at Air Force Falcons",
+            "date": "2026-12-23T22:30Z",
+            "status": "Scheduled",
+            "detail": "Wed, December 23rd at 5:30 PM EST",
             "teams": [
               {
-                "name": "Miami (OH) RedHawks",
-                "short": "Miami OH",
-                "score": "28",
+                "name": "Air Force Falcons",
+                "short": "Air Force",
+                "score": "0",
                 "home": true,
-                "winner": true
+                "winner": false
               },
               {
-                "name": "Delaware Blue Hens",
-                "short": "Delaware",
-                "score": "9",
+                "name": "UTSA Roadrunners",
+                "short": "UTSA",
+                "score": "0",
                 "home": false,
                 "winner": false
               }
             ]
           },
           {
-            "id": "401874410",
-            "name": "Toledo Rockets at Georgia Southern Eagles",
-            "date": "2026-12-22T22:00Z",
-            "status": "Final",
-            "detail": "Final",
+            "id": "401915245",
+            "name": "Stanford Cardinal at Oregon State Beavers",
+            "date": "2026-12-24T00:30Z",
+            "status": "Scheduled",
+            "detail": "Wed, December 23rd at 7:30 PM EST",
             "teams": [
               {
-                "name": "Georgia Southern Eagles",
-                "short": "GA Southern",
-                "score": "21",
+                "name": "Oregon State Beavers",
+                "short": "Oregon St",
+                "score": "0",
                 "home": true,
-                "winner": true
+                "winner": false
               },
               {
-                "name": "Toledo Rockets",
-                "short": "Toledo",
-                "score": "13",
+                "name": "Stanford Cardinal",
+                "short": "Stanford",
+                "score": "0",
+                "home": false,
+                "winner": false
+              }
+            ]
+          },
+          {
+            "id": "401874414",
+            "name": "Liberty Flames at New Mexico Lobos",
+            "date": "2026-12-24T02:00Z",
+            "status": "Scheduled",
+            "detail": "Wed, December 23rd at 9:00 PM EST",
+            "teams": [
+              {
+                "name": "New Mexico Lobos",
+                "short": "New Mexico",
+                "score": "0",
+                "home": true,
+                "winner": false
+              },
+              {
+                "name": "Liberty Flames",
+                "short": "Liberty",
+                "score": "0",
                 "home": false,
                 "winner": false
               }
@@ -1650,92 +1673,69 @@
             ]
           },
           {
-            "id": "401874412",
-            "name": "Louisiana Ragin' Cajuns at Jacksonville State Gamecocks",
-            "date": "2026-12-23T19:00Z",
-            "status": "Scheduled",
-            "detail": "Wed, December 23rd at 2:00 PM EST",
+            "id": "401874411",
+            "name": "Arizona State Sun Devils at Washington Huskies",
+            "date": "2026-12-23T01:40Z",
+            "status": "Final",
+            "detail": "Final",
             "teams": [
               {
-                "name": "Jacksonville State Gamecocks",
-                "short": "Jax State",
-                "score": "0",
+                "name": "Washington Huskies",
+                "short": "Washington",
+                "score": "41",
                 "home": true,
-                "winner": false
+                "winner": true
               },
               {
-                "name": "Louisiana Ragin' Cajuns",
-                "short": "Louisiana",
-                "score": "0",
+                "name": "Arizona State Sun Devils",
+                "short": "Arizona St",
+                "score": "23",
                 "home": false,
                 "winner": false
               }
             ]
           },
           {
-            "id": "401874413",
-            "name": "UTSA Roadrunners at Air Force Falcons",
-            "date": "2026-12-23T22:30Z",
-            "status": "Scheduled",
-            "detail": "Wed, December 23rd at 5:30 PM EST",
+            "id": "401874409",
+            "name": "Delaware Blue Hens at Miami (OH) RedHawks",
+            "date": "2026-12-22T18:30Z",
+            "status": "Final",
+            "detail": "Final",
             "teams": [
               {
-                "name": "Air Force Falcons",
-                "short": "Air Force",
-                "score": "0",
+                "name": "Miami (OH) RedHawks",
+                "short": "Miami OH",
+                "score": "28",
                 "home": true,
-                "winner": false
+                "winner": true
               },
               {
-                "name": "UTSA Roadrunners",
-                "short": "UTSA",
-                "score": "0",
+                "name": "Delaware Blue Hens",
+                "short": "Delaware",
+                "score": "9",
                 "home": false,
                 "winner": false
               }
             ]
           },
           {
-            "id": "401915245",
-            "name": "Stanford Cardinal at Oregon State Beavers",
-            "date": "2026-12-24T00:30Z",
-            "status": "Scheduled",
-            "detail": "Wed, December 23rd at 7:30 PM EST",
+            "id": "401874410",
+            "name": "Toledo Rockets at Georgia Southern Eagles",
+            "date": "2026-12-22T22:00Z",
+            "status": "Final",
+            "detail": "Final",
             "teams": [
               {
-                "name": "Oregon State Beavers",
-                "short": "Oregon St",
-                "score": "0",
+                "name": "Georgia Southern Eagles",
+                "short": "GA Southern",
+                "score": "21",
                 "home": true,
-                "winner": false
+                "winner": true
               },
               {
-                "name": "Stanford Cardinal",
-                "short": "Stanford",
-                "score": "0",
-                "home": false,
-                "winner": false
-              }
-            ]
-          },
-          {
-            "id": "401874414",
-            "name": "Liberty Flames at New Mexico Lobos",
-            "date": "2026-12-24T02:00Z",
-            "status": "Scheduled",
-            "detail": "Wed, December 23rd at 9:00 PM EST",
-            "teams": [
-              {
-                "name": "New Mexico Lobos",
-                "short": "New Mexico",
-                "score": "0",
-                "home": true,
-                "winner": false
-              },
-              {
-                "name": "Liberty Flames",
-                "short": "Liberty",
-                "score": "0",
+                "name": "Toledo Rockets",
+                "short": "Toledo",
+                "score": "13",
                 "home": false,
                 "winner": false
               }
@@ -2557,20 +2557,20 @@
             "id": "401910171",
             "name": "Dallas Mavericks at Golden State Warriors",
             "date": "2026-12-23T03:30Z",
-            "status": "Halftime",
-            "detail": "Halftime",
+            "status": "In Progress",
+            "detail": "5:04 - 3rd Quarter",
             "teams": [
               {
                 "name": "Golden State Warriors",
                 "short": "Warriors",
-                "score": "58",
+                "score": "77",
                 "home": true,
                 "winner": false
               },
               {
                 "name": "Dallas Mavericks",
                 "short": "Mavericks",
-                "score": "66",
+                "score": "92",
                 "home": false,
                 "winner": false
               }
@@ -2793,15 +2793,15 @@
             "id": "401892993",
             "name": "Vegas Golden Knights at Anaheim Ducks",
             "date": "2026-12-23T02:30Z",
-            "status": "In Progress",
-            "detail": "7:28 - 3rd Period",
+            "status": "Final",
+            "detail": "Final",
             "teams": [
               {
                 "name": "Anaheim Ducks",
                 "short": "Ducks",
-                "score": "2",
+                "score": "3",
                 "home": true,
-                "winner": false
+                "winner": true
               },
               {
                 "name": "Vegas Golden Knights",
@@ -2817,7 +2817,7 @@
             "name": "San Jose Sharks at Seattle Kraken",
             "date": "2026-12-23T02:40Z",
             "status": "In Progress",
-            "detail": "10:15 - 3rd Period",
+            "detail": "2:06 - 3rd Period",
             "teams": [
               {
                 "name": "Seattle Kraken",
@@ -2829,7 +2829,7 @@
               {
                 "name": "San Jose Sharks",
                 "short": "Sharks",
-                "score": "3",
+                "score": "4",
                 "home": false,
                 "winner": false
               }
@@ -3242,7 +3242,7 @@
   },
   "bets": {
     "available": true,
-    "updated_at": "2026-12-22 20:59 PT",
+    "updated_at": "2026-12-22 21:14 PT",
     "bets": [],
     "settled_pending": [
       {
@@ -3266,7 +3266,7 @@
   },
   "scout": {
     "available": true,
-    "updated_at": "2026-12-22 20:59 PT",
+    "updated_at": "2026-12-22 21:14 PT",
     "source": "SCOUT watch, updated 2026-12-14 10:20 PT",
     "artists": [
       {
@@ -3308,7 +3308,7 @@
   },
   "city": {
     "available": true,
-    "updated_at": "2026-12-22 20:59 PT",
+    "updated_at": "2026-12-22 21:14 PT",
     "score": 2772,
     "stage": "Megalopolis",
     "unlocked": [
@@ -3370,7 +3370,7 @@
   },
   "tasks": {
     "available": true,
-    "updated_at": "2026-12-22 20:59 PT",
+    "updated_at": "2026-12-22 21:14 PT",
     "source": "MEMORY.md commitments, Dec 6, 2026",
     "open_decisions": [
       {
@@ -3443,7 +3443,7 @@
   },
   "paycheck": {
     "available": true,
-    "updated_at": "2026-12-22 20:59 PT",
+    "updated_at": "2026-12-22 21:14 PT",
     "week_label": "Week of Dec 21 to Dec 27",
     "shifts": [],
     "hours_done": 0.0,
