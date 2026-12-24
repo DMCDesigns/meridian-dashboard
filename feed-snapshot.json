@@ -1,6 +1,13 @@
 {
-  "updated_at": "2026-12-24 06:00 PT",
+  "updated_at": "2026-12-24 08:00 PT",
   "items": [
+    {
+      "day": "Thu Dec 24",
+      "kicker": "Christmas Eve backfield",
+      "category": "NFL",
+      "title": "Eagles place Saquon Barkley on season-ending injured reserve",
+      "excerpt": "Tank Bigsby and Dillon are the two healthy running backs left for tonight's game against Houston. Kickoff is 5:15 PM PT on Prime Video."
+    },
     {
       "day": "Thu Dec 24",
       "kicker": "Wider than banks",
@@ -63,13 +70,6 @@
       "category": "Fantasy football",
       "title": "Your Week 16 lineup needs setting before Thursday",
       "excerpt": "Yahoo projects I Chase Brown Njigbas clear of THE BIG DAWGZ in Week 16. Any change on your lineup page has to land before the first game kicks off Thursday, Dec 24."
-    },
-    {
-      "day": "Wed Dec 23",
-      "kicker": "Down big, still Suga",
-      "category": "MMA",
-      "title": "O'Malley rallied from 7-1 down to win at RAF 16",
-      "excerpt": "He walked Marlon Moraes to the edge for step-outs until the winning points came with 13 seconds left Saturday. The Petr Yan title rematch he wants next still has no UFC date."
     }
   ]
 }
