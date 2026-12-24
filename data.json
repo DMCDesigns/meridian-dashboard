@@ -1,12 +1,12 @@
 {
   "app": "MERIDIAN standalone",
   "layout_version": "2026-12-15-pizza-protein",
-  "generated_at": "2026-12-23T21:29:44-08:00",
-  "generated_at_label": "2026-12-23 21:29 PT",
+  "generated_at": "2026-12-23T21:44:27-08:00",
+  "generated_at_label": "2026-12-23 21:44 PT",
   "timezone": "America/Los_Angeles",
   "today": {
     "available": true,
-    "updated_at": "2026-12-23 21:29 PT",
+    "updated_at": "2026-12-23 21:44 PT",
     "date_label": "Wednesday, December 23, 2026",
     "weekday": "Wednesday",
     "classes": "Philosophy 9:30 to 10:50 AM, English 12:45 to 2:05 PM, Communications 2:15 to 3:35 PM, Statistics 5:15 to 7:20 PM. Out the door 8:00 AM.",
@@ -16,11 +16,11 @@
   },
   "weather": {
     "available": true,
-    "updated_at": "2026-12-23 21:29 PT",
-    "temp_f": 47.6,
+    "updated_at": "2026-12-23 21:44 PT",
+    "temp_f": 47.3,
     "feels_like_f": 39.8,
     "humidity_pct": 36,
-    "wind_mph": 6.3,
+    "wind_mph": 5.5,
     "code": 0,
     "days": [
       {
@@ -32,7 +32,7 @@
       },
       {
         "date": "2026-12-24",
-        "high": 67.5,
+        "high": 67.3,
         "low": 42.4,
         "precip_pct": 0,
         "code": 3
@@ -49,7 +49,7 @@
   },
   "olympus": {
     "available": true,
-    "updated_at": "2026-12-23 21:29 PT",
+    "updated_at": "2026-12-23 21:44 PT",
     "price": 29360.53,
     "previous": 29360.53,
     "change_pct": 0.0,
@@ -132,7 +132,7 @@
   },
   "money": {
     "available": true,
-    "updated_at": "2026-12-23 21:29 PT",
+    "updated_at": "2026-12-23 21:44 PT",
     "checking": 131.69,
     "savings": 280.0,
     "credit_card_owed": 190.62,
@@ -305,7 +305,7 @@
   },
   "school": {
     "available": true,
-    "updated_at": "2026-12-23 21:29 PT",
+    "updated_at": "2026-12-23 21:44 PT",
     "deadlines": [],
     "grades": {
       "COM ST 21": "98.07% A",
@@ -326,7 +326,7 @@
   },
   "gym": {
     "available": true,
-    "updated_at": "2026-12-23 21:29 PT",
+    "updated_at": "2026-12-23 21:44 PT",
     "plan": "Christmas transformation, Dec 7 to Dec 25, 2026",
     "reveal": "2026-12-25",
     "sessions_total": 13,
@@ -683,7 +683,7 @@
   },
   "monkey": {
     "available": true,
-    "updated_at": "2026-12-23 21:29 PT",
+    "updated_at": "2026-12-23 21:44 PT",
     "name": "Pablo",
     "health": 0,
     "state": "stinky",
@@ -767,7 +767,7 @@
   },
   "meals": {
     "available": true,
-    "updated_at": "2026-12-23 21:29 PT",
+    "updated_at": "2026-12-23 21:44 PT",
     "plan_range": "Dec 5 to Dec 21, 2026",
     "today": null,
     "next_days": [],
@@ -790,7 +790,7 @@
   },
   "picks": {
     "available": true,
-    "updated_at": "2026-12-23 21:29 PT",
+    "updated_at": "2026-12-23 21:44 PT",
     "model_status": "No piece of the model suite has a proven edge vs real book lines. Do not bet real money on it. Closest lead: NFL targets under-only, 58.1 to 58.6% win, needs about 500 flagged unders (at about 251).",
     "today_model_picks": [],
     "today_model_note": "Dec 11: no model picks issued. New model versions are paused until the book-line collection has 4 to 6 weeks of data.",
@@ -821,7 +821,7 @@
   },
   "feed": {
     "available": true,
-    "updated_at": "2026-12-23 21:29 PT",
+    "updated_at": "2026-12-23 21:44 PT",
     "items": [
       {
         "category": "Jobs",
@@ -898,7 +898,7 @@
   },
   "sports": {
     "available": true,
-    "updated_at": "2026-12-23 21:29 PT",
+    "updated_at": "2026-12-23 21:44 PT",
     "leagues": {
       "nfl": {
         "available": true,
@@ -1305,20 +1305,20 @@
             "id": "401874414",
             "name": "Liberty Flames at New Mexico Lobos",
             "date": "2026-12-24T02:00Z",
-            "status": "In Progress",
-            "detail": "1:35 - 4th Quarter",
+            "status": "Final",
+            "detail": "Final",
             "teams": [
               {
                 "name": "New Mexico Lobos",
                 "short": "New Mexico",
                 "score": "34",
                 "home": true,
-                "winner": false
+                "winner": true
               },
               {
                 "name": "Liberty Flames",
                 "short": "Liberty",
-                "score": "17",
+                "score": "20",
                 "home": false,
                 "winner": false
               }
@@ -2830,13 +2830,13 @@
             "id": "401910184",
             "name": "Denver Nuggets at Los Angeles Lakers",
             "date": "2026-12-24T03:00Z",
-            "status": "In Progress",
-            "detail": "1:32 - 4th Quarter",
+            "status": "Final",
+            "detail": "Final",
             "teams": [
               {
                 "name": "Los Angeles Lakers",
                 "short": "Lakers",
-                "score": "102",
+                "score": "110",
                 "home": true,
                 "winner": false
               },
@@ -2845,7 +2845,7 @@
                 "short": "Nuggets",
                 "score": "132",
                 "home": false,
-                "winner": false
+                "winner": true
               }
             ]
           },
@@ -2853,22 +2853,22 @@
             "id": "401910185",
             "name": "Dallas Mavericks at Sacramento Kings",
             "date": "2026-12-24T03:00Z",
-            "status": "In Progress",
-            "detail": "1:50 - 4th Quarter",
+            "status": "Final",
+            "detail": "Final",
             "teams": [
               {
                 "name": "Sacramento Kings",
                 "short": "Kings",
-                "score": "105",
+                "score": "111",
                 "home": true,
                 "winner": false
               },
               {
                 "name": "Dallas Mavericks",
                 "short": "Mavericks",
-                "score": "110",
+                "score": "117",
                 "home": false,
-                "winner": false
+                "winner": true
               }
             ]
           },
@@ -2877,19 +2877,19 @@
             "name": "Golden State Warriors at LA Clippers",
             "date": "2026-12-24T03:30Z",
             "status": "In Progress",
-            "detail": "10:18 - 4th Quarter",
+            "detail": "6:16 - 4th Quarter",
             "teams": [
               {
                 "name": "LA Clippers",
                 "short": "Clippers",
-                "score": "94",
+                "score": "98",
                 "home": true,
                 "winner": false
               },
               {
                 "name": "Golden State Warriors",
                 "short": "Warriors",
-                "score": "77",
+                "score": "88",
                 "home": false,
                 "winner": false
               }
@@ -3561,7 +3561,7 @@
   },
   "bets": {
     "available": true,
-    "updated_at": "2026-12-23 21:29 PT",
+    "updated_at": "2026-12-23 21:44 PT",
     "bets": [],
     "settled_pending": [
       {
@@ -3585,7 +3585,7 @@
   },
   "scout": {
     "available": true,
-    "updated_at": "2026-12-23 21:29 PT",
+    "updated_at": "2026-12-23 21:44 PT",
     "source": "SCOUT watch, updated 2026-12-14 10:20 PT",
     "artists": [
       {
@@ -3627,7 +3627,7 @@
   },
   "city": {
     "available": true,
-    "updated_at": "2026-12-23 21:29 PT",
+    "updated_at": "2026-12-23 21:44 PT",
     "score": 2772,
     "stage": "Megalopolis",
     "unlocked": [
@@ -3689,7 +3689,7 @@
   },
   "tasks": {
     "available": true,
-    "updated_at": "2026-12-23 21:29 PT",
+    "updated_at": "2026-12-23 21:44 PT",
     "source": "MEMORY.md commitments, Dec 6, 2026",
     "open_decisions": [
       {
@@ -3762,7 +3762,7 @@
   },
   "paycheck": {
     "available": true,
-    "updated_at": "2026-12-23 21:29 PT",
+    "updated_at": "2026-12-23 21:44 PT",
     "week_label": "Week of Dec 21 to Dec 27",
     "shifts": [],
     "hours_done": 0.0,
