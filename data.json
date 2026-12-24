@@ -1,12 +1,12 @@
 {
   "app": "MERIDIAN standalone",
   "layout_version": "2026-12-15-pizza-protein",
-  "generated_at": "2026-12-24T14:44:32-08:00",
-  "generated_at_label": "2026-12-24 14:44 PT",
+  "generated_at": "2026-12-24T14:59:52-08:00",
+  "generated_at_label": "2026-12-24 14:59 PT",
   "timezone": "America/Los_Angeles",
   "today": {
     "available": true,
-    "updated_at": "2026-12-24 14:44 PT",
+    "updated_at": "2026-12-24 14:59 PT",
     "date_label": "Thursday, December 24, 2026",
     "weekday": "Thursday",
     "classes": "No classes. Work day, usual pattern.",
@@ -45,11 +45,11 @@
         "code": 0
       }
     ],
-    "source": "Open-Meteo, live fetch"
+    "source": "Open-Meteo, live fetch (live fetch failed, showing last good value)"
   },
   "olympus": {
     "available": true,
-    "updated_at": "2026-12-24 14:44 PT",
+    "updated_at": "2026-12-24 14:59 PT",
     "price": 29360.53,
     "previous": 29360.53,
     "change_pct": 0.0,
@@ -132,7 +132,7 @@
   },
   "money": {
     "available": true,
-    "updated_at": "2026-12-24 14:44 PT",
+    "updated_at": "2026-12-24 14:59 PT",
     "checking": 131.69,
     "savings": 280.0,
     "credit_card_owed": 190.62,
@@ -151,148 +151,148 @@
     "history": [
       {
         "date": "2026-11-25",
-        "net": 1416.21,
+        "net": 942.07,
         "change": 512.1
       },
       {
         "date": "2026-11-26",
-        "net": 1416.21,
+        "net": 942.07,
         "change": 0.0
       },
       {
         "date": "2026-11-27",
-        "net": 1202.1,
+        "net": 727.96,
         "change": -214.11
       },
       {
         "date": "2026-11-28",
-        "net": 1202.1,
+        "net": 727.96,
         "change": 0.0
       },
       {
         "date": "2026-11-29",
-        "net": 1187.69,
+        "net": 713.55,
         "change": -14.41
       },
       {
         "date": "2026-11-30",
-        "net": 1096.86,
+        "net": 622.72,
         "change": -90.83
       },
       {
         "date": "2026-12-01",
-        "net": 1093.66,
+        "net": 619.52,
         "change": -3.2
       },
       {
         "date": "2026-12-02",
-        "net": -69.29,
+        "net": -543.43,
         "change": -1162.95
       },
       {
         "date": "2026-12-03",
-        "net": -13.46,
+        "net": -487.6,
         "change": 55.83
       },
       {
         "date": "2026-12-04",
-        "net": -122.11,
+        "net": -596.25,
         "change": -108.65
       },
       {
         "date": "2026-12-05",
-        "net": -122.11,
+        "net": -596.25,
         "change": 0.0
       },
       {
         "date": "2026-12-06",
-        "net": -27.59,
+        "net": -501.73,
         "change": 94.52
       },
       {
         "date": "2026-12-07",
-        "net": -219.93,
+        "net": -694.07,
         "change": -192.34
       },
       {
         "date": "2026-12-08",
-        "net": -318.28,
+        "net": -792.42,
         "change": -98.35
       },
       {
         "date": "2026-12-09",
-        "net": -325.11,
+        "net": -799.25,
         "change": -6.83
       },
       {
         "date": "2026-12-10",
-        "net": 237.11,
+        "net": -237.03,
         "change": 562.22
       },
       {
         "date": "2026-12-11",
-        "net": 58.13,
+        "net": -416.01,
         "change": -178.98
       },
       {
         "date": "2026-12-12",
-        "net": 58.13,
+        "net": -416.01,
         "change": 0.0
       },
       {
         "date": "2026-12-13",
-        "net": 52.19,
+        "net": -421.95,
         "change": -5.94
       },
       {
         "date": "2026-12-14",
-        "net": 5.19,
+        "net": -468.95,
         "change": -47.0
       },
       {
         "date": "2026-12-15",
-        "net": -9.7,
+        "net": -483.84,
         "change": -14.89
       },
       {
         "date": "2026-12-16",
-        "net": 10.3,
+        "net": -463.84,
         "change": 20.0
       },
       {
         "date": "2026-12-17",
-        "net": 510.02,
+        "net": 35.88,
         "change": 499.72
       },
       {
         "date": "2026-12-18",
-        "net": 418.94,
+        "net": -55.2,
         "change": -91.08
       },
       {
         "date": "2026-12-19",
-        "net": 418.94,
+        "net": -55.2,
         "change": 0.0
       },
       {
         "date": "2026-12-20",
-        "net": 377.82,
+        "net": -96.32,
         "change": -41.12
       },
       {
         "date": "2026-12-21",
-        "net": 253.35,
+        "net": -220.79,
         "change": -124.47
       },
       {
         "date": "2026-12-22",
-        "net": 221.07,
+        "net": -253.07,
         "change": -32.28
       },
       {
         "date": "2026-12-23",
         "net": 221.07,
-        "change": 0.0
+        "change": 474.14
       },
       {
         "date": "2026-12-24",
@@ -305,7 +305,7 @@
   },
   "school": {
     "available": true,
-    "updated_at": "2026-12-24 14:44 PT",
+    "updated_at": "2026-12-24 14:59 PT",
     "deadlines": [],
     "grades": {
       "COM ST 21": "98.07% A",
@@ -326,7 +326,7 @@
   },
   "gym": {
     "available": true,
-    "updated_at": "2026-12-24 14:44 PT",
+    "updated_at": "2026-12-24 14:59 PT",
     "plan": "Christmas transformation, Dec 7 to Dec 25, 2026",
     "reveal": "2026-12-25",
     "sessions_total": 13,
@@ -701,7 +701,7 @@
   },
   "monkey": {
     "available": true,
-    "updated_at": "2026-12-24 14:44 PT",
+    "updated_at": "2026-12-24 14:59 PT",
     "name": "Pablo",
     "health": 0,
     "state": "stinky",
@@ -785,7 +785,7 @@
   },
   "meals": {
     "available": true,
-    "updated_at": "2026-12-24 14:44 PT",
+    "updated_at": "2026-12-24 14:59 PT",
     "plan_range": "Dec 5 to Dec 21, 2026",
     "today": null,
     "next_days": [],
@@ -808,7 +808,7 @@
   },
   "picks": {
     "available": true,
-    "updated_at": "2026-12-24 14:44 PT",
+    "updated_at": "2026-12-24 14:59 PT",
     "model_status": "No piece of the model suite has a proven edge vs real book lines. Do not bet real money on it. Closest lead: NFL targets under-only, 58.1 to 58.6% win, needs about 500 flagged unders (at about 251).",
     "today_model_picks": [],
     "today_model_note": "Dec 11: no model picks issued. New model versions are paused until the book-line collection has 4 to 6 weeks of data.",
@@ -839,7 +839,7 @@
   },
   "feed": {
     "available": true,
-    "updated_at": "2026-12-24 14:44 PT",
+    "updated_at": "2026-12-24 14:59 PT",
     "items": [
       {
         "category": "Scholarships",
@@ -916,7 +916,7 @@
   },
   "sports": {
     "available": true,
-    "updated_at": "2026-12-24 14:44 PT",
+    "updated_at": "2026-12-24 14:59 PT",
     "leagues": {
       "nfl": {
         "available": true,
@@ -1323,8 +1323,8 @@
             "id": "401874415",
             "name": "Wyoming Cowboys at Tulane Green Wave",
             "date": "2026-12-24T19:30Z",
-            "status": "In Progress",
-            "detail": "3:38 - 4th Quarter",
+            "status": "Final",
+            "detail": "Final",
             "teams": [
               {
                 "name": "Tulane Green Wave",
@@ -1338,7 +1338,7 @@
                 "short": "Wyoming",
                 "score": "34",
                 "home": false,
-                "winner": false
+                "winner": true
               }
             ]
           },
@@ -3349,7 +3349,7 @@
   },
   "bets": {
     "available": true,
-    "updated_at": "2026-12-24 14:44 PT",
+    "updated_at": "2026-12-24 14:59 PT",
     "bets": [],
     "settled_pending": [
       {
@@ -3373,7 +3373,7 @@
   },
   "scout": {
     "available": true,
-    "updated_at": "2026-12-24 14:44 PT",
+    "updated_at": "2026-12-24 14:59 PT",
     "source": "SCOUT watch, updated 2026-12-14 10:20 PT",
     "artists": [
       {
@@ -3415,7 +3415,7 @@
   },
   "city": {
     "available": true,
-    "updated_at": "2026-12-24 14:44 PT",
+    "updated_at": "2026-12-24 14:59 PT",
     "score": 2772,
     "stage": "Megalopolis",
     "unlocked": [
@@ -3477,7 +3477,7 @@
   },
   "tasks": {
     "available": true,
-    "updated_at": "2026-12-24 14:44 PT",
+    "updated_at": "2026-12-24 14:59 PT",
     "source": "MEMORY.md commitments, Dec 6, 2026",
     "open_decisions": [
       {
@@ -3550,7 +3550,7 @@
   },
   "paycheck": {
     "available": true,
-    "updated_at": "2026-12-24 14:44 PT",
+    "updated_at": "2026-12-24 14:59 PT",
     "week_label": "Week of Dec 21 to Dec 27",
     "shifts": [],
     "hours_done": 0.0,
