@@ -1,12 +1,12 @@
 {
   "app": "MERIDIAN standalone",
   "layout_version": "2026-12-15-pizza-protein",
-  "generated_at": "2026-12-24T01:44:28-08:00",
-  "generated_at_label": "2026-12-24 01:44 PT",
+  "generated_at": "2026-12-24T01:59:49-08:00",
+  "generated_at_label": "2026-12-24 01:59 PT",
   "timezone": "America/Los_Angeles",
   "today": {
     "available": true,
-    "updated_at": "2026-12-24 01:44 PT",
+    "updated_at": "2026-12-24 01:59 PT",
     "date_label": "Thursday, December 24, 2026",
     "weekday": "Thursday",
     "classes": "No classes. Work day, usual pattern.",
@@ -16,10 +16,10 @@
   },
   "weather": {
     "available": true,
-    "updated_at": "2026-12-24 01:44 PT",
-    "temp_f": 43.6,
-    "feels_like_f": 35.1,
-    "humidity_pct": 33,
+    "updated_at": "2026-12-24 01:59 PT",
+    "temp_f": 43.0,
+    "feels_like_f": 34.6,
+    "humidity_pct": 34,
     "wind_mph": 6.5,
     "code": 0,
     "days": [
@@ -49,7 +49,7 @@
   },
   "olympus": {
     "available": true,
-    "updated_at": "2026-12-24 01:44 PT",
+    "updated_at": "2026-12-24 01:59 PT",
     "price": 29360.53,
     "previous": 29360.53,
     "change_pct": 0.0,
@@ -132,7 +132,7 @@
   },
   "money": {
     "available": true,
-    "updated_at": "2026-12-24 01:44 PT",
+    "updated_at": "2026-12-24 01:59 PT",
     "checking": 131.69,
     "savings": 280.0,
     "credit_card_owed": 190.62,
@@ -305,7 +305,7 @@
   },
   "school": {
     "available": true,
-    "updated_at": "2026-12-24 01:44 PT",
+    "updated_at": "2026-12-24 01:59 PT",
     "deadlines": [],
     "grades": {
       "COM ST 21": "98.07% A",
@@ -326,7 +326,7 @@
   },
   "gym": {
     "available": true,
-    "updated_at": "2026-12-24 01:44 PT",
+    "updated_at": "2026-12-24 01:59 PT",
     "plan": "Christmas transformation, Dec 7 to Dec 25, 2026",
     "reveal": "2026-12-25",
     "sessions_total": 13,
@@ -701,7 +701,7 @@
   },
   "monkey": {
     "available": true,
-    "updated_at": "2026-12-24 01:44 PT",
+    "updated_at": "2026-12-24 01:59 PT",
     "name": "Pablo",
     "health": 0,
     "state": "stinky",
@@ -785,7 +785,7 @@
   },
   "meals": {
     "available": true,
-    "updated_at": "2026-12-24 01:44 PT",
+    "updated_at": "2026-12-24 01:59 PT",
     "plan_range": "Dec 5 to Dec 21, 2026",
     "today": null,
     "next_days": [],
@@ -808,7 +808,7 @@
   },
   "picks": {
     "available": true,
-    "updated_at": "2026-12-24 01:44 PT",
+    "updated_at": "2026-12-24 01:59 PT",
     "model_status": "No piece of the model suite has a proven edge vs real book lines. Do not bet real money on it. Closest lead: NFL targets under-only, 58.1 to 58.6% win, needs about 500 flagged unders (at about 251).",
     "today_model_picks": [],
     "today_model_note": "Dec 11: no model picks issued. New model versions are paused until the book-line collection has 4 to 6 weeks of data.",
@@ -839,8 +839,15 @@
   },
   "feed": {
     "available": true,
-    "updated_at": "2026-12-24 01:44 PT",
+    "updated_at": "2026-12-24 01:59 PT",
     "items": [
+      {
+        "day": "Thu Dec 24",
+        "kicker": "Christmas status open",
+        "category": "NBA",
+        "title": "Luka Doncic exits Lakers game with quad contusion",
+        "excerpt": "No medical imaging is expected for the right quad contusion Doncic suffered Wednesday against Denver. His status for Friday's Christmas Day game against Philadelphia is still unknown."
+      },
       {
         "day": "Wed Dec 23",
         "kicker": "Check the clock",
@@ -856,67 +863,60 @@
         "excerpt": "The Rams made the call after Adams was a limited participant in Wednesday's practice. His 21-day practice window opened Tuesday, with no activation to the active roster yet."
       },
       {
-        "category": "Jobs",
         "day": "Wed Dec 23",
-        "excerpt": "BRNDSTRY's listing puts eight brand ambassadors for The Farmer's Dog at the Los Angeles Convention Center from February 10 to 13, 2027. The mandatory part is full shifts all four days.",
         "kicker": "Four days, real money",
-        "title": "Super Bowl Experience brand ambassador role pays $40 an hour"
-      },
-      {
-        "category": "Sports betting",
-        "day": "Wed Dec 23",
-        "excerpt": "White finished 0-for-4 from three before a left groin injury ended his night. If you placed the 3+ threes straight, it cannot cash tonight.",
-        "kicker": "Line closed early",
-        "title": "Coby White will not return against Orlando"
-      },
-      {
-        "category": "College football",
-        "day": "Wed Dec 23",
-        "excerpt": "Javian Mallory is expected to face Utah in the Fiesta Bowl after being carted off in overtime against Texas Tech. Mario Cristobal said both returning starters are close and have practiced with the first and second teams.",
-        "kicker": "Getting healthy in time",
-        "title": "Two injured Miami starters are nearing a playoff return"
-      },
-      {
-        "category": "Fantasy football",
-        "day": "Wed Dec 23",
-        "excerpt": "Yahoo projects I Chase Brown Njigbas clear of THE BIG DAWGZ in Week 16. Any change on your lineup page has to land before the first game kicks off Thursday, Dec 24.",
-        "kicker": "Favored, not finished",
-        "title": "Your Week 16 lineup needs setting before Thursday"
-      },
-      {
-        "category": "MMA",
-        "day": "Wed Dec 23",
-        "excerpt": "He walked Marlon Moraes to the edge for step-outs until the winning points came with 13 seconds left Saturday. The Petr Yan title rematch he wants next still has no UFC date.",
-        "kicker": "Down big, still Suga",
-        "title": "O'Malley rallied from 7-1 down to win at RAF 16"
-      },
-      {
         "category": "Jobs",
+        "title": "Super Bowl Experience brand ambassador role pays $40 an hour",
+        "excerpt": "BRNDSTRY's listing puts eight brand ambassadors for The Farmer's Dog at the Los Angeles Convention Center from February 10 to 13, 2027. The mandatory part is full shifts all four days."
+      },
+      {
         "day": "Wed Dec 23",
-        "excerpt": "The part-time LAX customer service role needs no airline experience, and it explicitly welcomes applicants from other customer-facing work. The schedule is the gate: at least four days a week, including weekends and holidays.",
+        "kicker": "Line closed early",
+        "category": "Sports betting",
+        "title": "Coby White will not return against Orlando",
+        "excerpt": "White finished 0-for-4 from three before a left groin injury ended his night. If you placed the 3+ threes straight, it cannot cash tonight."
+      },
+      {
+        "day": "Wed Dec 23",
+        "kicker": "Getting healthy in time",
+        "category": "College football",
+        "title": "Two injured Miami starters are nearing a playoff return",
+        "excerpt": "Javian Mallory is expected to face Utah in the Fiesta Bowl after being carted off in overtime against Texas Tech. Mario Cristobal said both returning starters are close and have practiced with the first and second teams."
+      },
+      {
+        "day": "Wed Dec 23",
+        "kicker": "Favored, not finished",
+        "category": "Fantasy football",
+        "title": "Your Week 16 lineup needs setting before Thursday",
+        "excerpt": "Yahoo projects I Chase Brown Njigbas clear of THE BIG DAWGZ in Week 16. Any change on your lineup page has to land before the first game kicks off Thursday, Dec 24."
+      },
+      {
+        "day": "Wed Dec 23",
+        "kicker": "Down big, still Suga",
+        "category": "MMA",
+        "title": "O'Malley rallied from 7-1 down to win at RAF 16",
+        "excerpt": "He walked Marlon Moraes to the edge for step-outs until the winning points came with 13 seconds left Saturday. The Petr Yan title rematch he wants next still has no UFC date."
+      },
+      {
+        "day": "Wed Dec 23",
         "kicker": "Weekends are the price",
-        "title": "Pacific Aviation's LAX agent role pays $25 an hour"
+        "category": "Jobs",
+        "title": "Pacific Aviation's LAX agent role pays $25 an hour",
+        "excerpt": "The part-time LAX customer service role needs no airline experience, and it explicitly welcomes applicants from other customer-facing work. The schedule is the gate: at least four days a week, including weekends and holidays."
       },
       {
-        "category": "Account security",
         "day": "Wed Dec 23",
-        "excerpt": "Firebase sent the same warning again at 4:25 this morning. Until the rules are tightened, a logged-in user who has the database address can steal, change or delete what is in it.",
         "kicker": "Rules wide open",
-        "title": "Any logged-in user can read and write your MERIDIAN database"
-      },
-      {
-        "category": "NBA",
-        "day": "Wed Dec 23",
-        "excerpt": "Philadelphia ruled James out Wednesday for low back and sciatica management. The 76ers may be saving him for Friday, when they visit the Lakers on Christmas Day in his first chance to face his former team.",
-        "kicker": "Christmas return watch",
-        "title": "LeBron James will sit out Wednesday vs. the Rockets"
+        "category": "Account security",
+        "title": "Any logged-in user can read and write your MERIDIAN database",
+        "excerpt": "Firebase sent the same warning again at 4:25 this morning. Until the rules are tightened, a logged-in user who has the database address can steal, change or delete what is in it."
       }
     ],
-    "source": "Muse Feed, snapshot 2026-12-23 23:59 PT"
+    "source": "Muse Feed, snapshot 2026-12-24 01:59 PT"
   },
   "sports": {
     "available": true,
-    "updated_at": "2026-12-24 01:44 PT",
+    "updated_at": "2026-12-24 01:59 PT",
     "leagues": {
       "nfl": {
         "available": true,
@@ -3579,7 +3579,7 @@
   },
   "bets": {
     "available": true,
-    "updated_at": "2026-12-24 01:44 PT",
+    "updated_at": "2026-12-24 01:59 PT",
     "bets": [],
     "settled_pending": [
       {
@@ -3603,7 +3603,7 @@
   },
   "scout": {
     "available": true,
-    "updated_at": "2026-12-24 01:44 PT",
+    "updated_at": "2026-12-24 01:59 PT",
     "source": "SCOUT watch, updated 2026-12-14 10:20 PT",
     "artists": [
       {
@@ -3645,7 +3645,7 @@
   },
   "city": {
     "available": true,
-    "updated_at": "2026-12-24 01:44 PT",
+    "updated_at": "2026-12-24 01:59 PT",
     "score": 2772,
     "stage": "Megalopolis",
     "unlocked": [
@@ -3707,7 +3707,7 @@
   },
   "tasks": {
     "available": true,
-    "updated_at": "2026-12-24 01:44 PT",
+    "updated_at": "2026-12-24 01:59 PT",
     "source": "MEMORY.md commitments, Dec 6, 2026",
     "open_decisions": [
       {
@@ -3780,7 +3780,7 @@
   },
   "paycheck": {
     "available": true,
-    "updated_at": "2026-12-24 01:44 PT",
+    "updated_at": "2026-12-24 01:59 PT",
     "week_label": "Week of Dec 21 to Dec 27",
     "shifts": [],
     "hours_done": 0.0,
