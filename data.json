@@ -1,12 +1,12 @@
 {
   "app": "MERIDIAN standalone",
   "layout_version": "2026-12-15-pizza-protein",
-  "generated_at": "2026-12-23T21:44:27-08:00",
-  "generated_at_label": "2026-12-23 21:44 PT",
+  "generated_at": "2026-12-23T21:59:54-08:00",
+  "generated_at_label": "2026-12-23 21:59 PT",
   "timezone": "America/Los_Angeles",
   "today": {
     "available": true,
-    "updated_at": "2026-12-23 21:44 PT",
+    "updated_at": "2026-12-23 21:59 PT",
     "date_label": "Wednesday, December 23, 2026",
     "weekday": "Wednesday",
     "classes": "Philosophy 9:30 to 10:50 AM, English 12:45 to 2:05 PM, Communications 2:15 to 3:35 PM, Statistics 5:15 to 7:20 PM. Out the door 8:00 AM.",
@@ -45,11 +45,11 @@
         "code": 3
       }
     ],
-    "source": "Open-Meteo, live fetch"
+    "source": "Open-Meteo, live fetch (live fetch failed, showing last good value)"
   },
   "olympus": {
     "available": true,
-    "updated_at": "2026-12-23 21:44 PT",
+    "updated_at": "2026-12-23 21:59 PT",
     "price": 29360.53,
     "previous": 29360.53,
     "change_pct": 0.0,
@@ -132,7 +132,7 @@
   },
   "money": {
     "available": true,
-    "updated_at": "2026-12-23 21:44 PT",
+    "updated_at": "2026-12-23 21:59 PT",
     "checking": 131.69,
     "savings": 280.0,
     "credit_card_owed": 190.62,
@@ -305,7 +305,7 @@
   },
   "school": {
     "available": true,
-    "updated_at": "2026-12-23 21:44 PT",
+    "updated_at": "2026-12-23 21:59 PT",
     "deadlines": [],
     "grades": {
       "COM ST 21": "98.07% A",
@@ -326,7 +326,7 @@
   },
   "gym": {
     "available": true,
-    "updated_at": "2026-12-23 21:44 PT",
+    "updated_at": "2026-12-23 21:59 PT",
     "plan": "Christmas transformation, Dec 7 to Dec 25, 2026",
     "reveal": "2026-12-25",
     "sessions_total": 13,
@@ -683,7 +683,7 @@
   },
   "monkey": {
     "available": true,
-    "updated_at": "2026-12-23 21:44 PT",
+    "updated_at": "2026-12-23 21:59 PT",
     "name": "Pablo",
     "health": 0,
     "state": "stinky",
@@ -767,7 +767,7 @@
   },
   "meals": {
     "available": true,
-    "updated_at": "2026-12-23 21:44 PT",
+    "updated_at": "2026-12-23 21:59 PT",
     "plan_range": "Dec 5 to Dec 21, 2026",
     "today": null,
     "next_days": [],
@@ -790,7 +790,7 @@
   },
   "picks": {
     "available": true,
-    "updated_at": "2026-12-23 21:44 PT",
+    "updated_at": "2026-12-23 21:59 PT",
     "model_status": "No piece of the model suite has a proven edge vs real book lines. Do not bet real money on it. Closest lead: NFL targets under-only, 58.1 to 58.6% win, needs about 500 flagged unders (at about 251).",
     "today_model_picks": [],
     "today_model_note": "Dec 11: no model picks issued. New model versions are paused until the book-line collection has 4 to 6 weeks of data.",
@@ -821,8 +821,15 @@
   },
   "feed": {
     "available": true,
-    "updated_at": "2026-12-23 21:44 PT",
+    "updated_at": "2026-12-23 21:59 PT",
     "items": [
+      {
+        "day": "Wed Dec 23",
+        "kicker": "Christmas return closed",
+        "category": "Fantasy football",
+        "title": "Davante Adams ruled out for Week 16 against Seahawks",
+        "excerpt": "The Rams made the call after Adams was a limited participant in Wednesday's practice. His 21-day practice window opened Tuesday, with no activation to the active roster yet."
+      },
       {
         "category": "Jobs",
         "day": "Wed Dec 23",
@@ -885,20 +892,13 @@
         "excerpt": "The sale opened at 1am PST today, with selected products in the markdown. Check the discount before checkout, because anything marked down 60% or more is final sale and non-refundable.",
         "kicker": "Winter kit, marked down",
         "title": "Gymshark winter sale is live at up to 50% off"
-      },
-      {
-        "category": "Fantasy football",
-        "day": "Wed Dec 23",
-        "excerpt": "The Rams designated Adams to return from injured reserve on Tuesday, giving him a chance to play Christmas Day against the Seahawks. Sean McVay said Adams may not play his normal snap count if he is active.",
-        "kicker": "Christmas night check",
-        "title": "Davante Adams was limited in Tuesday's walkthrough"
       }
     ],
-    "source": "Muse Feed, snapshot 2026-12-23 19:59 PT"
+    "source": "Muse Feed, snapshot 2026-12-23 22:00 PT"
   },
   "sports": {
     "available": true,
-    "updated_at": "2026-12-23 21:44 PT",
+    "updated_at": "2026-12-23 21:59 PT",
     "leagues": {
       "nfl": {
         "available": true,
@@ -1301,29 +1301,6 @@
       "cfb": {
         "available": true,
         "games": [
-          {
-            "id": "401874414",
-            "name": "Liberty Flames at New Mexico Lobos",
-            "date": "2026-12-24T02:00Z",
-            "status": "Final",
-            "detail": "Final",
-            "teams": [
-              {
-                "name": "New Mexico Lobos",
-                "short": "New Mexico",
-                "score": "34",
-                "home": true,
-                "winner": true
-              },
-              {
-                "name": "Liberty Flames",
-                "short": "Liberty",
-                "score": "20",
-                "home": false,
-                "winner": false
-              }
-            ]
-          },
           {
             "id": "401874415",
             "name": "Wyoming Cowboys at Tulane Green Wave",
@@ -1827,6 +1804,29 @@
                 "score": "50",
                 "home": false,
                 "winner": true
+              }
+            ]
+          },
+          {
+            "id": "401874414",
+            "name": "Liberty Flames at New Mexico Lobos",
+            "date": "2026-12-24T02:00Z",
+            "status": "Final",
+            "detail": "Final",
+            "teams": [
+              {
+                "name": "New Mexico Lobos",
+                "short": "New Mexico",
+                "score": "34",
+                "home": true,
+                "winner": true
+              },
+              {
+                "name": "Liberty Flames",
+                "short": "Liberty",
+                "score": "20",
+                "home": false,
+                "winner": false
               }
             ]
           },
@@ -2877,19 +2877,19 @@
             "name": "Golden State Warriors at LA Clippers",
             "date": "2026-12-24T03:30Z",
             "status": "In Progress",
-            "detail": "6:16 - 4th Quarter",
+            "detail": "1:24 - 4th Quarter",
             "teams": [
               {
                 "name": "LA Clippers",
                 "short": "Clippers",
-                "score": "98",
+                "score": "109",
                 "home": true,
                 "winner": false
               },
               {
                 "name": "Golden State Warriors",
                 "short": "Warriors",
-                "score": "88",
+                "score": "104",
                 "home": false,
                 "winner": false
               }
@@ -3561,7 +3561,7 @@
   },
   "bets": {
     "available": true,
-    "updated_at": "2026-12-23 21:44 PT",
+    "updated_at": "2026-12-23 21:59 PT",
     "bets": [],
     "settled_pending": [
       {
@@ -3585,7 +3585,7 @@
   },
   "scout": {
     "available": true,
-    "updated_at": "2026-12-23 21:44 PT",
+    "updated_at": "2026-12-23 21:59 PT",
     "source": "SCOUT watch, updated 2026-12-14 10:20 PT",
     "artists": [
       {
@@ -3627,7 +3627,7 @@
   },
   "city": {
     "available": true,
-    "updated_at": "2026-12-23 21:44 PT",
+    "updated_at": "2026-12-23 21:59 PT",
     "score": 2772,
     "stage": "Megalopolis",
     "unlocked": [
@@ -3689,7 +3689,7 @@
   },
   "tasks": {
     "available": true,
-    "updated_at": "2026-12-23 21:44 PT",
+    "updated_at": "2026-12-23 21:59 PT",
     "source": "MEMORY.md commitments, Dec 6, 2026",
     "open_decisions": [
       {
@@ -3762,7 +3762,7 @@
   },
   "paycheck": {
     "available": true,
-    "updated_at": "2026-12-23 21:44 PT",
+    "updated_at": "2026-12-23 21:59 PT",
     "week_label": "Week of Dec 21 to Dec 27",
     "shifts": [],
     "hours_done": 0.0,
