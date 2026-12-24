@@ -1,12 +1,12 @@
 {
   "app": "MERIDIAN standalone",
   "layout_version": "2026-12-15-pizza-protein",
-  "generated_at": "2026-12-23T19:44:29-08:00",
-  "generated_at_label": "2026-12-23 19:44 PT",
+  "generated_at": "2026-12-23T19:59:59-08:00",
+  "generated_at_label": "2026-12-23 19:59 PT",
   "timezone": "America/Los_Angeles",
   "today": {
     "available": true,
-    "updated_at": "2026-12-23 19:44 PT",
+    "updated_at": "2026-12-23 19:59 PT",
     "date_label": "Wednesday, December 23, 2026",
     "weekday": "Wednesday",
     "classes": "Philosophy 9:30 to 10:50 AM, English 12:45 to 2:05 PM, Communications 2:15 to 3:35 PM, Statistics 5:15 to 7:20 PM. Out the door 8:00 AM.",
@@ -16,11 +16,11 @@
   },
   "weather": {
     "available": true,
-    "updated_at": "2026-12-23 19:44 PT",
-    "temp_f": 50.2,
-    "feels_like_f": 43.3,
-    "humidity_pct": 39,
-    "wind_mph": 5.4,
+    "updated_at": "2026-12-23 19:59 PT",
+    "temp_f": 49.4,
+    "feels_like_f": 42.3,
+    "humidity_pct": 42,
+    "wind_mph": 6.3,
     "code": 0,
     "days": [
       {
@@ -49,7 +49,7 @@
   },
   "olympus": {
     "available": true,
-    "updated_at": "2026-12-23 19:44 PT",
+    "updated_at": "2026-12-23 19:59 PT",
     "price": 29360.53,
     "previous": 29360.53,
     "change_pct": 0.0,
@@ -132,7 +132,7 @@
   },
   "money": {
     "available": true,
-    "updated_at": "2026-12-23 19:44 PT",
+    "updated_at": "2026-12-23 19:59 PT",
     "checking": 131.69,
     "savings": 280.0,
     "credit_card_owed": 190.62,
@@ -305,7 +305,7 @@
   },
   "school": {
     "available": true,
-    "updated_at": "2026-12-23 19:44 PT",
+    "updated_at": "2026-12-23 19:59 PT",
     "deadlines": [],
     "grades": {
       "COM ST 21": "98.07% A",
@@ -326,7 +326,7 @@
   },
   "gym": {
     "available": true,
-    "updated_at": "2026-12-23 19:44 PT",
+    "updated_at": "2026-12-23 19:59 PT",
     "plan": "Christmas transformation, Dec 7 to Dec 25, 2026",
     "reveal": "2026-12-25",
     "sessions_total": 13,
@@ -683,7 +683,7 @@
   },
   "monkey": {
     "available": true,
-    "updated_at": "2026-12-23 19:44 PT",
+    "updated_at": "2026-12-23 19:59 PT",
     "name": "Pablo",
     "health": 0,
     "state": "stinky",
@@ -767,7 +767,7 @@
   },
   "meals": {
     "available": true,
-    "updated_at": "2026-12-23 19:44 PT",
+    "updated_at": "2026-12-23 19:59 PT",
     "plan_range": "Dec 5 to Dec 21, 2026",
     "today": null,
     "next_days": [],
@@ -790,7 +790,7 @@
   },
   "picks": {
     "available": true,
-    "updated_at": "2026-12-23 19:44 PT",
+    "updated_at": "2026-12-23 19:59 PT",
     "model_status": "No piece of the model suite has a proven edge vs real book lines. Do not bet real money on it. Closest lead: NFL targets under-only, 58.1 to 58.6% win, needs about 500 flagged unders (at about 251).",
     "today_model_picks": [],
     "today_model_note": "Dec 11: no model picks issued. New model versions are paused until the book-line collection has 4 to 6 weeks of data.",
@@ -821,84 +821,84 @@
   },
   "feed": {
     "available": true,
-    "updated_at": "2026-12-23 19:44 PT",
+    "updated_at": "2026-12-23 19:59 PT",
     "items": [
       {
-        "day": "Wed Dec 23",
-        "kicker": "Line closed early",
-        "category": "Sports betting",
-        "title": "Coby White will not return against Orlando",
-        "excerpt": "White finished 0-for-4 from three before a left groin injury ended his night. If you placed the 3+ threes straight, it cannot cash tonight."
-      },
-      {
-        "day": "Wed Dec 23",
-        "kicker": "Getting healthy in time",
-        "category": "College football",
-        "title": "Two injured Miami starters are nearing a playoff return",
-        "excerpt": "Javian Mallory is expected to face Utah in the Fiesta Bowl after being carted off in overtime against Texas Tech. Mario Cristobal said both returning starters are close and have practiced with the first and second teams."
-      },
-      {
-        "day": "Wed Dec 23",
-        "kicker": "Favored, not finished",
-        "category": "Fantasy football",
-        "title": "Your Week 16 lineup needs setting before Thursday",
-        "excerpt": "Yahoo projects I Chase Brown Njigbas clear of THE BIG DAWGZ in Week 16. Any change on your lineup page has to land before the first game kicks off Thursday, Dec 24."
-      },
-      {
-        "day": "Wed Dec 23",
-        "kicker": "Down big, still Suga",
-        "category": "MMA",
-        "title": "O'Malley rallied from 7-1 down to win at RAF 16",
-        "excerpt": "He walked Marlon Moraes to the edge for step-outs until the winning points came with 13 seconds left Saturday. The Petr Yan title rematch he wants next still has no UFC date."
-      },
-      {
-        "day": "Wed Dec 23",
-        "kicker": "Weekends are the price",
         "category": "Jobs",
-        "title": "Pacific Aviation's LAX agent role pays $25 an hour",
-        "excerpt": "The part-time LAX customer service role needs no airline experience, and it explicitly welcomes applicants from other customer-facing work. The schedule is the gate: at least four days a week, including weekends and holidays."
+        "day": "Wed Dec 23",
+        "excerpt": "BRNDSTRY's listing puts eight brand ambassadors for The Farmer's Dog at the Los Angeles Convention Center from February 10 to 13, 2027. The mandatory part is full shifts all four days.",
+        "kicker": "Four days, real money",
+        "title": "Super Bowl Experience brand ambassador role pays $40 an hour"
       },
       {
+        "category": "Sports betting",
         "day": "Wed Dec 23",
-        "kicker": "Rules wide open",
-        "category": "Account security",
-        "title": "Any logged-in user can read and write your MERIDIAN database",
-        "excerpt": "Firebase sent the same warning again at 4:25 this morning. Until the rules are tightened, a logged-in user who has the database address can steal, change or delete what is in it."
+        "excerpt": "White finished 0-for-4 from three before a left groin injury ended his night. If you placed the 3+ threes straight, it cannot cash tonight.",
+        "kicker": "Line closed early",
+        "title": "Coby White will not return against Orlando"
       },
       {
+        "category": "College football",
         "day": "Wed Dec 23",
-        "kicker": "Christmas return watch",
-        "category": "NBA",
-        "title": "LeBron James will sit out Wednesday vs. the Rockets",
-        "excerpt": "Philadelphia ruled James out Wednesday for low back and sciatica management. The 76ers may be saving him for Friday, when they visit the Lakers on Christmas Day in his first chance to face his former team."
+        "excerpt": "Javian Mallory is expected to face Utah in the Fiesta Bowl after being carted off in overtime against Texas Tech. Mario Cristobal said both returning starters are close and have practiced with the first and second teams.",
+        "kicker": "Getting healthy in time",
+        "title": "Two injured Miami starters are nearing a playoff return"
       },
       {
-        "day": "Wed Dec 23",
-        "kicker": "Winter kit, marked down",
-        "category": "Shopping",
-        "title": "Gymshark winter sale is live at up to 50% off",
-        "excerpt": "The sale opened at 1am PST today, with selected products in the markdown. Check the discount before checkout, because anything marked down 60% or more is final sale and non-refundable."
-      },
-      {
-        "day": "Wed Dec 23",
-        "kicker": "Christmas night check",
         "category": "Fantasy football",
-        "title": "Davante Adams was limited in Tuesday's walkthrough",
-        "excerpt": "The Rams designated Adams to return from injured reserve on Tuesday, giving him a chance to play Christmas Day against the Seahawks. Sean McVay said Adams may not play his normal snap count if he is active."
+        "day": "Wed Dec 23",
+        "excerpt": "Yahoo projects I Chase Brown Njigbas clear of THE BIG DAWGZ in Week 16. Any change on your lineup page has to land before the first game kicks off Thursday, Dec 24.",
+        "kicker": "Favored, not finished",
+        "title": "Your Week 16 lineup needs setting before Thursday"
       },
       {
-        "day": "Tue Dec 22",
-        "kicker": "Dry, not warm",
-        "category": "Weather",
-        "title": "High winds, cold and king tides approach Christmas in SoCal",
-        "excerpt": "Christmas Eve and Christmas Day are expected to stay dry in Los Angeles County, with temperatures below normal. A coastal flood advisory for Los Angeles County beaches runs through noon Saturday."
+        "category": "MMA",
+        "day": "Wed Dec 23",
+        "excerpt": "He walked Marlon Moraes to the edge for step-outs until the winning points came with 13 seconds left Saturday. The Petr Yan title rematch he wants next still has no UFC date.",
+        "kicker": "Down big, still Suga",
+        "title": "O'Malley rallied from 7-1 down to win at RAF 16"
+      },
+      {
+        "category": "Jobs",
+        "day": "Wed Dec 23",
+        "excerpt": "The part-time LAX customer service role needs no airline experience, and it explicitly welcomes applicants from other customer-facing work. The schedule is the gate: at least four days a week, including weekends and holidays.",
+        "kicker": "Weekends are the price",
+        "title": "Pacific Aviation's LAX agent role pays $25 an hour"
+      },
+      {
+        "category": "Account security",
+        "day": "Wed Dec 23",
+        "excerpt": "Firebase sent the same warning again at 4:25 this morning. Until the rules are tightened, a logged-in user who has the database address can steal, change or delete what is in it.",
+        "kicker": "Rules wide open",
+        "title": "Any logged-in user can read and write your MERIDIAN database"
+      },
+      {
+        "category": "NBA",
+        "day": "Wed Dec 23",
+        "excerpt": "Philadelphia ruled James out Wednesday for low back and sciatica management. The 76ers may be saving him for Friday, when they visit the Lakers on Christmas Day in his first chance to face his former team.",
+        "kicker": "Christmas return watch",
+        "title": "LeBron James will sit out Wednesday vs. the Rockets"
+      },
+      {
+        "category": "Shopping",
+        "day": "Wed Dec 23",
+        "excerpt": "The sale opened at 1am PST today, with selected products in the markdown. Check the discount before checkout, because anything marked down 60% or more is final sale and non-refundable.",
+        "kicker": "Winter kit, marked down",
+        "title": "Gymshark winter sale is live at up to 50% off"
+      },
+      {
+        "category": "Fantasy football",
+        "day": "Wed Dec 23",
+        "excerpt": "The Rams designated Adams to return from injured reserve on Tuesday, giving him a chance to play Christmas Day against the Seahawks. Sean McVay said Adams may not play his normal snap count if he is active.",
+        "kicker": "Christmas night check",
+        "title": "Davante Adams was limited in Tuesday's walkthrough"
       }
     ],
-    "source": "Muse Feed, snapshot 2026-12-23 18:00 PT"
+    "source": "Muse Feed, snapshot 2026-12-23 19:59 PT"
   },
   "sports": {
     "available": true,
-    "updated_at": "2026-12-23 19:44 PT",
+    "updated_at": "2026-12-23 19:59 PT",
     "leagues": {
       "nfl": {
         "available": true,
@@ -1306,19 +1306,19 @@
             "name": "Stanford Cardinal at Oregon State Beavers",
             "date": "2026-12-24T00:30Z",
             "status": "In Progress",
-            "detail": "5:58 - 4th Quarter",
+            "detail": "2:00 - 4th Quarter",
             "teams": [
               {
                 "name": "Oregon State Beavers",
                 "short": "Oregon St",
-                "score": "27",
+                "score": "28",
                 "home": true,
                 "winner": false
               },
               {
                 "name": "Stanford Cardinal",
                 "short": "Stanford",
-                "score": "43",
+                "score": "50",
                 "home": false,
                 "winner": false
               }
@@ -1328,8 +1328,8 @@
             "id": "401874414",
             "name": "Liberty Flames at New Mexico Lobos",
             "date": "2026-12-24T02:00Z",
-            "status": "Halftime",
-            "detail": "Halftime",
+            "status": "In Progress",
+            "detail": "13:35 - 3rd Quarter",
             "teams": [
               {
                 "name": "New Mexico Lobos",
@@ -2808,19 +2808,19 @@
             "name": "Indiana Pacers at Phoenix Suns",
             "date": "2026-12-24T02:00Z",
             "status": "In Progress",
-            "detail": "4:56 - 3rd Quarter",
+            "detail": "10:50 - 4th Quarter",
             "teams": [
               {
                 "name": "Phoenix Suns",
                 "short": "Suns",
-                "score": "56",
+                "score": "69",
                 "home": true,
                 "winner": false
               },
               {
                 "name": "Indiana Pacers",
                 "short": "Pacers",
-                "score": "73",
+                "score": "92",
                 "home": false,
                 "winner": false
               }
@@ -2831,19 +2831,19 @@
             "name": "Denver Nuggets at Los Angeles Lakers",
             "date": "2026-12-24T03:00Z",
             "status": "In Progress",
-            "detail": "11:56 - 2nd Quarter",
+            "detail": "4:39 - 2nd Quarter",
             "teams": [
               {
                 "name": "Los Angeles Lakers",
                 "short": "Lakers",
-                "score": "37",
+                "score": "50",
                 "home": true,
                 "winner": false
               },
               {
                 "name": "Denver Nuggets",
                 "short": "Nuggets",
-                "score": "41",
+                "score": "58",
                 "home": false,
                 "winner": false
               }
@@ -2854,19 +2854,19 @@
             "name": "Dallas Mavericks at Sacramento Kings",
             "date": "2026-12-24T03:00Z",
             "status": "In Progress",
-            "detail": "11:48 - 2nd Quarter",
+            "detail": "6:45 - 2nd Quarter",
             "teams": [
               {
                 "name": "Sacramento Kings",
                 "short": "Kings",
-                "score": "21",
+                "score": "35",
                 "home": true,
                 "winner": false
               },
               {
                 "name": "Dallas Mavericks",
                 "short": "Mavericks",
-                "score": "31",
+                "score": "39",
                 "home": false,
                 "winner": false
               }
@@ -2877,19 +2877,19 @@
             "name": "Golden State Warriors at LA Clippers",
             "date": "2026-12-24T03:30Z",
             "status": "In Progress",
-            "detail": "9:01 - 1st Quarter",
+            "detail": "2:49 - 1st Quarter",
             "teams": [
               {
                 "name": "LA Clippers",
                 "short": "Clippers",
-                "score": "6",
+                "score": "23",
                 "home": true,
                 "winner": false
               },
               {
                 "name": "Golden State Warriors",
                 "short": "Warriors",
-                "score": "11",
+                "score": "18",
                 "home": false,
                 "winner": false
               }
@@ -3561,7 +3561,7 @@
   },
   "bets": {
     "available": true,
-    "updated_at": "2026-12-23 19:44 PT",
+    "updated_at": "2026-12-23 19:59 PT",
     "bets": [],
     "settled_pending": [
       {
@@ -3585,7 +3585,7 @@
   },
   "scout": {
     "available": true,
-    "updated_at": "2026-12-23 19:44 PT",
+    "updated_at": "2026-12-23 19:59 PT",
     "source": "SCOUT watch, updated 2026-12-14 10:20 PT",
     "artists": [
       {
@@ -3627,7 +3627,7 @@
   },
   "city": {
     "available": true,
-    "updated_at": "2026-12-23 19:44 PT",
+    "updated_at": "2026-12-23 19:59 PT",
     "score": 2772,
     "stage": "Megalopolis",
     "unlocked": [
@@ -3689,7 +3689,7 @@
   },
   "tasks": {
     "available": true,
-    "updated_at": "2026-12-23 19:44 PT",
+    "updated_at": "2026-12-23 19:59 PT",
     "source": "MEMORY.md commitments, Dec 6, 2026",
     "open_decisions": [
       {
@@ -3762,7 +3762,7 @@
   },
   "paycheck": {
     "available": true,
-    "updated_at": "2026-12-23 19:44 PT",
+    "updated_at": "2026-12-23 19:59 PT",
     "week_label": "Week of Dec 21 to Dec 27",
     "shifts": [],
     "hours_done": 0.0,
