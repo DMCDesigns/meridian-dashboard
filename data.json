@@ -1,12 +1,12 @@
 {
   "app": "MERIDIAN standalone",
   "layout_version": "2026-12-15-pizza-protein",
-  "generated_at": "2026-12-26T14:15:00-08:00",
-  "generated_at_label": "2026-12-26 14:15 PT",
+  "generated_at": "2026-12-26T14:29:59-08:00",
+  "generated_at_label": "2026-12-26 14:29 PT",
   "timezone": "America/Los_Angeles",
   "today": {
     "available": true,
-    "updated_at": "2026-12-26 14:15 PT",
+    "updated_at": "2026-12-26 14:29 PT",
     "date_label": "Saturday, December 26, 2026",
     "weekday": "Saturday",
     "classes": "No classes. Work day, usual pattern.",
@@ -16,16 +16,16 @@
   },
   "weather": {
     "available": true,
-    "updated_at": "2026-12-26 14:15 PT",
-    "temp_f": 72.8,
-    "feels_like_f": 65.6,
-    "humidity_pct": 16,
-    "wind_mph": 5.5,
+    "updated_at": "2026-12-26 14:29 PT",
+    "temp_f": 73.1,
+    "feels_like_f": 66.5,
+    "humidity_pct": 18,
+    "wind_mph": 4.8,
     "code": 0,
     "days": [
       {
         "date": "2026-12-26",
-        "high": 72.9,
+        "high": 73.2,
         "low": 45.2,
         "precip_pct": 0,
         "code": 1
@@ -49,7 +49,7 @@
   },
   "olympus": {
     "available": true,
-    "updated_at": "2026-12-26 14:15 PT",
+    "updated_at": "2026-12-26 14:29 PT",
     "price": 29360.53,
     "previous": 29360.53,
     "change_pct": 0.0,
@@ -132,7 +132,7 @@
   },
   "money": {
     "available": true,
-    "updated_at": "2026-12-26 14:15 PT",
+    "updated_at": "2026-12-26 14:29 PT",
     "checking": 131.69,
     "savings": 280.0,
     "credit_card_owed": 190.62,
@@ -305,7 +305,7 @@
   },
   "school": {
     "available": true,
-    "updated_at": "2026-12-26 14:15 PT",
+    "updated_at": "2026-12-26 14:29 PT",
     "deadlines": [],
     "grades": {
       "COM ST 21": "98.07% A",
@@ -326,7 +326,7 @@
   },
   "gym": {
     "available": true,
-    "updated_at": "2026-12-26 14:15 PT",
+    "updated_at": "2026-12-26 14:29 PT",
     "plan": "Christmas transformation, Dec 7 to Dec 25, 2026",
     "reveal": "2026-12-25",
     "sessions_total": 13,
@@ -637,7 +637,7 @@
   },
   "monkey": {
     "available": true,
-    "updated_at": "2026-12-26 14:15 PT",
+    "updated_at": "2026-12-26 14:29 PT",
     "name": "Pablo",
     "health": 0,
     "state": "stinky",
@@ -721,7 +721,7 @@
   },
   "meals": {
     "available": true,
-    "updated_at": "2026-12-26 14:15 PT",
+    "updated_at": "2026-12-26 14:29 PT",
     "plan_range": "Dec 5 to Dec 21, 2026",
     "today": null,
     "next_days": [],
@@ -744,7 +744,7 @@
   },
   "picks": {
     "available": true,
-    "updated_at": "2026-12-26 14:15 PT",
+    "updated_at": "2026-12-26 14:29 PT",
     "model_status": "No piece of the model suite has a proven edge vs real book lines. Do not bet real money on it. Closest lead: NFL targets under-only, 58.1 to 58.6% win, needs about 500 flagged unders (at about 251).",
     "today_model_picks": [],
     "today_model_note": "Dec 11: no model picks issued. New model versions are paused until the book-line collection has 4 to 6 weeks of data.",
@@ -775,7 +775,7 @@
   },
   "feed": {
     "available": true,
-    "updated_at": "2026-12-26 14:15 PT",
+    "updated_at": "2026-12-26 14:29 PT",
     "items": [
       {
         "category": "Education",
@@ -831,7 +831,7 @@
   },
   "sports": {
     "available": true,
-    "updated_at": "2026-12-26 14:15 PT",
+    "updated_at": "2026-12-26 14:29 PT",
     "leagues": {
       "nfl": {
         "available": true,
@@ -841,12 +841,12 @@
             "name": "Cincinnati Bengals at Indianapolis Colts",
             "date": "2026-12-26T21:30Z",
             "status": "In Progress",
-            "detail": "10:06 - 2nd Quarter",
+            "detail": "2:55 - 2nd Quarter",
             "teams": [
               {
                 "name": "Indianapolis Colts",
                 "short": "Colts",
-                "score": "6",
+                "score": "13",
                 "home": true,
                 "winner": false
               },
@@ -1239,7 +1239,7 @@
             "name": "James Madison Dukes at Pittsburgh Panthers",
             "date": "2026-12-26T19:00Z",
             "status": "In Progress",
-            "detail": "4:40 - 4th Quarter",
+            "detail": "3:58 - 4th Quarter",
             "teams": [
               {
                 "name": "Pittsburgh Panthers",
@@ -1251,7 +1251,7 @@
               {
                 "name": "James Madison Dukes",
                 "short": "James Madison",
-                "score": "28",
+                "score": "31",
                 "home": false,
                 "winner": false
               }
@@ -1261,8 +1261,8 @@
             "id": "401874419",
             "name": "Illinois Fighting Illini at North Carolina Tar Heels",
             "date": "2026-12-26T20:30Z",
-            "status": "Halftime",
-            "detail": "Halftime",
+            "status": "In Progress",
+            "detail": "12:03 - 3rd Quarter",
             "teams": [
               {
                 "name": "North Carolina Tar Heels",
@@ -1274,7 +1274,7 @@
               {
                 "name": "Illinois Fighting Illini",
                 "short": "Illinois",
-                "score": "14",
+                "score": "21",
                 "home": false,
                 "winner": false
               }
@@ -2511,19 +2511,19 @@
             "name": "Charlotte Hornets at Atlanta Hawks",
             "date": "2026-12-26T20:30Z",
             "status": "In Progress",
-            "detail": "13.9 - 3rd Quarter",
+            "detail": "7:39 - 4th Quarter",
             "teams": [
               {
                 "name": "Atlanta Hawks",
                 "short": "Hawks",
-                "score": "89",
+                "score": "98",
                 "home": true,
                 "winner": false
               },
               {
                 "name": "Charlotte Hornets",
                 "short": "Hornets",
-                "score": "90",
+                "score": "97",
                 "home": false,
                 "winner": false
               }
@@ -2534,19 +2534,19 @@
             "name": "Indiana Pacers at Utah Jazz",
             "date": "2026-12-26T22:00Z",
             "status": "In Progress",
-            "detail": "9:24 - 1st Quarter",
+            "detail": "3:16 - 1st Quarter",
             "teams": [
               {
                 "name": "Utah Jazz",
                 "short": "Jazz",
-                "score": "0",
+                "score": "11",
                 "home": true,
                 "winner": false
               },
               {
                 "name": "Indiana Pacers",
                 "short": "Pacers",
-                "score": "7",
+                "score": "20",
                 "home": false,
                 "winner": false
               }
@@ -3333,7 +3333,7 @@
   },
   "bets": {
     "available": true,
-    "updated_at": "2026-12-26 14:15 PT",
+    "updated_at": "2026-12-26 14:29 PT",
     "bets": [],
     "settled_pending": [
       {
@@ -3357,7 +3357,7 @@
   },
   "scout": {
     "available": true,
-    "updated_at": "2026-12-26 14:15 PT",
+    "updated_at": "2026-12-26 14:29 PT",
     "source": "SCOUT watch, updated 2026-12-14 10:20 PT",
     "artists": [
       {
@@ -3399,7 +3399,7 @@
   },
   "city": {
     "available": true,
-    "updated_at": "2026-12-26 14:15 PT",
+    "updated_at": "2026-12-26 14:29 PT",
     "score": 2772,
     "stage": "Megalopolis",
     "unlocked": [
@@ -3461,7 +3461,7 @@
   },
   "tasks": {
     "available": true,
-    "updated_at": "2026-12-26 14:15 PT",
+    "updated_at": "2026-12-26 14:29 PT",
     "source": "MEMORY.md commitments, Dec 6, 2026",
     "open_decisions": [
       {
@@ -3534,7 +3534,7 @@
   },
   "paycheck": {
     "available": true,
-    "updated_at": "2026-12-26 14:15 PT",
+    "updated_at": "2026-12-26 14:29 PT",
     "week_label": "Week of Dec 21 to Dec 27",
     "shifts": [
       {
@@ -3542,7 +3542,7 @@
         "label": "Sat 11:00 AM to 3:30 PM",
         "hours": 4.5,
         "lunch_deducted": 0.0,
-        "earned_hours": 3.25,
+        "earned_hours": 3.5,
         "status": "on shift now"
       },
       {
@@ -3554,7 +3554,7 @@
         "status": "upcoming"
       }
     ],
-    "hours_done": 3.25,
+    "hours_done": 3.5,
     "hours_scheduled": 10.5,
     "source": "Apple Calendar Sweetgreen shifts via iPhone sync, automatic"
   },
