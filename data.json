@@ -1,12 +1,12 @@
 {
   "app": "MERIDIAN standalone",
   "layout_version": "2026-12-15-pizza-protein",
-  "generated_at": "2026-12-25T19:45:01-08:00",
-  "generated_at_label": "2026-12-25 19:45 PT",
+  "generated_at": "2026-12-25T19:59:57-08:00",
+  "generated_at_label": "2026-12-25 19:59 PT",
   "timezone": "America/Los_Angeles",
   "today": {
     "available": true,
-    "updated_at": "2026-12-25 19:45 PT",
+    "updated_at": "2026-12-25 19:59 PT",
     "date_label": "Friday, December 25, 2026",
     "weekday": "Friday",
     "classes": "No classes. Work day, usual pattern.",
@@ -16,7 +16,7 @@
   },
   "weather": {
     "available": true,
-    "updated_at": "2026-12-25 19:45 PT",
+    "updated_at": "2026-12-25 19:59 PT",
     "temp_f": 54.1,
     "feels_like_f": 52.0,
     "humidity_pct": 75,
@@ -49,7 +49,7 @@
   },
   "olympus": {
     "available": true,
-    "updated_at": "2026-12-25 19:45 PT",
+    "updated_at": "2026-12-25 19:59 PT",
     "price": 29360.53,
     "previous": 29360.53,
     "change_pct": 0.0,
@@ -132,7 +132,7 @@
   },
   "money": {
     "available": true,
-    "updated_at": "2026-12-25 19:45 PT",
+    "updated_at": "2026-12-25 19:59 PT",
     "checking": 131.69,
     "savings": 280.0,
     "credit_card_owed": 190.62,
@@ -305,7 +305,7 @@
   },
   "school": {
     "available": true,
-    "updated_at": "2026-12-25 19:45 PT",
+    "updated_at": "2026-12-25 19:59 PT",
     "deadlines": [],
     "grades": {
       "COM ST 21": "98.07% A",
@@ -326,7 +326,7 @@
   },
   "gym": {
     "available": true,
-    "updated_at": "2026-12-25 19:45 PT",
+    "updated_at": "2026-12-25 19:59 PT",
     "plan": "Christmas transformation, Dec 7 to Dec 25, 2026",
     "reveal": "2026-12-25",
     "sessions_total": 13,
@@ -637,7 +637,7 @@
   },
   "monkey": {
     "available": true,
-    "updated_at": "2026-12-25 19:45 PT",
+    "updated_at": "2026-12-25 19:59 PT",
     "name": "Pablo",
     "health": 0,
     "state": "stinky",
@@ -721,7 +721,7 @@
   },
   "meals": {
     "available": true,
-    "updated_at": "2026-12-25 19:45 PT",
+    "updated_at": "2026-12-25 19:59 PT",
     "plan_range": "Dec 5 to Dec 21, 2026",
     "today": null,
     "next_days": [],
@@ -744,7 +744,7 @@
   },
   "picks": {
     "available": true,
-    "updated_at": "2026-12-25 19:45 PT",
+    "updated_at": "2026-12-25 19:59 PT",
     "model_status": "No piece of the model suite has a proven edge vs real book lines. Do not bet real money on it. Closest lead: NFL targets under-only, 58.1 to 58.6% win, needs about 500 flagged unders (at about 251).",
     "today_model_picks": [],
     "today_model_note": "Dec 11: no model picks issued. New model versions are paused until the book-line collection has 4 to 6 weeks of data.",
@@ -775,84 +775,84 @@
   },
   "feed": {
     "available": true,
-    "updated_at": "2026-12-25 19:45 PT",
+    "updated_at": "2026-12-25 19:59 PT",
     "items": [
       {
-        "category": "Jobs",
         "day": "Fri Dec 25",
-        "excerpt": "Citi lists the full-time salary range at $58,190 to $81,210. The education line allows equivalent experience instead of a bachelor's degree.",
-        "kicker": "Zero to two years",
-        "title": "Citi personal banker role in Studio City closes Dec. 29"
-      },
-      {
+        "kicker": "Father versus son",
         "category": "NBA",
+        "title": "LeBron leads 76ers past Lakers 126-104 in LA return",
+        "excerpt": "LeBron James finished with 24 points and 12 rebounds in Philadelphia's Christmas win over his former team. He checked back into the blowout late, and father and son briefly guarded each other."
+      },
+      {
         "day": "Fri Dec 25",
-        "excerpt": "Austin Reaves takes over as the Lakers' primary shot creator. Philadelphia is also without Joel Embiid, who is out with a left ankle sprain and bone bruise.",
+        "kicker": "Zero to two years",
+        "category": "Jobs",
+        "title": "Citi personal banker role in Studio City closes Dec. 29",
+        "excerpt": "Citi lists the full-time salary range at $58,190 to $81,210. The education line allows equivalent experience instead of a bachelor's degree."
+      },
+      {
+        "day": "Fri Dec 25",
         "kicker": "Reaves runs it",
-        "title": "Luka Doncic is out for Lakers' Christmas game against 76ers"
+        "category": "NBA",
+        "title": "Luka Doncic is out for Lakers' Christmas game against 76ers",
+        "excerpt": "Austin Reaves takes over as the Lakers' primary shot creator. Philadelphia is also without Joel Embiid, who is out with a left ankle sprain and bone bruise."
       },
       {
-        "category": "Music",
         "day": "Fri Dec 25",
-        "excerpt": "Tyson Jones put it on screen in a Christmas Eve video: \"FRANK OCEAN JUST DROPPED NOTHING.\" His read is the useful part: there was no evidence behind the date, and Ocean releases music only when he wants to.",
         "kicker": "Just a rose",
-        "title": "Frank Ocean did not drop an album at midnight"
+        "category": "Music",
+        "title": "Frank Ocean did not drop an album at midnight",
+        "excerpt": "Tyson Jones put it on screen in a Christmas Eve video: \"FRANK OCEAN JUST DROPPED NOTHING.\" His read is the useful part: there was no evidence behind the date, and Ocean releases music only when he wants to."
       },
       {
-        "category": "Sports betting",
         "day": "Thu Dec 24",
-        "excerpt": "Kalshi's Holiday Hall Pass, emailed today, covers your first eligible Christmas Day combo if exactly one pick misses, up to $25 excluding fees. It takes at least five NBA and NFL picks in the app, so two misses still lose the full stake.",
         "kicker": "Five legs minimum",
-        "title": "Kalshi refunds one missed Christmas combo pick, up to $25"
+        "category": "Sports betting",
+        "title": "Kalshi refunds one missed Christmas combo pick, up to $25",
+        "excerpt": "Kalshi's Holiday Hall Pass, emailed today, covers your first eligible Christmas Day combo if exactly one pick misses, up to $25 excluding fees. It takes at least five NBA and NFL picks in the app, so two misses still lose the full stake."
       },
       {
-        "category": "College football",
         "day": "Thu Dec 24",
-        "excerpt": "Elijah Paige, Jide Abasiri and Jontez Williams are inactive for the Dec 31 game against Ole Miss as they prepare for the NFL Draft. Counting the transfer-portal departures, USC will have 17 inactive players before injuries are counted.",
         "kicker": "Thin for Vegas",
-        "title": "Lincoln Riley confirms three USC players out for Las Vegas Bowl"
+        "category": "College football",
+        "title": "Lincoln Riley confirms three USC players out for Las Vegas Bowl",
+        "excerpt": "Elijah Paige, Jide Abasiri and Jontez Williams are inactive for the Dec 31 game against Ole Miss as they prepare for the NFL Draft. Counting the transfer-portal departures, USC will have 17 inactive players before injuries are counted."
       },
       {
-        "category": "Podcasts",
         "day": "Thu Dec 24",
-        "excerpt": "David Senra's December 23 conversation covers how TBPN reached a million clip views a day within months of launching in late 2024. The useful part is the money, built around annual sponsorships.",
         "kicker": "Suits, then sponsors",
-        "title": "Jordi Hays and John Coogan explain TBPN's media model"
+        "category": "Podcasts",
+        "title": "Jordi Hays and John Coogan explain TBPN's media model",
+        "excerpt": "David Senra's December 23 conversation covers how TBPN reached a million clip views a day within months of launching in late 2024. The useful part is the money, built around annual sponsorships."
       },
       {
-        "category": "Scholarships",
         "day": "Thu Dec 24",
-        "excerpt": "Fastweb added the GE-Reagan Foundation Scholarship Program to your account this morning as your top match. Applications close January 7, 2027, so checking your eligibility belongs in the same break-week sitting as your FAFSA.",
         "kicker": "Deadline after break",
-        "title": "$40,000 GE-Reagan scholarship is due Jan. 7"
+        "category": "Scholarships",
+        "title": "$40,000 GE-Reagan scholarship is due Jan. 7",
+        "excerpt": "Fastweb added the GE-Reagan Foundation Scholarship Program to your account this morning as your top match. Applications close January 7, 2027, so checking your eligibility belongs in the same break-week sitting as your FAFSA."
       },
       {
-        "category": "Pay",
         "day": "Thu Dec 24",
-        "excerpt": "The state rate moves up from $16.90 for employers of every size. The City of Los Angeles already requires $18.42 an hour, so where a shift is worked decides which floor applies.",
         "kicker": "Check the stub",
-        "title": "California's wage floor rises to $17.40 on Jan. 1"
+        "category": "Pay",
+        "title": "California's wage floor rises to $17.40 on Jan. 1",
+        "excerpt": "The state rate moves up from $16.90 for employers of every size. The City of Los Angeles already requires $18.42 an hour, so where a shift is worked decides which floor applies."
       },
       {
-        "category": "Driving",
         "day": "Thu Dec 24",
-        "excerpt": "The cheapest citation at the first 26 camera locations is $50 for driving 11 to 15 mph over the posted limit. The penalties are civil, so they carry no license points.",
         "kicker": "Warnings end Saturday",
-        "title": "LA's first speed cameras start issuing fines Dec. 26"
-      },
-      {
-        "category": "NFL",
-        "day": "Thu Dec 24",
-        "excerpt": "Tank Bigsby and Dillon are the two healthy running backs left for tonight's game against Houston. Kickoff is 5:15 PM PT on Prime Video.",
-        "kicker": "Christmas Eve backfield",
-        "title": "Eagles place Saquon Barkley on season-ending injured reserve"
+        "category": "Driving",
+        "title": "LA's first speed cameras start issuing fines Dec. 26",
+        "excerpt": "The cheapest citation at the first 26 camera locations is $50 for driving 11 to 15 mph over the posted limit. The penalties are civil, so they carry no license points."
       }
     ],
-    "source": "Muse Feed, snapshot 2026-12-25 16:59 PT"
+    "source": "Muse Feed, snapshot 2026-12-25 20:00 PT"
   },
   "sports": {
     "available": true,
-    "updated_at": "2026-12-25 19:45 PT",
+    "updated_at": "2026-12-25 19:59 PT",
     "leagues": {
       "nfl": {
         "available": true,
@@ -862,7 +862,7 @@
             "name": "Los Angeles Rams at Seattle Seahawks",
             "date": "2026-12-26T01:15Z",
             "status": "In Progress",
-            "detail": "10:48 - 4th Quarter",
+            "detail": "3:19 - 4th Quarter",
             "teams": [
               {
                 "name": "Seattle Seahawks",
@@ -2601,19 +2601,19 @@
             "name": "Denver Nuggets at Golden State Warriors",
             "date": "2026-12-26T03:30Z",
             "status": "In Progress",
-            "detail": "11:13 - 1st Quarter",
+            "detail": "3:42 - 1st Quarter",
             "teams": [
               {
                 "name": "Golden State Warriors",
                 "short": "Warriors",
-                "score": "3",
+                "score": "18",
                 "home": true,
                 "winner": false
               },
               {
                 "name": "Denver Nuggets",
                 "short": "Nuggets",
-                "score": "0",
+                "score": "17",
                 "home": false,
                 "winner": false
               }
@@ -3285,7 +3285,7 @@
   },
   "bets": {
     "available": true,
-    "updated_at": "2026-12-25 19:45 PT",
+    "updated_at": "2026-12-25 19:59 PT",
     "bets": [],
     "settled_pending": [
       {
@@ -3309,7 +3309,7 @@
   },
   "scout": {
     "available": true,
-    "updated_at": "2026-12-25 19:45 PT",
+    "updated_at": "2026-12-25 19:59 PT",
     "source": "SCOUT watch, updated 2026-12-14 10:20 PT",
     "artists": [
       {
@@ -3351,7 +3351,7 @@
   },
   "city": {
     "available": true,
-    "updated_at": "2026-12-25 19:45 PT",
+    "updated_at": "2026-12-25 19:59 PT",
     "score": 2772,
     "stage": "Megalopolis",
     "unlocked": [
@@ -3413,7 +3413,7 @@
   },
   "tasks": {
     "available": true,
-    "updated_at": "2026-12-25 19:45 PT",
+    "updated_at": "2026-12-25 19:59 PT",
     "source": "MEMORY.md commitments, Dec 6, 2026",
     "open_decisions": [
       {
@@ -3486,7 +3486,7 @@
   },
   "paycheck": {
     "available": true,
-    "updated_at": "2026-12-25 19:45 PT",
+    "updated_at": "2026-12-25 19:59 PT",
     "week_label": "Week of Dec 21 to Dec 27",
     "shifts": [
       {
