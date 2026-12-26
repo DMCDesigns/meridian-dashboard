@@ -1,12 +1,12 @@
 {
   "app": "MERIDIAN standalone",
   "layout_version": "2026-12-15-pizza-protein",
-  "generated_at": "2026-12-26T11:15:05-08:00",
-  "generated_at_label": "2026-12-26 11:15 PT",
+  "generated_at": "2026-12-26T11:30:06-08:00",
+  "generated_at_label": "2026-12-26 11:30 PT",
   "timezone": "America/Los_Angeles",
   "today": {
     "available": true,
-    "updated_at": "2026-12-26 11:15 PT",
+    "updated_at": "2026-12-26 11:30 PT",
     "date_label": "Saturday, December 26, 2026",
     "weekday": "Saturday",
     "classes": "No classes. Work day, usual pattern.",
@@ -16,16 +16,16 @@
   },
   "weather": {
     "available": true,
-    "updated_at": "2026-12-26 10:59 PT",
-    "temp_f": 64.7,
-    "feels_like_f": 57.8,
-    "humidity_pct": 25,
-    "wind_mph": 6.1,
+    "updated_at": "2026-12-26 11:30 PT",
+    "temp_f": 68.3,
+    "feels_like_f": 61.2,
+    "humidity_pct": 20,
+    "wind_mph": 6.5,
     "code": 0,
     "days": [
       {
         "date": "2026-12-26",
-        "high": 72.7,
+        "high": 73.0,
         "low": 45.2,
         "precip_pct": 0,
         "code": 1
@@ -45,11 +45,11 @@
         "code": 80
       }
     ],
-    "source": "Open-Meteo, live fetch (live fetch failed, showing last good value)"
+    "source": "Open-Meteo, live fetch"
   },
   "olympus": {
     "available": true,
-    "updated_at": "2026-12-26 11:15 PT",
+    "updated_at": "2026-12-26 11:30 PT",
     "price": 29360.53,
     "previous": 29360.53,
     "change_pct": 0.0,
@@ -132,7 +132,7 @@
   },
   "money": {
     "available": true,
-    "updated_at": "2026-12-26 11:15 PT",
+    "updated_at": "2026-12-26 11:30 PT",
     "checking": 131.69,
     "savings": 280.0,
     "credit_card_owed": 190.62,
@@ -305,7 +305,7 @@
   },
   "school": {
     "available": true,
-    "updated_at": "2026-12-26 11:15 PT",
+    "updated_at": "2026-12-26 11:30 PT",
     "deadlines": [],
     "grades": {
       "COM ST 21": "98.07% A",
@@ -326,7 +326,7 @@
   },
   "gym": {
     "available": true,
-    "updated_at": "2026-12-26 11:15 PT",
+    "updated_at": "2026-12-26 11:30 PT",
     "plan": "Christmas transformation, Dec 7 to Dec 25, 2026",
     "reveal": "2026-12-25",
     "sessions_total": 13,
@@ -637,7 +637,7 @@
   },
   "monkey": {
     "available": true,
-    "updated_at": "2026-12-26 11:15 PT",
+    "updated_at": "2026-12-26 11:30 PT",
     "name": "Pablo",
     "health": 0,
     "state": "stinky",
@@ -721,7 +721,7 @@
   },
   "meals": {
     "available": true,
-    "updated_at": "2026-12-26 11:15 PT",
+    "updated_at": "2026-12-26 11:30 PT",
     "plan_range": "Dec 5 to Dec 21, 2026",
     "today": null,
     "next_days": [],
@@ -744,7 +744,7 @@
   },
   "picks": {
     "available": true,
-    "updated_at": "2026-12-26 11:15 PT",
+    "updated_at": "2026-12-26 11:30 PT",
     "model_status": "No piece of the model suite has a proven edge vs real book lines. Do not bet real money on it. Closest lead: NFL targets under-only, 58.1 to 58.6% win, needs about 500 flagged unders (at about 251).",
     "today_model_picks": [],
     "today_model_note": "Dec 11: no model picks issued. New model versions are paused until the book-line collection has 4 to 6 weeks of data.",
@@ -775,7 +775,7 @@
   },
   "feed": {
     "available": true,
-    "updated_at": "2026-12-26 11:15 PT",
+    "updated_at": "2026-12-26 11:30 PT",
     "items": [
       {
         "category": "NFL",
@@ -820,11 +820,11 @@
         "title": "Frank Ocean did not drop an album at midnight"
       }
     ],
-    "source": "Muse Feed, snapshot 2026-12-26 11:15 PT"
+    "source": "Muse Feed, snapshot 2026-12-26 11:30 PT"
   },
   "sports": {
     "available": true,
-    "updated_at": "2026-12-26 11:15 PT",
+    "updated_at": "2026-12-26 11:30 PT",
     "leagues": {
       "nfl": {
         "available": true,
@@ -1232,12 +1232,12 @@
             "name": "Virginia Cavaliers at Northwestern Wildcats",
             "date": "2026-12-26T17:00Z",
             "status": "In Progress",
-            "detail": "4:28 - 3rd Quarter",
+            "detail": "13:31 - 4th Quarter",
             "teams": [
               {
                 "name": "Northwestern Wildcats",
                 "short": "Northwestern",
-                "score": "10",
+                "score": "17",
                 "home": true,
                 "winner": false
               },
@@ -1255,7 +1255,7 @@
             "name": "James Madison Dukes at Pittsburgh Panthers",
             "date": "2026-12-26T19:00Z",
             "status": "In Progress",
-            "detail": "11:09 - 1st Quarter",
+            "detail": "5:48 - 1st Quarter",
             "teams": [
               {
                 "name": "Pittsburgh Panthers",
@@ -2480,8 +2480,8 @@
             "id": "401910187",
             "name": "Portland Trail Blazers at Washington Wizards",
             "date": "2026-12-26T18:00Z",
-            "status": "Halftime",
-            "detail": "Halftime",
+            "status": "In Progress",
+            "detail": "11:28 - 3rd Quarter",
             "teams": [
               {
                 "name": "Washington Wizards",
@@ -3326,7 +3326,7 @@
   },
   "bets": {
     "available": true,
-    "updated_at": "2026-12-26 11:15 PT",
+    "updated_at": "2026-12-26 11:30 PT",
     "bets": [],
     "settled_pending": [
       {
@@ -3350,7 +3350,7 @@
   },
   "scout": {
     "available": true,
-    "updated_at": "2026-12-26 11:15 PT",
+    "updated_at": "2026-12-26 11:30 PT",
     "source": "SCOUT watch, updated 2026-12-14 10:20 PT",
     "artists": [
       {
@@ -3392,7 +3392,7 @@
   },
   "city": {
     "available": true,
-    "updated_at": "2026-12-26 11:15 PT",
+    "updated_at": "2026-12-26 11:30 PT",
     "score": 2772,
     "stage": "Megalopolis",
     "unlocked": [
@@ -3454,7 +3454,7 @@
   },
   "tasks": {
     "available": true,
-    "updated_at": "2026-12-26 11:15 PT",
+    "updated_at": "2026-12-26 11:30 PT",
     "source": "MEMORY.md commitments, Dec 6, 2026",
     "open_decisions": [
       {
@@ -3527,7 +3527,7 @@
   },
   "paycheck": {
     "available": true,
-    "updated_at": "2026-12-26 11:15 PT",
+    "updated_at": "2026-12-26 11:30 PT",
     "week_label": "Week of Dec 21 to Dec 27",
     "shifts": [
       {
@@ -3535,7 +3535,7 @@
         "label": "Sat 11:00 AM to 3:30 PM",
         "hours": 4.5,
         "lunch_deducted": 0.0,
-        "earned_hours": 0.25,
+        "earned_hours": 0.5,
         "status": "on shift now"
       },
       {
@@ -3547,7 +3547,7 @@
         "status": "upcoming"
       }
     ],
-    "hours_done": 0.25,
+    "hours_done": 0.5,
     "hours_scheduled": 10.5,
     "source": "Apple Calendar Sweetgreen shifts via iPhone sync, automatic"
   },
