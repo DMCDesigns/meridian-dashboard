@@ -1,12 +1,12 @@
 {
   "app": "MERIDIAN standalone",
   "layout_version": "2026-12-15-pizza-protein",
-  "generated_at": "2026-12-27T13:44:31-08:00",
-  "generated_at_label": "2026-12-27 13:44 PT",
+  "generated_at": "2026-12-27T13:59:58-08:00",
+  "generated_at_label": "2026-12-27 13:59 PT",
   "timezone": "America/Los_Angeles",
   "today": {
     "available": true,
-    "updated_at": "2026-12-27 13:44 PT",
+    "updated_at": "2026-12-27 13:59 PT",
     "date_label": "Sunday, December 27, 2026",
     "weekday": "Sunday",
     "classes": "No classes. Rest day.",
@@ -16,11 +16,11 @@
   },
   "weather": {
     "available": true,
-    "updated_at": "2026-12-27 13:44 PT",
-    "temp_f": 73.1,
-    "feels_like_f": 68.4,
+    "updated_at": "2026-12-27 13:59 PT",
+    "temp_f": 73.6,
+    "feels_like_f": 68.7,
     "humidity_pct": 20,
-    "wind_mph": 1.1,
+    "wind_mph": 1.8,
     "code": 0,
     "days": [
       {
@@ -34,14 +34,14 @@
         "date": "2026-12-28",
         "high": 70.6,
         "low": 51.0,
-        "precip_pct": 87,
+        "precip_pct": 86,
         "code": 63
       },
       {
         "date": "2026-12-29",
         "high": 61.8,
         "low": 49.4,
-        "precip_pct": 81,
+        "precip_pct": 83,
         "code": 53
       }
     ],
@@ -49,7 +49,7 @@
   },
   "olympus": {
     "available": true,
-    "updated_at": "2026-12-27 13:44 PT",
+    "updated_at": "2026-12-27 13:59 PT",
     "price": 29360.53,
     "previous": 29360.53,
     "change_pct": 0.0,
@@ -132,7 +132,7 @@
   },
   "money": {
     "available": true,
-    "updated_at": "2026-12-27 13:44 PT",
+    "updated_at": "2026-12-27 13:59 PT",
     "checking": 131.69,
     "savings": 280.0,
     "credit_card_owed": 190.62,
@@ -305,7 +305,7 @@
   },
   "school": {
     "available": true,
-    "updated_at": "2026-12-27 13:44 PT",
+    "updated_at": "2026-12-27 13:59 PT",
     "deadlines": [],
     "grades": {
       "COM ST 21": "98.07% A",
@@ -326,7 +326,7 @@
   },
   "gym": {
     "available": true,
-    "updated_at": "2026-12-27 13:44 PT",
+    "updated_at": "2026-12-27 13:59 PT",
     "plan": "Christmas transformation, Dec 7 to Dec 25, 2026",
     "reveal": "2026-12-25",
     "sessions_total": 13,
@@ -637,7 +637,7 @@
   },
   "monkey": {
     "available": true,
-    "updated_at": "2026-12-27 13:44 PT",
+    "updated_at": "2026-12-27 13:59 PT",
     "name": "Pablo",
     "health": 0,
     "state": "stinky",
@@ -721,7 +721,7 @@
   },
   "meals": {
     "available": true,
-    "updated_at": "2026-12-27 13:44 PT",
+    "updated_at": "2026-12-27 13:59 PT",
     "plan_range": "Dec 5 to Dec 21, 2026",
     "today": null,
     "next_days": [],
@@ -744,7 +744,7 @@
   },
   "picks": {
     "available": true,
-    "updated_at": "2026-12-27 13:44 PT",
+    "updated_at": "2026-12-27 13:59 PT",
     "model_status": "No piece of the model suite has a proven edge vs real book lines. Do not bet real money on it. Closest lead: NFL targets under-only, 58.1 to 58.6% win, needs about 500 flagged unders (at about 251).",
     "today_model_picks": [],
     "today_model_note": "Dec 11: no model picks issued. New model versions are paused until the book-line collection has 4 to 6 weeks of data.",
@@ -775,8 +775,15 @@
   },
   "feed": {
     "available": true,
-    "updated_at": "2026-12-27 13:44 PT",
+    "updated_at": "2026-12-27 13:59 PT",
     "items": [
+      {
+        "category": "NFL",
+        "day": "Sun Dec 27",
+        "excerpt": "Lawrence cleared concussion protocol for the 5:20 PM PT kickoff in Dallas. Travis Hunter is questionable with a thumb injury, so his status is the late check before the game.",
+        "kicker": "Sunday night check",
+        "title": "Trevor Lawrence returns tonight against the Cowboys"
+      },
       {
         "category": "Music",
         "day": "Sun Dec 27",
@@ -820,49 +827,26 @@
         "title": "Bank of America posts westside relationship banker role"
       }
     ],
-    "source": "Muse Feed, snapshot 2026-12-27 10:59 PT"
+    "source": "Muse Feed, snapshot 2026-12-27 13:59 PT"
   },
   "sports": {
     "available": true,
-    "updated_at": "2026-12-27 13:44 PT",
+    "updated_at": "2026-12-27 13:59 PT",
     "leagues": {
       "nfl": {
         "available": true,
         "games": [
           {
-            "id": "401873149",
-            "name": "Cleveland Browns at Baltimore Ravens",
-            "date": "2026-12-27T18:00Z",
-            "status": "Final",
-            "detail": "Final/OT",
-            "teams": [
-              {
-                "name": "Baltimore Ravens",
-                "short": "Ravens",
-                "score": "23",
-                "home": true,
-                "winner": true
-              },
-              {
-                "name": "Cleveland Browns",
-                "short": "Browns",
-                "score": "20",
-                "home": false,
-                "winner": false
-              }
-            ]
-          },
-          {
             "id": "401873152",
             "name": "Tennessee Titans at Las Vegas Raiders",
             "date": "2026-12-27T21:05Z",
             "status": "In Progress",
-            "detail": "15:00 - 2nd Quarter",
+            "detail": "8:07 - 2nd Quarter",
             "teams": [
               {
                 "name": "Las Vegas Raiders",
                 "short": "Raiders",
-                "score": "3",
+                "score": "10",
                 "home": true,
                 "winner": false
               },
@@ -880,7 +864,7 @@
             "name": "San Francisco 49ers at Kansas City Chiefs",
             "date": "2026-12-27T21:25Z",
             "status": "In Progress",
-            "detail": "4:32 - 1st Quarter",
+            "detail": "15:00 - 2nd Quarter",
             "teams": [
               {
                 "name": "Kansas City Chiefs",
@@ -1010,6 +994,29 @@
                 "score": "16",
                 "home": false,
                 "winner": true
+              }
+            ]
+          },
+          {
+            "id": "401873149",
+            "name": "Cleveland Browns at Baltimore Ravens",
+            "date": "2026-12-27T18:00Z",
+            "status": "Final",
+            "detail": "Final/OT",
+            "teams": [
+              {
+                "name": "Baltimore Ravens",
+                "short": "Ravens",
+                "score": "23",
+                "home": true,
+                "winner": true
+              },
+              {
+                "name": "Cleveland Browns",
+                "short": "Browns",
+                "score": "20",
+                "home": false,
+                "winner": false
               }
             ]
           },
@@ -2480,20 +2487,20 @@
             "id": "401910195",
             "name": "Oklahoma City Thunder at Houston Rockets",
             "date": "2026-12-27T20:30Z",
-            "status": "Halftime",
-            "detail": "Halftime",
+            "status": "In Progress",
+            "detail": "9:59 - 3rd Quarter",
             "teams": [
               {
                 "name": "Houston Rockets",
                 "short": "Rockets",
-                "score": "60",
+                "score": "61",
                 "home": true,
                 "winner": false
               },
               {
                 "name": "Oklahoma City Thunder",
                 "short": "Thunder",
-                "score": "56",
+                "score": "58",
                 "home": false,
                 "winner": false
               }
@@ -3326,7 +3333,7 @@
   },
   "bets": {
     "available": true,
-    "updated_at": "2026-12-27 13:44 PT",
+    "updated_at": "2026-12-27 13:59 PT",
     "bets": [],
     "settled_pending": [
       {
@@ -3350,7 +3357,7 @@
   },
   "scout": {
     "available": true,
-    "updated_at": "2026-12-27 13:44 PT",
+    "updated_at": "2026-12-27 13:59 PT",
     "source": "SCOUT watch, updated 2026-12-14 10:20 PT",
     "artists": [
       {
@@ -3392,7 +3399,7 @@
   },
   "city": {
     "available": true,
-    "updated_at": "2026-12-27 13:44 PT",
+    "updated_at": "2026-12-27 13:59 PT",
     "score": 2772,
     "stage": "Megalopolis",
     "unlocked": [
@@ -3454,7 +3461,7 @@
   },
   "tasks": {
     "available": true,
-    "updated_at": "2026-12-27 13:44 PT",
+    "updated_at": "2026-12-27 13:59 PT",
     "source": "MEMORY.md commitments, Dec 6, 2026",
     "open_decisions": [
       {
@@ -3527,7 +3534,7 @@
   },
   "paycheck": {
     "available": true,
-    "updated_at": "2026-12-27 13:44 PT",
+    "updated_at": "2026-12-27 13:59 PT",
     "week_label": "Week of Dec 21 to Dec 27",
     "shifts": [
       {
@@ -3543,11 +3550,11 @@
         "label": "Sun 8:00 AM to 2:30 PM",
         "hours": 6.0,
         "lunch_deducted": 0.5,
-        "earned_hours": 5.74,
+        "earned_hours": 6.0,
         "status": "on shift now"
       }
     ],
-    "hours_done": 10.24,
+    "hours_done": 10.5,
     "hours_scheduled": 10.5,
     "source": "Apple Calendar Sweetgreen shifts via iPhone sync, automatic"
   },
