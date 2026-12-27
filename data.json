@@ -1,35 +1,28 @@
 {
   "app": "MERIDIAN standalone",
   "layout_version": "2026-12-15-pizza-protein",
-  "generated_at": "2026-12-26T23:45:51-08:00",
-  "generated_at_label": "2026-12-26 23:45 PT",
+  "generated_at": "2026-12-27T00:00:33-08:00",
+  "generated_at_label": "2026-12-27 00:00 PT",
   "timezone": "America/Los_Angeles",
   "today": {
     "available": true,
-    "updated_at": "2026-12-26 23:45 PT",
-    "date_label": "Saturday, December 26, 2026",
-    "weekday": "Saturday",
-    "classes": "No classes. Work day, usual pattern.",
+    "updated_at": "2026-12-27 00:00 PT",
+    "date_label": "Sunday, December 27, 2026",
+    "weekday": "Sunday",
+    "classes": "No classes. Rest day.",
     "gym": null,
     "work": "Sweetgreen, Beverly/Wilshire. Usual pattern: afternoon and evening shifts Tue, Thu, Fri, Sat, Sun.",
     "source": "MEMORY.md class schedule and Christmas plan"
   },
   "weather": {
     "available": true,
-    "updated_at": "2026-12-26 23:45 PT",
-    "temp_f": 50.7,
-    "feels_like_f": 44.5,
-    "humidity_pct": 52,
-    "wind_mph": 6.2,
+    "updated_at": "2026-12-27 00:00 PT",
+    "temp_f": 50.8,
+    "feels_like_f": 43.4,
+    "humidity_pct": 37,
+    "wind_mph": 6.3,
     "code": 0,
     "days": [
-      {
-        "date": "2026-12-26",
-        "high": 73.5,
-        "low": 45.2,
-        "precip_pct": 0,
-        "code": 1
-      },
       {
         "date": "2026-12-27",
         "high": 73.2,
@@ -39,17 +32,24 @@
       },
       {
         "date": "2026-12-28",
-        "high": 69.1,
-        "low": 51.7,
+        "high": 69.2,
+        "low": 52.1,
         "precip_pct": 71,
-        "code": 81
+        "code": 80
+      },
+      {
+        "date": "2026-12-29",
+        "high": 60.9,
+        "low": 54.4,
+        "precip_pct": 71,
+        "code": 53
       }
     ],
     "source": "Open-Meteo, live fetch"
   },
   "olympus": {
     "available": true,
-    "updated_at": "2026-12-26 23:45 PT",
+    "updated_at": "2026-12-27 00:00 PT",
     "price": 29360.53,
     "previous": 29360.53,
     "change_pct": 0.0,
@@ -132,7 +132,7 @@
   },
   "money": {
     "available": true,
-    "updated_at": "2026-12-26 23:45 PT",
+    "updated_at": "2026-12-27 00:00 PT",
     "checking": 131.69,
     "savings": 280.0,
     "credit_card_owed": 190.62,
@@ -149,11 +149,6 @@
     "polymarket": 47.87,
     "polymarket_in_bet": 47.87,
     "history": [
-      {
-        "date": "2026-11-27",
-        "net": 811.96,
-        "change": -214.11
-      },
       {
         "date": "2026-11-28",
         "net": 811.96,
@@ -298,6 +293,11 @@
         "date": "2026-12-26",
         "net": 221.07,
         "change": 0.0
+      },
+      {
+        "date": "2026-12-27",
+        "net": 221.07,
+        "change": 0.0
       }
     ],
     "history_source": "Plaid transactions, last 30 days (posted only). Balances can lag the bank, so levels are approximate; daily changes are the posted flows.",
@@ -305,7 +305,7 @@
   },
   "school": {
     "available": true,
-    "updated_at": "2026-12-26 23:45 PT",
+    "updated_at": "2026-12-27 00:00 PT",
     "deadlines": [],
     "grades": {
       "COM ST 21": "98.07% A",
@@ -326,7 +326,7 @@
   },
   "gym": {
     "available": true,
-    "updated_at": "2026-12-26 23:45 PT",
+    "updated_at": "2026-12-27 00:00 PT",
     "plan": "Christmas transformation, Dec 7 to Dec 25, 2026",
     "reveal": "2026-12-25",
     "sessions_total": 13,
@@ -637,7 +637,7 @@
   },
   "monkey": {
     "available": true,
-    "updated_at": "2026-12-26 23:45 PT",
+    "updated_at": "2026-12-27 00:00 PT",
     "name": "Pablo",
     "health": 0,
     "state": "stinky",
@@ -645,16 +645,6 @@
     "state_note": "Neglected for days. It smells. Two good days in a row cleans it up.",
     "streak": 0,
     "days": [
-      {
-        "date": "2026-12-19",
-        "label": "Sat",
-        "training_day": true,
-        "trained": null,
-        "logged": null,
-        "fed": false,
-        "half": false,
-        "unknown": false
-      },
       {
         "date": "2026-12-20",
         "label": "Sun",
@@ -714,6 +704,16 @@
         "fed": false,
         "half": false,
         "unknown": false
+      },
+      {
+        "date": "2026-12-26",
+        "label": "Sat",
+        "training_day": true,
+        "trained": null,
+        "logged": null,
+        "fed": false,
+        "half": false,
+        "unknown": false
       }
     ],
     "today_needs": "Today: rest day, no workout owed and log your food.",
@@ -721,7 +721,7 @@
   },
   "meals": {
     "available": true,
-    "updated_at": "2026-12-26 23:45 PT",
+    "updated_at": "2026-12-27 00:00 PT",
     "plan_range": "Dec 5 to Dec 21, 2026",
     "today": null,
     "next_days": [],
@@ -744,7 +744,7 @@
   },
   "picks": {
     "available": true,
-    "updated_at": "2026-12-26 23:45 PT",
+    "updated_at": "2026-12-27 00:00 PT",
     "model_status": "No piece of the model suite has a proven edge vs real book lines. Do not bet real money on it. Closest lead: NFL targets under-only, 58.1 to 58.6% win, needs about 500 flagged unders (at about 251).",
     "today_model_picks": [],
     "today_model_note": "Dec 11: no model picks issued. New model versions are paused until the book-line collection has 4 to 6 weeks of data.",
@@ -775,7 +775,7 @@
   },
   "feed": {
     "available": true,
-    "updated_at": "2026-12-26 23:45 PT",
+    "updated_at": "2026-12-27 00:00 PT",
     "items": [
       {
         "category": "MLB",
@@ -804,41 +804,13 @@
         "excerpt": "Bank of America lists the full-time role across West Los Angeles, Santa Monica, Malibu, Pacific Palisades and Los Angeles. Sales and cash-handling experience are listed as desired qualifications, not required ones.",
         "kicker": "Santa Monica included",
         "title": "Bank of America posts westside relationship banker role"
-      },
-      {
-        "category": "NBA",
-        "day": "Fri Dec 25",
-        "excerpt": "LeBron James finished with 24 points and 12 rebounds in Philadelphia's Christmas win over his former team. He checked back into the blowout late, and father and son briefly guarded each other.",
-        "kicker": "Father versus son",
-        "title": "LeBron leads 76ers past Lakers 126-104 in LA return"
-      },
-      {
-        "category": "Jobs",
-        "day": "Fri Dec 25",
-        "excerpt": "Citi lists the full-time salary range at $58,190 to $81,210. The education line allows equivalent experience instead of a bachelor's degree.",
-        "kicker": "Zero to two years",
-        "title": "Citi personal banker role in Studio City closes Dec. 29"
-      },
-      {
-        "category": "NBA",
-        "day": "Fri Dec 25",
-        "excerpt": "Austin Reaves takes over as the Lakers' primary shot creator. Philadelphia is also without Joel Embiid, who is out with a left ankle sprain and bone bruise.",
-        "kicker": "Reaves runs it",
-        "title": "Luka Doncic is out for Lakers' Christmas game against 76ers"
-      },
-      {
-        "category": "Music",
-        "day": "Fri Dec 25",
-        "excerpt": "Tyson Jones put it on screen in a Christmas Eve video: \"FRANK OCEAN JUST DROPPED NOTHING.\" His read is the useful part: there was no evidence behind the date, and Ocean releases music only when he wants to.",
-        "kicker": "Just a rose",
-        "title": "Frank Ocean did not drop an album at midnight"
       }
     ],
     "source": "Muse Feed, snapshot 2026-12-26 22:45 PT"
   },
   "sports": {
     "available": true,
-    "updated_at": "2026-12-26 23:45 PT",
+    "updated_at": "2026-12-27 00:00 PT",
     "leagues": {
       "nfl": {
         "available": true,
@@ -3340,7 +3312,7 @@
   },
   "bets": {
     "available": true,
-    "updated_at": "2026-12-26 23:45 PT",
+    "updated_at": "2026-12-27 00:00 PT",
     "bets": [],
     "settled_pending": [
       {
@@ -3364,7 +3336,7 @@
   },
   "scout": {
     "available": true,
-    "updated_at": "2026-12-26 23:45 PT",
+    "updated_at": "2026-12-27 00:00 PT",
     "source": "SCOUT watch, updated 2026-12-14 10:20 PT",
     "artists": [
       {
@@ -3406,7 +3378,7 @@
   },
   "city": {
     "available": true,
-    "updated_at": "2026-12-26 23:45 PT",
+    "updated_at": "2026-12-27 00:00 PT",
     "score": 2772,
     "stage": "Megalopolis",
     "unlocked": [
@@ -3468,7 +3440,7 @@
   },
   "tasks": {
     "available": true,
-    "updated_at": "2026-12-26 23:45 PT",
+    "updated_at": "2026-12-27 00:00 PT",
     "source": "MEMORY.md commitments, Dec 6, 2026",
     "open_decisions": [
       {
@@ -3541,7 +3513,7 @@
   },
   "paycheck": {
     "available": true,
-    "updated_at": "2026-12-26 23:45 PT",
+    "updated_at": "2026-12-27 00:00 PT",
     "week_label": "Week of Dec 21 to Dec 27",
     "shifts": [
       {
@@ -3569,17 +3541,17 @@
     "stat_final": {
       "label": "STAT C1000 final exam",
       "date": "2026-12-21",
-      "days_left": -5
+      "days_left": -6
     },
     "christmas_reveal": {
       "label": "Christmas",
       "date": "2026-12-25",
-      "days_left": -1
+      "days_left": -2
     },
     "fall_done": {
       "label": "Fall semester done",
       "date": "2026-12-21",
-      "days_left": -5
+      "days_left": -6
     }
   },
   "meta": {
