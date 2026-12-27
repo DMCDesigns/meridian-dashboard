@@ -1,12 +1,12 @@
 {
   "app": "MERIDIAN standalone",
   "layout_version": "2026-12-15-pizza-protein",
-  "generated_at": "2026-12-27T10:14:51-08:00",
-  "generated_at_label": "2026-12-27 10:14 PT",
+  "generated_at": "2026-12-27T10:29:59-08:00",
+  "generated_at_label": "2026-12-27 10:29 PT",
   "timezone": "America/Los_Angeles",
   "today": {
     "available": true,
-    "updated_at": "2026-12-27 10:14 PT",
+    "updated_at": "2026-12-27 10:29 PT",
     "date_label": "Sunday, December 27, 2026",
     "weekday": "Sunday",
     "classes": "No classes. Rest day.",
@@ -16,11 +16,11 @@
   },
   "weather": {
     "available": true,
-    "updated_at": "2026-12-27 10:14 PT",
-    "temp_f": 62.3,
-    "feels_like_f": 55.5,
-    "humidity_pct": 30,
-    "wind_mph": 6.5,
+    "updated_at": "2026-12-27 10:29 PT",
+    "temp_f": 64.5,
+    "feels_like_f": 58.7,
+    "humidity_pct": 27,
+    "wind_mph": 3.9,
     "code": 0,
     "days": [
       {
@@ -49,7 +49,7 @@
   },
   "olympus": {
     "available": true,
-    "updated_at": "2026-12-27 10:14 PT",
+    "updated_at": "2026-12-27 10:29 PT",
     "price": 29360.53,
     "previous": 29360.53,
     "change_pct": 0.0,
@@ -132,7 +132,7 @@
   },
   "money": {
     "available": true,
-    "updated_at": "2026-12-27 10:14 PT",
+    "updated_at": "2026-12-27 10:29 PT",
     "checking": 131.69,
     "savings": 280.0,
     "credit_card_owed": 190.62,
@@ -305,7 +305,7 @@
   },
   "school": {
     "available": true,
-    "updated_at": "2026-12-27 10:14 PT",
+    "updated_at": "2026-12-27 10:29 PT",
     "deadlines": [],
     "grades": {
       "COM ST 21": "98.07% A",
@@ -326,7 +326,7 @@
   },
   "gym": {
     "available": true,
-    "updated_at": "2026-12-27 10:14 PT",
+    "updated_at": "2026-12-27 10:29 PT",
     "plan": "Christmas transformation, Dec 7 to Dec 25, 2026",
     "reveal": "2026-12-25",
     "sessions_total": 13,
@@ -637,7 +637,7 @@
   },
   "monkey": {
     "available": true,
-    "updated_at": "2026-12-27 10:14 PT",
+    "updated_at": "2026-12-27 10:29 PT",
     "name": "Pablo",
     "health": 0,
     "state": "stinky",
@@ -721,7 +721,7 @@
   },
   "meals": {
     "available": true,
-    "updated_at": "2026-12-27 10:14 PT",
+    "updated_at": "2026-12-27 10:29 PT",
     "plan_range": "Dec 5 to Dec 21, 2026",
     "today": null,
     "next_days": [],
@@ -744,7 +744,7 @@
   },
   "picks": {
     "available": true,
-    "updated_at": "2026-12-27 10:14 PT",
+    "updated_at": "2026-12-27 10:29 PT",
     "model_status": "No piece of the model suite has a proven edge vs real book lines. Do not bet real money on it. Closest lead: NFL targets under-only, 58.1 to 58.6% win, needs about 500 flagged unders (at about 251).",
     "today_model_picks": [],
     "today_model_note": "Dec 11: no model picks issued. New model versions are paused until the book-line collection has 4 to 6 weeks of data.",
@@ -775,7 +775,7 @@
   },
   "feed": {
     "available": true,
-    "updated_at": "2026-12-27 10:14 PT",
+    "updated_at": "2026-12-27 10:29 PT",
     "items": [
       {
         "category": "Music",
@@ -820,11 +820,11 @@
         "title": "Bank of America posts westside relationship banker role"
       }
     ],
-    "source": "Muse Feed, snapshot 2026-12-27 09:30 PT"
+    "source": "Muse Feed, snapshot 2026-12-27 10:29 PT"
   },
   "sports": {
     "available": true,
-    "updated_at": "2026-12-27 10:14 PT",
+    "updated_at": "2026-12-27 10:29 PT",
     "leagues": {
       "nfl": {
         "available": true,
@@ -834,12 +834,12 @@
             "name": "Tampa Bay Buccaneers at Atlanta Falcons",
             "date": "2026-12-27T18:00Z",
             "status": "In Progress",
-            "detail": "7:18 - 1st Quarter",
+            "detail": "0:40 - 1st Quarter",
             "teams": [
               {
                 "name": "Atlanta Falcons",
                 "short": "Falcons",
-                "score": "0",
+                "score": "3",
                 "home": true,
                 "winner": false
               },
@@ -857,7 +857,7 @@
             "name": "Los Angeles Chargers at Miami Dolphins",
             "date": "2026-12-27T18:00Z",
             "status": "In Progress",
-            "detail": "7:38 - 1st Quarter",
+            "detail": "2:41 - 1st Quarter",
             "teams": [
               {
                 "name": "Miami Dolphins",
@@ -880,7 +880,7 @@
             "name": "Arizona Cardinals at New Orleans Saints",
             "date": "2026-12-27T18:00Z",
             "status": "In Progress",
-            "detail": "11:12 - 1st Quarter",
+            "detail": "6:04 - 1st Quarter",
             "teams": [
               {
                 "name": "New Orleans Saints",
@@ -892,7 +892,7 @@
               {
                 "name": "Arizona Cardinals",
                 "short": "Cardinals",
-                "score": "0",
+                "score": "3",
                 "home": false,
                 "winner": false
               }
@@ -903,12 +903,12 @@
             "name": "New England Patriots at New York Jets",
             "date": "2026-12-27T18:00Z",
             "status": "In Progress",
-            "detail": "8:54 - 1st Quarter",
+            "detail": "2:09 - 1st Quarter",
             "teams": [
               {
                 "name": "New York Jets",
                 "short": "Jets",
-                "score": "0",
+                "score": "7",
                 "home": true,
                 "winner": false
               },
@@ -926,7 +926,7 @@
             "name": "Carolina Panthers at Pittsburgh Steelers",
             "date": "2026-12-27T18:00Z",
             "status": "In Progress",
-            "detail": "11:03 - 1st Quarter",
+            "detail": "5:47 - 1st Quarter",
             "teams": [
               {
                 "name": "Pittsburgh Steelers",
@@ -949,7 +949,7 @@
             "name": "Cleveland Browns at Baltimore Ravens",
             "date": "2026-12-27T18:00Z",
             "status": "In Progress",
-            "detail": "10:15 - 1st Quarter",
+            "detail": "4:48 - 1st Quarter",
             "teams": [
               {
                 "name": "Baltimore Ravens",
@@ -961,7 +961,7 @@
               {
                 "name": "Cleveland Browns",
                 "short": "Browns",
-                "score": "0",
+                "score": "3",
                 "home": false,
                 "winner": false
               }
@@ -3326,7 +3326,7 @@
   },
   "bets": {
     "available": true,
-    "updated_at": "2026-12-27 10:14 PT",
+    "updated_at": "2026-12-27 10:29 PT",
     "bets": [],
     "settled_pending": [
       {
@@ -3350,7 +3350,7 @@
   },
   "scout": {
     "available": true,
-    "updated_at": "2026-12-27 10:14 PT",
+    "updated_at": "2026-12-27 10:29 PT",
     "source": "SCOUT watch, updated 2026-12-14 10:20 PT",
     "artists": [
       {
@@ -3392,7 +3392,7 @@
   },
   "city": {
     "available": true,
-    "updated_at": "2026-12-27 10:14 PT",
+    "updated_at": "2026-12-27 10:29 PT",
     "score": 2772,
     "stage": "Megalopolis",
     "unlocked": [
@@ -3454,7 +3454,7 @@
   },
   "tasks": {
     "available": true,
-    "updated_at": "2026-12-27 10:14 PT",
+    "updated_at": "2026-12-27 10:29 PT",
     "source": "MEMORY.md commitments, Dec 6, 2026",
     "open_decisions": [
       {
@@ -3527,7 +3527,7 @@
   },
   "paycheck": {
     "available": true,
-    "updated_at": "2026-12-27 10:14 PT",
+    "updated_at": "2026-12-27 10:29 PT",
     "week_label": "Week of Dec 21 to Dec 27",
     "shifts": [
       {
@@ -3543,11 +3543,11 @@
         "label": "Sun 8:00 AM to 2:30 PM",
         "hours": 6.0,
         "lunch_deducted": 0.5,
-        "earned_hours": 2.25,
+        "earned_hours": 2.5,
         "status": "on shift now"
       }
     ],
-    "hours_done": 6.75,
+    "hours_done": 7.0,
     "hours_scheduled": 10.5,
     "source": "Apple Calendar Sweetgreen shifts via iPhone sync, automatic"
   },
