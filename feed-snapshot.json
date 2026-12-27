@@ -1,6 +1,13 @@
 {
   "items": [
     {
+      "category": "Los Angeles",
+      "day": "Sun Dec 27",
+      "excerpt": "LACMA admits L.A. County residents free after 3 p.m. on weekdays with valid ID. Monday's window fills the afternoon between the Petersen and skating at L.A. Live that night.",
+      "kicker": "Free after three",
+      "title": "LACMA is free Monday after 3 p.m. for county residents"
+    },
+    {
       "category": "MLB",
       "day": "Sat Dec 26",
       "excerpt": "The minor league deal includes an invitation to big league spring camp. This is depth rather than a starting job, with Freddie Freeman, Tommy Edman and Max Muncy set at Toro's three usual positions.",
@@ -62,14 +69,7 @@
       "excerpt": "Kalshi's Holiday Hall Pass, emailed today, covers your first eligible Christmas Day combo if exactly one pick misses, up to $25 excluding fees. It takes at least five NBA and NFL picks in the app, so two misses still lose the full stake.",
       "kicker": "Five legs minimum",
       "title": "Kalshi refunds one missed Christmas combo pick, up to $25"
-    },
-    {
-      "category": "College football",
-      "day": "Thu Dec 24",
-      "excerpt": "Elijah Paige, Jide Abasiri and Jontez Williams are inactive for the Dec 31 game against Ole Miss as they prepare for the NFL Draft. Counting the transfer-portal departures, USC will have 17 inactive players before injuries are counted.",
-      "kicker": "Thin for Vegas",
-      "title": "Lincoln Riley confirms three USC players out for Las Vegas Bowl"
     }
   ],
-  "updated_at": "2026-12-27 00:30 PT"
+  "updated_at": "2026-12-27 01:45 PT"
 }
