@@ -1,12 +1,12 @@
 {
   "app": "MERIDIAN standalone",
   "layout_version": "2026-12-15-pizza-protein",
-  "generated_at": "2026-12-26T19:44:43-08:00",
-  "generated_at_label": "2026-12-26 19:44 PT",
+  "generated_at": "2026-12-26T19:59:47-08:00",
+  "generated_at_label": "2026-12-26 19:59 PT",
   "timezone": "America/Los_Angeles",
   "today": {
     "available": true,
-    "updated_at": "2026-12-26 19:44 PT",
+    "updated_at": "2026-12-26 19:59 PT",
     "date_label": "Saturday, December 26, 2026",
     "weekday": "Saturday",
     "classes": "No classes. Work day, usual pattern.",
@@ -16,11 +16,11 @@
   },
   "weather": {
     "available": true,
-    "updated_at": "2026-12-26 19:44 PT",
-    "temp_f": 56.5,
-    "feels_like_f": 52.7,
+    "updated_at": "2026-12-26 19:59 PT",
+    "temp_f": 56.2,
+    "feels_like_f": 52.3,
     "humidity_pct": 52,
-    "wind_mph": 2.8,
+    "wind_mph": 3.0,
     "code": 0,
     "days": [
       {
@@ -49,7 +49,7 @@
   },
   "olympus": {
     "available": true,
-    "updated_at": "2026-12-26 19:44 PT",
+    "updated_at": "2026-12-26 19:59 PT",
     "price": 29360.53,
     "previous": 29360.53,
     "change_pct": 0.0,
@@ -132,7 +132,7 @@
   },
   "money": {
     "available": true,
-    "updated_at": "2026-12-26 19:44 PT",
+    "updated_at": "2026-12-26 19:59 PT",
     "checking": 131.69,
     "savings": 280.0,
     "credit_card_owed": 190.62,
@@ -305,7 +305,7 @@
   },
   "school": {
     "available": true,
-    "updated_at": "2026-12-26 19:44 PT",
+    "updated_at": "2026-12-26 19:59 PT",
     "deadlines": [],
     "grades": {
       "COM ST 21": "98.07% A",
@@ -326,7 +326,7 @@
   },
   "gym": {
     "available": true,
-    "updated_at": "2026-12-26 19:44 PT",
+    "updated_at": "2026-12-26 19:59 PT",
     "plan": "Christmas transformation, Dec 7 to Dec 25, 2026",
     "reveal": "2026-12-25",
     "sessions_total": 13,
@@ -637,7 +637,7 @@
   },
   "monkey": {
     "available": true,
-    "updated_at": "2026-12-26 19:44 PT",
+    "updated_at": "2026-12-26 19:59 PT",
     "name": "Pablo",
     "health": 0,
     "state": "stinky",
@@ -721,7 +721,7 @@
   },
   "meals": {
     "available": true,
-    "updated_at": "2026-12-26 19:44 PT",
+    "updated_at": "2026-12-26 19:59 PT",
     "plan_range": "Dec 5 to Dec 21, 2026",
     "today": null,
     "next_days": [],
@@ -744,7 +744,7 @@
   },
   "picks": {
     "available": true,
-    "updated_at": "2026-12-26 19:44 PT",
+    "updated_at": "2026-12-26 19:59 PT",
     "model_status": "No piece of the model suite has a proven edge vs real book lines. Do not bet real money on it. Closest lead: NFL targets under-only, 58.1 to 58.6% win, needs about 500 flagged unders (at about 251).",
     "today_model_picks": [],
     "today_model_note": "Dec 11: no model picks issued. New model versions are paused until the book-line collection has 4 to 6 weeks of data.",
@@ -775,8 +775,15 @@
   },
   "feed": {
     "available": true,
-    "updated_at": "2026-12-26 19:44 PT",
+    "updated_at": "2026-12-26 19:59 PT",
     "items": [
+      {
+        "category": "MLB",
+        "day": "Sat Dec 26",
+        "excerpt": "The minor league deal includes an invitation to big league spring camp. This is depth rather than a starting job, with Freddie Freeman, Tommy Edman and Max Muncy set at Toro's three usual positions.",
+        "kicker": "Depth, not drama",
+        "title": "Dodgers sign Abraham Toro to a minor league deal"
+      },
       {
         "category": "Education",
         "day": "Sat Dec 26",
@@ -827,11 +834,11 @@
         "title": "Frank Ocean did not drop an album at midnight"
       }
     ],
-    "source": "Muse Feed, snapshot 2026-12-26 17:14 PT"
+    "source": "Muse Feed, snapshot 2026-12-26 19:59 PT"
   },
   "sports": {
     "available": true,
-    "updated_at": "2026-12-26 19:44 PT",
+    "updated_at": "2026-12-26 19:59 PT",
     "leagues": {
       "nfl": {
         "available": true,
@@ -841,7 +848,7 @@
             "name": "Washington Commanders at Minnesota Vikings",
             "date": "2026-12-27T01:00Z",
             "status": "In Progress",
-            "detail": "5:03 - 4th Quarter",
+            "detail": "1:57 - 4th Quarter",
             "teams": [
               {
                 "name": "Minnesota Vikings",
@@ -1238,15 +1245,15 @@
             "id": "401874422",
             "name": "Minnesota Golden Gophers at UCF Knights",
             "date": "2026-12-27T00:30Z",
-            "status": "In Progress",
-            "detail": "0:21 - 4th Quarter",
+            "status": "Final",
+            "detail": "Final",
             "teams": [
               {
                 "name": "UCF Knights",
                 "short": "UCF",
                 "score": "24",
                 "home": true,
-                "winner": false
+                "winner": true
               },
               {
                 "name": "Minnesota Golden Gophers",
@@ -2649,19 +2656,19 @@
             "name": "Memphis Grizzlies at LA Clippers",
             "date": "2026-12-27T03:30Z",
             "status": "In Progress",
-            "detail": "10:09 - 1st Quarter",
+            "detail": "3:30 - 1st Quarter",
             "teams": [
               {
                 "name": "LA Clippers",
                 "short": "Clippers",
-                "score": "5",
+                "score": "13",
                 "home": true,
                 "winner": false
               },
               {
                 "name": "Memphis Grizzlies",
                 "short": "Grizzlies",
-                "score": "8",
+                "score": "26",
                 "home": false,
                 "winner": false
               }
@@ -2861,8 +2868,8 @@
             "id": "401893002",
             "name": "Vancouver Canucks at Calgary Flames",
             "date": "2026-12-27T03:00Z",
-            "status": "In Progress",
-            "detail": "2:06 - 1st Period",
+            "status": "End of Period",
+            "detail": "End of 1st Period",
             "teams": [
               {
                 "name": "Calgary Flames",
@@ -2884,8 +2891,8 @@
             "id": "401893003",
             "name": "Utah Mammoth at Los Angeles Kings",
             "date": "2026-12-27T03:00Z",
-            "status": "End of Period",
-            "detail": "End of 1st Period",
+            "status": "In Progress",
+            "detail": "19:32 - 2nd Period",
             "teams": [
               {
                 "name": "Los Angeles Kings",
@@ -3333,7 +3340,7 @@
   },
   "bets": {
     "available": true,
-    "updated_at": "2026-12-26 19:44 PT",
+    "updated_at": "2026-12-26 19:59 PT",
     "bets": [],
     "settled_pending": [
       {
@@ -3357,7 +3364,7 @@
   },
   "scout": {
     "available": true,
-    "updated_at": "2026-12-26 19:44 PT",
+    "updated_at": "2026-12-26 19:59 PT",
     "source": "SCOUT watch, updated 2026-12-14 10:20 PT",
     "artists": [
       {
@@ -3399,7 +3406,7 @@
   },
   "city": {
     "available": true,
-    "updated_at": "2026-12-26 19:44 PT",
+    "updated_at": "2026-12-26 19:59 PT",
     "score": 2772,
     "stage": "Megalopolis",
     "unlocked": [
@@ -3461,7 +3468,7 @@
   },
   "tasks": {
     "available": true,
-    "updated_at": "2026-12-26 19:44 PT",
+    "updated_at": "2026-12-26 19:59 PT",
     "source": "MEMORY.md commitments, Dec 6, 2026",
     "open_decisions": [
       {
@@ -3534,7 +3541,7 @@
   },
   "paycheck": {
     "available": true,
-    "updated_at": "2026-12-26 19:44 PT",
+    "updated_at": "2026-12-26 19:59 PT",
     "week_label": "Week of Dec 21 to Dec 27",
     "shifts": [
       {
