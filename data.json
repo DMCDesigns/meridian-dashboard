@@ -1,12 +1,12 @@
 {
   "app": "MERIDIAN standalone",
   "layout_version": "2026-12-15-pizza-protein",
-  "generated_at": "2026-12-27T13:59:58-08:00",
-  "generated_at_label": "2026-12-27 13:59 PT",
+  "generated_at": "2026-12-27T14:14:48-08:00",
+  "generated_at_label": "2026-12-27 14:14 PT",
   "timezone": "America/Los_Angeles",
   "today": {
     "available": true,
-    "updated_at": "2026-12-27 13:59 PT",
+    "updated_at": "2026-12-27 14:14 PT",
     "date_label": "Sunday, December 27, 2026",
     "weekday": "Sunday",
     "classes": "No classes. Rest day.",
@@ -16,11 +16,11 @@
   },
   "weather": {
     "available": true,
-    "updated_at": "2026-12-27 13:59 PT",
+    "updated_at": "2026-12-27 14:14 PT",
     "temp_f": 73.6,
-    "feels_like_f": 68.7,
-    "humidity_pct": 20,
-    "wind_mph": 1.8,
+    "feels_like_f": 68.1,
+    "humidity_pct": 19,
+    "wind_mph": 2.9,
     "code": 0,
     "days": [
       {
@@ -49,7 +49,7 @@
   },
   "olympus": {
     "available": true,
-    "updated_at": "2026-12-27 13:59 PT",
+    "updated_at": "2026-12-27 14:14 PT",
     "price": 29360.53,
     "previous": 29360.53,
     "change_pct": 0.0,
@@ -132,7 +132,7 @@
   },
   "money": {
     "available": true,
-    "updated_at": "2026-12-27 13:59 PT",
+    "updated_at": "2026-12-27 14:14 PT",
     "checking": 131.69,
     "savings": 280.0,
     "credit_card_owed": 190.62,
@@ -305,7 +305,7 @@
   },
   "school": {
     "available": true,
-    "updated_at": "2026-12-27 13:59 PT",
+    "updated_at": "2026-12-27 14:14 PT",
     "deadlines": [],
     "grades": {
       "COM ST 21": "98.07% A",
@@ -326,7 +326,7 @@
   },
   "gym": {
     "available": true,
-    "updated_at": "2026-12-27 13:59 PT",
+    "updated_at": "2026-12-27 14:14 PT",
     "plan": "Christmas transformation, Dec 7 to Dec 25, 2026",
     "reveal": "2026-12-25",
     "sessions_total": 13,
@@ -637,7 +637,7 @@
   },
   "monkey": {
     "available": true,
-    "updated_at": "2026-12-27 13:59 PT",
+    "updated_at": "2026-12-27 14:14 PT",
     "name": "Pablo",
     "health": 0,
     "state": "stinky",
@@ -721,7 +721,7 @@
   },
   "meals": {
     "available": true,
-    "updated_at": "2026-12-27 13:59 PT",
+    "updated_at": "2026-12-27 14:14 PT",
     "plan_range": "Dec 5 to Dec 21, 2026",
     "today": null,
     "next_days": [],
@@ -744,7 +744,7 @@
   },
   "picks": {
     "available": true,
-    "updated_at": "2026-12-27 13:59 PT",
+    "updated_at": "2026-12-27 14:14 PT",
     "model_status": "No piece of the model suite has a proven edge vs real book lines. Do not bet real money on it. Closest lead: NFL targets under-only, 58.1 to 58.6% win, needs about 500 flagged unders (at about 251).",
     "today_model_picks": [],
     "today_model_note": "Dec 11: no model picks issued. New model versions are paused until the book-line collection has 4 to 6 weeks of data.",
@@ -775,7 +775,7 @@
   },
   "feed": {
     "available": true,
-    "updated_at": "2026-12-27 13:59 PT",
+    "updated_at": "2026-12-27 14:14 PT",
     "items": [
       {
         "category": "NFL",
@@ -831,7 +831,7 @@
   },
   "sports": {
     "available": true,
-    "updated_at": "2026-12-27 13:59 PT",
+    "updated_at": "2026-12-27 14:14 PT",
     "leagues": {
       "nfl": {
         "available": true,
@@ -841,7 +841,7 @@
             "name": "Tennessee Titans at Las Vegas Raiders",
             "date": "2026-12-27T21:05Z",
             "status": "In Progress",
-            "detail": "8:07 - 2nd Quarter",
+            "detail": "1:53 - 2nd Quarter",
             "teams": [
               {
                 "name": "Las Vegas Raiders",
@@ -864,12 +864,12 @@
             "name": "San Francisco 49ers at Kansas City Chiefs",
             "date": "2026-12-27T21:25Z",
             "status": "In Progress",
-            "detail": "15:00 - 2nd Quarter",
+            "detail": "8:17 - 2nd Quarter",
             "teams": [
               {
                 "name": "Kansas City Chiefs",
                 "short": "Chiefs",
-                "score": "0",
+                "score": "3",
                 "home": true,
                 "winner": false
               },
@@ -2488,19 +2488,19 @@
             "name": "Oklahoma City Thunder at Houston Rockets",
             "date": "2026-12-27T20:30Z",
             "status": "In Progress",
-            "detail": "9:59 - 3rd Quarter",
+            "detail": "4:22 - 3rd Quarter",
             "teams": [
               {
                 "name": "Houston Rockets",
                 "short": "Rockets",
-                "score": "61",
+                "score": "74",
                 "home": true,
                 "winner": false
               },
               {
                 "name": "Oklahoma City Thunder",
                 "short": "Thunder",
-                "score": "58",
+                "score": "76",
                 "home": false,
                 "winner": false
               }
@@ -2769,13 +2769,13 @@
             "id": "401893005",
             "name": "Philadelphia Flyers at Chicago Blackhawks",
             "date": "2026-12-27T20:00Z",
-            "status": "End of Period",
-            "detail": "End of 2nd Period",
+            "status": "In Progress",
+            "detail": "10:53 - 3rd Period",
             "teams": [
               {
                 "name": "Chicago Blackhawks",
                 "short": "Blackhawks",
-                "score": "0",
+                "score": "1",
                 "home": true,
                 "winner": false
               },
@@ -2792,8 +2792,8 @@
             "id": "401893007",
             "name": "New York Rangers at St. Louis Blues",
             "date": "2026-12-27T22:00Z",
-            "status": "Scheduled",
-            "detail": "Sun, December 27th at 5:00 PM EST",
+            "status": "In Progress",
+            "detail": "15:50 - 1st Period",
             "teams": [
               {
                 "name": "St. Louis Blues",
@@ -3333,7 +3333,7 @@
   },
   "bets": {
     "available": true,
-    "updated_at": "2026-12-27 13:59 PT",
+    "updated_at": "2026-12-27 14:14 PT",
     "bets": [],
     "settled_pending": [
       {
@@ -3357,7 +3357,7 @@
   },
   "scout": {
     "available": true,
-    "updated_at": "2026-12-27 13:59 PT",
+    "updated_at": "2026-12-27 14:14 PT",
     "source": "SCOUT watch, updated 2026-12-14 10:20 PT",
     "artists": [
       {
@@ -3399,7 +3399,7 @@
   },
   "city": {
     "available": true,
-    "updated_at": "2026-12-27 13:59 PT",
+    "updated_at": "2026-12-27 14:14 PT",
     "score": 2772,
     "stage": "Megalopolis",
     "unlocked": [
@@ -3461,7 +3461,7 @@
   },
   "tasks": {
     "available": true,
-    "updated_at": "2026-12-27 13:59 PT",
+    "updated_at": "2026-12-27 14:14 PT",
     "source": "MEMORY.md commitments, Dec 6, 2026",
     "open_decisions": [
       {
@@ -3534,7 +3534,7 @@
   },
   "paycheck": {
     "available": true,
-    "updated_at": "2026-12-27 13:59 PT",
+    "updated_at": "2026-12-27 14:14 PT",
     "week_label": "Week of Dec 21 to Dec 27",
     "shifts": [
       {
