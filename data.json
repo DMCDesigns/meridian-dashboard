@@ -1,12 +1,12 @@
 {
   "app": "MERIDIAN standalone",
   "layout_version": "2026-12-15-pizza-protein",
-  "generated_at": "2026-12-26T19:29:46-08:00",
-  "generated_at_label": "2026-12-26 19:29 PT",
+  "generated_at": "2026-12-26T19:44:43-08:00",
+  "generated_at_label": "2026-12-26 19:44 PT",
   "timezone": "America/Los_Angeles",
   "today": {
     "available": true,
-    "updated_at": "2026-12-26 19:29 PT",
+    "updated_at": "2026-12-26 19:44 PT",
     "date_label": "Saturday, December 26, 2026",
     "weekday": "Saturday",
     "classes": "No classes. Work day, usual pattern.",
@@ -16,11 +16,11 @@
   },
   "weather": {
     "available": true,
-    "updated_at": "2026-12-26 19:29 PT",
-    "temp_f": 56.7,
-    "feels_like_f": 53.4,
-    "humidity_pct": 57,
-    "wind_mph": 2.9,
+    "updated_at": "2026-12-26 19:44 PT",
+    "temp_f": 56.5,
+    "feels_like_f": 52.7,
+    "humidity_pct": 52,
+    "wind_mph": 2.8,
     "code": 0,
     "days": [
       {
@@ -49,7 +49,7 @@
   },
   "olympus": {
     "available": true,
-    "updated_at": "2026-12-26 19:29 PT",
+    "updated_at": "2026-12-26 19:44 PT",
     "price": 29360.53,
     "previous": 29360.53,
     "change_pct": 0.0,
@@ -132,7 +132,7 @@
   },
   "money": {
     "available": true,
-    "updated_at": "2026-12-26 19:29 PT",
+    "updated_at": "2026-12-26 19:44 PT",
     "checking": 131.69,
     "savings": 280.0,
     "credit_card_owed": 190.62,
@@ -305,7 +305,7 @@
   },
   "school": {
     "available": true,
-    "updated_at": "2026-12-26 19:29 PT",
+    "updated_at": "2026-12-26 19:44 PT",
     "deadlines": [],
     "grades": {
       "COM ST 21": "98.07% A",
@@ -326,7 +326,7 @@
   },
   "gym": {
     "available": true,
-    "updated_at": "2026-12-26 19:29 PT",
+    "updated_at": "2026-12-26 19:44 PT",
     "plan": "Christmas transformation, Dec 7 to Dec 25, 2026",
     "reveal": "2026-12-25",
     "sessions_total": 13,
@@ -637,7 +637,7 @@
   },
   "monkey": {
     "available": true,
-    "updated_at": "2026-12-26 19:29 PT",
+    "updated_at": "2026-12-26 19:44 PT",
     "name": "Pablo",
     "health": 0,
     "state": "stinky",
@@ -721,7 +721,7 @@
   },
   "meals": {
     "available": true,
-    "updated_at": "2026-12-26 19:29 PT",
+    "updated_at": "2026-12-26 19:44 PT",
     "plan_range": "Dec 5 to Dec 21, 2026",
     "today": null,
     "next_days": [],
@@ -744,7 +744,7 @@
   },
   "picks": {
     "available": true,
-    "updated_at": "2026-12-26 19:29 PT",
+    "updated_at": "2026-12-26 19:44 PT",
     "model_status": "No piece of the model suite has a proven edge vs real book lines. Do not bet real money on it. Closest lead: NFL targets under-only, 58.1 to 58.6% win, needs about 500 flagged unders (at about 251).",
     "today_model_picks": [],
     "today_model_note": "Dec 11: no model picks issued. New model versions are paused until the book-line collection has 4 to 6 weeks of data.",
@@ -775,7 +775,7 @@
   },
   "feed": {
     "available": true,
-    "updated_at": "2026-12-26 19:29 PT",
+    "updated_at": "2026-12-26 19:44 PT",
     "items": [
       {
         "category": "Education",
@@ -831,7 +831,7 @@
   },
   "sports": {
     "available": true,
-    "updated_at": "2026-12-26 19:29 PT",
+    "updated_at": "2026-12-26 19:44 PT",
     "leagues": {
       "nfl": {
         "available": true,
@@ -841,7 +841,7 @@
             "name": "Washington Commanders at Minnesota Vikings",
             "date": "2026-12-27T01:00Z",
             "status": "In Progress",
-            "detail": "12:11 - 4th Quarter",
+            "detail": "5:03 - 4th Quarter",
             "teams": [
               {
                 "name": "Minnesota Vikings",
@@ -853,7 +853,7 @@
               {
                 "name": "Washington Commanders",
                 "short": "Commanders",
-                "score": "10",
+                "score": "17",
                 "home": false,
                 "winner": false
               }
@@ -1239,12 +1239,12 @@
             "name": "Minnesota Golden Gophers at UCF Knights",
             "date": "2026-12-27T00:30Z",
             "status": "In Progress",
-            "detail": "5:46 - 4th Quarter",
+            "detail": "0:21 - 4th Quarter",
             "teams": [
               {
                 "name": "UCF Knights",
                 "short": "UCF",
-                "score": "17",
+                "score": "24",
                 "home": true,
                 "winner": false
               },
@@ -2602,22 +2602,22 @@
             "id": "401910192",
             "name": "Detroit Pistons at Chicago Bulls",
             "date": "2026-12-27T01:00Z",
-            "status": "In Progress",
-            "detail": "43.8 - 4th Quarter",
+            "status": "Final",
+            "detail": "Final",
             "teams": [
               {
                 "name": "Chicago Bulls",
                 "short": "Bulls",
-                "score": "104",
+                "score": "106",
                 "home": true,
                 "winner": false
               },
               {
                 "name": "Detroit Pistons",
                 "short": "Pistons",
-                "score": "111",
+                "score": "115",
                 "home": false,
-                "winner": false
+                "winner": true
               }
             ]
           },
@@ -2625,15 +2625,15 @@
             "id": "401910193",
             "name": "Phoenix Suns at Dallas Mavericks",
             "date": "2026-12-27T01:00Z",
-            "status": "In Progress",
-            "detail": "1:14 - 4th Quarter",
+            "status": "Final",
+            "detail": "Final",
             "teams": [
               {
                 "name": "Dallas Mavericks",
                 "short": "Mavericks",
-                "score": "111",
+                "score": "117",
                 "home": true,
-                "winner": false
+                "winner": true
               },
               {
                 "name": "Phoenix Suns",
@@ -2648,20 +2648,20 @@
             "id": "401910194",
             "name": "Memphis Grizzlies at LA Clippers",
             "date": "2026-12-27T03:30Z",
-            "status": "Scheduled",
-            "detail": "Sat, December 26th at 10:30 PM EST",
+            "status": "In Progress",
+            "detail": "10:09 - 1st Quarter",
             "teams": [
               {
                 "name": "LA Clippers",
                 "short": "Clippers",
-                "score": "0",
+                "score": "5",
                 "home": true,
                 "winner": false
               },
               {
                 "name": "Memphis Grizzlies",
                 "short": "Grizzlies",
-                "score": "0",
+                "score": "8",
                 "home": false,
                 "winner": false
               }
@@ -2838,15 +2838,15 @@
             "id": "401892998",
             "name": "Columbus Blue Jackets at Washington Capitals",
             "date": "2026-12-27T01:00Z",
-            "status": "In Progress",
-            "detail": "4:33 - 3rd Period",
+            "status": "Final",
+            "detail": "Final",
             "teams": [
               {
                 "name": "Washington Capitals",
                 "short": "Capitals",
-                "score": "5",
+                "score": "6",
                 "home": true,
-                "winner": false
+                "winner": true
               },
               {
                 "name": "Columbus Blue Jackets",
@@ -2862,7 +2862,7 @@
             "name": "Vancouver Canucks at Calgary Flames",
             "date": "2026-12-27T03:00Z",
             "status": "In Progress",
-            "detail": "10:08 - 1st Period",
+            "detail": "2:06 - 1st Period",
             "teams": [
               {
                 "name": "Calgary Flames",
@@ -2884,13 +2884,13 @@
             "id": "401893003",
             "name": "Utah Mammoth at Los Angeles Kings",
             "date": "2026-12-27T03:00Z",
-            "status": "In Progress",
-            "detail": "6:14 - 1st Period",
+            "status": "End of Period",
+            "detail": "End of 1st Period",
             "teams": [
               {
                 "name": "Los Angeles Kings",
                 "short": "Kings",
-                "score": "0",
+                "score": "1",
                 "home": true,
                 "winner": false
               },
@@ -2907,8 +2907,8 @@
             "id": "401893004",
             "name": "Vegas Golden Knights at San Jose Sharks",
             "date": "2026-12-27T03:00Z",
-            "status": "In Progress",
-            "detail": "8:36 - 1st Period",
+            "status": "End of Period",
+            "detail": "End of 1st Period",
             "teams": [
               {
                 "name": "San Jose Sharks",
@@ -2920,7 +2920,7 @@
               {
                 "name": "Vegas Golden Knights",
                 "short": "Golden Knights",
-                "score": "1",
+                "score": "2",
                 "home": false,
                 "winner": false
               }
@@ -3333,7 +3333,7 @@
   },
   "bets": {
     "available": true,
-    "updated_at": "2026-12-26 19:29 PT",
+    "updated_at": "2026-12-26 19:44 PT",
     "bets": [],
     "settled_pending": [
       {
@@ -3357,7 +3357,7 @@
   },
   "scout": {
     "available": true,
-    "updated_at": "2026-12-26 19:29 PT",
+    "updated_at": "2026-12-26 19:44 PT",
     "source": "SCOUT watch, updated 2026-12-14 10:20 PT",
     "artists": [
       {
@@ -3399,7 +3399,7 @@
   },
   "city": {
     "available": true,
-    "updated_at": "2026-12-26 19:29 PT",
+    "updated_at": "2026-12-26 19:44 PT",
     "score": 2772,
     "stage": "Megalopolis",
     "unlocked": [
@@ -3461,7 +3461,7 @@
   },
   "tasks": {
     "available": true,
-    "updated_at": "2026-12-26 19:29 PT",
+    "updated_at": "2026-12-26 19:44 PT",
     "source": "MEMORY.md commitments, Dec 6, 2026",
     "open_decisions": [
       {
@@ -3534,7 +3534,7 @@
   },
   "paycheck": {
     "available": true,
-    "updated_at": "2026-12-26 19:29 PT",
+    "updated_at": "2026-12-26 19:44 PT",
     "week_label": "Week of Dec 21 to Dec 27",
     "shifts": [
       {
