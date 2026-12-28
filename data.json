@@ -1,12 +1,12 @@
 {
   "app": "MERIDIAN standalone",
   "layout_version": "2026-12-15-pizza-protein",
-  "generated_at": "2026-12-28T11:29:36-08:00",
-  "generated_at_label": "2026-12-28 11:29 PT",
+  "generated_at": "2026-12-28T11:56:57-08:00",
+  "generated_at_label": "2026-12-28 11:56 PT",
   "timezone": "America/Los_Angeles",
   "today": {
     "available": true,
-    "updated_at": "2026-12-28 11:29 PT",
+    "updated_at": "2026-12-28 11:56 PT",
     "date_label": "Monday, December 28, 2026",
     "weekday": "Monday",
     "classes": "Philosophy 9:30 to 10:50 AM, English 12:45 to 2:05 PM, Communications 2:15 to 3:35 PM, Statistics 5:15 to 7:20 PM. Out the door 8:00 AM.",
@@ -16,11 +16,11 @@
   },
   "weather": {
     "available": true,
-    "updated_at": "2026-12-28 11:29 PT",
-    "temp_f": 66.3,
-    "feels_like_f": 59.9,
+    "updated_at": "2026-12-28 11:56 PT",
+    "temp_f": 68.4,
+    "feels_like_f": 63.4,
     "humidity_pct": 24,
-    "wind_mph": 4.9,
+    "wind_mph": 3.2,
     "code": 3,
     "days": [
       {
@@ -32,24 +32,24 @@
       },
       {
         "date": "2026-12-29",
-        "high": 60.0,
-        "low": 48.2,
+        "high": 59.9,
+        "low": 49.5,
         "precip_pct": 48,
         "code": 61
       },
       {
         "date": "2026-12-30",
-        "high": 58.2,
-        "low": 51.9,
+        "high": 57.9,
+        "low": 50.8,
         "precip_pct": 100,
-        "code": 55
+        "code": 61
       }
     ],
     "source": "Open-Meteo, live fetch"
   },
   "olympus": {
     "available": true,
-    "updated_at": "2026-12-28 11:29 PT",
+    "updated_at": "2026-12-28 11:56 PT",
     "price": 29360.53,
     "previous": 29360.53,
     "change_pct": 0.0,
@@ -132,7 +132,7 @@
   },
   "money": {
     "available": true,
-    "updated_at": "2026-12-28 11:29 PT",
+    "updated_at": "2026-12-28 11:56 PT",
     "checking": 131.69,
     "savings": 280.0,
     "credit_card_owed": 190.62,
@@ -305,7 +305,7 @@
   },
   "school": {
     "available": true,
-    "updated_at": "2026-12-28 11:29 PT",
+    "updated_at": "2026-12-28 11:56 PT",
     "deadlines": [],
     "grades": {
       "COM ST 21": "98.07% A",
@@ -326,7 +326,7 @@
   },
   "gym": {
     "available": true,
-    "updated_at": "2026-12-28 11:29 PT",
+    "updated_at": "2026-12-28 11:56 PT",
     "plan": "Christmas transformation, Dec 7 to Dec 25, 2026",
     "reveal": "2026-12-25",
     "sessions_total": 13,
@@ -637,7 +637,7 @@
   },
   "monkey": {
     "available": true,
-    "updated_at": "2026-12-28 11:29 PT",
+    "updated_at": "2026-12-28 11:56 PT",
     "name": "Pablo",
     "health": 0,
     "state": "stinky",
@@ -721,7 +721,7 @@
   },
   "meals": {
     "available": true,
-    "updated_at": "2026-12-28 11:29 PT",
+    "updated_at": "2026-12-28 11:56 PT",
     "plan_range": "Dec 5 to Dec 21, 2026",
     "today": null,
     "next_days": [],
@@ -744,7 +744,7 @@
   },
   "picks": {
     "available": true,
-    "updated_at": "2026-12-28 11:29 PT",
+    "updated_at": "2026-12-28 11:56 PT",
     "model_status": "No piece of the model suite has a proven edge vs real book lines. Do not bet real money on it. Closest lead: NFL targets under-only, 58.1 to 58.6% win, needs about 500 flagged unders (at about 251).",
     "today_model_picks": [],
     "today_model_note": "Dec 11: no model picks issued. New model versions are paused until the book-line collection has 4 to 6 weeks of data.",
@@ -775,7 +775,7 @@
   },
   "feed": {
     "available": true,
-    "updated_at": "2026-12-28 11:29 PT",
+    "updated_at": "2026-12-28 11:56 PT",
     "items": [
       {
         "category": "Education",
@@ -824,7 +824,7 @@
   },
   "sports": {
     "available": true,
-    "updated_at": "2026-12-28 11:29 PT",
+    "updated_at": "2026-12-28 11:56 PT",
     "leagues": {
       "nfl": {
         "available": true,
@@ -1232,7 +1232,7 @@
             "name": "Army Black Knights at Virginia Tech Hokies",
             "date": "2026-12-28T19:00Z",
             "status": "In Progress",
-            "detail": "4:49 - 1st Quarter",
+            "detail": "7:40 - 2nd Quarter",
             "teams": [
               {
                 "name": "Virginia Tech Hokies",
@@ -1244,7 +1244,7 @@
               {
                 "name": "Army Black Knights",
                 "short": "Army",
-                "score": "7",
+                "score": "14",
                 "home": false,
                 "winner": false
               }
@@ -2578,13 +2578,13 @@
             "id": "401893012",
             "name": "Vegas Golden Knights at Minnesota Wild",
             "date": "2026-12-28T19:00Z",
-            "status": "In Progress",
-            "detail": "7:39 - 1st Period",
+            "status": "End of Period",
+            "detail": "End of 1st Period",
             "teams": [
               {
                 "name": "Minnesota Wild",
                 "short": "Wild",
-                "score": "0",
+                "score": "1",
                 "home": true,
                 "winner": false
               },
@@ -3142,7 +3142,7 @@
   },
   "bets": {
     "available": true,
-    "updated_at": "2026-12-28 11:29 PT",
+    "updated_at": "2026-12-28 11:56 PT",
     "bets": [],
     "settled_pending": [
       {
@@ -3166,7 +3166,7 @@
   },
   "scout": {
     "available": true,
-    "updated_at": "2026-12-28 11:29 PT",
+    "updated_at": "2026-12-28 11:56 PT",
     "source": "SCOUT watch, updated 2026-12-14 10:20 PT",
     "artists": [
       {
@@ -3208,7 +3208,7 @@
   },
   "city": {
     "available": true,
-    "updated_at": "2026-12-28 11:29 PT",
+    "updated_at": "2026-12-28 11:56 PT",
     "score": 2772,
     "stage": "Megalopolis",
     "unlocked": [
@@ -3270,7 +3270,7 @@
   },
   "tasks": {
     "available": true,
-    "updated_at": "2026-12-28 11:29 PT",
+    "updated_at": "2026-12-28 11:56 PT",
     "source": "MEMORY.md commitments, Dec 6, 2026",
     "open_decisions": [
       {
@@ -3343,7 +3343,7 @@
   },
   "paycheck": {
     "available": true,
-    "updated_at": "2026-12-28 11:29 PT",
+    "updated_at": "2026-12-28 11:56 PT",
     "week_label": "Week of Dec 28 to Jan 3",
     "shifts": [
       {
