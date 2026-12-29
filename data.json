@@ -1,12 +1,12 @@
 {
   "app": "MERIDIAN standalone",
   "layout_version": "2026-12-15-pizza-protein",
-  "generated_at": "2026-12-29T09:44:25-08:00",
-  "generated_at_label": "2026-12-29 09:44 PT",
+  "generated_at": "2026-12-29T09:59:44-08:00",
+  "generated_at_label": "2026-12-29 09:59 PT",
   "timezone": "America/Los_Angeles",
   "today": {
     "available": true,
-    "updated_at": "2026-12-29 09:44 PT",
+    "updated_at": "2026-12-29 09:59 PT",
     "date_label": "Tuesday, December 29, 2026",
     "weekday": "Tuesday",
     "classes": "Film 8:30 AM to 12:35 PM. Out the door 7:00 AM.",
@@ -16,11 +16,11 @@
   },
   "weather": {
     "available": true,
-    "updated_at": "2026-12-29 09:44 PT",
-    "temp_f": 57.4,
-    "feels_like_f": 57.8,
-    "humidity_pct": 85,
-    "wind_mph": 1.3,
+    "updated_at": "2026-12-29 09:59 PT",
+    "temp_f": 58.2,
+    "feels_like_f": 57.3,
+    "humidity_pct": 81,
+    "wind_mph": 4.0,
     "code": 3,
     "days": [
       {
@@ -49,7 +49,7 @@
   },
   "olympus": {
     "available": true,
-    "updated_at": "2026-12-29 09:44 PT",
+    "updated_at": "2026-12-29 09:59 PT",
     "price": 29360.53,
     "previous": 29360.53,
     "change_pct": 0.0,
@@ -132,7 +132,7 @@
   },
   "money": {
     "available": true,
-    "updated_at": "2026-12-29 09:44 PT",
+    "updated_at": "2026-12-29 09:59 PT",
     "checking": 131.69,
     "savings": 280.0,
     "credit_card_owed": 190.62,
@@ -305,7 +305,7 @@
   },
   "school": {
     "available": true,
-    "updated_at": "2026-12-29 09:44 PT",
+    "updated_at": "2026-12-29 09:59 PT",
     "deadlines": [],
     "grades": {
       "COM ST 21": "98.07% A",
@@ -326,7 +326,7 @@
   },
   "gym": {
     "available": true,
-    "updated_at": "2026-12-29 09:44 PT",
+    "updated_at": "2026-12-29 09:59 PT",
     "plan": "Christmas transformation, Dec 7 to Dec 25, 2026",
     "reveal": "2026-12-25",
     "sessions_total": 13,
@@ -637,7 +637,7 @@
   },
   "monkey": {
     "available": true,
-    "updated_at": "2026-12-29 09:44 PT",
+    "updated_at": "2026-12-29 09:59 PT",
     "name": "Pablo",
     "health": 0,
     "state": "stinky",
@@ -721,7 +721,7 @@
   },
   "meals": {
     "available": true,
-    "updated_at": "2026-12-29 09:44 PT",
+    "updated_at": "2026-12-29 09:59 PT",
     "plan_range": "Dec 5 to Dec 21, 2026",
     "today": null,
     "next_days": [],
@@ -744,7 +744,7 @@
   },
   "picks": {
     "available": true,
-    "updated_at": "2026-12-29 09:44 PT",
+    "updated_at": "2026-12-29 09:59 PT",
     "model_status": "No piece of the model suite has a proven edge vs real book lines. Do not bet real money on it. Closest lead: NFL targets under-only, 58.1 to 58.6% win, needs about 500 flagged unders (at about 251).",
     "today_model_picks": [],
     "today_model_note": "Dec 11: no model picks issued. New model versions are paused until the book-line collection has 4 to 6 weeks of data.",
@@ -775,14 +775,21 @@
   },
   "feed": {
     "available": true,
-    "updated_at": "2026-12-29 09:44 PT",
+    "updated_at": "2026-12-29 09:59 PT",
     "items": [
       {
+        "category": "Education",
         "day": "Tue Dec 29",
-        "kicker": "Three in the ten",
+        "excerpt": "You invite each required contributor by email to complete their section of the 2027-28 form. If a required contributor withholds consent for the IRS transfer, you are ineligible for federal student aid even if tax information is entered manually.",
+        "kicker": "One consent each",
+        "title": "Every FAFSA contributor must consent to the IRS transfer"
+      },
+      {
         "category": "Music",
-        "title": "Drake dominates hip-hop's 2026 first-week sales list",
-        "excerpt": "ICEMAN opened with 463,000 units, the biggest first week in hip-hop this year. All three of Drake's 2026 projects landed in the top 10."
+        "day": "Tue Dec 29",
+        "excerpt": "ICEMAN opened with 463,000 units, the biggest first week in hip-hop this year. All three of Drake's 2026 projects landed in the top 10.",
+        "kicker": "Three in the ten",
+        "title": "Drake dominates hip-hop's 2026 first-week sales list"
       },
       {
         "category": "NFL",
@@ -839,20 +846,13 @@
         "excerpt": "Handshake's roundup this afternoon lists its Creative Pop Culture Marketing Agency spring internship at $17.50 an hour. The role is onsite in Redondo Beach.",
         "kicker": "Spring, onsite",
         "title": "Hollywood Branded sees you as a top applicant"
-      },
-      {
-        "category": "Food",
-        "day": "Mon Dec 28",
-        "excerpt": "Warm water over the outside of the pint for 30 to 45 seconds tempers it before the first spin. That softens the outer layer enough for the blade to bite cleanly, which matters most with lean protein bases.",
-        "kicker": "Before first spin",
-        "title": "Warm water helps a protein CREAMi pint spin creamy"
       }
     ],
-    "source": "Muse Feed, snapshot 2026-12-29 08:03 PT"
+    "source": "Muse Feed, snapshot 2026-12-29 10:00 PT"
   },
   "sports": {
     "available": true,
-    "updated_at": "2026-12-29 09:44 PT",
+    "updated_at": "2026-12-29 09:59 PT",
     "leagues": {
       "nfl": {
         "available": true,
@@ -3377,7 +3377,7 @@
   },
   "bets": {
     "available": true,
-    "updated_at": "2026-12-29 09:44 PT",
+    "updated_at": "2026-12-29 09:59 PT",
     "bets": [],
     "settled_pending": [
       {
@@ -3401,7 +3401,7 @@
   },
   "scout": {
     "available": true,
-    "updated_at": "2026-12-29 09:44 PT",
+    "updated_at": "2026-12-29 09:59 PT",
     "source": "SCOUT watch, updated 2026-12-14 10:20 PT",
     "artists": [
       {
@@ -3443,7 +3443,7 @@
   },
   "city": {
     "available": true,
-    "updated_at": "2026-12-29 09:44 PT",
+    "updated_at": "2026-12-29 09:59 PT",
     "score": 2772,
     "stage": "Megalopolis",
     "unlocked": [
@@ -3505,7 +3505,7 @@
   },
   "tasks": {
     "available": true,
-    "updated_at": "2026-12-29 09:44 PT",
+    "updated_at": "2026-12-29 09:59 PT",
     "source": "MEMORY.md commitments, Dec 6, 2026",
     "open_decisions": [
       {
@@ -3578,7 +3578,7 @@
   },
   "paycheck": {
     "available": true,
-    "updated_at": "2026-12-29 09:44 PT",
+    "updated_at": "2026-12-29 09:59 PT",
     "week_label": "Week of Dec 28 to Jan 3",
     "shifts": [
       {
