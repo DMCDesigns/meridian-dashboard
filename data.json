@@ -1,12 +1,12 @@
 {
   "app": "MERIDIAN standalone",
   "layout_version": "2026-12-15-pizza-protein",
-  "generated_at": "2026-12-29T08:05:14-08:00",
-  "generated_at_label": "2026-12-29 08:05 PT",
+  "generated_at": "2026-12-29T08:20:39-08:00",
+  "generated_at_label": "2026-12-29 08:20 PT",
   "timezone": "America/Los_Angeles",
   "today": {
     "available": true,
-    "updated_at": "2026-12-29 08:05 PT",
+    "updated_at": "2026-12-29 08:20 PT",
     "date_label": "Tuesday, December 29, 2026",
     "weekday": "Tuesday",
     "classes": "Film 8:30 AM to 12:35 PM. Out the door 7:00 AM.",
@@ -16,12 +16,12 @@
   },
   "weather": {
     "available": true,
-    "updated_at": "2026-12-29 08:05 PT",
-    "temp_f": 53.2,
-    "feels_like_f": 52.7,
-    "humidity_pct": 94,
-    "wind_mph": 2.2,
-    "code": 0,
+    "updated_at": "2026-12-29 08:20 PT",
+    "temp_f": 53.8,
+    "feels_like_f": 53.0,
+    "humidity_pct": 93,
+    "wind_mph": 3.2,
+    "code": 1,
     "days": [
       {
         "date": "2026-12-29",
@@ -49,7 +49,7 @@
   },
   "olympus": {
     "available": true,
-    "updated_at": "2026-12-29 08:05 PT",
+    "updated_at": "2026-12-29 08:20 PT",
     "price": 29360.53,
     "previous": 29360.53,
     "change_pct": 0.0,
@@ -132,7 +132,7 @@
   },
   "money": {
     "available": true,
-    "updated_at": "2026-12-29 08:05 PT",
+    "updated_at": "2026-12-29 08:20 PT",
     "checking": 131.69,
     "savings": 280.0,
     "credit_card_owed": 190.62,
@@ -305,7 +305,7 @@
   },
   "school": {
     "available": true,
-    "updated_at": "2026-12-29 08:05 PT",
+    "updated_at": "2026-12-29 08:20 PT",
     "deadlines": [],
     "grades": {
       "COM ST 21": "98.07% A",
@@ -326,7 +326,7 @@
   },
   "gym": {
     "available": true,
-    "updated_at": "2026-12-29 08:05 PT",
+    "updated_at": "2026-12-29 08:20 PT",
     "plan": "Christmas transformation, Dec 7 to Dec 25, 2026",
     "reveal": "2026-12-25",
     "sessions_total": 13,
@@ -637,7 +637,7 @@
   },
   "monkey": {
     "available": true,
-    "updated_at": "2026-12-29 08:05 PT",
+    "updated_at": "2026-12-29 08:20 PT",
     "name": "Pablo",
     "health": 0,
     "state": "stinky",
@@ -721,7 +721,7 @@
   },
   "meals": {
     "available": true,
-    "updated_at": "2026-12-29 08:05 PT",
+    "updated_at": "2026-12-29 08:20 PT",
     "plan_range": "Dec 5 to Dec 21, 2026",
     "today": null,
     "next_days": [],
@@ -744,7 +744,7 @@
   },
   "picks": {
     "available": true,
-    "updated_at": "2026-12-29 08:05 PT",
+    "updated_at": "2026-12-29 08:20 PT",
     "model_status": "No piece of the model suite has a proven edge vs real book lines. Do not bet real money on it. Closest lead: NFL targets under-only, 58.1 to 58.6% win, needs about 500 flagged unders (at about 251).",
     "today_model_picks": [],
     "today_model_note": "Dec 11: no model picks issued. New model versions are paused until the book-line collection has 4 to 6 weeks of data.",
@@ -775,7 +775,7 @@
   },
   "feed": {
     "available": true,
-    "updated_at": "2026-12-29 08:05 PT",
+    "updated_at": "2026-12-29 08:20 PT",
     "items": [
       {
         "day": "Tue Dec 29",
@@ -852,7 +852,7 @@
   },
   "sports": {
     "available": true,
-    "updated_at": "2026-12-29 08:05 PT",
+    "updated_at": "2026-12-29 08:20 PT",
     "leagues": {
       "nfl": {
         "available": true,
@@ -2505,94 +2505,209 @@
         "available": true,
         "games": [
           {
-            "id": "401910207",
-            "name": "New Orleans Pelicans at Toronto Raptors",
-            "date": "2026-12-29T00:30Z",
-            "status": "Final",
-            "detail": "Final",
+            "id": "401910211",
+            "name": "Chicago Bulls at Atlanta Hawks",
+            "date": "2026-12-30T00:00Z",
+            "status": "Scheduled",
+            "detail": "Tue, December 29th at 7:00 PM EST",
             "teams": [
               {
-                "name": "Toronto Raptors",
-                "short": "Raptors",
-                "score": "108",
+                "name": "Atlanta Hawks",
+                "short": "Hawks",
+                "score": "0",
                 "home": true,
-                "winner": true
+                "winner": false
               },
               {
-                "name": "New Orleans Pelicans",
-                "short": "Pelicans",
-                "score": "95",
+                "name": "Chicago Bulls",
+                "short": "Bulls",
+                "score": "0",
                 "home": false,
                 "winner": false
               }
             ]
           },
           {
-            "id": "401910208",
-            "name": "Cleveland Cavaliers at Boston Celtics",
-            "date": "2026-12-29T01:00Z",
-            "status": "Final",
-            "detail": "Final",
+            "id": "401910212",
+            "name": "Orlando Magic at Charlotte Hornets",
+            "date": "2026-12-30T00:00Z",
+            "status": "Scheduled",
+            "detail": "Tue, December 29th at 7:00 PM EST",
             "teams": [
               {
-                "name": "Boston Celtics",
-                "short": "Celtics",
-                "score": "134",
+                "name": "Charlotte Hornets",
+                "short": "Hornets",
+                "score": "0",
                 "home": true,
-                "winner": true
+                "winner": false
               },
               {
-                "name": "Cleveland Cavaliers",
-                "short": "Cavaliers",
-                "score": "120",
+                "name": "Orlando Magic",
+                "short": "Magic",
+                "score": "0",
                 "home": false,
                 "winner": false
               }
             ]
           },
           {
-            "id": "401910209",
-            "name": "Golden State Warriors at Phoenix Suns",
-            "date": "2026-12-29T02:00Z",
-            "status": "Final",
-            "detail": "Final",
+            "id": "401910213",
+            "name": "LA Clippers at Indiana Pacers",
+            "date": "2026-12-30T00:00Z",
+            "status": "Scheduled",
+            "detail": "Tue, December 29th at 7:00 PM EST",
             "teams": [
               {
-                "name": "Phoenix Suns",
-                "short": "Suns",
-                "score": "110",
+                "name": "Indiana Pacers",
+                "short": "Pacers",
+                "score": "0",
                 "home": true,
-                "winner": true
+                "winner": false
               },
               {
-                "name": "Golden State Warriors",
-                "short": "Warriors",
-                "score": "107",
+                "name": "LA Clippers",
+                "short": "Clippers",
+                "score": "0",
                 "home": false,
                 "winner": false
               }
             ]
           },
           {
-            "id": "401910210",
-            "name": "Minnesota Timberwolves at Denver Nuggets",
-            "date": "2026-12-29T03:30Z",
-            "status": "Final",
-            "detail": "Final",
+            "id": "401910214",
+            "name": "Miami Heat at Dallas Mavericks",
+            "date": "2026-12-30T01:00Z",
+            "status": "Scheduled",
+            "detail": "Tue, December 29th at 8:00 PM EST",
             "teams": [
               {
-                "name": "Denver Nuggets",
-                "short": "Nuggets",
-                "score": "101",
+                "name": "Dallas Mavericks",
+                "short": "Mavericks",
+                "score": "0",
                 "home": true,
                 "winner": false
               },
               {
-                "name": "Minnesota Timberwolves",
-                "short": "Timberwolves",
-                "score": "113",
+                "name": "Miami Heat",
+                "short": "Heat",
+                "score": "0",
                 "home": false,
-                "winner": true
+                "winner": false
+              }
+            ]
+          },
+          {
+            "id": "401910215",
+            "name": "San Antonio Spurs at Memphis Grizzlies",
+            "date": "2026-12-30T01:00Z",
+            "status": "Scheduled",
+            "detail": "Tue, December 29th at 8:00 PM EST",
+            "teams": [
+              {
+                "name": "Memphis Grizzlies",
+                "short": "Grizzlies",
+                "score": "0",
+                "home": true,
+                "winner": false
+              },
+              {
+                "name": "San Antonio Spurs",
+                "short": "Spurs",
+                "score": "0",
+                "home": false,
+                "winner": false
+              }
+            ]
+          },
+          {
+            "id": "401910216",
+            "name": "Milwaukee Bucks at Oklahoma City Thunder",
+            "date": "2026-12-30T01:00Z",
+            "status": "Scheduled",
+            "detail": "Tue, December 29th at 8:00 PM EST",
+            "teams": [
+              {
+                "name": "Oklahoma City Thunder",
+                "short": "Thunder",
+                "score": "0",
+                "home": true,
+                "winner": false
+              },
+              {
+                "name": "Milwaukee Bucks",
+                "short": "Bucks",
+                "score": "0",
+                "home": false,
+                "winner": false
+              }
+            ]
+          },
+          {
+            "id": "401910217",
+            "name": "Brooklyn Nets at Portland Trail Blazers",
+            "date": "2026-12-30T03:00Z",
+            "status": "Scheduled",
+            "detail": "Tue, December 29th at 10:00 PM EST",
+            "teams": [
+              {
+                "name": "Portland Trail Blazers",
+                "short": "Trail Blazers",
+                "score": "0",
+                "home": true,
+                "winner": false
+              },
+              {
+                "name": "Brooklyn Nets",
+                "short": "Nets",
+                "score": "0",
+                "home": false,
+                "winner": false
+              }
+            ]
+          },
+          {
+            "id": "401910218",
+            "name": "Philadelphia 76ers at Sacramento Kings",
+            "date": "2026-12-30T03:00Z",
+            "status": "Scheduled",
+            "detail": "Tue, December 29th at 10:00 PM EST",
+            "teams": [
+              {
+                "name": "Sacramento Kings",
+                "short": "Kings",
+                "score": "0",
+                "home": true,
+                "winner": false
+              },
+              {
+                "name": "Philadelphia 76ers",
+                "short": "76ers",
+                "score": "0",
+                "home": false,
+                "winner": false
+              }
+            ]
+          },
+          {
+            "id": "401910219",
+            "name": "Houston Rockets at Los Angeles Lakers",
+            "date": "2026-12-30T03:30Z",
+            "status": "Scheduled",
+            "detail": "Tue, December 29th at 10:30 PM EST",
+            "teams": [
+              {
+                "name": "Los Angeles Lakers",
+                "short": "Lakers",
+                "score": "0",
+                "home": true,
+                "winner": false
+              },
+              {
+                "name": "Houston Rockets",
+                "short": "Rockets",
+                "score": "0",
+                "home": false,
+                "winner": false
               }
             ]
           }
@@ -2603,130 +2718,153 @@
         "available": true,
         "games": [
           {
-            "id": "401893012",
-            "name": "Vegas Golden Knights at Minnesota Wild",
-            "date": "2026-12-28T19:00Z",
-            "status": "Final",
-            "detail": "Final/OT",
+            "id": "401893019",
+            "name": "Columbus Blue Jackets at Montreal Canadiens",
+            "date": "2026-12-30T00:00Z",
+            "status": "Scheduled",
+            "detail": "Tue, December 29th at 7:00 PM EST",
             "teams": [
               {
-                "name": "Minnesota Wild",
-                "short": "Wild",
-                "score": "4",
+                "name": "Montreal Canadiens",
+                "short": "Canadiens",
+                "score": "0",
                 "home": true,
-                "winner": true
+                "winner": false
               },
               {
-                "name": "Vegas Golden Knights",
-                "short": "Golden Knights",
-                "score": "3",
+                "name": "Columbus Blue Jackets",
+                "short": "Blue Jackets",
+                "score": "0",
                 "home": false,
                 "winner": false
               }
             ]
           },
           {
-            "id": "401893013",
-            "name": "Detroit Red Wings at Buffalo Sabres",
-            "date": "2026-12-29T00:00Z",
-            "status": "Final",
-            "detail": "Final",
+            "id": "401893020",
+            "name": "Dallas Stars at Ottawa Senators",
+            "date": "2026-12-30T00:00Z",
+            "status": "Scheduled",
+            "detail": "Tue, December 29th at 7:00 PM EST",
             "teams": [
               {
-                "name": "Buffalo Sabres",
-                "short": "Sabres",
-                "score": "2",
+                "name": "Ottawa Senators",
+                "short": "Senators",
+                "score": "0",
+                "home": true,
+                "winner": false
+              },
+              {
+                "name": "Dallas Stars",
+                "short": "Stars",
+                "score": "0",
+                "home": false,
+                "winner": false
+              }
+            ]
+          },
+          {
+            "id": "401893021",
+            "name": "Nashville Predators at Tampa Bay Lightning",
+            "date": "2026-12-30T00:00Z",
+            "status": "Scheduled",
+            "detail": "Tue, December 29th at 7:00 PM EST",
+            "teams": [
+              {
+                "name": "Tampa Bay Lightning",
+                "short": "Lightning",
+                "score": "0",
+                "home": true,
+                "winner": false
+              },
+              {
+                "name": "Nashville Predators",
+                "short": "Predators",
+                "score": "0",
+                "home": false,
+                "winner": false
+              }
+            ]
+          },
+          {
+            "id": "401893022",
+            "name": "Detroit Red Wings at New York Rangers",
+            "date": "2026-12-30T00:00Z",
+            "status": "Scheduled",
+            "detail": "Tue, December 29th at 7:00 PM EST",
+            "teams": [
+              {
+                "name": "New York Rangers",
+                "short": "Rangers",
+                "score": "0",
                 "home": true,
                 "winner": false
               },
               {
                 "name": "Detroit Red Wings",
                 "short": "Red Wings",
-                "score": "6",
-                "home": false,
-                "winner": true
-              }
-            ]
-          },
-          {
-            "id": "401893014",
-            "name": "Nashville Predators at Florida Panthers",
-            "date": "2026-12-29T00:00Z",
-            "status": "Final",
-            "detail": "Final/OT",
-            "teams": [
-              {
-                "name": "Florida Panthers",
-                "short": "Panthers",
-                "score": "3",
-                "home": true,
-                "winner": true
-              },
-              {
-                "name": "Nashville Predators",
-                "short": "Predators",
-                "score": "2",
+                "score": "0",
                 "home": false,
                 "winner": false
               }
             ]
           },
           {
-            "id": "401893015",
-            "name": "Edmonton Oilers at Washington Capitals",
-            "date": "2026-12-29T00:00Z",
-            "status": "Final",
-            "detail": "Final",
+            "id": "401893023",
+            "name": "Carolina Hurricanes at Pittsburgh Penguins",
+            "date": "2026-12-30T00:00Z",
+            "status": "Scheduled",
+            "detail": "Tue, December 29th at 7:00 PM EST",
             "teams": [
               {
-                "name": "Washington Capitals",
-                "short": "Capitals",
-                "score": "4",
+                "name": "Pittsburgh Penguins",
+                "short": "Penguins",
+                "score": "0",
                 "home": true,
-                "winner": true
-              },
-              {
-                "name": "Edmonton Oilers",
-                "short": "Oilers",
-                "score": "2",
-                "home": false,
                 "winner": false
-              }
-            ]
-          },
-          {
-            "id": "401893016",
-            "name": "Tampa Bay Lightning at Carolina Hurricanes",
-            "date": "2026-12-29T00:00Z",
-            "status": "Final",
-            "detail": "Final",
-            "teams": [
+              },
               {
                 "name": "Carolina Hurricanes",
                 "short": "Hurricanes",
-                "score": "6",
-                "home": true,
-                "winner": true
-              },
-              {
-                "name": "Tampa Bay Lightning",
-                "short": "Lightning",
-                "score": "2",
+                "score": "0",
                 "home": false,
                 "winner": false
               }
             ]
           },
           {
-            "id": "401893017",
-            "name": "San Jose Sharks at Winnipeg Jets",
-            "date": "2026-12-29T01:00Z",
-            "status": "Final",
-            "detail": "Final",
+            "id": "401893024",
+            "name": "Vegas Golden Knights at Chicago Blackhawks",
+            "date": "2026-12-30T01:00Z",
+            "status": "Scheduled",
+            "detail": "Tue, December 29th at 8:00 PM EST",
             "teams": [
               {
-                "name": "Winnipeg Jets",
-                "short": "Jets",
+                "name": "Chicago Blackhawks",
+                "short": "Blackhawks",
+                "score": "0",
+                "home": true,
+                "winner": false
+              },
+              {
+                "name": "Vegas Golden Knights",
+                "short": "Golden Knights",
+                "score": "0",
+                "home": false,
+                "winner": false
+              }
+            ]
+          },
+          {
+            "id": "401893025",
+            "name": "San Jose Sharks at Calgary Flames",
+            "date": "2026-12-30T01:00Z",
+            "status": "Scheduled",
+            "detail": "Tue, December 29th at 8:00 PM EST",
+            "teams": [
+              {
+                "name": "Calgary Flames",
+                "short": "Flames",
                 "score": "0",
                 "home": true,
                 "winner": false
@@ -2734,32 +2872,101 @@
               {
                 "name": "San Jose Sharks",
                 "short": "Sharks",
-                "score": "5",
+                "score": "0",
                 "home": false,
-                "winner": true
+                "winner": false
               }
             ]
           },
           {
-            "id": "401893018",
-            "name": "Los Angeles Kings at Vancouver Canucks",
-            "date": "2026-12-29T02:30Z",
-            "status": "Final",
-            "detail": "Final",
+            "id": "401893026",
+            "name": "St. Louis Blues at Colorado Avalanche",
+            "date": "2026-12-30T02:00Z",
+            "status": "Scheduled",
+            "detail": "Tue, December 29th at 9:00 PM EST",
             "teams": [
               {
-                "name": "Vancouver Canucks",
-                "short": "Canucks",
-                "score": "2",
+                "name": "Colorado Avalanche",
+                "short": "Avalanche",
+                "score": "0",
                 "home": true,
                 "winner": false
               },
               {
-                "name": "Los Angeles Kings",
-                "short": "Kings",
-                "score": "3",
+                "name": "St. Louis Blues",
+                "short": "Blues",
+                "score": "0",
                 "home": false,
-                "winner": true
+                "winner": false
+              }
+            ]
+          },
+          {
+            "id": "401893027",
+            "name": "New Jersey Devils at Utah Mammoth",
+            "date": "2026-12-30T02:00Z",
+            "status": "Scheduled",
+            "detail": "Tue, December 29th at 9:00 PM EST",
+            "teams": [
+              {
+                "name": "Utah Mammoth",
+                "short": "Mammoth",
+                "score": "0",
+                "home": true,
+                "winner": false
+              },
+              {
+                "name": "New Jersey Devils",
+                "short": "Devils",
+                "score": "0",
+                "home": false,
+                "winner": false
+              }
+            ]
+          },
+          {
+            "id": "401893028",
+            "name": "Philadelphia Flyers at Seattle Kraken",
+            "date": "2026-12-30T02:40Z",
+            "status": "Scheduled",
+            "detail": "Tue, December 29th at 9:40 PM EST",
+            "teams": [
+              {
+                "name": "Seattle Kraken",
+                "short": "Kraken",
+                "score": "0",
+                "home": true,
+                "winner": false
+              },
+              {
+                "name": "Philadelphia Flyers",
+                "short": "Flyers",
+                "score": "0",
+                "home": false,
+                "winner": false
+              }
+            ]
+          },
+          {
+            "id": "401893029",
+            "name": "Toronto Maple Leafs at Anaheim Ducks",
+            "date": "2026-12-30T03:00Z",
+            "status": "Scheduled",
+            "detail": "Tue, December 29th at 10:00 PM EST",
+            "teams": [
+              {
+                "name": "Anaheim Ducks",
+                "short": "Ducks",
+                "score": "0",
+                "home": true,
+                "winner": false
+              },
+              {
+                "name": "Toronto Maple Leafs",
+                "short": "Maple Leafs",
+                "score": "0",
+                "home": false,
+                "winner": false
               }
             ]
           }
@@ -3170,7 +3377,7 @@
   },
   "bets": {
     "available": true,
-    "updated_at": "2026-12-29 08:05 PT",
+    "updated_at": "2026-12-29 08:20 PT",
     "bets": [],
     "settled_pending": [
       {
@@ -3194,7 +3401,7 @@
   },
   "scout": {
     "available": true,
-    "updated_at": "2026-12-29 08:05 PT",
+    "updated_at": "2026-12-29 08:20 PT",
     "source": "SCOUT watch, updated 2026-12-14 10:20 PT",
     "artists": [
       {
@@ -3236,7 +3443,7 @@
   },
   "city": {
     "available": true,
-    "updated_at": "2026-12-29 08:05 PT",
+    "updated_at": "2026-12-29 08:20 PT",
     "score": 2772,
     "stage": "Megalopolis",
     "unlocked": [
@@ -3298,7 +3505,7 @@
   },
   "tasks": {
     "available": true,
-    "updated_at": "2026-12-29 08:05 PT",
+    "updated_at": "2026-12-29 08:20 PT",
     "source": "MEMORY.md commitments, Dec 6, 2026",
     "open_decisions": [
       {
@@ -3371,7 +3578,7 @@
   },
   "paycheck": {
     "available": true,
-    "updated_at": "2026-12-29 08:05 PT",
+    "updated_at": "2026-12-29 08:20 PT",
     "week_label": "Week of Dec 28 to Jan 3",
     "shifts": [
       {
