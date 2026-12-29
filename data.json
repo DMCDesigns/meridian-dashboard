@@ -1,12 +1,12 @@
 {
   "app": "MERIDIAN standalone",
   "layout_version": "2026-12-15-pizza-protein",
-  "generated_at": "2026-12-28T18:44:27-08:00",
-  "generated_at_label": "2026-12-28 18:44 PT",
+  "generated_at": "2026-12-28T18:59:41-08:00",
+  "generated_at_label": "2026-12-28 18:59 PT",
   "timezone": "America/Los_Angeles",
   "today": {
     "available": true,
-    "updated_at": "2026-12-28 18:44 PT",
+    "updated_at": "2026-12-28 18:59 PT",
     "date_label": "Monday, December 28, 2026",
     "weekday": "Monday",
     "classes": "Philosophy 9:30 to 10:50 AM, English 12:45 to 2:05 PM, Communications 2:15 to 3:35 PM, Statistics 5:15 to 7:20 PM. Out the door 8:00 AM.",
@@ -16,25 +16,25 @@
   },
   "weather": {
     "available": true,
-    "updated_at": "2026-12-28 18:44 PT",
-    "temp_f": 58.9,
-    "feels_like_f": 57.5,
-    "humidity_pct": 78,
-    "wind_mph": 5.0,
-    "code": 3,
+    "updated_at": "2026-12-28 18:59 PT",
+    "temp_f": 58.8,
+    "feels_like_f": 57.8,
+    "humidity_pct": 80,
+    "wind_mph": 4.3,
+    "code": 2,
     "days": [
       {
         "date": "2026-12-28",
         "high": 71.9,
         "low": 49.4,
-        "precip_pct": 28,
+        "precip_pct": 30,
         "code": 3
       },
       {
         "date": "2026-12-29",
         "high": 59.8,
         "low": 50.3,
-        "precip_pct": 58,
+        "precip_pct": 57,
         "code": 61
       },
       {
@@ -49,7 +49,7 @@
   },
   "olympus": {
     "available": true,
-    "updated_at": "2026-12-28 18:44 PT",
+    "updated_at": "2026-12-28 18:59 PT",
     "price": 29360.53,
     "previous": 29360.53,
     "change_pct": 0.0,
@@ -132,7 +132,7 @@
   },
   "money": {
     "available": true,
-    "updated_at": "2026-12-28 18:44 PT",
+    "updated_at": "2026-12-28 18:59 PT",
     "checking": 131.69,
     "savings": 280.0,
     "credit_card_owed": 190.62,
@@ -305,7 +305,7 @@
   },
   "school": {
     "available": true,
-    "updated_at": "2026-12-28 18:44 PT",
+    "updated_at": "2026-12-28 18:59 PT",
     "deadlines": [],
     "grades": {
       "COM ST 21": "98.07% A",
@@ -326,7 +326,7 @@
   },
   "gym": {
     "available": true,
-    "updated_at": "2026-12-28 18:44 PT",
+    "updated_at": "2026-12-28 18:59 PT",
     "plan": "Christmas transformation, Dec 7 to Dec 25, 2026",
     "reveal": "2026-12-25",
     "sessions_total": 13,
@@ -637,7 +637,7 @@
   },
   "monkey": {
     "available": true,
-    "updated_at": "2026-12-28 18:44 PT",
+    "updated_at": "2026-12-28 18:59 PT",
     "name": "Pablo",
     "health": 0,
     "state": "stinky",
@@ -721,7 +721,7 @@
   },
   "meals": {
     "available": true,
-    "updated_at": "2026-12-28 18:44 PT",
+    "updated_at": "2026-12-28 18:59 PT",
     "plan_range": "Dec 5 to Dec 21, 2026",
     "today": null,
     "next_days": [],
@@ -744,7 +744,7 @@
   },
   "picks": {
     "available": true,
-    "updated_at": "2026-12-28 18:44 PT",
+    "updated_at": "2026-12-28 18:59 PT",
     "model_status": "No piece of the model suite has a proven edge vs real book lines. Do not bet real money on it. Closest lead: NFL targets under-only, 58.1 to 58.6% win, needs about 500 flagged unders (at about 251).",
     "today_model_picks": [],
     "today_model_note": "Dec 11: no model picks issued. New model versions are paused until the book-line collection has 4 to 6 weeks of data.",
@@ -775,7 +775,7 @@
   },
   "feed": {
     "available": true,
-    "updated_at": "2026-12-28 18:44 PT",
+    "updated_at": "2026-12-28 18:59 PT",
     "items": [
       {
         "category": "Shopping",
@@ -852,7 +852,7 @@
   },
   "sports": {
     "available": true,
-    "updated_at": "2026-12-28 18:44 PT",
+    "updated_at": "2026-12-28 18:59 PT",
     "leagues": {
       "nfl": {
         "available": true,
@@ -861,8 +861,8 @@
             "id": "401873155",
             "name": "New York Giants at Detroit Lions",
             "date": "2026-12-29T01:15Z",
-            "status": "Halftime",
-            "detail": "Halftime",
+            "status": "In Progress",
+            "detail": "14:11 - 3rd Quarter",
             "teams": [
               {
                 "name": "Detroit Lions",
@@ -2509,19 +2509,19 @@
             "name": "New Orleans Pelicans at Toronto Raptors",
             "date": "2026-12-29T00:30Z",
             "status": "In Progress",
-            "detail": "6:13 - 4th Quarter",
+            "detail": "41.9 - 4th Quarter",
             "teams": [
               {
                 "name": "Toronto Raptors",
                 "short": "Raptors",
-                "score": "96",
+                "score": "108",
                 "home": true,
                 "winner": false
               },
               {
                 "name": "New Orleans Pelicans",
                 "short": "Pelicans",
-                "score": "75",
+                "score": "93",
                 "home": false,
                 "winner": false
               }
@@ -2532,19 +2532,19 @@
             "name": "Cleveland Cavaliers at Boston Celtics",
             "date": "2026-12-29T01:00Z",
             "status": "In Progress",
-            "detail": "6:52 - 3rd Quarter",
+            "detail": "1:44 - 3rd Quarter",
             "teams": [
               {
                 "name": "Boston Celtics",
                 "short": "Celtics",
-                "score": "73",
+                "score": "88",
                 "home": true,
                 "winner": false
               },
               {
                 "name": "Cleveland Cavaliers",
                 "short": "Cavaliers",
-                "score": "69",
+                "score": "89",
                 "home": false,
                 "winner": false
               }
@@ -2555,19 +2555,19 @@
             "name": "Golden State Warriors at Phoenix Suns",
             "date": "2026-12-29T02:00Z",
             "status": "In Progress",
-            "detail": "9:14 - 2nd Quarter",
+            "detail": "3:37 - 2nd Quarter",
             "teams": [
               {
                 "name": "Phoenix Suns",
                 "short": "Suns",
-                "score": "27",
+                "score": "46",
                 "home": true,
                 "winner": false
               },
               {
                 "name": "Golden State Warriors",
                 "short": "Warriors",
-                "score": "29",
+                "score": "38",
                 "home": false,
                 "winner": false
               }
@@ -2629,8 +2629,8 @@
             "id": "401893013",
             "name": "Detroit Red Wings at Buffalo Sabres",
             "date": "2026-12-29T00:00Z",
-            "status": "In Progress",
-            "detail": "0:23 - 3rd Period",
+            "status": "Final",
+            "detail": "Final",
             "teams": [
               {
                 "name": "Buffalo Sabres",
@@ -2644,7 +2644,7 @@
                 "short": "Red Wings",
                 "score": "6",
                 "home": false,
-                "winner": false
+                "winner": true
               }
             ]
           },
@@ -2652,15 +2652,15 @@
             "id": "401893014",
             "name": "Nashville Predators at Florida Panthers",
             "date": "2026-12-29T00:00Z",
-            "status": "In Progress",
-            "detail": "0:57 - 3rd Period",
+            "status": "Final",
+            "detail": "Final/OT",
             "teams": [
               {
                 "name": "Florida Panthers",
                 "short": "Panthers",
-                "score": "2",
+                "score": "3",
                 "home": true,
-                "winner": false
+                "winner": true
               },
               {
                 "name": "Nashville Predators",
@@ -2721,8 +2721,8 @@
             "id": "401893017",
             "name": "San Jose Sharks at Winnipeg Jets",
             "date": "2026-12-29T01:00Z",
-            "status": "End of Period",
-            "detail": "End of 3rd Period",
+            "status": "Final",
+            "detail": "Final",
             "teams": [
               {
                 "name": "Winnipeg Jets",
@@ -2736,7 +2736,7 @@
                 "short": "Sharks",
                 "score": "5",
                 "home": false,
-                "winner": false
+                "winner": true
               }
             ]
           },
@@ -2745,19 +2745,19 @@
             "name": "Los Angeles Kings at Vancouver Canucks",
             "date": "2026-12-29T02:30Z",
             "status": "In Progress",
-            "detail": "19:54 - 1st Period",
+            "detail": "11:12 - 1st Period",
             "teams": [
               {
                 "name": "Vancouver Canucks",
                 "short": "Canucks",
-                "score": "0",
+                "score": "1",
                 "home": true,
                 "winner": false
               },
               {
                 "name": "Los Angeles Kings",
                 "short": "Kings",
-                "score": "0",
+                "score": "1",
                 "home": false,
                 "winner": false
               }
@@ -3170,7 +3170,7 @@
   },
   "bets": {
     "available": true,
-    "updated_at": "2026-12-28 18:44 PT",
+    "updated_at": "2026-12-28 18:59 PT",
     "bets": [],
     "settled_pending": [
       {
@@ -3194,7 +3194,7 @@
   },
   "scout": {
     "available": true,
-    "updated_at": "2026-12-28 18:44 PT",
+    "updated_at": "2026-12-28 18:59 PT",
     "source": "SCOUT watch, updated 2026-12-14 10:20 PT",
     "artists": [
       {
@@ -3236,7 +3236,7 @@
   },
   "city": {
     "available": true,
-    "updated_at": "2026-12-28 18:44 PT",
+    "updated_at": "2026-12-28 18:59 PT",
     "score": 2772,
     "stage": "Megalopolis",
     "unlocked": [
@@ -3298,7 +3298,7 @@
   },
   "tasks": {
     "available": true,
-    "updated_at": "2026-12-28 18:44 PT",
+    "updated_at": "2026-12-28 18:59 PT",
     "source": "MEMORY.md commitments, Dec 6, 2026",
     "open_decisions": [
       {
@@ -3371,7 +3371,7 @@
   },
   "paycheck": {
     "available": true,
-    "updated_at": "2026-12-28 18:44 PT",
+    "updated_at": "2026-12-28 18:59 PT",
     "week_label": "Week of Dec 28 to Jan 3",
     "shifts": [
       {
