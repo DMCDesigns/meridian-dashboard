@@ -1,12 +1,12 @@
 {
   "app": "MERIDIAN standalone",
   "layout_version": "2026-12-15-pizza-protein",
-  "generated_at": "2026-12-28T17:44:26-08:00",
-  "generated_at_label": "2026-12-28 17:44 PT",
+  "generated_at": "2026-12-28T17:59:43-08:00",
+  "generated_at_label": "2026-12-28 17:59 PT",
   "timezone": "America/Los_Angeles",
   "today": {
     "available": true,
-    "updated_at": "2026-12-28 17:44 PT",
+    "updated_at": "2026-12-28 17:59 PT",
     "date_label": "Monday, December 28, 2026",
     "weekday": "Monday",
     "classes": "Philosophy 9:30 to 10:50 AM, English 12:45 to 2:05 PM, Communications 2:15 to 3:35 PM, Statistics 5:15 to 7:20 PM. Out the door 8:00 AM.",
@@ -16,10 +16,10 @@
   },
   "weather": {
     "available": true,
-    "updated_at": "2026-12-28 17:44 PT",
-    "temp_f": 59.9,
-    "feels_like_f": 58.5,
-    "humidity_pct": 77,
+    "updated_at": "2026-12-28 17:59 PT",
+    "temp_f": 59.4,
+    "feels_like_f": 57.1,
+    "humidity_pct": 70,
     "wind_mph": 5.3,
     "code": 3,
     "days": [
@@ -32,15 +32,15 @@
       },
       {
         "date": "2026-12-29",
-        "high": 59.9,
+        "high": 58.3,
         "low": 50.0,
         "precip_pct": 58,
         "code": 55
       },
       {
         "date": "2026-12-30",
-        "high": 59.0,
-        "low": 50.8,
+        "high": 58.7,
+        "low": 52.8,
         "precip_pct": 100,
         "code": 80
       }
@@ -49,7 +49,7 @@
   },
   "olympus": {
     "available": true,
-    "updated_at": "2026-12-28 17:44 PT",
+    "updated_at": "2026-12-28 17:59 PT",
     "price": 29360.53,
     "previous": 29360.53,
     "change_pct": 0.0,
@@ -132,7 +132,7 @@
   },
   "money": {
     "available": true,
-    "updated_at": "2026-12-28 17:44 PT",
+    "updated_at": "2026-12-28 17:59 PT",
     "checking": 131.69,
     "savings": 280.0,
     "credit_card_owed": 190.62,
@@ -305,7 +305,7 @@
   },
   "school": {
     "available": true,
-    "updated_at": "2026-12-28 17:44 PT",
+    "updated_at": "2026-12-28 17:59 PT",
     "deadlines": [],
     "grades": {
       "COM ST 21": "98.07% A",
@@ -326,7 +326,7 @@
   },
   "gym": {
     "available": true,
-    "updated_at": "2026-12-28 17:44 PT",
+    "updated_at": "2026-12-28 17:59 PT",
     "plan": "Christmas transformation, Dec 7 to Dec 25, 2026",
     "reveal": "2026-12-25",
     "sessions_total": 13,
@@ -637,7 +637,7 @@
   },
   "monkey": {
     "available": true,
-    "updated_at": "2026-12-28 17:44 PT",
+    "updated_at": "2026-12-28 17:59 PT",
     "name": "Pablo",
     "health": 0,
     "state": "stinky",
@@ -721,7 +721,7 @@
   },
   "meals": {
     "available": true,
-    "updated_at": "2026-12-28 17:44 PT",
+    "updated_at": "2026-12-28 17:59 PT",
     "plan_range": "Dec 5 to Dec 21, 2026",
     "today": null,
     "next_days": [],
@@ -744,7 +744,7 @@
   },
   "picks": {
     "available": true,
-    "updated_at": "2026-12-28 17:44 PT",
+    "updated_at": "2026-12-28 17:59 PT",
     "model_status": "No piece of the model suite has a proven edge vs real book lines. Do not bet real money on it. Closest lead: NFL targets under-only, 58.1 to 58.6% win, needs about 500 flagged unders (at about 251).",
     "today_model_picks": [],
     "today_model_note": "Dec 11: no model picks issued. New model versions are paused until the book-line collection has 4 to 6 weeks of data.",
@@ -775,8 +775,15 @@
   },
   "feed": {
     "available": true,
-    "updated_at": "2026-12-28 17:44 PT",
+    "updated_at": "2026-12-28 17:59 PT",
     "items": [
+      {
+        "category": "Shopping",
+        "day": "Mon Dec 28",
+        "excerpt": "The preview carousel leans on hoodies and baggy sweatpants. The comments underneath are mostly requests for discontinued favorites to come back.",
+        "kicker": "Noon tomorrow",
+        "title": "YoungLA's last 2026 restock goes live Tuesday at noon PT"
+      },
       {
         "category": "Careers",
         "day": "Mon Dec 28",
@@ -839,20 +846,13 @@
         "excerpt": "The untitled, nearly six-minute track is on his @blonded Instagram and not on major streaming services. Taylor Russell opens it with a spoken holiday message before Ocean takes over.",
         "kicker": "Sorry, always late",
         "title": "Frank Ocean releases first new song in five years"
-      },
-      {
-        "category": "Los Angeles",
-        "day": "Sun Dec 27",
-        "excerpt": "LACMA admits L.A. County residents free after 3 p.m. on weekdays with valid ID. Monday's window fills the afternoon between the Petersen and skating at L.A. Live that night.",
-        "kicker": "Free after three",
-        "title": "LACMA is free Monday after 3 p.m. for county residents"
       }
     ],
-    "source": "Muse Feed, snapshot 2026-12-28 16:33 PT"
+    "source": "Muse Feed, snapshot 2026-12-28 17:59 PT"
   },
   "sports": {
     "available": true,
-    "updated_at": "2026-12-28 17:44 PT",
+    "updated_at": "2026-12-28 17:59 PT",
     "leagues": {
       "nfl": {
         "available": true,
@@ -862,7 +862,7 @@
             "name": "New York Giants at Detroit Lions",
             "date": "2026-12-29T01:15Z",
             "status": "In Progress",
-            "detail": "1:21 - 1st Quarter",
+            "detail": "13:13 - 2nd Quarter",
             "teams": [
               {
                 "name": "Detroit Lions",
@@ -2508,13 +2508,13 @@
             "id": "401910207",
             "name": "New Orleans Pelicans at Toronto Raptors",
             "date": "2026-12-29T00:30Z",
-            "status": "Halftime",
-            "detail": "Halftime",
+            "status": "In Progress",
+            "detail": "10:21 - 3rd Quarter",
             "teams": [
               {
                 "name": "Toronto Raptors",
                 "short": "Raptors",
-                "score": "55",
+                "score": "62",
                 "home": true,
                 "winner": false
               },
@@ -2531,20 +2531,20 @@
             "id": "401910208",
             "name": "Cleveland Cavaliers at Boston Celtics",
             "date": "2026-12-29T01:00Z",
-            "status": "End of Period",
-            "detail": "End of 1st Quarter",
+            "status": "In Progress",
+            "detail": "5:41 - 2nd Quarter",
             "teams": [
               {
                 "name": "Boston Celtics",
                 "short": "Celtics",
-                "score": "31",
+                "score": "44",
                 "home": true,
                 "winner": false
               },
               {
                 "name": "Cleveland Cavaliers",
                 "short": "Cavaliers",
-                "score": "26",
+                "score": "34",
                 "home": false,
                 "winner": false
               }
@@ -2629,8 +2629,8 @@
             "id": "401893013",
             "name": "Detroit Red Wings at Buffalo Sabres",
             "date": "2026-12-29T00:00Z",
-            "status": "In Progress",
-            "detail": "1:08 - 2nd Period",
+            "status": "End of Period",
+            "detail": "End of 2nd Period",
             "teams": [
               {
                 "name": "Buffalo Sabres",
@@ -2652,8 +2652,8 @@
             "id": "401893014",
             "name": "Nashville Predators at Florida Panthers",
             "date": "2026-12-29T00:00Z",
-            "status": "In Progress",
-            "detail": "1:24 - 2nd Period",
+            "status": "End of Period",
+            "detail": "End of 2nd Period",
             "teams": [
               {
                 "name": "Florida Panthers",
@@ -2675,8 +2675,8 @@
             "id": "401893015",
             "name": "Edmonton Oilers at Washington Capitals",
             "date": "2026-12-29T00:00Z",
-            "status": "In Progress",
-            "detail": "1:05 - 2nd Period",
+            "status": "End of Period",
+            "detail": "End of 2nd Period",
             "teams": [
               {
                 "name": "Washington Capitals",
@@ -2698,8 +2698,8 @@
             "id": "401893016",
             "name": "Tampa Bay Lightning at Carolina Hurricanes",
             "date": "2026-12-29T00:00Z",
-            "status": "In Progress",
-            "detail": "1:27 - 2nd Period",
+            "status": "End of Period",
+            "detail": "End of 2nd Period",
             "teams": [
               {
                 "name": "Carolina Hurricanes",
@@ -2721,8 +2721,8 @@
             "id": "401893017",
             "name": "San Jose Sharks at Winnipeg Jets",
             "date": "2026-12-29T01:00Z",
-            "status": "In Progress",
-            "detail": "1:03 - 2nd Period",
+            "status": "End of Period",
+            "detail": "End of 2nd Period",
             "teams": [
               {
                 "name": "Winnipeg Jets",
@@ -3170,7 +3170,7 @@
   },
   "bets": {
     "available": true,
-    "updated_at": "2026-12-28 17:44 PT",
+    "updated_at": "2026-12-28 17:59 PT",
     "bets": [],
     "settled_pending": [
       {
@@ -3194,7 +3194,7 @@
   },
   "scout": {
     "available": true,
-    "updated_at": "2026-12-28 17:44 PT",
+    "updated_at": "2026-12-28 17:59 PT",
     "source": "SCOUT watch, updated 2026-12-14 10:20 PT",
     "artists": [
       {
@@ -3236,7 +3236,7 @@
   },
   "city": {
     "available": true,
-    "updated_at": "2026-12-28 17:44 PT",
+    "updated_at": "2026-12-28 17:59 PT",
     "score": 2772,
     "stage": "Megalopolis",
     "unlocked": [
@@ -3298,7 +3298,7 @@
   },
   "tasks": {
     "available": true,
-    "updated_at": "2026-12-28 17:44 PT",
+    "updated_at": "2026-12-28 17:59 PT",
     "source": "MEMORY.md commitments, Dec 6, 2026",
     "open_decisions": [
       {
@@ -3371,7 +3371,7 @@
   },
   "paycheck": {
     "available": true,
-    "updated_at": "2026-12-28 17:44 PT",
+    "updated_at": "2026-12-28 17:59 PT",
     "week_label": "Week of Dec 28 to Jan 3",
     "shifts": [
       {
