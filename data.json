@@ -1,12 +1,12 @@
 {
   "app": "MERIDIAN standalone",
   "layout_version": "2026-12-15-pizza-protein",
-  "generated_at": "2026-12-28T19:44:38-08:00",
-  "generated_at_label": "2026-12-28 19:44 PT",
+  "generated_at": "2026-12-28T19:59:52-08:00",
+  "generated_at_label": "2026-12-28 19:59 PT",
   "timezone": "America/Los_Angeles",
   "today": {
     "available": true,
-    "updated_at": "2026-12-28 19:44 PT",
+    "updated_at": "2026-12-28 19:59 PT",
     "date_label": "Monday, December 28, 2026",
     "weekday": "Monday",
     "classes": "Philosophy 9:30 to 10:50 AM, English 12:45 to 2:05 PM, Communications 2:15 to 3:35 PM, Statistics 5:15 to 7:20 PM. Out the door 8:00 AM.",
@@ -45,11 +45,11 @@
         "code": 80
       }
     ],
-    "source": "Open-Meteo, live fetch"
+    "source": "Open-Meteo, live fetch (live fetch failed, showing last good value)"
   },
   "olympus": {
     "available": true,
-    "updated_at": "2026-12-28 19:44 PT",
+    "updated_at": "2026-12-28 19:59 PT",
     "price": 29360.53,
     "previous": 29360.53,
     "change_pct": 0.0,
@@ -132,7 +132,7 @@
   },
   "money": {
     "available": true,
-    "updated_at": "2026-12-28 19:44 PT",
+    "updated_at": "2026-12-28 19:59 PT",
     "checking": 131.69,
     "savings": 280.0,
     "credit_card_owed": 190.62,
@@ -305,7 +305,7 @@
   },
   "school": {
     "available": true,
-    "updated_at": "2026-12-28 19:44 PT",
+    "updated_at": "2026-12-28 19:59 PT",
     "deadlines": [],
     "grades": {
       "COM ST 21": "98.07% A",
@@ -326,7 +326,7 @@
   },
   "gym": {
     "available": true,
-    "updated_at": "2026-12-28 19:44 PT",
+    "updated_at": "2026-12-28 19:59 PT",
     "plan": "Christmas transformation, Dec 7 to Dec 25, 2026",
     "reveal": "2026-12-25",
     "sessions_total": 13,
@@ -637,7 +637,7 @@
   },
   "monkey": {
     "available": true,
-    "updated_at": "2026-12-28 19:44 PT",
+    "updated_at": "2026-12-28 19:59 PT",
     "name": "Pablo",
     "health": 0,
     "state": "stinky",
@@ -721,7 +721,7 @@
   },
   "meals": {
     "available": true,
-    "updated_at": "2026-12-28 19:44 PT",
+    "updated_at": "2026-12-28 19:59 PT",
     "plan_range": "Dec 5 to Dec 21, 2026",
     "today": null,
     "next_days": [],
@@ -744,7 +744,7 @@
   },
   "picks": {
     "available": true,
-    "updated_at": "2026-12-28 19:44 PT",
+    "updated_at": "2026-12-28 19:59 PT",
     "model_status": "No piece of the model suite has a proven edge vs real book lines. Do not bet real money on it. Closest lead: NFL targets under-only, 58.1 to 58.6% win, needs about 500 flagged unders (at about 251).",
     "today_model_picks": [],
     "today_model_note": "Dec 11: no model picks issued. New model versions are paused until the book-line collection has 4 to 6 weeks of data.",
@@ -775,8 +775,15 @@
   },
   "feed": {
     "available": true,
-    "updated_at": "2026-12-28 19:44 PT",
+    "updated_at": "2026-12-28 19:59 PT",
     "items": [
+      {
+        "category": "NBA",
+        "day": "Mon Dec 28",
+        "excerpt": "Michael Porter Jr. made two of his three shots from deep in 25 minutes tonight. Three attempts never gave a 4+ or 5+ threes line a real chance, even with his shot falling.",
+        "kicker": "Porter's line is final",
+        "title": "Raptors beat Pelicans 108-95"
+      },
       {
         "category": "Shopping",
         "day": "Mon Dec 28",
@@ -839,20 +846,13 @@
         "excerpt": "Lawrence cleared concussion protocol for the 5:20 PM PT kickoff in Dallas. Travis Hunter is questionable with a thumb injury, so his status is the late check before the game.",
         "kicker": "Sunday night check",
         "title": "Trevor Lawrence returns tonight against the Cowboys"
-      },
-      {
-        "category": "Music",
-        "day": "Sun Dec 27",
-        "excerpt": "The untitled, nearly six-minute track is on his @blonded Instagram and not on major streaming services. Taylor Russell opens it with a spoken holiday message before Ocean takes over.",
-        "kicker": "Sorry, always late",
-        "title": "Frank Ocean releases first new song in five years"
       }
     ],
-    "source": "Muse Feed, snapshot 2026-12-28 19:14 PT"
+    "source": "Muse Feed, snapshot 2026-12-28 20:00 PT"
   },
   "sports": {
     "available": true,
-    "updated_at": "2026-12-28 19:44 PT",
+    "updated_at": "2026-12-28 19:59 PT",
     "leagues": {
       "nfl": {
         "available": true,
@@ -862,7 +862,7 @@
             "name": "New York Giants at Detroit Lions",
             "date": "2026-12-29T01:15Z",
             "status": "In Progress",
-            "detail": "11:45 - 4th Quarter",
+            "detail": "5:21 - 4th Quarter",
             "teams": [
               {
                 "name": "Detroit Lions",
@@ -874,7 +874,7 @@
               {
                 "name": "New York Giants",
                 "short": "Giants",
-                "score": "7",
+                "score": "10",
                 "home": false,
                 "winner": false
               }
@@ -2555,19 +2555,19 @@
             "name": "Golden State Warriors at Phoenix Suns",
             "date": "2026-12-29T02:00Z",
             "status": "In Progress",
-            "detail": "2:29 - 3rd Quarter",
+            "detail": "7:46 - 4th Quarter",
             "teams": [
               {
                 "name": "Phoenix Suns",
                 "short": "Suns",
-                "score": "91",
+                "score": "99",
                 "home": true,
                 "winner": false
               },
               {
                 "name": "Golden State Warriors",
                 "short": "Warriors",
-                "score": "70",
+                "score": "91",
                 "home": false,
                 "winner": false
               }
@@ -2577,20 +2577,20 @@
             "id": "401910210",
             "name": "Minnesota Timberwolves at Denver Nuggets",
             "date": "2026-12-29T03:30Z",
-            "status": "Scheduled",
-            "detail": "Mon, December 28th at 10:30 PM EST",
+            "status": "In Progress",
+            "detail": "5:17 - 1st Quarter",
             "teams": [
               {
                 "name": "Denver Nuggets",
                 "short": "Nuggets",
-                "score": "0",
+                "score": "12",
                 "home": true,
                 "winner": false
               },
               {
                 "name": "Minnesota Timberwolves",
                 "short": "Timberwolves",
-                "score": "0",
+                "score": "16",
                 "home": false,
                 "winner": false
               }
@@ -2745,7 +2745,7 @@
             "name": "Los Angeles Kings at Vancouver Canucks",
             "date": "2026-12-29T02:30Z",
             "status": "In Progress",
-            "detail": "17:10 - 2nd Period",
+            "detail": "8:34 - 2nd Period",
             "teams": [
               {
                 "name": "Vancouver Canucks",
@@ -3170,7 +3170,7 @@
   },
   "bets": {
     "available": true,
-    "updated_at": "2026-12-28 19:44 PT",
+    "updated_at": "2026-12-28 19:59 PT",
     "bets": [],
     "settled_pending": [
       {
@@ -3194,7 +3194,7 @@
   },
   "scout": {
     "available": true,
-    "updated_at": "2026-12-28 19:44 PT",
+    "updated_at": "2026-12-28 19:59 PT",
     "source": "SCOUT watch, updated 2026-12-14 10:20 PT",
     "artists": [
       {
@@ -3236,7 +3236,7 @@
   },
   "city": {
     "available": true,
-    "updated_at": "2026-12-28 19:44 PT",
+    "updated_at": "2026-12-28 19:59 PT",
     "score": 2772,
     "stage": "Megalopolis",
     "unlocked": [
@@ -3298,7 +3298,7 @@
   },
   "tasks": {
     "available": true,
-    "updated_at": "2026-12-28 19:44 PT",
+    "updated_at": "2026-12-28 19:59 PT",
     "source": "MEMORY.md commitments, Dec 6, 2026",
     "open_decisions": [
       {
@@ -3371,7 +3371,7 @@
   },
   "paycheck": {
     "available": true,
-    "updated_at": "2026-12-28 19:44 PT",
+    "updated_at": "2026-12-28 19:59 PT",
     "week_label": "Week of Dec 28 to Jan 3",
     "shifts": [
       {
