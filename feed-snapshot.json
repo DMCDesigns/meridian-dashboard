@@ -1,1 +1,75 @@
-{"items": [{"category": "Gaming", "day": "Tue Dec 29", "excerpt": "Xbox Support emailed at 12:32 AM today that the decision on your refund request is posted in the Xbox Refunds Center. That is where you will see whether the money is coming back.", "kicker": "Decision is in", "title": "Your Xbox refund decision is ready to view"}, {"category": "Careers", "day": "Tue Dec 29", "excerpt": "Applications for the BMO role close January 24, 2027. BMO typically wants two to three years of relevant experience, so this is a reach application rather than a clean fit.", "kicker": "New branch, real stretch", "title": "BMO posted a Los Angeles relationship banker role"}, {"category": "Creator economy", "day": "Tue Dec 29", "excerpt": "The Postmates campaign asks Los Angeles creators for two TikTok posts about one of four local restaurants. The starting rate is $500 before the platform's 15% fee.", "kicker": "Two posts, paid", "title": "Postmates creator applications close today"}, {"category": "Boxing", "day": "Tue Dec 29", "excerpt": "Lara called for the rematch after retaining his WBA middleweight title against Tim Tszyu. Canelo took their first meeting by controversial split decision in 2014.", "kicker": "The old score", "title": "Erislandy Lara calls out Canelo Alvarez for a rematch"}, {"category": "Weather", "day": "Tue Dec 29", "excerpt": "A flood watch runs from 10 PM Wednesday until 4 AM Saturday. Friday then brings thunderstorms with 2.06 inches of rain expected during the day.", "kicker": "Wet holiday stretch", "title": "New Year's Eve in Los Angeles is forecast for 100% rain"}, {"category": "Education", "day": "Tue Dec 29", "excerpt": "You invite each required contributor by email to complete their section of the 2027-28 form. If a required contributor withholds consent for the IRS transfer, you are ineligible for federal student aid even if tax information is entered manually.", "kicker": "One consent each", "title": "Every FAFSA contributor must consent to the IRS transfer"}, {"category": "Music", "day": "Tue Dec 29", "excerpt": "ICEMAN opened with 463,000 units, the biggest first week in hip-hop this year. All three of Drake's 2026 projects landed in the top 10.", "kicker": "Three in the ten", "title": "Drake dominates hip-hop's 2026 first-week sales list"}, {"category": "NFL", "day": "Tue Dec 29", "excerpt": "Sean McVay said Monday that Adams is less likely than likely to be available against the Buccaneers. Los Angeles stays alive only if it wins Sunday while Seattle beats Carolina and the Jets beat Minnesota.", "kicker": "Three results or out", "title": "Davante Adams is unlikely to play Sunday at Tampa Bay"}, {"category": "NBA", "day": "Tue Dec 29", "excerpt": "Doncic is the only Laker in doubt for tonight's 7:30 PM PT tipoff against Houston. If he sits a third straight game, Quentin Grimes' replacement lineup has outscored opponents by 30.2 points per 100 possessions this season.", "kicker": "Grimes on standby", "title": "Luka Doncic upgraded to questionable for Rockets game"}, {"category": "Careers", "day": "Tue Dec 29", "excerpt": "The full-time role is entry level, with 0-2 years of relevant experience listed. It also requires NMLS registration under the SAFE Act.", "kicker": "Last day to apply", "title": "Citi's Studio City personal banker posting closes today"}], "updated_at": "2026-12-29 21:44 PT"}
+{
+  "updated_at": "2026-12-29 21:59 PT",
+  "items": [
+    {
+      "day": "Tue Dec 29",
+      "kicker": "Baggy sweats back",
+      "category": "Shopping",
+      "title": "YoungLA's final 2026 restock is live",
+      "excerpt": "The 2071 Baggy Ass Sweats are the headline return in YoungLA's live restock. The 5098 Tree Camo Hoodies made the cut too."
+    },
+    {
+      "day": "Tue Dec 29",
+      "kicker": "Decision is in",
+      "category": "Gaming",
+      "title": "Your Xbox refund decision is ready to view",
+      "excerpt": "Xbox Support emailed at 12:32 AM today that the decision on your refund request is posted in the Xbox Refunds Center. That is where you will see whether the money is coming back."
+    },
+    {
+      "day": "Tue Dec 29",
+      "kicker": "New branch, real stretch",
+      "category": "Careers",
+      "title": "BMO posted a Los Angeles relationship banker role",
+      "excerpt": "Applications for the BMO role close January 24, 2027. BMO typically wants two to three years of relevant experience, so this is a reach application rather than a clean fit."
+    },
+    {
+      "day": "Tue Dec 29",
+      "kicker": "Two posts, paid",
+      "category": "Creator economy",
+      "title": "Postmates creator applications close today",
+      "excerpt": "The Postmates campaign asks Los Angeles creators for two TikTok posts about one of four local restaurants. The starting rate is $500 before the platform's 15% fee."
+    },
+    {
+      "day": "Tue Dec 29",
+      "kicker": "The old score",
+      "category": "Boxing",
+      "title": "Erislandy Lara calls out Canelo Alvarez for a rematch",
+      "excerpt": "Lara called for the rematch after retaining his WBA middleweight title against Tim Tszyu. Canelo took their first meeting by controversial split decision in 2014."
+    },
+    {
+      "day": "Tue Dec 29",
+      "kicker": "Wet holiday stretch",
+      "category": "Weather",
+      "title": "New Year's Eve in Los Angeles is forecast for 100% rain",
+      "excerpt": "A flood watch runs from 10 PM Wednesday until 4 AM Saturday. Friday then brings thunderstorms with 2.06 inches of rain expected during the day."
+    },
+    {
+      "day": "Tue Dec 29",
+      "kicker": "One consent each",
+      "category": "Education",
+      "title": "Every FAFSA contributor must consent to the IRS transfer",
+      "excerpt": "You invite each required contributor by email to complete their section of the 2027-28 form. If a required contributor withholds consent for the IRS transfer, you are ineligible for federal student aid even if tax information is entered manually."
+    },
+    {
+      "day": "Tue Dec 29",
+      "kicker": "Three in the ten",
+      "category": "Music",
+      "title": "Drake dominates hip-hop's 2026 first-week sales list",
+      "excerpt": "ICEMAN opened with 463,000 units, the biggest first week in hip-hop this year. All three of Drake's 2026 projects landed in the top 10."
+    },
+    {
+      "day": "Tue Dec 29",
+      "kicker": "Three results or out",
+      "category": "NFL",
+      "title": "Davante Adams is unlikely to play Sunday at Tampa Bay",
+      "excerpt": "Sean McVay said Monday that Adams is less likely than likely to be available against the Buccaneers. Los Angeles stays alive only if it wins Sunday while Seattle beats Carolina and the Jets beat Minnesota."
+    },
+    {
+      "day": "Tue Dec 29",
+      "kicker": "Grimes on standby",
+      "category": "NBA",
+      "title": "Luka Doncic upgraded to questionable for Rockets game",
+      "excerpt": "Doncic is the only Laker in doubt for tonight's 7:30 PM PT tipoff against Houston. If he sits a third straight game, Quentin Grimes' replacement lineup has outscored opponents by 30.2 points per 100 possessions this season."
+    }
+  ]
+}
