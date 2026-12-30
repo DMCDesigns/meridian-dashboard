@@ -1,6 +1,13 @@
 {
-  "updated_at": "2026-12-29 23:45 PT",
+  "updated_at": "2026-12-29 23:59 PT",
   "items": [
+    {
+      "day": "Tue Dec 29",
+      "kicker": "Before December ends",
+      "category": "Gaming",
+      "title": "Horizon Plus subscribers must claim December games by December 31",
+      "excerpt": "Kaiju Battle Simulator and GORN 2 are December's games to claim before Thursday. Batman: Arkham Shadow is in the catalog too, regularly $49.99."
+    },
     {
       "day": "Tue Dec 29",
       "kicker": "Baggy sweats back",
@@ -63,13 +70,6 @@
       "category": "NFL",
       "title": "Davante Adams is unlikely to play Sunday at Tampa Bay",
       "excerpt": "Sean McVay said Monday that Adams is less likely than likely to be available against the Buccaneers. Los Angeles stays alive only if it wins Sunday while Seattle beats Carolina and the Jets beat Minnesota."
-    },
-    {
-      "day": "Tue Dec 29",
-      "kicker": "Grimes on standby",
-      "category": "NBA",
-      "title": "Luka Doncic upgraded to questionable for Rockets game",
-      "excerpt": "Doncic is the only Laker in doubt for tonight's 7:30 PM PT tipoff against Houston. If he sits a third straight game, Quentin Grimes' replacement lineup has outscored opponents by 30.2 points per 100 possessions this season."
     }
   ]
 }
