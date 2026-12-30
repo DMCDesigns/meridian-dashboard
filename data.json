@@ -1,12 +1,12 @@
 {
   "app": "MERIDIAN standalone",
   "layout_version": "2026-12-15-pizza-protein",
-  "generated_at": "2026-12-29T21:44:48-08:00",
-  "generated_at_label": "2026-12-29 21:44 PT",
+  "generated_at": "2026-12-29T22:00:03-08:00",
+  "generated_at_label": "2026-12-29 22:00 PT",
   "timezone": "America/Los_Angeles",
   "today": {
     "available": true,
-    "updated_at": "2026-12-29 21:44 PT",
+    "updated_at": "2026-12-29 22:00 PT",
     "date_label": "Tuesday, December 29, 2026",
     "weekday": "Tuesday",
     "classes": "Film 8:30 AM to 12:35 PM. Out the door 7:00 AM.",
@@ -45,11 +45,11 @@
         "code": 81
       }
     ],
-    "source": "Open-Meteo, live fetch (live fetch failed, showing last good value)"
+    "source": "Open-Meteo, live fetch (live fetch failed, showing last good value) (live fetch failed, showing last good value)"
   },
   "olympus": {
     "available": true,
-    "updated_at": "2026-12-29 21:44 PT",
+    "updated_at": "2026-12-29 22:00 PT",
     "price": 29360.53,
     "previous": 29360.53,
     "change_pct": 0.0,
@@ -132,7 +132,7 @@
   },
   "money": {
     "available": true,
-    "updated_at": "2026-12-29 21:44 PT",
+    "updated_at": "2026-12-29 22:00 PT",
     "checking": 131.69,
     "savings": 280.0,
     "credit_card_owed": 190.62,
@@ -305,7 +305,7 @@
   },
   "school": {
     "available": true,
-    "updated_at": "2026-12-29 21:44 PT",
+    "updated_at": "2026-12-29 22:00 PT",
     "deadlines": [],
     "grades": {
       "COM ST 21": "98.07% A",
@@ -326,7 +326,7 @@
   },
   "gym": {
     "available": true,
-    "updated_at": "2026-12-29 21:44 PT",
+    "updated_at": "2026-12-29 22:00 PT",
     "plan": "Christmas transformation, Dec 7 to Dec 25, 2026",
     "reveal": "2026-12-25",
     "sessions_total": 13,
@@ -637,7 +637,7 @@
   },
   "monkey": {
     "available": true,
-    "updated_at": "2026-12-29 21:44 PT",
+    "updated_at": "2026-12-29 22:00 PT",
     "name": "Pablo",
     "health": 0,
     "state": "stinky",
@@ -721,7 +721,7 @@
   },
   "meals": {
     "available": true,
-    "updated_at": "2026-12-29 21:44 PT",
+    "updated_at": "2026-12-29 22:00 PT",
     "plan_range": "Dec 5 to Dec 21, 2026",
     "today": null,
     "next_days": [],
@@ -744,7 +744,7 @@
   },
   "picks": {
     "available": true,
-    "updated_at": "2026-12-29 21:44 PT",
+    "updated_at": "2026-12-29 22:00 PT",
     "model_status": "No piece of the model suite has a proven edge vs real book lines. Do not bet real money on it. Closest lead: NFL targets under-only, 58.1 to 58.6% win, needs about 500 flagged unders (at about 251).",
     "today_model_picks": [],
     "today_model_note": "Dec 11: no model picks issued. New model versions are paused until the book-line collection has 4 to 6 weeks of data.",
@@ -775,84 +775,84 @@
   },
   "feed": {
     "available": true,
-    "updated_at": "2026-12-29 21:44 PT",
+    "updated_at": "2026-12-29 22:00 PT",
     "items": [
       {
-        "category": "Gaming",
         "day": "Tue Dec 29",
-        "excerpt": "Xbox Support emailed at 12:32 AM today that the decision on your refund request is posted in the Xbox Refunds Center. That is where you will see whether the money is coming back.",
+        "kicker": "Baggy sweats back",
+        "category": "Shopping",
+        "title": "YoungLA's final 2026 restock is live",
+        "excerpt": "The 2071 Baggy Ass Sweats are the headline return in YoungLA's live restock. The 5098 Tree Camo Hoodies made the cut too."
+      },
+      {
+        "day": "Tue Dec 29",
         "kicker": "Decision is in",
-        "title": "Your Xbox refund decision is ready to view"
+        "category": "Gaming",
+        "title": "Your Xbox refund decision is ready to view",
+        "excerpt": "Xbox Support emailed at 12:32 AM today that the decision on your refund request is posted in the Xbox Refunds Center. That is where you will see whether the money is coming back."
       },
       {
-        "category": "Careers",
         "day": "Tue Dec 29",
-        "excerpt": "Applications for the BMO role close January 24, 2027. BMO typically wants two to three years of relevant experience, so this is a reach application rather than a clean fit.",
         "kicker": "New branch, real stretch",
-        "title": "BMO posted a Los Angeles relationship banker role"
-      },
-      {
-        "category": "Creator economy",
-        "day": "Tue Dec 29",
-        "excerpt": "The Postmates campaign asks Los Angeles creators for two TikTok posts about one of four local restaurants. The starting rate is $500 before the platform's 15% fee.",
-        "kicker": "Two posts, paid",
-        "title": "Postmates creator applications close today"
-      },
-      {
-        "category": "Boxing",
-        "day": "Tue Dec 29",
-        "excerpt": "Lara called for the rematch after retaining his WBA middleweight title against Tim Tszyu. Canelo took their first meeting by controversial split decision in 2014.",
-        "kicker": "The old score",
-        "title": "Erislandy Lara calls out Canelo Alvarez for a rematch"
-      },
-      {
-        "category": "Weather",
-        "day": "Tue Dec 29",
-        "excerpt": "A flood watch runs from 10 PM Wednesday until 4 AM Saturday. Friday then brings thunderstorms with 2.06 inches of rain expected during the day.",
-        "kicker": "Wet holiday stretch",
-        "title": "New Year's Eve in Los Angeles is forecast for 100% rain"
-      },
-      {
-        "category": "Education",
-        "day": "Tue Dec 29",
-        "excerpt": "You invite each required contributor by email to complete their section of the 2027-28 form. If a required contributor withholds consent for the IRS transfer, you are ineligible for federal student aid even if tax information is entered manually.",
-        "kicker": "One consent each",
-        "title": "Every FAFSA contributor must consent to the IRS transfer"
-      },
-      {
-        "category": "Music",
-        "day": "Tue Dec 29",
-        "excerpt": "ICEMAN opened with 463,000 units, the biggest first week in hip-hop this year. All three of Drake's 2026 projects landed in the top 10.",
-        "kicker": "Three in the ten",
-        "title": "Drake dominates hip-hop's 2026 first-week sales list"
-      },
-      {
-        "category": "NFL",
-        "day": "Tue Dec 29",
-        "excerpt": "Sean McVay said Monday that Adams is less likely than likely to be available against the Buccaneers. Los Angeles stays alive only if it wins Sunday while Seattle beats Carolina and the Jets beat Minnesota.",
-        "kicker": "Three results or out",
-        "title": "Davante Adams is unlikely to play Sunday at Tampa Bay"
-      },
-      {
-        "category": "NBA",
-        "day": "Tue Dec 29",
-        "excerpt": "Doncic is the only Laker in doubt for tonight's 7:30 PM PT tipoff against Houston. If he sits a third straight game, Quentin Grimes' replacement lineup has outscored opponents by 30.2 points per 100 possessions this season.",
-        "kicker": "Grimes on standby",
-        "title": "Luka Doncic upgraded to questionable for Rockets game"
-      },
-      {
         "category": "Careers",
+        "title": "BMO posted a Los Angeles relationship banker role",
+        "excerpt": "Applications for the BMO role close January 24, 2027. BMO typically wants two to three years of relevant experience, so this is a reach application rather than a clean fit."
+      },
+      {
         "day": "Tue Dec 29",
-        "excerpt": "The full-time role is entry level, with 0-2 years of relevant experience listed. It also requires NMLS registration under the SAFE Act.",
-        "kicker": "Last day to apply",
-        "title": "Citi's Studio City personal banker posting closes today"
+        "kicker": "Two posts, paid",
+        "category": "Creator economy",
+        "title": "Postmates creator applications close today",
+        "excerpt": "The Postmates campaign asks Los Angeles creators for two TikTok posts about one of four local restaurants. The starting rate is $500 before the platform's 15% fee."
+      },
+      {
+        "day": "Tue Dec 29",
+        "kicker": "The old score",
+        "category": "Boxing",
+        "title": "Erislandy Lara calls out Canelo Alvarez for a rematch",
+        "excerpt": "Lara called for the rematch after retaining his WBA middleweight title against Tim Tszyu. Canelo took their first meeting by controversial split decision in 2014."
+      },
+      {
+        "day": "Tue Dec 29",
+        "kicker": "Wet holiday stretch",
+        "category": "Weather",
+        "title": "New Year's Eve in Los Angeles is forecast for 100% rain",
+        "excerpt": "A flood watch runs from 10 PM Wednesday until 4 AM Saturday. Friday then brings thunderstorms with 2.06 inches of rain expected during the day."
+      },
+      {
+        "day": "Tue Dec 29",
+        "kicker": "One consent each",
+        "category": "Education",
+        "title": "Every FAFSA contributor must consent to the IRS transfer",
+        "excerpt": "You invite each required contributor by email to complete their section of the 2027-28 form. If a required contributor withholds consent for the IRS transfer, you are ineligible for federal student aid even if tax information is entered manually."
+      },
+      {
+        "day": "Tue Dec 29",
+        "kicker": "Three in the ten",
+        "category": "Music",
+        "title": "Drake dominates hip-hop's 2026 first-week sales list",
+        "excerpt": "ICEMAN opened with 463,000 units, the biggest first week in hip-hop this year. All three of Drake's 2026 projects landed in the top 10."
+      },
+      {
+        "day": "Tue Dec 29",
+        "kicker": "Three results or out",
+        "category": "NFL",
+        "title": "Davante Adams is unlikely to play Sunday at Tampa Bay",
+        "excerpt": "Sean McVay said Monday that Adams is less likely than likely to be available against the Buccaneers. Los Angeles stays alive only if it wins Sunday while Seattle beats Carolina and the Jets beat Minnesota."
+      },
+      {
+        "day": "Tue Dec 29",
+        "kicker": "Grimes on standby",
+        "category": "NBA",
+        "title": "Luka Doncic upgraded to questionable for Rockets game",
+        "excerpt": "Doncic is the only Laker in doubt for tonight's 7:30 PM PT tipoff against Houston. If he sits a third straight game, Quentin Grimes' replacement lineup has outscored opponents by 30.2 points per 100 possessions this season."
       }
     ],
-    "source": "Muse Feed, snapshot 2026-12-29 21:44 PT"
+    "source": "Muse Feed, snapshot 2026-12-29 21:59 PT"
   },
   "sports": {
     "available": true,
-    "updated_at": "2026-12-29 21:44 PT",
+    "updated_at": "2026-12-29 22:00 PT",
     "leagues": {
       "nfl": {
         "available": true,
@@ -2693,19 +2693,19 @@
             "name": "Houston Rockets at Los Angeles Lakers",
             "date": "2026-12-30T03:30Z",
             "status": "In Progress",
-            "detail": "10:00 - 4th Quarter",
+            "detail": "4:20 - 4th Quarter",
             "teams": [
               {
                 "name": "Los Angeles Lakers",
                 "short": "Lakers",
-                "score": "102",
+                "score": "119",
                 "home": true,
                 "winner": false
               },
               {
                 "name": "Houston Rockets",
                 "short": "Rockets",
-                "score": "83",
+                "score": "100",
                 "home": false,
                 "winner": false
               }
@@ -3377,7 +3377,7 @@
   },
   "bets": {
     "available": true,
-    "updated_at": "2026-12-29 21:44 PT",
+    "updated_at": "2026-12-29 22:00 PT",
     "bets": [],
     "settled_pending": [
       {
@@ -3401,7 +3401,7 @@
   },
   "scout": {
     "available": true,
-    "updated_at": "2026-12-29 21:44 PT",
+    "updated_at": "2026-12-29 22:00 PT",
     "source": "SCOUT watch, updated 2026-12-14 10:20 PT",
     "artists": [
       {
@@ -3443,7 +3443,7 @@
   },
   "city": {
     "available": true,
-    "updated_at": "2026-12-29 21:44 PT",
+    "updated_at": "2026-12-29 22:00 PT",
     "score": 2772,
     "stage": "Megalopolis",
     "unlocked": [
@@ -3505,7 +3505,7 @@
   },
   "tasks": {
     "available": true,
-    "updated_at": "2026-12-29 21:44 PT",
+    "updated_at": "2026-12-29 22:00 PT",
     "source": "MEMORY.md commitments, Dec 6, 2026",
     "open_decisions": [
       {
@@ -3578,7 +3578,7 @@
   },
   "paycheck": {
     "available": true,
-    "updated_at": "2026-12-29 21:44 PT",
+    "updated_at": "2026-12-29 22:00 PT",
     "week_label": "Week of Dec 28 to Jan 3",
     "shifts": [
       {
@@ -3587,7 +3587,7 @@
         "hours": 7.0,
         "lunch_deducted": 0.5,
         "earned_hours": 7.0,
-        "status": "on shift now"
+        "status": "worked"
       },
       {
         "day": "Wed Dec 30",
