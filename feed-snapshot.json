@@ -1,1 +1,75 @@
-{"items": [{"category": "Music", "day": "Wed Dec 30", "excerpt": "“Risk It All” leads the 2026 Spotify streams ranking at 798,619,207 streams. At No. 13 sits Brent Faiyaz and Mac Miller's “butterflies.”", "kicker": "Year-end streams", "title": "Bruno Mars takes top two spots among 2026's most-streamed tracks"}, {"category": "NBA", "day": "Wed Dec 30", "excerpt": "He put up an 18-point first quarter in his first appearance in six days. It was his league-best 11th 40-point game in 26 appearances this season.", "kicker": "Back like that", "title": "Doncic drops 40 in return as Lakers beat Rockets"}, {"category": "Careers", "day": "Wed Dec 30", "excerpt": "The full-time Downtown LA role requires a high school diploma or GED, with one-plus years of sales experience listed only as preferred. Branch hours include weekends and some evenings.", "kicker": "Cleaner fit", "title": "Chase posts Downtown LA associate relationship banker role"}, {"category": "Gaming", "day": "Tue Dec 29", "excerpt": "Kaiju Battle Simulator and GORN 2 are December's games to claim before Thursday. Batman: Arkham Shadow is in the catalog too, regularly $49.99.", "kicker": "Before December ends", "title": "Horizon Plus subscribers must claim December games by December 31"}, {"category": "Shopping", "day": "Tue Dec 29", "excerpt": "The 2071 Baggy Ass Sweats are the headline return in YoungLA's live restock. The 5098 Tree Camo Hoodies made the cut too.", "kicker": "Baggy sweats back", "title": "YoungLA's final 2026 restock is live"}, {"category": "Gaming", "day": "Tue Dec 29", "excerpt": "Xbox Support emailed at 12:32 AM today that the decision on your refund request is posted in the Xbox Refunds Center. That is where you will see whether the money is coming back.", "kicker": "Decision is in", "title": "Your Xbox refund decision is ready to view"}, {"category": "Careers", "day": "Tue Dec 29", "excerpt": "Applications for the BMO role close January 24, 2027. BMO typically wants two to three years of relevant experience, so this is a reach application rather than a clean fit.", "kicker": "New branch, real stretch", "title": "BMO posted a Los Angeles relationship banker role"}, {"category": "Creator economy", "day": "Tue Dec 29", "excerpt": "The Postmates campaign asks Los Angeles creators for two TikTok posts about one of four local restaurants. The starting rate is $500 before the platform's 15% fee.", "kicker": "Two posts, paid", "title": "Postmates creator applications close today"}, {"category": "Boxing", "day": "Tue Dec 29", "excerpt": "Lara called for the rematch after retaining his WBA middleweight title against Tim Tszyu. Canelo took their first meeting by controversial split decision in 2014.", "kicker": "The old score", "title": "Erislandy Lara calls out Canelo Alvarez for a rematch"}, {"category": "Weather", "day": "Tue Dec 29", "excerpt": "A flood watch runs from 10 PM Wednesday until 4 AM Saturday. Friday then brings thunderstorms with 2.06 inches of rain expected during the day.", "kicker": "Wet holiday stretch", "title": "New Year's Eve in Los Angeles is forecast for 100% rain"}], "updated_at": "2026-12-30 06:45 PT"}
+{
+  "items": [
+    {
+      "category": "Music",
+      "day": "Wed Dec 30",
+      "excerpt": "“Risk It All” leads the 2026 Spotify streams ranking at 798,619,207 streams. At No. 13 sits Brent Faiyaz and Mac Miller's “butterflies.”",
+      "kicker": "Year-end streams",
+      "title": "Bruno Mars takes top two spots among 2026's most-streamed tracks"
+    },
+    {
+      "category": "NBA",
+      "day": "Wed Dec 30",
+      "excerpt": "He put up an 18-point first quarter in his first appearance in six days. It was his league-best 11th 40-point game in 26 appearances this season.",
+      "kicker": "Back like that",
+      "title": "Doncic drops 40 in return as Lakers beat Rockets"
+    },
+    {
+      "category": "Careers",
+      "day": "Wed Dec 30",
+      "excerpt": "The full-time Downtown LA role requires a high school diploma or GED, with one-plus years of sales experience listed only as preferred. Branch hours include weekends and some evenings.",
+      "kicker": "Cleaner fit",
+      "title": "Chase posts Downtown LA associate relationship banker role"
+    },
+    {
+      "category": "Gaming",
+      "day": "Tue Dec 29",
+      "excerpt": "Kaiju Battle Simulator and GORN 2 are December's games to claim before Thursday. Batman: Arkham Shadow is in the catalog too, regularly $49.99.",
+      "kicker": "Before December ends",
+      "title": "Horizon Plus subscribers must claim December games by December 31"
+    },
+    {
+      "category": "Shopping",
+      "day": "Tue Dec 29",
+      "excerpt": "The 2071 Baggy Ass Sweats are the headline return in YoungLA's live restock. The 5098 Tree Camo Hoodies made the cut too.",
+      "kicker": "Baggy sweats back",
+      "title": "YoungLA's final 2026 restock is live"
+    },
+    {
+      "category": "Gaming",
+      "day": "Tue Dec 29",
+      "excerpt": "Xbox Support emailed at 12:32 AM today that the decision on your refund request is posted in the Xbox Refunds Center. That is where you will see whether the money is coming back.",
+      "kicker": "Decision is in",
+      "title": "Your Xbox refund decision is ready to view"
+    },
+    {
+      "category": "Careers",
+      "day": "Tue Dec 29",
+      "excerpt": "Applications for the BMO role close January 24, 2027. BMO typically wants two to three years of relevant experience, so this is a reach application rather than a clean fit.",
+      "kicker": "New branch, real stretch",
+      "title": "BMO posted a Los Angeles relationship banker role"
+    },
+    {
+      "category": "Creator economy",
+      "day": "Tue Dec 29",
+      "excerpt": "The Postmates campaign asks Los Angeles creators for two TikTok posts about one of four local restaurants. The starting rate is $500 before the platform's 15% fee.",
+      "kicker": "Two posts, paid",
+      "title": "Postmates creator applications close today"
+    },
+    {
+      "category": "Boxing",
+      "day": "Tue Dec 29",
+      "excerpt": "Lara called for the rematch after retaining his WBA middleweight title against Tim Tszyu. Canelo took their first meeting by controversial split decision in 2014.",
+      "kicker": "The old score",
+      "title": "Erislandy Lara calls out Canelo Alvarez for a rematch"
+    },
+    {
+      "category": "Weather",
+      "day": "Tue Dec 29",
+      "excerpt": "A flood watch runs from 10 PM Wednesday until 4 AM Saturday. Friday then brings thunderstorms with 2.06 inches of rain expected during the day.",
+      "kicker": "Wet holiday stretch",
+      "title": "New Year's Eve in Los Angeles is forecast for 100% rain"
+    }
+  ],
+  "updated_at": "2026-12-30 07:00 PT"
+}
