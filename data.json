@@ -1,35 +1,28 @@
 {
   "app": "MERIDIAN standalone",
   "layout_version": "2026-12-15-pizza-protein",
-  "generated_at": "2026-12-30T23:59:44-08:00",
-  "generated_at_label": "2026-12-30 23:59 PT",
+  "generated_at": "2026-12-31T00:14:48-08:00",
+  "generated_at_label": "2026-12-31 00:14 PT",
   "timezone": "America/Los_Angeles",
   "today": {
     "available": true,
-    "updated_at": "2026-12-30 23:59 PT",
-    "date_label": "Wednesday, December 30, 2026",
-    "weekday": "Wednesday",
-    "classes": "Philosophy 9:30 to 10:50 AM, English 12:45 to 2:05 PM, Communications 2:15 to 3:35 PM, Statistics 5:15 to 7:20 PM. Out the door 8:00 AM.",
+    "updated_at": "2026-12-31 00:14 PT",
+    "date_label": "Thursday, December 31, 2026",
+    "weekday": "Thursday",
+    "classes": "No classes. Work day, usual pattern.",
     "gym": null,
     "work": "Sweetgreen, Beverly/Wilshire. Usual pattern: afternoon and evening shifts Tue, Thu, Fri, Sat, Sun.",
     "source": "MEMORY.md class schedule and Christmas plan"
   },
   "weather": {
     "available": true,
-    "updated_at": "2026-12-30 23:59 PT",
+    "updated_at": "2026-12-31 00:14 PT",
     "temp_f": 59.4,
-    "feels_like_f": 58.4,
+    "feels_like_f": 57.9,
     "humidity_pct": 92,
-    "wind_mph": 7.8,
-    "code": 63,
+    "wind_mph": 8.8,
+    "code": 51,
     "days": [
-      {
-        "date": "2026-12-30",
-        "high": 60.6,
-        "low": 52.9,
-        "precip_pct": 64,
-        "code": 63
-      },
       {
         "date": "2026-12-31",
         "high": 63.4,
@@ -43,13 +36,20 @@
         "low": 54.0,
         "precip_pct": 100,
         "code": 81
+      },
+      {
+        "date": "2027-01-02",
+        "high": 62.4,
+        "low": 51.6,
+        "precip_pct": 57,
+        "code": 53
       }
     ],
     "source": "Open-Meteo, live fetch"
   },
   "olympus": {
     "available": true,
-    "updated_at": "2026-12-30 23:59 PT",
+    "updated_at": "2026-12-31 00:14 PT",
     "price": 29360.53,
     "previous": 29360.53,
     "change_pct": 0.0,
@@ -132,7 +132,7 @@
   },
   "money": {
     "available": true,
-    "updated_at": "2026-12-30 23:59 PT",
+    "updated_at": "2026-12-31 00:14 PT",
     "checking": 131.69,
     "savings": 280.0,
     "credit_card_owed": 190.62,
@@ -149,11 +149,6 @@
     "polymarket": 47.87,
     "polymarket_in_bet": 47.87,
     "history": [
-      {
-        "date": "2026-12-01",
-        "net": 610.66,
-        "change": -3.2
-      },
       {
         "date": "2026-12-02",
         "net": -552.29,
@@ -298,6 +293,11 @@
         "date": "2026-12-30",
         "net": 221.07,
         "change": 0.0
+      },
+      {
+        "date": "2026-12-31",
+        "net": 221.07,
+        "change": 0.0
       }
     ],
     "history_source": "Plaid transactions, last 30 days (posted only). Balances can lag the bank, so levels are approximate; daily changes are the posted flows.",
@@ -305,7 +305,7 @@
   },
   "school": {
     "available": true,
-    "updated_at": "2026-12-30 23:59 PT",
+    "updated_at": "2026-12-31 00:14 PT",
     "deadlines": [],
     "grades": {
       "COM ST 21": "98.07% A",
@@ -326,7 +326,7 @@
   },
   "gym": {
     "available": true,
-    "updated_at": "2026-12-30 23:59 PT",
+    "updated_at": "2026-12-31 00:14 PT",
     "plan": "Christmas transformation, Dec 7 to Dec 25, 2026",
     "reveal": "2026-12-25",
     "sessions_total": 13,
@@ -637,7 +637,7 @@
   },
   "monkey": {
     "available": true,
-    "updated_at": "2026-12-30 23:59 PT",
+    "updated_at": "2026-12-31 00:14 PT",
     "name": "Pablo",
     "health": 0,
     "state": "stinky",
@@ -645,16 +645,6 @@
     "state_note": "Neglected for days. It smells. Two good days in a row cleans it up.",
     "streak": 0,
     "days": [
-      {
-        "date": "2026-12-23",
-        "label": "Wed",
-        "training_day": true,
-        "trained": null,
-        "logged": null,
-        "fed": false,
-        "half": false,
-        "unknown": false
-      },
       {
         "date": "2026-12-24",
         "label": "Thu",
@@ -714,6 +704,16 @@
         "fed": false,
         "half": false,
         "unknown": false
+      },
+      {
+        "date": "2026-12-30",
+        "label": "Wed",
+        "training_day": true,
+        "trained": null,
+        "logged": null,
+        "fed": false,
+        "half": false,
+        "unknown": false
       }
     ],
     "today_needs": "Today: rest day, no workout owed and log your food.",
@@ -721,7 +721,7 @@
   },
   "meals": {
     "available": true,
-    "updated_at": "2026-12-30 23:59 PT",
+    "updated_at": "2026-12-31 00:14 PT",
     "plan_range": "Dec 5 to Dec 21, 2026",
     "today": null,
     "next_days": [],
@@ -744,7 +744,7 @@
   },
   "picks": {
     "available": true,
-    "updated_at": "2026-12-30 23:59 PT",
+    "updated_at": "2026-12-31 00:14 PT",
     "model_status": "No piece of the model suite has a proven edge vs real book lines. Do not bet real money on it. Closest lead: NFL targets under-only, 58.1 to 58.6% win, needs about 500 flagged unders (at about 251).",
     "today_model_picks": [],
     "today_model_note": "Dec 11: no model picks issued. New model versions are paused until the book-line collection has 4 to 6 weeks of data.",
@@ -775,7 +775,7 @@
   },
   "feed": {
     "available": true,
-    "updated_at": "2026-12-30 23:59 PT",
+    "updated_at": "2026-12-31 00:14 PT",
     "items": [
       {
         "category": "Tech errands",
@@ -839,20 +839,13 @@
         "excerpt": "The full-time Downtown LA role requires a high school diploma or GED, with one-plus years of sales experience listed only as preferred. Branch hours include weekends and some evenings.",
         "kicker": "Cleaner fit",
         "title": "Chase posts Downtown LA associate relationship banker role"
-      },
-      {
-        "category": "Gaming",
-        "day": "Tue Dec 29",
-        "excerpt": "Kaiju Battle Simulator and GORN 2 are December's games to claim before Thursday. Batman: Arkham Shadow is in the catalog too, regularly $49.99.",
-        "kicker": "Before December ends",
-        "title": "Horizon Plus subscribers must claim December games by December 31"
       }
     ],
     "source": "Muse Feed, snapshot 2026-12-30 23:59 PT"
   },
   "sports": {
     "available": true,
-    "updated_at": "2026-12-30 23:59 PT",
+    "updated_at": "2026-12-31 00:14 PT",
     "leagues": {
       "nfl": {
         "available": true,
@@ -3170,7 +3163,7 @@
   },
   "bets": {
     "available": true,
-    "updated_at": "2026-12-30 23:59 PT",
+    "updated_at": "2026-12-31 00:14 PT",
     "bets": [],
     "settled_pending": [
       {
@@ -3194,7 +3187,7 @@
   },
   "scout": {
     "available": true,
-    "updated_at": "2026-12-30 23:59 PT",
+    "updated_at": "2026-12-31 00:14 PT",
     "source": "SCOUT watch, updated 2026-12-14 10:20 PT",
     "artists": [
       {
@@ -3236,7 +3229,7 @@
   },
   "city": {
     "available": true,
-    "updated_at": "2026-12-30 23:59 PT",
+    "updated_at": "2026-12-31 00:14 PT",
     "score": 2772,
     "stage": "Megalopolis",
     "unlocked": [
@@ -3298,7 +3291,7 @@
   },
   "tasks": {
     "available": true,
-    "updated_at": "2026-12-30 23:59 PT",
+    "updated_at": "2026-12-31 00:14 PT",
     "source": "MEMORY.md commitments, Dec 6, 2026",
     "open_decisions": [
       {
@@ -3371,7 +3364,7 @@
   },
   "paycheck": {
     "available": true,
-    "updated_at": "2026-12-30 23:59 PT",
+    "updated_at": "2026-12-31 00:14 PT",
     "week_label": "Week of Dec 28 to Jan 3",
     "shifts": [
       {
@@ -3415,17 +3408,17 @@
     "stat_final": {
       "label": "STAT C1000 final exam",
       "date": "2026-12-21",
-      "days_left": -9
+      "days_left": -10
     },
     "christmas_reveal": {
       "label": "Christmas",
       "date": "2026-12-25",
-      "days_left": -5
+      "days_left": -6
     },
     "fall_done": {
       "label": "Fall semester done",
       "date": "2026-12-21",
-      "days_left": -9
+      "days_left": -10
     }
   },
   "meta": {
