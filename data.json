@@ -1,12 +1,12 @@
 {
   "app": "MERIDIAN standalone",
   "layout_version": "2026-12-15-pizza-protein",
-  "generated_at": "2026-12-31T12:14:47-08:00",
-  "generated_at_label": "2026-12-31 12:14 PT",
+  "generated_at": "2026-12-31T12:29:48-08:00",
+  "generated_at_label": "2026-12-31 12:29 PT",
   "timezone": "America/Los_Angeles",
   "today": {
     "available": true,
-    "updated_at": "2026-12-31 12:14 PT",
+    "updated_at": "2026-12-31 12:29 PT",
     "date_label": "Thursday, December 31, 2026",
     "weekday": "Thursday",
     "classes": "No classes. Work day, usual pattern.",
@@ -16,23 +16,23 @@
   },
   "weather": {
     "available": true,
-    "updated_at": "2026-12-31 11:59 PT",
-    "temp_f": 61.5,
-    "feels_like_f": 59.1,
-    "humidity_pct": 92,
-    "wind_mph": 12.8,
-    "code": 63,
+    "updated_at": "2026-12-31 12:29 PT",
+    "temp_f": 61.4,
+    "feels_like_f": 59.2,
+    "humidity_pct": 93,
+    "wind_mph": 12.5,
+    "code": 65,
     "days": [
       {
         "date": "2026-12-31",
         "high": 62.2,
-        "low": 59.3,
+        "low": 56.7,
         "precip_pct": 87,
         "code": 65
       },
       {
         "date": "2027-01-01",
-        "high": 60.1,
+        "high": 60.2,
         "low": 50.0,
         "precip_pct": 100,
         "code": 65
@@ -45,11 +45,11 @@
         "code": 3
       }
     ],
-    "source": "Open-Meteo, live fetch (live fetch failed, showing last good value)"
+    "source": "Open-Meteo, live fetch"
   },
   "olympus": {
     "available": true,
-    "updated_at": "2026-12-31 12:14 PT",
+    "updated_at": "2026-12-31 12:29 PT",
     "price": 29360.53,
     "previous": 29360.53,
     "change_pct": 0.0,
@@ -132,7 +132,7 @@
   },
   "money": {
     "available": true,
-    "updated_at": "2026-12-31 12:14 PT",
+    "updated_at": "2026-12-31 12:29 PT",
     "checking": 131.69,
     "savings": 280.0,
     "credit_card_owed": 190.62,
@@ -305,7 +305,7 @@
   },
   "school": {
     "available": true,
-    "updated_at": "2026-12-31 12:14 PT",
+    "updated_at": "2026-12-31 12:29 PT",
     "deadlines": [],
     "grades": {
       "COM ST 21": "98.07% A",
@@ -326,7 +326,7 @@
   },
   "gym": {
     "available": true,
-    "updated_at": "2026-12-31 12:14 PT",
+    "updated_at": "2026-12-31 12:29 PT",
     "plan": "Christmas transformation, Dec 7 to Dec 25, 2026",
     "reveal": "2026-12-25",
     "sessions_total": 13,
@@ -637,7 +637,7 @@
   },
   "monkey": {
     "available": true,
-    "updated_at": "2026-12-31 12:14 PT",
+    "updated_at": "2026-12-31 12:29 PT",
     "name": "Pablo",
     "health": 0,
     "state": "stinky",
@@ -721,7 +721,7 @@
   },
   "meals": {
     "available": true,
-    "updated_at": "2026-12-31 12:14 PT",
+    "updated_at": "2026-12-31 12:29 PT",
     "plan_range": "Dec 5 to Dec 21, 2026",
     "today": null,
     "next_days": [],
@@ -744,7 +744,7 @@
   },
   "picks": {
     "available": true,
-    "updated_at": "2026-12-31 12:14 PT",
+    "updated_at": "2026-12-31 12:29 PT",
     "model_status": "No piece of the model suite has a proven edge vs real book lines. Do not bet real money on it. Closest lead: NFL targets under-only, 58.1 to 58.6% win, needs about 500 flagged unders (at about 251).",
     "today_model_picks": [],
     "today_model_note": "Dec 11: no model picks issued. New model versions are paused until the book-line collection has 4 to 6 weeks of data.",
@@ -775,7 +775,7 @@
   },
   "feed": {
     "available": true,
-    "updated_at": "2026-12-31 12:14 PT",
+    "updated_at": "2026-12-31 12:29 PT",
     "items": [
       {
         "category": "College football",
@@ -852,7 +852,7 @@
   },
   "sports": {
     "available": true,
-    "updated_at": "2026-12-31 12:14 PT",
+    "updated_at": "2026-12-31 12:29 PT",
     "leagues": {
       "nfl": {
         "available": true,
@@ -1260,12 +1260,12 @@
             "name": "Florida Gators at Nebraska Cornhuskers",
             "date": "2026-12-31T17:00Z",
             "status": "In Progress",
-            "detail": "2:14 - 4th Quarter",
+            "detail": "0:27 - 4th Quarter",
             "teams": [
               {
                 "name": "Nebraska Cornhuskers",
                 "short": "Nebraska",
-                "score": "15",
+                "score": "22",
                 "home": true,
                 "winner": false
               },
@@ -1283,12 +1283,12 @@
             "name": "SMU Mustangs at UCLA Bruins",
             "date": "2026-12-31T19:00Z",
             "status": "In Progress",
-            "detail": "6:23 - 2nd Quarter",
+            "detail": "2:18 - 2nd Quarter",
             "teams": [
               {
                 "name": "UCLA Bruins",
                 "short": "UCLA",
-                "score": "10",
+                "score": "17",
                 "home": true,
                 "winner": false
               },
@@ -2508,22 +2508,22 @@
             "id": "401910226",
             "name": "San Antonio Spurs at Charlotte Hornets",
             "date": "2026-12-31T18:00Z",
-            "status": "In Progress",
-            "detail": "6:27 - 4th Quarter",
+            "status": "Final",
+            "detail": "Final",
             "teams": [
               {
                 "name": "Charlotte Hornets",
                 "short": "Hornets",
-                "score": "80",
+                "score": "93",
                 "home": true,
                 "winner": false
               },
               {
                 "name": "San Antonio Spurs",
                 "short": "Spurs",
-                "score": "94",
+                "score": "115",
                 "home": false,
-                "winner": false
+                "winner": true
               }
             ]
           },
@@ -2532,19 +2532,19 @@
             "name": "Milwaukee Bucks at Atlanta Hawks",
             "date": "2026-12-31T20:00Z",
             "status": "In Progress",
-            "detail": "10:01 - 1st Quarter",
+            "detail": "3:33 - 1st Quarter",
             "teams": [
               {
                 "name": "Atlanta Hawks",
                 "short": "Hawks",
-                "score": "0",
+                "score": "20",
                 "home": true,
                 "winner": false
               },
               {
                 "name": "Milwaukee Bucks",
                 "short": "Bucks",
-                "score": "10",
+                "score": "17",
                 "home": false,
                 "winner": false
               }
@@ -2555,19 +2555,19 @@
             "name": "LA Clippers at Cleveland Cavaliers",
             "date": "2026-12-31T20:00Z",
             "status": "In Progress",
-            "detail": "8:52 - 1st Quarter",
+            "detail": "3:22 - 1st Quarter",
             "teams": [
               {
                 "name": "Cleveland Cavaliers",
                 "short": "Cavaliers",
-                "score": "8",
+                "score": "26",
                 "home": true,
                 "winner": false
               },
               {
                 "name": "LA Clippers",
                 "short": "Clippers",
-                "score": "2",
+                "score": "18",
                 "home": false,
                 "winner": false
               }
@@ -2578,19 +2578,19 @@
             "name": "Orlando Magic at Indiana Pacers",
             "date": "2026-12-31T20:00Z",
             "status": "In Progress",
-            "detail": "10:17 - 1st Quarter",
+            "detail": "3:52 - 1st Quarter",
             "teams": [
               {
                 "name": "Indiana Pacers",
                 "short": "Pacers",
-                "score": "0",
+                "score": "12",
                 "home": true,
                 "winner": false
               },
               {
                 "name": "Orlando Magic",
                 "short": "Magic",
-                "score": "7",
+                "score": "20",
                 "home": false,
                 "winner": false
               }
@@ -2722,12 +2722,12 @@
             "name": "Pittsburgh Penguins at Ottawa Senators",
             "date": "2026-12-31T19:00Z",
             "status": "In Progress",
-            "detail": "14:05 - 2nd Period",
+            "detail": "5:01 - 2nd Period",
             "teams": [
               {
                 "name": "Ottawa Senators",
                 "short": "Senators",
-                "score": "4",
+                "score": "5",
                 "home": true,
                 "winner": false
               },
@@ -2745,12 +2745,12 @@
             "name": "Carolina Hurricanes at Detroit Red Wings",
             "date": "2026-12-31T19:00Z",
             "status": "In Progress",
-            "detail": "15:59 - 2nd Period",
+            "detail": "8:41 - 2nd Period",
             "teams": [
               {
                 "name": "Detroit Red Wings",
                 "short": "Red Wings",
-                "score": "1",
+                "score": "2",
                 "home": true,
                 "winner": false
               },
@@ -2768,7 +2768,7 @@
             "name": "Montreal Canadiens at Tampa Bay Lightning",
             "date": "2026-12-31T19:00Z",
             "status": "In Progress",
-            "detail": "14:44 - 2nd Period",
+            "detail": "9:02 - 2nd Period",
             "teams": [
               {
                 "name": "Tampa Bay Lightning",
@@ -2791,7 +2791,7 @@
             "name": "Washington Capitals at Columbus Blue Jackets",
             "date": "2026-12-31T19:00Z",
             "status": "In Progress",
-            "detail": "14:40 - 2nd Period",
+            "detail": "7:35 - 2nd Period",
             "teams": [
               {
                 "name": "Columbus Blue Jackets",
@@ -2803,7 +2803,7 @@
               {
                 "name": "Washington Capitals",
                 "short": "Capitals",
-                "score": "4",
+                "score": "5",
                 "home": false,
                 "winner": false
               }
@@ -2814,7 +2814,7 @@
             "name": "St. Louis Blues at Vegas Golden Knights",
             "date": "2026-12-31T20:00Z",
             "status": "In Progress",
-            "detail": "16:41 - 1st Period",
+            "detail": "8:15 - 1st Period",
             "teams": [
               {
                 "name": "Vegas Golden Knights",
@@ -3308,7 +3308,7 @@
   },
   "bets": {
     "available": true,
-    "updated_at": "2026-12-31 12:14 PT",
+    "updated_at": "2026-12-31 12:29 PT",
     "bets": [],
     "settled_pending": [
       {
@@ -3332,7 +3332,7 @@
   },
   "scout": {
     "available": true,
-    "updated_at": "2026-12-31 12:14 PT",
+    "updated_at": "2026-12-31 12:29 PT",
     "source": "SCOUT watch, updated 2026-12-14 10:20 PT",
     "artists": [
       {
@@ -3374,7 +3374,7 @@
   },
   "city": {
     "available": true,
-    "updated_at": "2026-12-31 12:14 PT",
+    "updated_at": "2026-12-31 12:29 PT",
     "score": 2772,
     "stage": "Megalopolis",
     "unlocked": [
@@ -3436,7 +3436,7 @@
   },
   "tasks": {
     "available": true,
-    "updated_at": "2026-12-31 12:14 PT",
+    "updated_at": "2026-12-31 12:29 PT",
     "source": "MEMORY.md commitments, Dec 6, 2026",
     "open_decisions": [
       {
@@ -3509,7 +3509,7 @@
   },
   "paycheck": {
     "available": true,
-    "updated_at": "2026-12-31 12:14 PT",
+    "updated_at": "2026-12-31 12:29 PT",
     "week_label": "Week of Dec 28 to Jan 3",
     "shifts": [
       {
