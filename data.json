@@ -1,12 +1,12 @@
 {
   "app": "MERIDIAN standalone",
   "layout_version": "2026-12-15-pizza-protein",
-  "generated_at": "2026-12-31T16:59:53-08:00",
-  "generated_at_label": "2026-12-31 16:59 PT",
+  "generated_at": "2026-12-31T17:14:54-08:00",
+  "generated_at_label": "2026-12-31 17:14 PT",
   "timezone": "America/Los_Angeles",
   "today": {
     "available": true,
-    "updated_at": "2026-12-31 16:59 PT",
+    "updated_at": "2026-12-31 17:14 PT",
     "date_label": "Thursday, December 31, 2026",
     "weekday": "Thursday",
     "classes": "No classes. Work day, usual pattern.",
@@ -16,11 +16,11 @@
   },
   "weather": {
     "available": true,
-    "updated_at": "2026-12-31 16:59 PT",
-    "temp_f": 59.7,
-    "feels_like_f": 59.6,
+    "updated_at": "2026-12-31 17:14 PT",
+    "temp_f": 59.5,
+    "feels_like_f": 59.4,
     "humidity_pct": 94,
-    "wind_mph": 6.4,
+    "wind_mph": 6.2,
     "code": 3,
     "days": [
       {
@@ -49,7 +49,7 @@
   },
   "olympus": {
     "available": true,
-    "updated_at": "2026-12-31 16:59 PT",
+    "updated_at": "2026-12-31 17:14 PT",
     "price": 29360.53,
     "previous": 29360.53,
     "change_pct": 0.0,
@@ -132,7 +132,7 @@
   },
   "money": {
     "available": true,
-    "updated_at": "2026-12-31 16:59 PT",
+    "updated_at": "2026-12-31 17:14 PT",
     "checking": 131.69,
     "savings": 280.0,
     "credit_card_owed": 190.62,
@@ -151,148 +151,148 @@
     "history": [
       {
         "date": "2026-12-02",
-        "net": -552.29,
+        "net": -851.01,
         "change": -1162.95
       },
       {
         "date": "2026-12-03",
-        "net": -496.46,
+        "net": -795.18,
         "change": 55.83
       },
       {
         "date": "2026-12-04",
-        "net": -605.11,
+        "net": -903.83,
         "change": -108.65
       },
       {
         "date": "2026-12-05",
-        "net": -605.11,
+        "net": -903.83,
         "change": 0.0
       },
       {
         "date": "2026-12-06",
-        "net": -510.59,
+        "net": -809.31,
         "change": 94.52
       },
       {
         "date": "2026-12-07",
-        "net": -702.93,
+        "net": -1001.65,
         "change": -192.34
       },
       {
         "date": "2026-12-08",
-        "net": -801.28,
+        "net": -1100.0,
         "change": -98.35
       },
       {
         "date": "2026-12-09",
-        "net": -808.11,
+        "net": -1106.83,
         "change": -6.83
       },
       {
         "date": "2026-12-10",
-        "net": -245.89,
+        "net": -544.61,
         "change": 562.22
       },
       {
         "date": "2026-12-11",
-        "net": -424.87,
+        "net": -723.59,
         "change": -178.98
       },
       {
         "date": "2026-12-12",
-        "net": -424.87,
+        "net": -723.59,
         "change": 0.0
       },
       {
         "date": "2026-12-13",
-        "net": -430.81,
+        "net": -729.53,
         "change": -5.94
       },
       {
         "date": "2026-12-14",
-        "net": -477.81,
+        "net": -776.53,
         "change": -47.0
       },
       {
         "date": "2026-12-15",
-        "net": -492.7,
+        "net": -791.42,
         "change": -14.89
       },
       {
         "date": "2026-12-16",
-        "net": -472.7,
+        "net": -771.42,
         "change": 20.0
       },
       {
         "date": "2026-12-17",
-        "net": 27.02,
+        "net": -271.7,
         "change": 499.72
       },
       {
         "date": "2026-12-18",
-        "net": -64.06,
+        "net": -362.78,
         "change": -91.08
       },
       {
         "date": "2026-12-19",
-        "net": -64.06,
+        "net": -362.78,
         "change": 0.0
       },
       {
         "date": "2026-12-20",
-        "net": -105.18,
+        "net": -403.9,
         "change": -41.12
       },
       {
         "date": "2026-12-21",
-        "net": -229.65,
+        "net": -528.37,
         "change": -124.47
       },
       {
         "date": "2026-12-22",
-        "net": -261.93,
+        "net": -560.65,
         "change": -32.28
       },
       {
         "date": "2026-12-23",
-        "net": 212.21,
+        "net": -86.51,
         "change": 474.14
       },
       {
         "date": "2026-12-24",
-        "net": 128.21,
+        "net": -170.51,
         "change": -84.0
       },
       {
         "date": "2026-12-25",
-        "net": 128.21,
+        "net": -170.51,
         "change": 0.0
       },
       {
         "date": "2026-12-26",
-        "net": 128.21,
+        "net": -170.51,
         "change": 0.0
       },
       {
         "date": "2026-12-27",
-        "net": 543.44,
+        "net": 244.72,
         "change": 415.23
       },
       {
         "date": "2026-12-28",
-        "net": 278.18,
+        "net": -20.54,
         "change": -265.26
       },
       {
         "date": "2026-12-29",
-        "net": 221.07,
+        "net": -77.65,
         "change": -57.11
       },
       {
         "date": "2026-12-30",
         "net": 221.07,
-        "change": 0.0
+        "change": 298.72
       },
       {
         "date": "2026-12-31",
@@ -305,7 +305,7 @@
   },
   "school": {
     "available": true,
-    "updated_at": "2026-12-31 16:59 PT",
+    "updated_at": "2026-12-31 17:14 PT",
     "deadlines": [],
     "grades": {
       "COM ST 21": "98.07% A",
@@ -326,7 +326,7 @@
   },
   "gym": {
     "available": true,
-    "updated_at": "2026-12-31 16:59 PT",
+    "updated_at": "2026-12-31 17:14 PT",
     "plan": "Christmas transformation, Dec 7 to Dec 25, 2026",
     "reveal": "2026-12-25",
     "sessions_total": 13,
@@ -637,7 +637,7 @@
   },
   "monkey": {
     "available": true,
-    "updated_at": "2026-12-31 16:59 PT",
+    "updated_at": "2026-12-31 17:14 PT",
     "name": "Pablo",
     "health": 0,
     "state": "stinky",
@@ -721,7 +721,7 @@
   },
   "meals": {
     "available": true,
-    "updated_at": "2026-12-31 16:59 PT",
+    "updated_at": "2026-12-31 17:14 PT",
     "plan_range": "Dec 5 to Dec 21, 2026",
     "today": null,
     "next_days": [],
@@ -744,7 +744,7 @@
   },
   "picks": {
     "available": true,
-    "updated_at": "2026-12-31 16:59 PT",
+    "updated_at": "2026-12-31 17:14 PT",
     "model_status": "No piece of the model suite has a proven edge vs real book lines. Do not bet real money on it. Closest lead: NFL targets under-only, 58.1 to 58.6% win, needs about 500 flagged unders (at about 251).",
     "today_model_picks": [],
     "today_model_note": "Dec 11: no model picks issued. New model versions are paused until the book-line collection has 4 to 6 weeks of data.",
@@ -775,7 +775,7 @@
   },
   "feed": {
     "available": true,
-    "updated_at": "2026-12-31 16:59 PT",
+    "updated_at": "2026-12-31 17:14 PT",
     "items": [
       {
         "category": "Careers",
@@ -852,7 +852,7 @@
   },
   "sports": {
     "available": true,
-    "updated_at": "2026-12-31 16:59 PT",
+    "updated_at": "2026-12-31 17:14 PT",
     "leagues": {
       "nfl": {
         "available": true,
@@ -1260,12 +1260,12 @@
             "name": "Baylor Bears at Missouri Tigers",
             "date": "2027-01-01T00:30Z",
             "status": "In Progress",
-            "detail": "4:21 - 1st Quarter",
+            "detail": "14:18 - 2nd Quarter",
             "teams": [
               {
                 "name": "Missouri Tigers",
                 "short": "Missouri",
-                "score": "0",
+                "score": "7",
                 "home": true,
                 "winner": false
               },
@@ -2624,19 +2624,19 @@
             "name": "Brooklyn Nets at Sacramento Kings",
             "date": "2026-12-31T23:00Z",
             "status": "In Progress",
-            "detail": "10:07 - 4th Quarter",
+            "detail": "3:50 - 4th Quarter",
             "teams": [
               {
                 "name": "Sacramento Kings",
                 "short": "Kings",
-                "score": "83",
+                "score": "101",
                 "home": true,
                 "winner": false
               },
               {
                 "name": "Brooklyn Nets",
                 "short": "Nets",
-                "score": "101",
+                "score": "122",
                 "home": false,
                 "winner": false
               }
@@ -2646,20 +2646,20 @@
             "id": "401910232",
             "name": "Los Angeles Lakers at New Orleans Pelicans",
             "date": "2027-01-01T01:00Z",
-            "status": "Scheduled",
-            "detail": "Thu, December 31st at 8:00 PM EST",
+            "status": "In Progress",
+            "detail": "8:38 - 1st Quarter",
             "teams": [
               {
                 "name": "New Orleans Pelicans",
                 "short": "Pelicans",
-                "score": "0",
+                "score": "4",
                 "home": true,
                 "winner": false
               },
               {
                 "name": "Los Angeles Lakers",
                 "short": "Lakers",
-                "score": "0",
+                "score": "9",
                 "home": false,
                 "winner": false
               }
@@ -2669,20 +2669,20 @@
             "id": "401910233",
             "name": "Miami Heat at Oklahoma City Thunder",
             "date": "2027-01-01T01:00Z",
-            "status": "Scheduled",
-            "detail": "Thu, December 31st at 8:00 PM EST",
+            "status": "In Progress",
+            "detail": "9:01 - 1st Quarter",
             "teams": [
               {
                 "name": "Oklahoma City Thunder",
                 "short": "Thunder",
-                "score": "0",
+                "score": "5",
                 "home": true,
                 "winner": false
               },
               {
                 "name": "Miami Heat",
                 "short": "Heat",
-                "score": "0",
+                "score": "9",
                 "home": false,
                 "winner": false
               }
@@ -2836,8 +2836,8 @@
             "id": "401891812",
             "name": "Colorado Avalanche at Utah Mammoth",
             "date": "2026-12-31T23:00Z",
-            "status": "In Progress",
-            "detail": "1:40 - 2nd Period",
+            "status": "End of Period",
+            "detail": "End of 2nd Period",
             "teams": [
               {
                 "name": "Utah Mammoth",
@@ -2859,13 +2859,13 @@
             "id": "401893040",
             "name": "Winnipeg Jets at Calgary Flames",
             "date": "2027-01-01T01:00Z",
-            "status": "Scheduled",
-            "detail": "Thu, December 31st at 8:00 PM EST",
+            "status": "In Progress",
+            "detail": "18:01 - 1st Period",
             "teams": [
               {
                 "name": "Calgary Flames",
                 "short": "Flames",
-                "score": "0",
+                "score": "1",
                 "home": true,
                 "winner": false
               },
@@ -3308,7 +3308,7 @@
   },
   "bets": {
     "available": true,
-    "updated_at": "2026-12-31 16:59 PT",
+    "updated_at": "2026-12-31 17:14 PT",
     "bets": [],
     "settled_pending": [
       {
@@ -3332,7 +3332,7 @@
   },
   "scout": {
     "available": true,
-    "updated_at": "2026-12-31 16:59 PT",
+    "updated_at": "2026-12-31 17:14 PT",
     "source": "SCOUT watch, updated 2026-12-14 10:20 PT",
     "artists": [
       {
@@ -3374,7 +3374,7 @@
   },
   "city": {
     "available": true,
-    "updated_at": "2026-12-31 16:59 PT",
+    "updated_at": "2026-12-31 17:14 PT",
     "score": 2772,
     "stage": "Megalopolis",
     "unlocked": [
@@ -3436,7 +3436,7 @@
   },
   "tasks": {
     "available": true,
-    "updated_at": "2026-12-31 16:59 PT",
+    "updated_at": "2026-12-31 17:14 PT",
     "source": "MEMORY.md commitments, Dec 6, 2026",
     "open_decisions": [
       {
@@ -3509,7 +3509,7 @@
   },
   "paycheck": {
     "available": true,
-    "updated_at": "2026-12-31 16:59 PT",
+    "updated_at": "2026-12-31 17:14 PT",
     "week_label": "Week of Dec 28 to Jan 3",
     "shifts": [
       {
