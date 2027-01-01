@@ -1,12 +1,12 @@
 {
   "app": "MERIDIAN standalone",
   "layout_version": "2026-12-15-pizza-protein",
-  "generated_at": "2026-12-31T19:14:58-08:00",
-  "generated_at_label": "2026-12-31 19:14 PT",
+  "generated_at": "2026-12-31T19:29:50-08:00",
+  "generated_at_label": "2026-12-31 19:29 PT",
   "timezone": "America/Los_Angeles",
   "today": {
     "available": true,
-    "updated_at": "2026-12-31 19:14 PT",
+    "updated_at": "2026-12-31 19:29 PT",
     "date_label": "Thursday, December 31, 2026",
     "weekday": "Thursday",
     "classes": "No classes. Work day, usual pattern.",
@@ -16,7 +16,7 @@
   },
   "weather": {
     "available": true,
-    "updated_at": "2026-12-31 19:14 PT",
+    "updated_at": "2026-12-31 19:29 PT",
     "temp_f": 59.0,
     "feels_like_f": 58.8,
     "humidity_pct": 95,
@@ -49,7 +49,7 @@
   },
   "olympus": {
     "available": true,
-    "updated_at": "2026-12-31 19:14 PT",
+    "updated_at": "2026-12-31 19:29 PT",
     "price": 29360.53,
     "previous": 29360.53,
     "change_pct": 0.0,
@@ -132,7 +132,7 @@
   },
   "money": {
     "available": true,
-    "updated_at": "2026-12-31 19:14 PT",
+    "updated_at": "2026-12-31 19:29 PT",
     "checking": 131.69,
     "savings": 280.0,
     "credit_card_owed": 190.62,
@@ -305,7 +305,7 @@
   },
   "school": {
     "available": true,
-    "updated_at": "2026-12-31 19:14 PT",
+    "updated_at": "2026-12-31 19:29 PT",
     "deadlines": [],
     "grades": {
       "COM ST 21": "98.07% A",
@@ -326,7 +326,7 @@
   },
   "gym": {
     "available": true,
-    "updated_at": "2026-12-31 19:14 PT",
+    "updated_at": "2026-12-31 19:29 PT",
     "plan": "Christmas transformation, Dec 7 to Dec 25, 2026",
     "reveal": "2026-12-25",
     "sessions_total": 13,
@@ -637,7 +637,7 @@
   },
   "monkey": {
     "available": true,
-    "updated_at": "2026-12-31 19:14 PT",
+    "updated_at": "2026-12-31 19:29 PT",
     "name": "Pablo",
     "health": 0,
     "state": "stinky",
@@ -721,7 +721,7 @@
   },
   "meals": {
     "available": true,
-    "updated_at": "2026-12-31 19:14 PT",
+    "updated_at": "2026-12-31 19:29 PT",
     "plan_range": "Dec 5 to Dec 21, 2026",
     "today": null,
     "next_days": [],
@@ -744,7 +744,7 @@
   },
   "picks": {
     "available": true,
-    "updated_at": "2026-12-31 19:14 PT",
+    "updated_at": "2026-12-31 19:29 PT",
     "model_status": "No piece of the model suite has a proven edge vs real book lines. Do not bet real money on it. Closest lead: NFL targets under-only, 58.1 to 58.6% win, needs about 500 flagged unders (at about 251).",
     "today_model_picks": [],
     "today_model_note": "Dec 11: no model picks issued. New model versions are paused until the book-line collection has 4 to 6 weeks of data.",
@@ -775,7 +775,7 @@
   },
   "feed": {
     "available": true,
-    "updated_at": "2026-12-31 19:14 PT",
+    "updated_at": "2026-12-31 19:29 PT",
     "items": [
       {
         "category": "College football",
@@ -852,7 +852,7 @@
   },
   "sports": {
     "available": true,
-    "updated_at": "2026-12-31 19:14 PT",
+    "updated_at": "2026-12-31 19:29 PT",
     "leagues": {
       "nfl": {
         "available": true,
@@ -862,12 +862,12 @@
             "name": "Baltimore Ravens at Cincinnati Bengals",
             "date": "2027-01-01T01:15Z",
             "status": "In Progress",
-            "detail": "7:22 - 3rd Quarter",
+            "detail": "1:25 - 3rd Quarter",
             "teams": [
               {
                 "name": "Cincinnati Bengals",
                 "short": "Bengals",
-                "score": "20",
+                "score": "23",
                 "home": true,
                 "winner": false
               },
@@ -1260,7 +1260,7 @@
             "name": "Baylor Bears at Missouri Tigers",
             "date": "2027-01-01T00:30Z",
             "status": "In Progress",
-            "detail": "13:47 - 4th Quarter",
+            "detail": "10:03 - 4th Quarter",
             "teams": [
               {
                 "name": "Missouri Tigers",
@@ -2647,19 +2647,19 @@
             "name": "Los Angeles Lakers at New Orleans Pelicans",
             "date": "2027-01-01T01:00Z",
             "status": "In Progress",
-            "detail": "5:46 - 4th Quarter",
+            "detail": "14.1 - 4th Quarter",
             "teams": [
               {
                 "name": "New Orleans Pelicans",
                 "short": "Pelicans",
-                "score": "89",
+                "score": "107",
                 "home": true,
                 "winner": false
               },
               {
                 "name": "Los Angeles Lakers",
                 "short": "Lakers",
-                "score": "99",
+                "score": "113",
                 "home": false,
                 "winner": false
               }
@@ -2670,19 +2670,19 @@
             "name": "Miami Heat at Oklahoma City Thunder",
             "date": "2027-01-01T01:00Z",
             "status": "In Progress",
-            "detail": "6:03 - 4th Quarter",
+            "detail": "26.1 - 4th Quarter",
             "teams": [
               {
                 "name": "Oklahoma City Thunder",
                 "short": "Thunder",
-                "score": "98",
+                "score": "112",
                 "home": true,
                 "winner": false
               },
               {
                 "name": "Miami Heat",
                 "short": "Heat",
-                "score": "96",
+                "score": "109",
                 "home": false,
                 "winner": false
               }
@@ -2692,13 +2692,13 @@
             "id": "401910234",
             "name": "New York Knicks at Phoenix Suns",
             "date": "2027-01-01T02:00Z",
-            "status": "In Progress",
-            "detail": "1.7 - 2nd Quarter",
+            "status": "Halftime",
+            "detail": "Halftime",
             "teams": [
               {
                 "name": "Phoenix Suns",
                 "short": "Suns",
-                "score": "68",
+                "score": "71",
                 "home": true,
                 "winner": false
               },
@@ -2860,19 +2860,19 @@
             "name": "Winnipeg Jets at Calgary Flames",
             "date": "2027-01-01T01:00Z",
             "status": "In Progress",
-            "detail": "11:41 - 3rd Period",
+            "detail": "3:08 - 3rd Period",
             "teams": [
               {
                 "name": "Calgary Flames",
                 "short": "Flames",
-                "score": "3",
+                "score": "4",
                 "home": true,
                 "winner": false
               },
               {
                 "name": "Winnipeg Jets",
                 "short": "Jets",
-                "score": "1",
+                "score": "2",
                 "home": false,
                 "winner": false
               }
@@ -2883,12 +2883,12 @@
             "name": "New York Rangers at Dallas Stars",
             "date": "2027-01-01T02:00Z",
             "status": "In Progress",
-            "detail": "14:22 - 2nd Period",
+            "detail": "8:40 - 2nd Period",
             "teams": [
               {
                 "name": "Dallas Stars",
                 "short": "Stars",
-                "score": "1",
+                "score": "2",
                 "home": true,
                 "winner": false
               },
@@ -3308,7 +3308,7 @@
   },
   "bets": {
     "available": true,
-    "updated_at": "2026-12-31 19:14 PT",
+    "updated_at": "2026-12-31 19:29 PT",
     "bets": [],
     "settled_pending": [
       {
@@ -3332,7 +3332,7 @@
   },
   "scout": {
     "available": true,
-    "updated_at": "2026-12-31 19:14 PT",
+    "updated_at": "2026-12-31 19:29 PT",
     "source": "SCOUT watch, updated 2026-12-14 10:20 PT",
     "artists": [
       {
@@ -3374,7 +3374,7 @@
   },
   "city": {
     "available": true,
-    "updated_at": "2026-12-31 19:14 PT",
+    "updated_at": "2026-12-31 19:29 PT",
     "score": 2772,
     "stage": "Megalopolis",
     "unlocked": [
@@ -3436,7 +3436,7 @@
   },
   "tasks": {
     "available": true,
-    "updated_at": "2026-12-31 19:14 PT",
+    "updated_at": "2026-12-31 19:29 PT",
     "source": "MEMORY.md commitments, Dec 6, 2026",
     "open_decisions": [
       {
@@ -3509,7 +3509,7 @@
   },
   "paycheck": {
     "available": true,
-    "updated_at": "2026-12-31 19:14 PT",
+    "updated_at": "2026-12-31 19:29 PT",
     "week_label": "Week of Dec 28 to Jan 3",
     "shifts": [
       {
