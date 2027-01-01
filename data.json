@@ -1,12 +1,12 @@
 {
   "app": "MERIDIAN standalone",
   "layout_version": "2026-12-15-pizza-protein",
-  "generated_at": "2026-12-31T20:14:55-08:00",
-  "generated_at_label": "2026-12-31 20:14 PT",
+  "generated_at": "2026-12-31T20:29:47-08:00",
+  "generated_at_label": "2026-12-31 20:29 PT",
   "timezone": "America/Los_Angeles",
   "today": {
     "available": true,
-    "updated_at": "2026-12-31 20:14 PT",
+    "updated_at": "2026-12-31 20:29 PT",
     "date_label": "Thursday, December 31, 2026",
     "weekday": "Thursday",
     "classes": "No classes. Work day, usual pattern.",
@@ -45,11 +45,11 @@
         "code": 3
       }
     ],
-    "source": "Open-Meteo, live fetch (live fetch failed, showing last good value) (live fetch failed, showing last good value)"
+    "source": "Open-Meteo, live fetch (live fetch failed, showing last good value) (live fetch failed, showing last good value) (live fetch failed, showing last good value)"
   },
   "olympus": {
     "available": true,
-    "updated_at": "2026-12-31 20:14 PT",
+    "updated_at": "2026-12-31 20:29 PT",
     "price": 29360.53,
     "previous": 29360.53,
     "change_pct": 0.0,
@@ -132,7 +132,7 @@
   },
   "money": {
     "available": true,
-    "updated_at": "2026-12-31 20:14 PT",
+    "updated_at": "2026-12-31 20:29 PT",
     "checking": 131.69,
     "savings": 280.0,
     "credit_card_owed": 190.62,
@@ -305,7 +305,7 @@
   },
   "school": {
     "available": true,
-    "updated_at": "2026-12-31 20:14 PT",
+    "updated_at": "2026-12-31 20:29 PT",
     "deadlines": [],
     "grades": {
       "COM ST 21": "98.07% A",
@@ -326,7 +326,7 @@
   },
   "gym": {
     "available": true,
-    "updated_at": "2026-12-31 20:14 PT",
+    "updated_at": "2026-12-31 20:29 PT",
     "plan": "Christmas transformation, Dec 7 to Dec 25, 2026",
     "reveal": "2026-12-25",
     "sessions_total": 13,
@@ -637,7 +637,7 @@
   },
   "monkey": {
     "available": true,
-    "updated_at": "2026-12-31 20:14 PT",
+    "updated_at": "2026-12-31 20:29 PT",
     "name": "Pablo",
     "health": 0,
     "state": "stinky",
@@ -721,7 +721,7 @@
   },
   "meals": {
     "available": true,
-    "updated_at": "2026-12-31 20:14 PT",
+    "updated_at": "2026-12-31 20:29 PT",
     "plan_range": "Dec 5 to Dec 21, 2026",
     "today": null,
     "next_days": [],
@@ -744,7 +744,7 @@
   },
   "picks": {
     "available": true,
-    "updated_at": "2026-12-31 20:14 PT",
+    "updated_at": "2026-12-31 20:29 PT",
     "model_status": "No piece of the model suite has a proven edge vs real book lines. Do not bet real money on it. Closest lead: NFL targets under-only, 58.1 to 58.6% win, needs about 500 flagged unders (at about 251).",
     "today_model_picks": [],
     "today_model_note": "Dec 11: no model picks issued. New model versions are paused until the book-line collection has 4 to 6 weeks of data.",
@@ -775,7 +775,7 @@
   },
   "feed": {
     "available": true,
-    "updated_at": "2026-12-31 20:14 PT",
+    "updated_at": "2026-12-31 20:29 PT",
     "items": [
       {
         "category": "Home services",
@@ -852,7 +852,7 @@
   },
   "sports": {
     "available": true,
-    "updated_at": "2026-12-31 20:14 PT",
+    "updated_at": "2026-12-31 20:29 PT",
     "leagues": {
       "nfl": {
         "available": true,
@@ -862,7 +862,7 @@
             "name": "Baltimore Ravens at Cincinnati Bengals",
             "date": "2027-01-01T01:15Z",
             "status": "In Progress",
-            "detail": "0:56 - 4th Quarter",
+            "detail": "8:35 - OT",
             "teams": [
               {
                 "name": "Cincinnati Bengals",
@@ -1256,29 +1256,6 @@
         "available": true,
         "games": [
           {
-            "id": "401874431",
-            "name": "Baylor Bears at Missouri Tigers",
-            "date": "2027-01-01T00:30Z",
-            "status": "Final",
-            "detail": "Final",
-            "teams": [
-              {
-                "name": "Missouri Tigers",
-                "short": "Missouri",
-                "score": "31",
-                "home": true,
-                "winner": true
-              },
-              {
-                "name": "Baylor Bears",
-                "short": "Baylor",
-                "score": "28",
-                "home": false,
-                "winner": false
-              }
-            ]
-          },
-          {
             "id": "401874430",
             "name": "USC Trojans at Ole Miss Rebels",
             "date": "2026-12-31T20:45Z",
@@ -1342,6 +1319,29 @@
                 "name": "Florida Gators",
                 "short": "Florida",
                 "score": "18",
+                "home": false,
+                "winner": false
+              }
+            ]
+          },
+          {
+            "id": "401874431",
+            "name": "Baylor Bears at Missouri Tigers",
+            "date": "2027-01-01T00:30Z",
+            "status": "Final",
+            "detail": "Final",
+            "teams": [
+              {
+                "name": "Missouri Tigers",
+                "short": "Missouri",
+                "score": "31",
+                "home": true,
+                "winner": true
+              },
+              {
+                "name": "Baylor Bears",
+                "short": "Baylor",
+                "score": "28",
                 "home": false,
                 "winner": false
               }
@@ -2693,19 +2693,19 @@
             "name": "New York Knicks at Phoenix Suns",
             "date": "2027-01-01T02:00Z",
             "status": "In Progress",
-            "detail": "8:37 - 4th Quarter",
+            "detail": "4:22 - 4th Quarter",
             "teams": [
               {
                 "name": "Phoenix Suns",
                 "short": "Suns",
-                "score": "100",
+                "score": "114",
                 "home": true,
                 "winner": false
               },
               {
                 "name": "New York Knicks",
                 "short": "Knicks",
-                "score": "88",
+                "score": "95",
                 "home": false,
                 "winner": false
               }
@@ -2883,7 +2883,7 @@
             "name": "New York Rangers at Dallas Stars",
             "date": "2027-01-01T02:00Z",
             "status": "In Progress",
-            "detail": "16:00 - 3rd Period",
+            "detail": "8:30 - 3rd Period",
             "teams": [
               {
                 "name": "Dallas Stars",
@@ -3308,7 +3308,7 @@
   },
   "bets": {
     "available": true,
-    "updated_at": "2026-12-31 20:14 PT",
+    "updated_at": "2026-12-31 20:29 PT",
     "bets": [],
     "settled_pending": [
       {
@@ -3332,7 +3332,7 @@
   },
   "scout": {
     "available": true,
-    "updated_at": "2026-12-31 20:14 PT",
+    "updated_at": "2026-12-31 20:29 PT",
     "source": "SCOUT watch, updated 2026-12-14 10:20 PT",
     "artists": [
       {
@@ -3374,7 +3374,7 @@
   },
   "city": {
     "available": true,
-    "updated_at": "2026-12-31 20:14 PT",
+    "updated_at": "2026-12-31 20:29 PT",
     "score": 2772,
     "stage": "Megalopolis",
     "unlocked": [
@@ -3436,7 +3436,7 @@
   },
   "tasks": {
     "available": true,
-    "updated_at": "2026-12-31 20:14 PT",
+    "updated_at": "2026-12-31 20:29 PT",
     "source": "MEMORY.md commitments, Dec 6, 2026",
     "open_decisions": [
       {
@@ -3509,7 +3509,7 @@
   },
   "paycheck": {
     "available": true,
-    "updated_at": "2026-12-31 20:14 PT",
+    "updated_at": "2026-12-31 20:29 PT",
     "week_label": "Week of Dec 28 to Jan 3",
     "shifts": [
       {
