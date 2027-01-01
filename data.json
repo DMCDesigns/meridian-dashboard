@@ -1,12 +1,12 @@
 {
   "app": "MERIDIAN standalone",
   "layout_version": "2026-12-15-pizza-protein",
-  "generated_at": "2026-12-31T18:59:56-08:00",
-  "generated_at_label": "2026-12-31 18:59 PT",
+  "generated_at": "2026-12-31T19:14:58-08:00",
+  "generated_at_label": "2026-12-31 19:14 PT",
   "timezone": "America/Los_Angeles",
   "today": {
     "available": true,
-    "updated_at": "2026-12-31 18:59 PT",
+    "updated_at": "2026-12-31 19:14 PT",
     "date_label": "Thursday, December 31, 2026",
     "weekday": "Thursday",
     "classes": "No classes. Work day, usual pattern.",
@@ -16,12 +16,12 @@
   },
   "weather": {
     "available": true,
-    "updated_at": "2026-12-31 18:59 PT",
+    "updated_at": "2026-12-31 19:14 PT",
     "temp_f": 59.0,
-    "feels_like_f": 58.0,
-    "humidity_pct": 93,
-    "wind_mph": 7.8,
-    "code": 63,
+    "feels_like_f": 58.8,
+    "humidity_pct": 95,
+    "wind_mph": 6.5,
+    "code": 3,
     "days": [
       {
         "date": "2026-12-31",
@@ -35,7 +35,7 @@
         "high": 62.1,
         "low": 51.2,
         "precip_pct": 100,
-        "code": 65
+        "code": 80
       },
       {
         "date": "2027-01-02",
@@ -49,7 +49,7 @@
   },
   "olympus": {
     "available": true,
-    "updated_at": "2026-12-31 18:59 PT",
+    "updated_at": "2026-12-31 19:14 PT",
     "price": 29360.53,
     "previous": 29360.53,
     "change_pct": 0.0,
@@ -132,7 +132,7 @@
   },
   "money": {
     "available": true,
-    "updated_at": "2026-12-31 18:59 PT",
+    "updated_at": "2026-12-31 19:14 PT",
     "checking": 131.69,
     "savings": 280.0,
     "credit_card_owed": 190.62,
@@ -305,7 +305,7 @@
   },
   "school": {
     "available": true,
-    "updated_at": "2026-12-31 18:59 PT",
+    "updated_at": "2026-12-31 19:14 PT",
     "deadlines": [],
     "grades": {
       "COM ST 21": "98.07% A",
@@ -326,7 +326,7 @@
   },
   "gym": {
     "available": true,
-    "updated_at": "2026-12-31 18:59 PT",
+    "updated_at": "2026-12-31 19:14 PT",
     "plan": "Christmas transformation, Dec 7 to Dec 25, 2026",
     "reveal": "2026-12-25",
     "sessions_total": 13,
@@ -637,7 +637,7 @@
   },
   "monkey": {
     "available": true,
-    "updated_at": "2026-12-31 18:59 PT",
+    "updated_at": "2026-12-31 19:14 PT",
     "name": "Pablo",
     "health": 0,
     "state": "stinky",
@@ -721,7 +721,7 @@
   },
   "meals": {
     "available": true,
-    "updated_at": "2026-12-31 18:59 PT",
+    "updated_at": "2026-12-31 19:14 PT",
     "plan_range": "Dec 5 to Dec 21, 2026",
     "today": null,
     "next_days": [],
@@ -744,7 +744,7 @@
   },
   "picks": {
     "available": true,
-    "updated_at": "2026-12-31 18:59 PT",
+    "updated_at": "2026-12-31 19:14 PT",
     "model_status": "No piece of the model suite has a proven edge vs real book lines. Do not bet real money on it. Closest lead: NFL targets under-only, 58.1 to 58.6% win, needs about 500 flagged unders (at about 251).",
     "today_model_picks": [],
     "today_model_note": "Dec 11: no model picks issued. New model versions are paused until the book-line collection has 4 to 6 weeks of data.",
@@ -775,8 +775,15 @@
   },
   "feed": {
     "available": true,
-    "updated_at": "2026-12-31 18:59 PT",
+    "updated_at": "2026-12-31 19:14 PT",
     "items": [
+      {
+        "category": "College football",
+        "day": "Thu Dec 31",
+        "excerpt": "USC led 17-7 with 1:09 left in the first half. Trinidad Chambliss put Ole Miss back in front for good with a 75-yard touchdown pass to Deuce Alexander in the third quarter.",
+        "kicker": "Second-half flip",
+        "title": "Ole Miss beats USC 35-24 in the Las Vegas Bowl"
+      },
       {
         "category": "Careers",
         "day": "Thu Dec 31",
@@ -839,20 +846,13 @@
         "excerpt": "Chase Brown was a full participant in practice Monday and Tuesday. His return would come against Baltimore in the first game of championship week.",
         "kicker": "Thursday decides first",
         "title": "Chase Brown is on track to return Thursday"
-      },
-      {
-        "category": "Music",
-        "day": "Wed Dec 30",
-        "excerpt": "\u201cRisk It All\u201d leads the 2026 Spotify streams ranking at 798,619,207 streams. At No. 13 sits Brent Faiyaz and Mac Miller's \u201cbutterflies.\u201d",
-        "kicker": "Year-end streams",
-        "title": "Bruno Mars takes top two spots among 2026's most-streamed tracks"
       }
     ],
-    "source": "Muse Feed, snapshot 2026-12-31 17:29 PT"
+    "source": "Muse Feed, snapshot 2026-12-31 19:14 PT"
   },
   "sports": {
     "available": true,
-    "updated_at": "2026-12-31 18:59 PT",
+    "updated_at": "2026-12-31 19:14 PT",
     "leagues": {
       "nfl": {
         "available": true,
@@ -862,19 +862,19 @@
             "name": "Baltimore Ravens at Cincinnati Bengals",
             "date": "2027-01-01T01:15Z",
             "status": "In Progress",
-            "detail": "13:35 - 3rd Quarter",
+            "detail": "7:22 - 3rd Quarter",
             "teams": [
               {
                 "name": "Cincinnati Bengals",
                 "short": "Bengals",
-                "score": "17",
+                "score": "20",
                 "home": true,
                 "winner": false
               },
               {
                 "name": "Baltimore Ravens",
                 "short": "Ravens",
-                "score": "17",
+                "score": "24",
                 "home": false,
                 "winner": false
               }
@@ -1260,19 +1260,19 @@
             "name": "Baylor Bears at Missouri Tigers",
             "date": "2027-01-01T00:30Z",
             "status": "In Progress",
-            "detail": "2:20 - 3rd Quarter",
+            "detail": "13:47 - 4th Quarter",
             "teams": [
               {
                 "name": "Missouri Tigers",
                 "short": "Missouri",
-                "score": "24",
+                "score": "31",
                 "home": true,
                 "winner": false
               },
               {
                 "name": "Baylor Bears",
                 "short": "Baylor",
-                "score": "16",
+                "score": "22",
                 "home": false,
                 "winner": false
               }
@@ -2647,19 +2647,19 @@
             "name": "Los Angeles Lakers at New Orleans Pelicans",
             "date": "2027-01-01T01:00Z",
             "status": "In Progress",
-            "detail": "9:58 - 4th Quarter",
+            "detail": "5:46 - 4th Quarter",
             "teams": [
               {
                 "name": "New Orleans Pelicans",
                 "short": "Pelicans",
-                "score": "81",
+                "score": "89",
                 "home": true,
                 "winner": false
               },
               {
                 "name": "Los Angeles Lakers",
                 "short": "Lakers",
-                "score": "94",
+                "score": "99",
                 "home": false,
                 "winner": false
               }
@@ -2670,19 +2670,19 @@
             "name": "Miami Heat at Oklahoma City Thunder",
             "date": "2027-01-01T01:00Z",
             "status": "In Progress",
-            "detail": "11:34 - 4th Quarter",
+            "detail": "6:03 - 4th Quarter",
             "teams": [
               {
                 "name": "Oklahoma City Thunder",
                 "short": "Thunder",
-                "score": "86",
+                "score": "98",
                 "home": true,
                 "winner": false
               },
               {
                 "name": "Miami Heat",
                 "short": "Heat",
-                "score": "87",
+                "score": "96",
                 "home": false,
                 "winner": false
               }
@@ -2693,19 +2693,19 @@
             "name": "New York Knicks at Phoenix Suns",
             "date": "2027-01-01T02:00Z",
             "status": "In Progress",
-            "detail": "4:36 - 2nd Quarter",
+            "detail": "1.7 - 2nd Quarter",
             "teams": [
               {
                 "name": "Phoenix Suns",
                 "short": "Suns",
-                "score": "50",
+                "score": "68",
                 "home": true,
                 "winner": false
               },
               {
                 "name": "New York Knicks",
                 "short": "Knicks",
-                "score": "39",
+                "score": "52",
                 "home": false,
                 "winner": false
               }
@@ -2859,8 +2859,8 @@
             "id": "401893040",
             "name": "Winnipeg Jets at Calgary Flames",
             "date": "2027-01-01T01:00Z",
-            "status": "End of Period",
-            "detail": "End of 2nd Period",
+            "status": "In Progress",
+            "detail": "11:41 - 3rd Period",
             "teams": [
               {
                 "name": "Calgary Flames",
@@ -2872,7 +2872,7 @@
               {
                 "name": "Winnipeg Jets",
                 "short": "Jets",
-                "score": "0",
+                "score": "1",
                 "home": false,
                 "winner": false
               }
@@ -2882,8 +2882,8 @@
             "id": "401893041",
             "name": "New York Rangers at Dallas Stars",
             "date": "2027-01-01T02:00Z",
-            "status": "End of Period",
-            "detail": "End of 1st Period",
+            "status": "In Progress",
+            "detail": "14:22 - 2nd Period",
             "teams": [
               {
                 "name": "Dallas Stars",
@@ -2895,7 +2895,7 @@
               {
                 "name": "New York Rangers",
                 "short": "Rangers",
-                "score": "2",
+                "score": "3",
                 "home": false,
                 "winner": false
               }
@@ -3308,7 +3308,7 @@
   },
   "bets": {
     "available": true,
-    "updated_at": "2026-12-31 18:59 PT",
+    "updated_at": "2026-12-31 19:14 PT",
     "bets": [],
     "settled_pending": [
       {
@@ -3332,7 +3332,7 @@
   },
   "scout": {
     "available": true,
-    "updated_at": "2026-12-31 18:59 PT",
+    "updated_at": "2026-12-31 19:14 PT",
     "source": "SCOUT watch, updated 2026-12-14 10:20 PT",
     "artists": [
       {
@@ -3374,7 +3374,7 @@
   },
   "city": {
     "available": true,
-    "updated_at": "2026-12-31 18:59 PT",
+    "updated_at": "2026-12-31 19:14 PT",
     "score": 2772,
     "stage": "Megalopolis",
     "unlocked": [
@@ -3436,7 +3436,7 @@
   },
   "tasks": {
     "available": true,
-    "updated_at": "2026-12-31 18:59 PT",
+    "updated_at": "2026-12-31 19:14 PT",
     "source": "MEMORY.md commitments, Dec 6, 2026",
     "open_decisions": [
       {
@@ -3509,7 +3509,7 @@
   },
   "paycheck": {
     "available": true,
-    "updated_at": "2026-12-31 18:59 PT",
+    "updated_at": "2026-12-31 19:14 PT",
     "week_label": "Week of Dec 28 to Jan 3",
     "shifts": [
       {
