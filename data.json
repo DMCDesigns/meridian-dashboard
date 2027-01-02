@@ -1,12 +1,12 @@
 {
   "app": "MERIDIAN standalone",
   "layout_version": "2026-12-15-pizza-protein",
-  "generated_at": "2027-01-01T21:44:57-08:00",
-  "generated_at_label": "2027-01-01 21:44 PT",
+  "generated_at": "2027-01-01T22:00:04-08:00",
+  "generated_at_label": "2027-01-01 22:00 PT",
   "timezone": "America/Los_Angeles",
   "today": {
     "available": true,
-    "updated_at": "2027-01-01 21:44 PT",
+    "updated_at": "2027-01-01 22:00 PT",
     "date_label": "Friday, January 01, 2027",
     "weekday": "Friday",
     "classes": "No classes. Work day, usual pattern.",
@@ -16,12 +16,12 @@
   },
   "weather": {
     "available": true,
-    "updated_at": "2027-01-01 21:44 PT",
-    "temp_f": 51.9,
-    "feels_like_f": 51.5,
-    "humidity_pct": 93,
-    "wind_mph": 0.9,
-    "code": 53,
+    "updated_at": "2027-01-01 22:00 PT",
+    "temp_f": 51.8,
+    "feels_like_f": 51.6,
+    "humidity_pct": 94,
+    "wind_mph": 0.7,
+    "code": 61,
     "days": [
       {
         "date": "2027-01-01",
@@ -34,14 +34,14 @@
         "date": "2027-01-02",
         "high": 56.9,
         "low": 43.8,
-        "precip_pct": 16,
+        "precip_pct": 23,
         "code": 51
       },
       {
         "date": "2027-01-03",
         "high": 57.3,
         "low": 43.6,
-        "precip_pct": 88,
+        "precip_pct": 100,
         "code": 51
       }
     ],
@@ -49,7 +49,7 @@
   },
   "olympus": {
     "available": true,
-    "updated_at": "2027-01-01 21:44 PT",
+    "updated_at": "2027-01-01 22:00 PT",
     "price": 29360.53,
     "previous": 29360.53,
     "change_pct": 0.0,
@@ -132,7 +132,7 @@
   },
   "money": {
     "available": true,
-    "updated_at": "2027-01-01 21:44 PT",
+    "updated_at": "2027-01-01 22:00 PT",
     "checking": 131.69,
     "savings": 280.0,
     "credit_card_owed": 190.62,
@@ -305,7 +305,7 @@
   },
   "school": {
     "available": true,
-    "updated_at": "2027-01-01 21:44 PT",
+    "updated_at": "2027-01-01 22:00 PT",
     "deadlines": [],
     "grades": {
       "COM ST 21": "98.07% A",
@@ -326,7 +326,7 @@
   },
   "gym": {
     "available": true,
-    "updated_at": "2027-01-01 21:44 PT",
+    "updated_at": "2027-01-01 22:00 PT",
     "plan": "Christmas transformation, Dec 7 to Dec 25, 2026",
     "reveal": "2026-12-25",
     "sessions_total": 13,
@@ -637,7 +637,7 @@
   },
   "monkey": {
     "available": true,
-    "updated_at": "2027-01-01 21:44 PT",
+    "updated_at": "2027-01-01 22:00 PT",
     "name": "Pablo",
     "health": 0,
     "state": "stinky",
@@ -721,7 +721,7 @@
   },
   "meals": {
     "available": true,
-    "updated_at": "2027-01-01 21:44 PT",
+    "updated_at": "2027-01-01 22:00 PT",
     "plan_range": "Dec 5 to Dec 21, 2026",
     "today": null,
     "next_days": [],
@@ -744,7 +744,7 @@
   },
   "picks": {
     "available": true,
-    "updated_at": "2027-01-01 21:44 PT",
+    "updated_at": "2027-01-01 22:00 PT",
     "model_status": "No piece of the model suite has a proven edge vs real book lines. Do not bet real money on it. Closest lead: NFL targets under-only, 58.1 to 58.6% win, needs about 500 flagged unders (at about 251).",
     "today_model_picks": [],
     "today_model_note": "Dec 11: no model picks issued. New model versions are paused until the book-line collection has 4 to 6 weeks of data.",
@@ -775,8 +775,15 @@
   },
   "feed": {
     "available": true,
-    "updated_at": "2027-01-01 21:44 PT",
+    "updated_at": "2027-01-01 22:00 PT",
     "items": [
+      {
+        "category": "Books",
+        "day": "Fri Jan 1",
+        "excerpt": "Together With Christ gives you 52 weekly devotions written specifically for dating couples. Each chapter pairs a short scripture with a prayer and suggestions for putting the lesson into your relationship, so one reading can carry a phone call.",
+        "kicker": "Weekly, not daily",
+        "title": "Together With Christ is built for dating couples"
+      },
       {
         "category": "Home services",
         "day": "Fri Jan 1",
@@ -839,20 +846,13 @@
         "excerpt": "Amenify Support emailed Wednesday night that your $50 wallet credits expire within 48 hours of that message. That puts the deadline on Friday, January 1, so use the credits before the window closes.",
         "kicker": "Use it or lose it",
         "title": "$50 in Amenify credits expire by January 1"
-      },
-      {
-        "category": "College football",
-        "day": "Thu Dec 31",
-        "excerpt": "USC led 17-7 with 1:09 left in the first half. Trinidad Chambliss put Ole Miss back in front for good with a 75-yard touchdown pass to Deuce Alexander in the third quarter.",
-        "kicker": "Second-half flip",
-        "title": "Ole Miss beats USC 35-24 in the Las Vegas Bowl"
       }
     ],
-    "source": "Muse Feed, snapshot 2027-01-01 21:15 PT"
+    "source": "Muse Feed, snapshot 2027-01-01 22:00 PT"
   },
   "sports": {
     "available": true,
-    "updated_at": "2027-01-01 21:44 PT",
+    "updated_at": "2027-01-01 22:00 PT",
     "leagues": {
       "nfl": {
         "available": true,
@@ -3170,7 +3170,7 @@
   },
   "bets": {
     "available": true,
-    "updated_at": "2027-01-01 21:44 PT",
+    "updated_at": "2027-01-01 22:00 PT",
     "bets": [],
     "settled_pending": [
       {
@@ -3194,7 +3194,7 @@
   },
   "scout": {
     "available": true,
-    "updated_at": "2027-01-01 21:44 PT",
+    "updated_at": "2027-01-01 22:00 PT",
     "source": "SCOUT watch, updated 2026-12-14 10:20 PT",
     "artists": [
       {
@@ -3236,7 +3236,7 @@
   },
   "city": {
     "available": true,
-    "updated_at": "2027-01-01 21:44 PT",
+    "updated_at": "2027-01-01 22:00 PT",
     "score": 2772,
     "stage": "Megalopolis",
     "unlocked": [
@@ -3298,7 +3298,7 @@
   },
   "tasks": {
     "available": true,
-    "updated_at": "2027-01-01 21:44 PT",
+    "updated_at": "2027-01-01 22:00 PT",
     "source": "MEMORY.md commitments, Dec 6, 2026",
     "open_decisions": [
       {
@@ -3371,7 +3371,7 @@
   },
   "paycheck": {
     "available": true,
-    "updated_at": "2027-01-01 21:44 PT",
+    "updated_at": "2027-01-01 22:00 PT",
     "week_label": "Week of Dec 28 to Jan 3",
     "shifts": [
       {
