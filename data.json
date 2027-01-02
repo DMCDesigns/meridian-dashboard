@@ -1,12 +1,12 @@
 {
   "app": "MERIDIAN standalone",
   "layout_version": "2026-12-15-pizza-protein",
-  "generated_at": "2027-01-01T20:59:54-08:00",
-  "generated_at_label": "2027-01-01 20:59 PT",
+  "generated_at": "2027-01-01T21:14:56-08:00",
+  "generated_at_label": "2027-01-01 21:14 PT",
   "timezone": "America/Los_Angeles",
   "today": {
     "available": true,
-    "updated_at": "2027-01-01 20:59 PT",
+    "updated_at": "2027-01-01 21:14 PT",
     "date_label": "Friday, January 01, 2027",
     "weekday": "Friday",
     "classes": "No classes. Work day, usual pattern.",
@@ -16,12 +16,12 @@
   },
   "weather": {
     "available": true,
-    "updated_at": "2027-01-01 20:59 PT",
+    "updated_at": "2027-01-01 21:14 PT",
     "temp_f": 52.1,
-    "feels_like_f": 49.1,
+    "feels_like_f": 49.9,
     "humidity_pct": 93,
-    "wind_mph": 7.2,
-    "code": 55,
+    "wind_mph": 5.4,
+    "code": 61,
     "days": [
       {
         "date": "2027-01-01",
@@ -34,14 +34,14 @@
         "date": "2027-01-02",
         "high": 57.1,
         "low": 43.8,
-        "precip_pct": 19,
+        "precip_pct": 16,
         "code": 3
       },
       {
         "date": "2027-01-03",
         "high": 57.6,
         "low": 43.6,
-        "precip_pct": 100,
+        "precip_pct": 88,
         "code": 81
       }
     ],
@@ -49,7 +49,7 @@
   },
   "olympus": {
     "available": true,
-    "updated_at": "2027-01-01 20:59 PT",
+    "updated_at": "2027-01-01 21:14 PT",
     "price": 29360.53,
     "previous": 29360.53,
     "change_pct": 0.0,
@@ -132,7 +132,7 @@
   },
   "money": {
     "available": true,
-    "updated_at": "2027-01-01 20:59 PT",
+    "updated_at": "2027-01-01 21:14 PT",
     "checking": 131.69,
     "savings": 280.0,
     "credit_card_owed": 190.62,
@@ -305,7 +305,7 @@
   },
   "school": {
     "available": true,
-    "updated_at": "2027-01-01 20:59 PT",
+    "updated_at": "2027-01-01 21:14 PT",
     "deadlines": [],
     "grades": {
       "COM ST 21": "98.07% A",
@@ -326,7 +326,7 @@
   },
   "gym": {
     "available": true,
-    "updated_at": "2027-01-01 20:59 PT",
+    "updated_at": "2027-01-01 21:14 PT",
     "plan": "Christmas transformation, Dec 7 to Dec 25, 2026",
     "reveal": "2026-12-25",
     "sessions_total": 13,
@@ -637,7 +637,7 @@
   },
   "monkey": {
     "available": true,
-    "updated_at": "2027-01-01 20:59 PT",
+    "updated_at": "2027-01-01 21:14 PT",
     "name": "Pablo",
     "health": 0,
     "state": "stinky",
@@ -721,7 +721,7 @@
   },
   "meals": {
     "available": true,
-    "updated_at": "2027-01-01 20:59 PT",
+    "updated_at": "2027-01-01 21:14 PT",
     "plan_range": "Dec 5 to Dec 21, 2026",
     "today": null,
     "next_days": [],
@@ -744,7 +744,7 @@
   },
   "picks": {
     "available": true,
-    "updated_at": "2027-01-01 20:59 PT",
+    "updated_at": "2027-01-01 21:14 PT",
     "model_status": "No piece of the model suite has a proven edge vs real book lines. Do not bet real money on it. Closest lead: NFL targets under-only, 58.1 to 58.6% win, needs about 500 flagged unders (at about 251).",
     "today_model_picks": [],
     "today_model_note": "Dec 11: no model picks issued. New model versions are paused until the book-line collection has 4 to 6 weeks of data.",
@@ -775,7 +775,7 @@
   },
   "feed": {
     "available": true,
-    "updated_at": "2027-01-01 20:59 PT",
+    "updated_at": "2027-01-01 21:14 PT",
     "items": [
       {
         "category": "Home services",
@@ -848,38 +848,15 @@
         "title": "Ole Miss beats USC 35-24 in the Las Vegas Bowl"
       }
     ],
-    "source": "Muse Feed, snapshot 2027-01-01 19:59 PT"
+    "source": "Muse Feed, snapshot 2027-01-01 21:15 PT"
   },
   "sports": {
     "available": true,
-    "updated_at": "2027-01-01 20:59 PT",
+    "updated_at": "2027-01-01 21:14 PT",
     "leagues": {
       "nfl": {
         "available": true,
         "games": [
-          {
-            "id": "401873156",
-            "name": "Baltimore Ravens at Cincinnati Bengals",
-            "date": "2027-01-01T01:15Z",
-            "status": "Final",
-            "detail": "Final/OT",
-            "teams": [
-              {
-                "name": "Cincinnati Bengals",
-                "short": "Bengals",
-                "score": "37",
-                "home": true,
-                "winner": true
-              },
-              {
-                "name": "Baltimore Ravens",
-                "short": "Ravens",
-                "score": "30",
-                "home": false,
-                "winner": false
-              }
-            ]
-          },
           {
             "id": "401873160",
             "name": "Washington Commanders at Jacksonville Jaguars",
@@ -921,6 +898,29 @@
                 "name": "Kansas City Chiefs",
                 "short": "Chiefs",
                 "score": "0",
+                "home": false,
+                "winner": false
+              }
+            ]
+          },
+          {
+            "id": "401873156",
+            "name": "Baltimore Ravens at Cincinnati Bengals",
+            "date": "2027-01-01T01:15Z",
+            "status": "Final",
+            "detail": "Final/OT",
+            "teams": [
+              {
+                "name": "Cincinnati Bengals",
+                "short": "Bengals",
+                "score": "37",
+                "home": true,
+                "winner": true
+              },
+              {
+                "name": "Baltimore Ravens",
+                "short": "Ravens",
+                "score": "30",
                 "home": false,
                 "winner": false
               }
@@ -1256,46 +1256,115 @@
         "available": true,
         "games": [
           {
-            "id": "401874342",
-            "name": "BYU Cougars at Georgia Bulldogs",
-            "date": "2027-01-01T21:00Z",
-            "status": "Final",
-            "detail": "Final",
+            "id": "401874432",
+            "name": "Oklahoma Sooners at Wisconsin Badgers",
+            "date": "2027-01-02T17:00Z",
+            "status": "Scheduled",
+            "detail": "Sat, January 2nd at 12:00 PM EST",
             "teams": [
               {
-                "name": "Georgia Bulldogs",
-                "short": "Georgia",
-                "score": "31",
+                "name": "Wisconsin Badgers",
+                "short": "Wisconsin",
+                "score": "0",
                 "home": true,
-                "winner": true
+                "winner": false
               },
               {
-                "name": "BYU Cougars",
-                "short": "BYU",
-                "score": "15",
+                "name": "Oklahoma Sooners",
+                "short": "Oklahoma",
+                "score": "0",
                 "home": false,
                 "winner": false
               }
             ]
           },
           {
-            "id": "401874320",
-            "name": "Iowa Hawkeyes at Notre Dame Fighting Irish",
-            "date": "2027-01-01T17:00Z",
-            "status": "Final",
-            "detail": "Final",
+            "id": "401874321",
+            "name": "Texas Longhorns at Wake Forest Demon Deacons",
+            "date": "2027-01-02T21:00Z",
+            "status": "Scheduled",
+            "detail": "Sat, January 2nd at 4:00 PM EST",
             "teams": [
               {
-                "name": "Notre Dame Fighting Irish",
-                "short": "Notre Dame",
-                "score": "34",
+                "name": "Wake Forest Demon Deacons",
+                "short": "Wake Forest",
+                "score": "0",
                 "home": true,
-                "winner": true
+                "winner": false
               },
               {
-                "name": "Iowa Hawkeyes",
-                "short": "Iowa",
-                "score": "21",
+                "name": "Texas Longhorns",
+                "short": "Texas",
+                "score": "0",
+                "home": false,
+                "winner": false
+              }
+            ]
+          },
+          {
+            "id": "401874433",
+            "name": "Memphis Tigers at Louisiana Tech Bulldogs",
+            "date": "2027-01-02T21:00Z",
+            "status": "Scheduled",
+            "detail": "Sat, January 2nd at 4:00 PM EST",
+            "teams": [
+              {
+                "name": "Louisiana Tech Bulldogs",
+                "short": "Louisiana Tech",
+                "score": "0",
+                "home": true,
+                "winner": false
+              },
+              {
+                "name": "Memphis Tigers",
+                "short": "Memphis",
+                "score": "0",
+                "home": false,
+                "winner": false
+              }
+            ]
+          },
+          {
+            "id": "401923399",
+            "name": "Ohio Bobcats at North Dakota State Bison",
+            "date": "2027-01-02T21:30Z",
+            "status": "Scheduled",
+            "detail": "Sat, January 2nd at 4:30 PM EST",
+            "teams": [
+              {
+                "name": "North Dakota State Bison",
+                "short": "N Dakota St",
+                "score": "0",
+                "home": true,
+                "winner": false
+              },
+              {
+                "name": "Ohio Bobcats",
+                "short": "Ohio",
+                "score": "0",
+                "home": false,
+                "winner": false
+              }
+            ]
+          },
+          {
+            "id": "401874395",
+            "name": "Iowa State Cyclones at LSU Tigers",
+            "date": "2027-01-03T00:30Z",
+            "status": "Scheduled",
+            "detail": "Sat, January 2nd at 7:30 PM EST",
+            "teams": [
+              {
+                "name": "LSU Tigers",
+                "short": "LSU",
+                "score": "0",
+                "home": true,
+                "winner": false
+              },
+              {
+                "name": "Iowa State Cyclones",
+                "short": "Iowa State",
+                "score": "0",
                 "home": false,
                 "winner": false
               }
@@ -2222,115 +2291,46 @@
             ]
           },
           {
-            "id": "401874432",
-            "name": "Oklahoma Sooners at Wisconsin Badgers",
-            "date": "2027-01-02T17:00Z",
-            "status": "Scheduled",
-            "detail": "Sat, January 2nd at 12:00 PM EST",
+            "id": "401874342",
+            "name": "BYU Cougars at Georgia Bulldogs",
+            "date": "2027-01-01T21:00Z",
+            "status": "Final",
+            "detail": "Final",
             "teams": [
               {
-                "name": "Wisconsin Badgers",
-                "short": "Wisconsin",
-                "score": "0",
+                "name": "Georgia Bulldogs",
+                "short": "Georgia",
+                "score": "31",
                 "home": true,
-                "winner": false
+                "winner": true
               },
               {
-                "name": "Oklahoma Sooners",
-                "short": "Oklahoma",
-                "score": "0",
+                "name": "BYU Cougars",
+                "short": "BYU",
+                "score": "15",
                 "home": false,
                 "winner": false
               }
             ]
           },
           {
-            "id": "401874321",
-            "name": "Texas Longhorns at Wake Forest Demon Deacons",
-            "date": "2027-01-02T21:00Z",
-            "status": "Scheduled",
-            "detail": "Sat, January 2nd at 4:00 PM EST",
+            "id": "401874320",
+            "name": "Iowa Hawkeyes at Notre Dame Fighting Irish",
+            "date": "2027-01-01T17:00Z",
+            "status": "Final",
+            "detail": "Final",
             "teams": [
               {
-                "name": "Wake Forest Demon Deacons",
-                "short": "Wake Forest",
-                "score": "0",
+                "name": "Notre Dame Fighting Irish",
+                "short": "Notre Dame",
+                "score": "34",
                 "home": true,
-                "winner": false
+                "winner": true
               },
               {
-                "name": "Texas Longhorns",
-                "short": "Texas",
-                "score": "0",
-                "home": false,
-                "winner": false
-              }
-            ]
-          },
-          {
-            "id": "401874433",
-            "name": "Memphis Tigers at Louisiana Tech Bulldogs",
-            "date": "2027-01-02T21:00Z",
-            "status": "Scheduled",
-            "detail": "Sat, January 2nd at 4:00 PM EST",
-            "teams": [
-              {
-                "name": "Louisiana Tech Bulldogs",
-                "short": "Louisiana Tech",
-                "score": "0",
-                "home": true,
-                "winner": false
-              },
-              {
-                "name": "Memphis Tigers",
-                "short": "Memphis",
-                "score": "0",
-                "home": false,
-                "winner": false
-              }
-            ]
-          },
-          {
-            "id": "401923399",
-            "name": "Ohio Bobcats at North Dakota State Bison",
-            "date": "2027-01-02T21:30Z",
-            "status": "Scheduled",
-            "detail": "Sat, January 2nd at 4:30 PM EST",
-            "teams": [
-              {
-                "name": "North Dakota State Bison",
-                "short": "N Dakota St",
-                "score": "0",
-                "home": true,
-                "winner": false
-              },
-              {
-                "name": "Ohio Bobcats",
-                "short": "Ohio",
-                "score": "0",
-                "home": false,
-                "winner": false
-              }
-            ]
-          },
-          {
-            "id": "401874395",
-            "name": "Iowa State Cyclones at LSU Tigers",
-            "date": "2027-01-03T00:30Z",
-            "status": "Scheduled",
-            "detail": "Sat, January 2nd at 7:30 PM EST",
-            "teams": [
-              {
-                "name": "LSU Tigers",
-                "short": "LSU",
-                "score": "0",
-                "home": true,
-                "winner": false
-              },
-              {
-                "name": "Iowa State Cyclones",
-                "short": "Iowa State",
-                "score": "0",
+                "name": "Iowa Hawkeyes",
+                "short": "Iowa",
+                "score": "21",
                 "home": false,
                 "winner": false
               }
@@ -3170,7 +3170,7 @@
   },
   "bets": {
     "available": true,
-    "updated_at": "2027-01-01 20:59 PT",
+    "updated_at": "2027-01-01 21:14 PT",
     "bets": [],
     "settled_pending": [
       {
@@ -3194,7 +3194,7 @@
   },
   "scout": {
     "available": true,
-    "updated_at": "2027-01-01 20:59 PT",
+    "updated_at": "2027-01-01 21:14 PT",
     "source": "SCOUT watch, updated 2026-12-14 10:20 PT",
     "artists": [
       {
@@ -3236,7 +3236,7 @@
   },
   "city": {
     "available": true,
-    "updated_at": "2027-01-01 20:59 PT",
+    "updated_at": "2027-01-01 21:14 PT",
     "score": 2772,
     "stage": "Megalopolis",
     "unlocked": [
@@ -3298,7 +3298,7 @@
   },
   "tasks": {
     "available": true,
-    "updated_at": "2027-01-01 20:59 PT",
+    "updated_at": "2027-01-01 21:14 PT",
     "source": "MEMORY.md commitments, Dec 6, 2026",
     "open_decisions": [
       {
@@ -3371,7 +3371,7 @@
   },
   "paycheck": {
     "available": true,
-    "updated_at": "2027-01-01 20:59 PT",
+    "updated_at": "2027-01-01 21:14 PT",
     "week_label": "Week of Dec 28 to Jan 3",
     "shifts": [
       {
