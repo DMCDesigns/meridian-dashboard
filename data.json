@@ -1,12 +1,12 @@
 {
   "app": "MERIDIAN standalone",
   "layout_version": "2026-12-15-pizza-protein",
-  "generated_at": "2027-01-01T16:59:43-08:00",
-  "generated_at_label": "2027-01-01 16:59 PT",
+  "generated_at": "2027-01-01T17:14:37-08:00",
+  "generated_at_label": "2027-01-01 17:14 PT",
   "timezone": "America/Los_Angeles",
   "today": {
     "available": true,
-    "updated_at": "2027-01-01 16:59 PT",
+    "updated_at": "2027-01-01 17:14 PT",
     "date_label": "Friday, January 01, 2027",
     "weekday": "Friday",
     "classes": "No classes. Work day, usual pattern.",
@@ -16,12 +16,12 @@
   },
   "weather": {
     "available": true,
-    "updated_at": "2027-01-01 16:59 PT",
-    "temp_f": 54.5,
-    "feels_like_f": 52.1,
+    "updated_at": "2027-01-01 17:14 PT",
+    "temp_f": 54.2,
+    "feels_like_f": 51.0,
     "humidity_pct": 96,
-    "wind_mph": 8.2,
-    "code": 53,
+    "wind_mph": 9.8,
+    "code": 63,
     "days": [
       {
         "date": "2027-01-01",
@@ -49,7 +49,7 @@
   },
   "olympus": {
     "available": true,
-    "updated_at": "2027-01-01 16:59 PT",
+    "updated_at": "2027-01-01 17:14 PT",
     "price": 29360.53,
     "previous": 29360.53,
     "change_pct": 0.0,
@@ -132,7 +132,7 @@
   },
   "money": {
     "available": true,
-    "updated_at": "2027-01-01 16:59 PT",
+    "updated_at": "2027-01-01 17:14 PT",
     "checking": 131.69,
     "savings": 280.0,
     "credit_card_owed": 190.62,
@@ -305,7 +305,7 @@
   },
   "school": {
     "available": true,
-    "updated_at": "2027-01-01 16:59 PT",
+    "updated_at": "2027-01-01 17:14 PT",
     "deadlines": [],
     "grades": {
       "COM ST 21": "98.07% A",
@@ -326,7 +326,7 @@
   },
   "gym": {
     "available": true,
-    "updated_at": "2027-01-01 16:59 PT",
+    "updated_at": "2027-01-01 17:14 PT",
     "plan": "Christmas transformation, Dec 7 to Dec 25, 2026",
     "reveal": "2026-12-25",
     "sessions_total": 13,
@@ -637,7 +637,7 @@
   },
   "monkey": {
     "available": true,
-    "updated_at": "2027-01-01 16:59 PT",
+    "updated_at": "2027-01-01 17:14 PT",
     "name": "Pablo",
     "health": 0,
     "state": "stinky",
@@ -721,7 +721,7 @@
   },
   "meals": {
     "available": true,
-    "updated_at": "2027-01-01 16:59 PT",
+    "updated_at": "2027-01-01 17:14 PT",
     "plan_range": "Dec 5 to Dec 21, 2026",
     "today": null,
     "next_days": [],
@@ -744,7 +744,7 @@
   },
   "picks": {
     "available": true,
-    "updated_at": "2027-01-01 16:59 PT",
+    "updated_at": "2027-01-01 17:14 PT",
     "model_status": "No piece of the model suite has a proven edge vs real book lines. Do not bet real money on it. Closest lead: NFL targets under-only, 58.1 to 58.6% win, needs about 500 flagged unders (at about 251).",
     "today_model_picks": [],
     "today_model_note": "Dec 11: no model picks issued. New model versions are paused until the book-line collection has 4 to 6 weeks of data.",
@@ -775,7 +775,7 @@
   },
   "feed": {
     "available": true,
-    "updated_at": "2027-01-01 16:59 PT",
+    "updated_at": "2027-01-01 17:14 PT",
     "items": [
       {
         "category": "NBA",
@@ -848,11 +848,11 @@
         "title": "Mercedes-Benz of Beverly Hills is hiring a sales consultant"
       }
     ],
-    "source": "Muse Feed, snapshot 2027-01-01 16:45 PT"
+    "source": "Muse Feed, snapshot 2027-01-01 17:14 PT"
   },
   "sports": {
     "available": true,
-    "updated_at": "2027-01-01 16:59 PT",
+    "updated_at": "2027-01-01 17:14 PT",
     "leagues": {
       "nfl": {
         "available": true,
@@ -2532,19 +2532,19 @@
             "name": "Orlando Magic at Detroit Pistons",
             "date": "2027-01-02T00:30Z",
             "status": "In Progress",
-            "detail": "2:49 - 1st Quarter",
+            "detail": "10:23 - 2nd Quarter",
             "teams": [
               {
                 "name": "Detroit Pistons",
                 "short": "Pistons",
-                "score": "25",
+                "score": "42",
                 "home": true,
                 "winner": false
               },
               {
                 "name": "Orlando Magic",
                 "short": "Magic",
-                "score": "16",
+                "score": "26",
                 "home": false,
                 "winner": false
               }
@@ -2555,19 +2555,19 @@
             "name": "LA Clippers at Toronto Raptors",
             "date": "2027-01-02T00:30Z",
             "status": "In Progress",
-            "detail": "3:46 - 1st Quarter",
+            "detail": "10:18 - 2nd Quarter",
             "teams": [
               {
                 "name": "Toronto Raptors",
                 "short": "Raptors",
-                "score": "22",
+                "score": "37",
                 "home": true,
                 "winner": false
               },
               {
                 "name": "LA Clippers",
                 "short": "Clippers",
-                "score": "16",
+                "score": "29",
                 "home": false,
                 "winner": false
               }
@@ -2577,20 +2577,20 @@
             "id": "401910238",
             "name": "Philadelphia 76ers at Milwaukee Bucks",
             "date": "2027-01-02T01:00Z",
-            "status": "Scheduled",
-            "detail": "Fri, January 1st at 8:00 PM EST",
+            "status": "In Progress",
+            "detail": "9:24 - 1st Quarter",
             "teams": [
               {
                 "name": "Milwaukee Bucks",
                 "short": "Bucks",
-                "score": "0",
+                "score": "7",
                 "home": true,
                 "winner": false
               },
               {
                 "name": "Philadelphia 76ers",
                 "short": "76ers",
-                "score": "0",
+                "score": "4",
                 "home": false,
                 "winner": false
               }
@@ -2744,8 +2744,8 @@
             "id": "401893046",
             "name": "Minnesota Wild at Pittsburgh Penguins",
             "date": "2027-01-01T23:00Z",
-            "status": "End of Period",
-            "detail": "End of 2nd Period",
+            "status": "In Progress",
+            "detail": "12:54 - 3rd Period",
             "teams": [
               {
                 "name": "Pittsburgh Penguins",
@@ -2757,7 +2757,7 @@
               {
                 "name": "Minnesota Wild",
                 "short": "Wild",
-                "score": "3",
+                "score": "4",
                 "home": false,
                 "winner": false
               }
@@ -3170,7 +3170,7 @@
   },
   "bets": {
     "available": true,
-    "updated_at": "2027-01-01 16:59 PT",
+    "updated_at": "2027-01-01 17:14 PT",
     "bets": [],
     "settled_pending": [
       {
@@ -3194,7 +3194,7 @@
   },
   "scout": {
     "available": true,
-    "updated_at": "2027-01-01 16:59 PT",
+    "updated_at": "2027-01-01 17:14 PT",
     "source": "SCOUT watch, updated 2026-12-14 10:20 PT",
     "artists": [
       {
@@ -3236,7 +3236,7 @@
   },
   "city": {
     "available": true,
-    "updated_at": "2027-01-01 16:59 PT",
+    "updated_at": "2027-01-01 17:14 PT",
     "score": 2772,
     "stage": "Megalopolis",
     "unlocked": [
@@ -3298,7 +3298,7 @@
   },
   "tasks": {
     "available": true,
-    "updated_at": "2027-01-01 16:59 PT",
+    "updated_at": "2027-01-01 17:14 PT",
     "source": "MEMORY.md commitments, Dec 6, 2026",
     "open_decisions": [
       {
@@ -3371,7 +3371,7 @@
   },
   "paycheck": {
     "available": true,
-    "updated_at": "2027-01-01 16:59 PT",
+    "updated_at": "2027-01-01 17:14 PT",
     "week_label": "Week of Dec 28 to Jan 3",
     "shifts": [
       {
