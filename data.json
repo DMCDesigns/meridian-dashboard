@@ -1,14 +1,14 @@
 {
   "app": "MERIDIAN standalone",
   "layout_version": "2026-12-15-pizza-protein",
-  "generated_at": "2027-01-01T23:44:34-08:00",
-  "generated_at_label": "2027-01-01 23:44 PT",
+  "generated_at": "2027-01-02T00:00:02-08:00",
+  "generated_at_label": "2027-01-02 00:00 PT",
   "timezone": "America/Los_Angeles",
   "today": {
     "available": true,
-    "updated_at": "2027-01-01 23:44 PT",
-    "date_label": "Friday, January 01, 2027",
-    "weekday": "Friday",
+    "updated_at": "2027-01-02 00:00 PT",
+    "date_label": "Saturday, January 02, 2027",
+    "weekday": "Saturday",
     "classes": "No classes. Work day, usual pattern.",
     "gym": null,
     "work": "Sweetgreen, Beverly/Wilshire. Usual pattern: afternoon and evening shifts Tue, Thu, Fri, Sat, Sun.",
@@ -16,40 +16,40 @@
   },
   "weather": {
     "available": true,
-    "updated_at": "2027-01-01 23:29 PT",
-    "temp_f": 51.8,
-    "feels_like_f": 50.1,
+    "updated_at": "2027-01-02 00:00 PT",
+    "temp_f": 52.0,
+    "feels_like_f": 51.2,
     "humidity_pct": 95,
-    "wind_mph": 4.5,
+    "wind_mph": 2.3,
     "code": 3,
     "days": [
       {
-        "date": "2027-01-01",
-        "high": 62.0,
-        "low": 51.4,
-        "precip_pct": 100,
-        "code": 82
-      },
-      {
         "date": "2027-01-02",
         "high": 56.8,
-        "low": 43.8,
+        "low": 43.5,
         "precip_pct": 26,
         "code": 3
       },
       {
         "date": "2027-01-03",
-        "high": 57.3,
-        "low": 43.6,
+        "high": 55.0,
+        "low": 43.0,
         "precip_pct": 100,
+        "code": 61
+      },
+      {
+        "date": "2027-01-04",
+        "high": 64.2,
+        "low": 54.9,
+        "precip_pct": 81,
         "code": 51
       }
     ],
-    "source": "Open-Meteo, live fetch (live fetch failed, showing last good value)"
+    "source": "Open-Meteo, live fetch"
   },
   "olympus": {
     "available": true,
-    "updated_at": "2027-01-01 23:44 PT",
+    "updated_at": "2027-01-02 00:00 PT",
     "price": 29360.53,
     "previous": 29360.53,
     "change_pct": 0.0,
@@ -132,7 +132,7 @@
   },
   "money": {
     "available": true,
-    "updated_at": "2027-01-01 23:44 PT",
+    "updated_at": "2027-01-02 00:00 PT",
     "checking": 131.69,
     "savings": 280.0,
     "credit_card_owed": 190.62,
@@ -149,11 +149,6 @@
     "polymarket": 47.87,
     "polymarket_in_bet": 47.87,
     "history": [
-      {
-        "date": "2026-12-03",
-        "net": -702.72,
-        "change": 55.83
-      },
       {
         "date": "2026-12-04",
         "net": -811.37,
@@ -298,6 +293,11 @@
         "date": "2027-01-01",
         "net": 221.07,
         "change": 0.0
+      },
+      {
+        "date": "2027-01-02",
+        "net": 221.07,
+        "change": 0.0
       }
     ],
     "history_source": "Plaid transactions, last 30 days (posted only). Balances can lag the bank, so levels are approximate; daily changes are the posted flows.",
@@ -305,7 +305,7 @@
   },
   "school": {
     "available": true,
-    "updated_at": "2027-01-01 23:44 PT",
+    "updated_at": "2027-01-02 00:00 PT",
     "deadlines": [],
     "grades": {
       "COM ST 21": "98.07% A",
@@ -326,7 +326,7 @@
   },
   "gym": {
     "available": true,
-    "updated_at": "2027-01-01 23:44 PT",
+    "updated_at": "2027-01-02 00:00 PT",
     "plan": "Christmas transformation, Dec 7 to Dec 25, 2026",
     "reveal": "2026-12-25",
     "sessions_total": 13,
@@ -637,7 +637,7 @@
   },
   "monkey": {
     "available": true,
-    "updated_at": "2027-01-01 23:44 PT",
+    "updated_at": "2027-01-02 00:00 PT",
     "name": "Pablo",
     "health": 0,
     "state": "stinky",
@@ -645,16 +645,6 @@
     "state_note": "Neglected for days. It smells. Two good days in a row cleans it up.",
     "streak": 0,
     "days": [
-      {
-        "date": "2026-12-25",
-        "label": "Fri",
-        "training_day": true,
-        "trained": null,
-        "logged": null,
-        "fed": false,
-        "half": false,
-        "unknown": false
-      },
       {
         "date": "2026-12-26",
         "label": "Sat",
@@ -714,6 +704,16 @@
         "fed": false,
         "half": false,
         "unknown": false
+      },
+      {
+        "date": "2027-01-01",
+        "label": "Fri",
+        "training_day": true,
+        "trained": null,
+        "logged": null,
+        "fed": false,
+        "half": false,
+        "unknown": false
       }
     ],
     "today_needs": "Today: rest day, no workout owed and log your food.",
@@ -721,7 +721,7 @@
   },
   "meals": {
     "available": true,
-    "updated_at": "2027-01-01 23:44 PT",
+    "updated_at": "2027-01-02 00:00 PT",
     "plan_range": "Dec 5 to Dec 21, 2026",
     "today": null,
     "next_days": [],
@@ -744,7 +744,7 @@
   },
   "picks": {
     "available": true,
-    "updated_at": "2027-01-01 23:44 PT",
+    "updated_at": "2027-01-02 00:00 PT",
     "model_status": "No piece of the model suite has a proven edge vs real book lines. Do not bet real money on it. Closest lead: NFL targets under-only, 58.1 to 58.6% win, needs about 500 flagged unders (at about 251).",
     "today_model_picks": [],
     "today_model_note": "Dec 11: no model picks issued. New model versions are paused until the book-line collection has 4 to 6 weeks of data.",
@@ -775,8 +775,15 @@
   },
   "feed": {
     "available": true,
-    "updated_at": "2027-01-01 23:44 PT",
+    "updated_at": "2027-01-02 00:00 PT",
     "items": [
+      {
+        "category": "Travel",
+        "day": "Fri Jan 1",
+        "excerpt": "Ensenada's Monday forecast is 60\u00b0F with a low chance of drizzle. Pack for cool mornings in the low 50s rather than a washout.",
+        "kicker": "Harbor, clearing",
+        "title": "Ensenada turns drier and warmer for cruise week"
+      },
       {
         "category": "Books",
         "day": "Fri Jan 1",
@@ -825,34 +832,13 @@
         "excerpt": "The LAcarGUY posting puts estimated annual earnings at $35,152 to $150,000, primarily on commission. Prior sales experience in any industry is preferred, with automotive experience only a plus.",
         "kicker": "Training included",
         "title": "Audi Pacific is hiring automotive sales consultants"
-      },
-      {
-        "category": "NBA",
-        "day": "Thu Dec 31",
-        "excerpt": "Austin Reaves scored 33 points for Los Angeles. His 3 with 22 seconds left sealed the Lakers' third straight win.",
-        "kicker": "New Year's Eve win",
-        "title": "Doncic scores 36 points as Lakers hold off Pelicans"
-      },
-      {
-        "category": "NFL",
-        "day": "Thu Dec 31",
-        "excerpt": "That puts his availability for Sunday's game against the Giants in doubt. He entered concussion protocol after hitting his head on the turf late in Sunday's loss to the Jaguars.",
-        "kicker": "Sunday in doubt",
-        "title": "CeeDee Lamb remains out of practice with a concussion"
-      },
-      {
-        "category": "Home services",
-        "day": "Thu Dec 31",
-        "excerpt": "Amenify Support emailed Wednesday night that your $50 wallet credits expire within 48 hours of that message. That puts the deadline on Friday, January 1, so use the credits before the window closes.",
-        "kicker": "Use it or lose it",
-        "title": "$50 in Amenify credits expire by January 1"
       }
     ],
-    "source": "Muse Feed, snapshot 2027-01-01 23:29 PT"
+    "source": "Muse Feed, snapshot 2027-01-01 23:59 PT"
   },
   "sports": {
     "available": true,
-    "updated_at": "2027-01-01 23:44 PT",
+    "updated_at": "2027-01-02 00:00 PT",
     "leagues": {
       "nfl": {
         "available": true,
@@ -3170,7 +3156,7 @@
   },
   "bets": {
     "available": true,
-    "updated_at": "2027-01-01 23:44 PT",
+    "updated_at": "2027-01-02 00:00 PT",
     "bets": [],
     "settled_pending": [
       {
@@ -3194,7 +3180,7 @@
   },
   "scout": {
     "available": true,
-    "updated_at": "2027-01-01 23:44 PT",
+    "updated_at": "2027-01-02 00:00 PT",
     "source": "SCOUT watch, updated 2026-12-14 10:20 PT",
     "artists": [
       {
@@ -3236,7 +3222,7 @@
   },
   "city": {
     "available": true,
-    "updated_at": "2027-01-01 23:44 PT",
+    "updated_at": "2027-01-02 00:00 PT",
     "score": 2772,
     "stage": "Megalopolis",
     "unlocked": [
@@ -3298,7 +3284,7 @@
   },
   "tasks": {
     "available": true,
-    "updated_at": "2027-01-01 23:44 PT",
+    "updated_at": "2027-01-02 00:00 PT",
     "source": "MEMORY.md commitments, Dec 6, 2026",
     "open_decisions": [
       {
@@ -3371,7 +3357,7 @@
   },
   "paycheck": {
     "available": true,
-    "updated_at": "2027-01-01 23:44 PT",
+    "updated_at": "2027-01-02 00:00 PT",
     "week_label": "Week of Dec 28 to Jan 3",
     "shifts": [
       {
@@ -3415,17 +3401,17 @@
     "stat_final": {
       "label": "STAT C1000 final exam",
       "date": "2026-12-21",
-      "days_left": -11
+      "days_left": -12
     },
     "christmas_reveal": {
       "label": "Christmas",
       "date": "2026-12-25",
-      "days_left": -7
+      "days_left": -8
     },
     "fall_done": {
       "label": "Fall semester done",
       "date": "2026-12-21",
-      "days_left": -11
+      "days_left": -12
     }
   },
   "meta": {
