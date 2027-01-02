@@ -1,12 +1,12 @@
 {
   "app": "MERIDIAN standalone",
   "layout_version": "2026-12-15-pizza-protein",
-  "generated_at": "2027-01-02T07:59:48-08:00",
-  "generated_at_label": "2027-01-02 07:59 PT",
+  "generated_at": "2027-01-02T08:14:53-08:00",
+  "generated_at_label": "2027-01-02 08:14 PT",
   "timezone": "America/Los_Angeles",
   "today": {
     "available": true,
-    "updated_at": "2027-01-02 07:59 PT",
+    "updated_at": "2027-01-02 08:14 PT",
     "date_label": "Saturday, January 02, 2027",
     "weekday": "Saturday",
     "classes": "No classes. Work day, usual pattern.",
@@ -45,11 +45,11 @@
         "code": 3
       }
     ],
-    "source": "Open-Meteo, live fetch"
+    "source": "Open-Meteo, live fetch (live fetch failed, showing last good value)"
   },
   "olympus": {
     "available": true,
-    "updated_at": "2027-01-02 07:59 PT",
+    "updated_at": "2027-01-02 08:14 PT",
     "price": 29360.53,
     "previous": 29360.53,
     "change_pct": 0.0,
@@ -132,7 +132,7 @@
   },
   "money": {
     "available": true,
-    "updated_at": "2027-01-02 07:59 PT",
+    "updated_at": "2027-01-02 08:14 PT",
     "checking": 131.69,
     "savings": 280.0,
     "credit_card_owed": 190.62,
@@ -305,7 +305,7 @@
   },
   "school": {
     "available": true,
-    "updated_at": "2027-01-02 07:59 PT",
+    "updated_at": "2027-01-02 08:14 PT",
     "deadlines": [],
     "grades": {
       "COM ST 21": "98.07% A",
@@ -326,7 +326,7 @@
   },
   "gym": {
     "available": true,
-    "updated_at": "2027-01-02 07:59 PT",
+    "updated_at": "2027-01-02 08:14 PT",
     "plan": "Christmas transformation, Dec 7 to Dec 25, 2026",
     "reveal": "2026-12-25",
     "sessions_total": 13,
@@ -637,7 +637,7 @@
   },
   "monkey": {
     "available": true,
-    "updated_at": "2027-01-02 07:59 PT",
+    "updated_at": "2027-01-02 08:14 PT",
     "name": "Pablo",
     "health": 0,
     "state": "stinky",
@@ -721,7 +721,7 @@
   },
   "meals": {
     "available": true,
-    "updated_at": "2027-01-02 07:59 PT",
+    "updated_at": "2027-01-02 08:14 PT",
     "plan_range": "Dec 5 to Dec 21, 2026",
     "today": null,
     "next_days": [],
@@ -744,7 +744,7 @@
   },
   "picks": {
     "available": true,
-    "updated_at": "2027-01-02 07:59 PT",
+    "updated_at": "2027-01-02 08:14 PT",
     "model_status": "No piece of the model suite has a proven edge vs real book lines. Do not bet real money on it. Closest lead: NFL targets under-only, 58.1 to 58.6% win, needs about 500 flagged unders (at about 251).",
     "today_model_picks": [],
     "today_model_note": "Dec 11: no model picks issued. New model versions are paused until the book-line collection has 4 to 6 weeks of data.",
@@ -775,7 +775,7 @@
   },
   "feed": {
     "available": true,
-    "updated_at": "2027-01-02 07:59 PT",
+    "updated_at": "2027-01-02 08:14 PT",
     "items": [
       {
         "category": "UFC",
@@ -852,7 +852,7 @@
   },
   "sports": {
     "available": true,
-    "updated_at": "2027-01-02 07:59 PT",
+    "updated_at": "2027-01-02 08:14 PT",
     "leagues": {
       "nfl": {
         "available": true,
@@ -2505,140 +2505,232 @@
         "available": true,
         "games": [
           {
-            "id": "401910235",
-            "name": "San Antonio Spurs at Washington Wizards",
-            "date": "2027-01-01T22:00Z",
-            "status": "Final",
-            "detail": "Final",
+            "id": "401910241",
+            "name": "Cleveland Cavaliers at Charlotte Hornets",
+            "date": "2027-01-02T18:00Z",
+            "status": "Scheduled",
+            "detail": "Sat, January 2nd at 1:00 PM EST",
             "teams": [
               {
-                "name": "Washington Wizards",
-                "short": "Wizards",
-                "score": "101",
+                "name": "Charlotte Hornets",
+                "short": "Hornets",
+                "score": "0",
                 "home": true,
                 "winner": false
               },
               {
-                "name": "San Antonio Spurs",
-                "short": "Spurs",
-                "score": "120",
-                "home": false,
-                "winner": true
-              }
-            ]
-          },
-          {
-            "id": "401910236",
-            "name": "Orlando Magic at Detroit Pistons",
-            "date": "2027-01-02T00:30Z",
-            "status": "Final",
-            "detail": "Final",
-            "teams": [
-              {
-                "name": "Detroit Pistons",
-                "short": "Pistons",
-                "score": "119",
-                "home": true,
-                "winner": true
-              },
-              {
-                "name": "Orlando Magic",
-                "short": "Magic",
-                "score": "104",
+                "name": "Cleveland Cavaliers",
+                "short": "Cavaliers",
+                "score": "0",
                 "home": false,
                 "winner": false
               }
             ]
           },
           {
-            "id": "401910237",
-            "name": "LA Clippers at Toronto Raptors",
-            "date": "2027-01-02T00:30Z",
-            "status": "Final",
-            "detail": "Final",
+            "id": "401910242",
+            "name": "New York Knicks at Denver Nuggets",
+            "date": "2027-01-02T22:00Z",
+            "status": "Scheduled",
+            "detail": "Sat, January 2nd at 5:00 PM EST",
             "teams": [
               {
-                "name": "Toronto Raptors",
-                "short": "Raptors",
-                "score": "130",
+                "name": "Denver Nuggets",
+                "short": "Nuggets",
+                "score": "0",
                 "home": true,
-                "winner": true
+                "winner": false
               },
               {
-                "name": "LA Clippers",
-                "short": "Clippers",
-                "score": "95",
+                "name": "New York Knicks",
+                "short": "Knicks",
+                "score": "0",
                 "home": false,
                 "winner": false
               }
             ]
           },
           {
-            "id": "401910238",
-            "name": "Philadelphia 76ers at Milwaukee Bucks",
-            "date": "2027-01-02T01:00Z",
-            "status": "Final",
-            "detail": "Final",
+            "id": "401910243",
+            "name": "Minnesota Timberwolves at Indiana Pacers",
+            "date": "2027-01-03T00:00Z",
+            "status": "Scheduled",
+            "detail": "Sat, January 2nd at 7:00 PM EST",
             "teams": [
               {
-                "name": "Milwaukee Bucks",
-                "short": "Bucks",
-                "score": "101",
+                "name": "Indiana Pacers",
+                "short": "Pacers",
+                "score": "0",
                 "home": true,
                 "winner": false
               },
               {
-                "name": "Philadelphia 76ers",
-                "short": "76ers",
-                "score": "113",
+                "name": "Minnesota Timberwolves",
+                "short": "Timberwolves",
+                "score": "0",
                 "home": false,
-                "winner": true
+                "winner": false
               }
             ]
           },
           {
-            "id": "401910239",
-            "name": "Dallas Mavericks at Houston Rockets",
-            "date": "2027-01-02T01:30Z",
-            "status": "Final",
-            "detail": "Final",
+            "id": "401910244",
+            "name": "Miami Heat at New Orleans Pelicans",
+            "date": "2027-01-03T00:00Z",
+            "status": "Scheduled",
+            "detail": "Sat, January 2nd at 7:00 PM EST",
             "teams": [
               {
-                "name": "Houston Rockets",
-                "short": "Rockets",
-                "score": "104",
+                "name": "New Orleans Pelicans",
+                "short": "Pelicans",
+                "score": "0",
+                "home": true,
+                "winner": false
+              },
+              {
+                "name": "Miami Heat",
+                "short": "Heat",
+                "score": "0",
+                "home": false,
+                "winner": false
+              }
+            ]
+          },
+          {
+            "id": "401910245",
+            "name": "Dallas Mavericks at Atlanta Hawks",
+            "date": "2027-01-03T00:30Z",
+            "status": "Scheduled",
+            "detail": "Sat, January 2nd at 7:30 PM EST",
+            "teams": [
+              {
+                "name": "Atlanta Hawks",
+                "short": "Hawks",
+                "score": "0",
                 "home": true,
                 "winner": false
               },
               {
                 "name": "Dallas Mavericks",
                 "short": "Mavericks",
-                "score": "114",
+                "score": "0",
                 "home": false,
-                "winner": true
+                "winner": false
               }
             ]
           },
           {
-            "id": "401910240",
-            "name": "Boston Celtics at Utah Jazz",
-            "date": "2027-01-02T02:30Z",
-            "status": "Final",
-            "detail": "Final",
+            "id": "401910246",
+            "name": "Los Angeles Lakers at Chicago Bulls",
+            "date": "2027-01-03T01:00Z",
+            "status": "Scheduled",
+            "detail": "Sat, January 2nd at 8:00 PM EST",
             "teams": [
+              {
+                "name": "Chicago Bulls",
+                "short": "Bulls",
+                "score": "0",
+                "home": true,
+                "winner": false
+              },
+              {
+                "name": "Los Angeles Lakers",
+                "short": "Lakers",
+                "score": "0",
+                "home": false,
+                "winner": false
+              }
+            ]
+          },
+          {
+            "id": "401910247",
+            "name": "Utah Jazz at Oklahoma City Thunder",
+            "date": "2027-01-03T01:00Z",
+            "status": "Scheduled",
+            "detail": "Sat, January 2nd at 8:00 PM EST",
+            "teams": [
+              {
+                "name": "Oklahoma City Thunder",
+                "short": "Thunder",
+                "score": "0",
+                "home": true,
+                "winner": false
+              },
               {
                 "name": "Utah Jazz",
                 "short": "Jazz",
-                "score": "107",
+                "score": "0",
+                "home": false,
+                "winner": false
+              }
+            ]
+          },
+          {
+            "id": "401910248",
+            "name": "Brooklyn Nets at Golden State Warriors",
+            "date": "2027-01-03T01:30Z",
+            "status": "Scheduled",
+            "detail": "Sat, January 2nd at 8:30 PM EST",
+            "teams": [
+              {
+                "name": "Golden State Warriors",
+                "short": "Warriors",
+                "score": "0",
+                "home": true,
+                "winner": false
+              },
+              {
+                "name": "Brooklyn Nets",
+                "short": "Nets",
+                "score": "0",
+                "home": false,
+                "winner": false
+              }
+            ]
+          },
+          {
+            "id": "401910249",
+            "name": "Sacramento Kings at Phoenix Suns",
+            "date": "2027-01-03T02:00Z",
+            "status": "Scheduled",
+            "detail": "Sat, January 2nd at 9:00 PM EST",
+            "teams": [
+              {
+                "name": "Phoenix Suns",
+                "short": "Suns",
+                "score": "0",
+                "home": true,
+                "winner": false
+              },
+              {
+                "name": "Sacramento Kings",
+                "short": "Kings",
+                "score": "0",
+                "home": false,
+                "winner": false
+              }
+            ]
+          },
+          {
+            "id": "401910250",
+            "name": "Boston Celtics at Portland Trail Blazers",
+            "date": "2027-01-03T03:00Z",
+            "status": "Scheduled",
+            "detail": "Sat, January 2nd at 10:00 PM EST",
+            "teams": [
+              {
+                "name": "Portland Trail Blazers",
+                "short": "Trail Blazers",
+                "score": "0",
                 "home": true,
                 "winner": false
               },
               {
                 "name": "Boston Celtics",
                 "short": "Celtics",
-                "score": "121",
+                "score": "0",
                 "home": false,
-                "winner": true
+                "winner": false
               }
             ]
           }
@@ -2649,117 +2741,324 @@
         "available": true,
         "games": [
           {
-            "id": "401893042",
-            "name": "Florida Panthers at Nashville Predators",
-            "date": "2027-01-01T19:00Z",
-            "status": "Final",
-            "detail": "Final/SO",
+            "id": "401893048",
+            "name": "Montreal Canadiens at Florida Panthers",
+            "date": "2027-01-02T18:00Z",
+            "status": "Scheduled",
+            "detail": "Sat, January 2nd at 1:00 PM EST",
             "teams": [
-              {
-                "name": "Nashville Predators",
-                "short": "Predators",
-                "score": "4",
-                "home": true,
-                "winner": true
-              },
               {
                 "name": "Florida Panthers",
                 "short": "Panthers",
-                "score": "3",
+                "score": "0",
+                "home": true,
+                "winner": false
+              },
+              {
+                "name": "Montreal Canadiens",
+                "short": "Canadiens",
+                "score": "0",
                 "home": false,
                 "winner": false
               }
             ]
           },
           {
-            "id": "401893043",
-            "name": "Boston Bruins at Chicago Blackhawks",
-            "date": "2027-01-01T20:00Z",
-            "status": "Final",
-            "detail": "Final",
+            "id": "401893047",
+            "name": "Edmonton Oilers at Detroit Red Wings",
+            "date": "2027-01-02T20:30Z",
+            "status": "Scheduled",
+            "detail": "Sat, January 2nd at 3:30 PM EST",
             "teams": [
               {
-                "name": "Chicago Blackhawks",
-                "short": "Blackhawks",
-                "score": "3",
+                "name": "Detroit Red Wings",
+                "short": "Red Wings",
+                "score": "0",
                 "home": true,
-                "winner": true
+                "winner": false
+              },
+              {
+                "name": "Edmonton Oilers",
+                "short": "Oilers",
+                "score": "0",
+                "home": false,
+                "winner": false
+              }
+            ]
+          },
+          {
+            "id": "401893049",
+            "name": "Buffalo Sabres at Tampa Bay Lightning",
+            "date": "2027-01-03T00:00Z",
+            "status": "Scheduled",
+            "detail": "Sat, January 2nd at 7:00 PM EST",
+            "teams": [
+              {
+                "name": "Tampa Bay Lightning",
+                "short": "Lightning",
+                "score": "0",
+                "home": true,
+                "winner": false
+              },
+              {
+                "name": "Buffalo Sabres",
+                "short": "Sabres",
+                "score": "0",
+                "home": false,
+                "winner": false
+              }
+            ]
+          },
+          {
+            "id": "401893050",
+            "name": "Ottawa Senators at Washington Capitals",
+            "date": "2027-01-03T00:00Z",
+            "status": "Scheduled",
+            "detail": "Sat, January 2nd at 7:00 PM EST",
+            "teams": [
+              {
+                "name": "Washington Capitals",
+                "short": "Capitals",
+                "score": "0",
+                "home": true,
+                "winner": false
+              },
+              {
+                "name": "Ottawa Senators",
+                "short": "Senators",
+                "score": "0",
+                "home": false,
+                "winner": false
+              }
+            ]
+          },
+          {
+            "id": "401893051",
+            "name": "Nashville Predators at Carolina Hurricanes",
+            "date": "2027-01-03T00:00Z",
+            "status": "Scheduled",
+            "detail": "Sat, January 2nd at 7:00 PM EST",
+            "teams": [
+              {
+                "name": "Carolina Hurricanes",
+                "short": "Hurricanes",
+                "score": "0",
+                "home": true,
+                "winner": false
+              },
+              {
+                "name": "Nashville Predators",
+                "short": "Predators",
+                "score": "0",
+                "home": false,
+                "winner": false
+              }
+            ]
+          },
+          {
+            "id": "401893052",
+            "name": "Boston Bruins at Columbus Blue Jackets",
+            "date": "2027-01-03T00:00Z",
+            "status": "Scheduled",
+            "detail": "Sat, January 2nd at 7:00 PM EST",
+            "teams": [
+              {
+                "name": "Columbus Blue Jackets",
+                "short": "Blue Jackets",
+                "score": "0",
+                "home": true,
+                "winner": false
               },
               {
                 "name": "Boston Bruins",
                 "short": "Bruins",
-                "score": "2",
+                "score": "0",
                 "home": false,
                 "winner": false
               }
             ]
           },
           {
-            "id": "401893044",
-            "name": "New Jersey Devils at Anaheim Ducks",
-            "date": "2027-01-01T21:00Z",
-            "status": "Final",
-            "detail": "Final",
+            "id": "401893053",
+            "name": "St. Louis Blues at Minnesota Wild",
+            "date": "2027-01-03T00:00Z",
+            "status": "Scheduled",
+            "detail": "Sat, January 2nd at 7:00 PM EST",
             "teams": [
               {
-                "name": "Anaheim Ducks",
-                "short": "Ducks",
-                "score": "3",
+                "name": "Minnesota Wild",
+                "short": "Wild",
+                "score": "0",
                 "home": true,
-                "winner": true
+                "winner": false
               },
               {
-                "name": "New Jersey Devils",
-                "short": "Devils",
-                "score": "1",
+                "name": "St. Louis Blues",
+                "short": "Blues",
+                "score": "0",
                 "home": false,
                 "winner": false
               }
             ]
           },
           {
-            "id": "401893045",
-            "name": "Philadelphia Flyers at San Jose Sharks",
-            "date": "2027-01-01T21:00Z",
-            "status": "Final",
-            "detail": "Final",
+            "id": "401893054",
+            "name": "Calgary Flames at Winnipeg Jets",
+            "date": "2027-01-03T00:00Z",
+            "status": "Scheduled",
+            "detail": "Sat, January 2nd at 7:00 PM EST",
+            "teams": [
+              {
+                "name": "Winnipeg Jets",
+                "short": "Jets",
+                "score": "0",
+                "home": true,
+                "winner": false
+              },
+              {
+                "name": "Calgary Flames",
+                "short": "Flames",
+                "score": "0",
+                "home": false,
+                "winner": false
+              }
+            ]
+          },
+          {
+            "id": "401893055",
+            "name": "Toronto Maple Leafs at San Jose Sharks",
+            "date": "2027-01-03T00:00Z",
+            "status": "Scheduled",
+            "detail": "Sat, January 2nd at 7:00 PM EST",
             "teams": [
               {
                 "name": "San Jose Sharks",
                 "short": "Sharks",
-                "score": "1",
+                "score": "0",
                 "home": true,
                 "winner": false
               },
               {
-                "name": "Philadelphia Flyers",
-                "short": "Flyers",
-                "score": "2",
+                "name": "Toronto Maple Leafs",
+                "short": "Maple Leafs",
+                "score": "0",
                 "home": false,
-                "winner": true
+                "winner": false
               }
             ]
           },
           {
-            "id": "401893046",
-            "name": "Minnesota Wild at Pittsburgh Penguins",
-            "date": "2027-01-01T23:00Z",
-            "status": "Final",
-            "detail": "Final",
+            "id": "401893056",
+            "name": "Chicago Blackhawks at Dallas Stars",
+            "date": "2027-01-03T01:00Z",
+            "status": "Scheduled",
+            "detail": "Sat, January 2nd at 8:00 PM EST",
             "teams": [
               {
-                "name": "Pittsburgh Penguins",
-                "short": "Penguins",
-                "score": "2",
+                "name": "Dallas Stars",
+                "short": "Stars",
+                "score": "0",
                 "home": true,
                 "winner": false
               },
               {
-                "name": "Minnesota Wild",
-                "short": "Wild",
-                "score": "5",
+                "name": "Chicago Blackhawks",
+                "short": "Blackhawks",
+                "score": "0",
                 "home": false,
-                "winner": true
+                "winner": false
+              }
+            ]
+          },
+          {
+            "id": "401893057",
+            "name": "New Jersey Devils at Los Angeles Kings",
+            "date": "2027-01-03T02:00Z",
+            "status": "Scheduled",
+            "detail": "Sat, January 2nd at 9:00 PM EST",
+            "teams": [
+              {
+                "name": "Los Angeles Kings",
+                "short": "Kings",
+                "score": "0",
+                "home": true,
+                "winner": false
+              },
+              {
+                "name": "New Jersey Devils",
+                "short": "Devils",
+                "score": "0",
+                "home": false,
+                "winner": false
+              }
+            ]
+          },
+          {
+            "id": "401893058",
+            "name": "Vancouver Canucks at Utah Mammoth",
+            "date": "2027-01-03T03:00Z",
+            "status": "Scheduled",
+            "detail": "Sat, January 2nd at 10:00 PM EST",
+            "teams": [
+              {
+                "name": "Utah Mammoth",
+                "short": "Mammoth",
+                "score": "0",
+                "home": true,
+                "winner": false
+              },
+              {
+                "name": "Vancouver Canucks",
+                "short": "Canucks",
+                "score": "0",
+                "home": false,
+                "winner": false
+              }
+            ]
+          },
+          {
+            "id": "401893059",
+            "name": "Colorado Avalanche at Vegas Golden Knights",
+            "date": "2027-01-03T03:00Z",
+            "status": "Scheduled",
+            "detail": "Sat, January 2nd at 10:00 PM EST",
+            "teams": [
+              {
+                "name": "Vegas Golden Knights",
+                "short": "Golden Knights",
+                "score": "0",
+                "home": true,
+                "winner": false
+              },
+              {
+                "name": "Colorado Avalanche",
+                "short": "Avalanche",
+                "score": "0",
+                "home": false,
+                "winner": false
+              }
+            ]
+          },
+          {
+            "id": "401893060",
+            "name": "New York Islanders at Seattle Kraken",
+            "date": "2027-01-03T03:00Z",
+            "status": "Scheduled",
+            "detail": "Sat, January 2nd at 10:00 PM EST",
+            "teams": [
+              {
+                "name": "Seattle Kraken",
+                "short": "Kraken",
+                "score": "0",
+                "home": true,
+                "winner": false
+              },
+              {
+                "name": "New York Islanders",
+                "short": "Islanders",
+                "score": "0",
+                "home": false,
+                "winner": false
               }
             ]
           }
@@ -3170,7 +3469,7 @@
   },
   "bets": {
     "available": true,
-    "updated_at": "2027-01-02 07:59 PT",
+    "updated_at": "2027-01-02 08:14 PT",
     "bets": [],
     "settled_pending": [
       {
@@ -3194,7 +3493,7 @@
   },
   "scout": {
     "available": true,
-    "updated_at": "2027-01-02 07:59 PT",
+    "updated_at": "2027-01-02 08:14 PT",
     "source": "SCOUT watch, updated 2026-12-14 10:20 PT",
     "artists": [
       {
@@ -3236,7 +3535,7 @@
   },
   "city": {
     "available": true,
-    "updated_at": "2027-01-02 07:59 PT",
+    "updated_at": "2027-01-02 08:14 PT",
     "score": 2772,
     "stage": "Megalopolis",
     "unlocked": [
@@ -3298,7 +3597,7 @@
   },
   "tasks": {
     "available": true,
-    "updated_at": "2027-01-02 07:59 PT",
+    "updated_at": "2027-01-02 08:14 PT",
     "source": "MEMORY.md commitments, Dec 6, 2026",
     "open_decisions": [
       {
@@ -3371,7 +3670,7 @@
   },
   "paycheck": {
     "available": true,
-    "updated_at": "2027-01-02 07:59 PT",
+    "updated_at": "2027-01-02 08:14 PT",
     "week_label": "Week of Dec 28 to Jan 3",
     "shifts": [
       {
